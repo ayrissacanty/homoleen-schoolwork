@@ -20,10 +20,32 @@
    "standards": [
     "1.OA.1–6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add and subtract within 20.",
+    "I can use strategies like counting on and making 10.",
+    "I can solve word problems with adding and subtracting.",
+    "I can use a related addition fact to subtract."
+   ],
+   "weekPlan": [
+    "Week 1: Counting on to add - number line hops",
+    "Week 2: Doubles and near doubles - doubles flash cards",
+    "Week 3: Making 10 to add - ten-frame strategy",
+    "Week 4: Fact families - linking addition and subtraction",
+    "Week 5: Subtracting by counting back and thinking addition",
+    "Week 6: Word problems: adding to and taking from - acting out",
+    "Week 7: Word problems: putting together and comparing - bar drawings",
+    "Week 8: Review and end-of-unit check - strategy stations"
+   ],
+   "assessments": {
+    "preCheck": "Solve 8 addition and subtraction facts within 20 and explain one strategy.",
+    "midUnit": "Solve two word problems within 20 with a drawing or equation.",
+    "endOfUnit": "Add and subtract within 20 and solve word problems at 80% or better."
+   },
+   "lessons": [
+    "g1-math-q1-l1",
+    "seed-k2-math-02",
+    "campus-e_math_2"
+   ]
   },
   {
    "id": "g1-ela-q1",
@@ -38,10 +60,32 @@
     "RL.1.1–3",
     "W.1.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read words with short vowels.",
+    "I can read words with blends and digraphs like sh, ch and th.",
+    "I can retell a story with key details.",
+    "I can write a story with events in order."
+   ],
+   "weekPlan": [
+    "Week 1: Short a and short i - word families",
+    "Week 2: Short o, u and e - word sorts",
+    "Week 3: Blends - st, bl, tr and more",
+    "Week 4: Digraphs - sh, ch, th, wh",
+    "Week 5: Retelling stories - who, what, where",
+    "Week 6: Retelling in order - first, next, then, last",
+    "Week 7: Narrative writing - planning a true story",
+    "Week 8: Review and end-of-unit check - phonics check and story share"
+   ],
+   "assessments": {
+    "preCheck": "Read a list of short-vowel words and retell a short read-aloud.",
+    "midUnit": "Read 10 words with blends and digraphs.",
+    "endOfUnit": "Decode short-vowel words with blends and digraphs and write an ordered story at 80% or better."
+   },
+   "lessons": [
+    "g1-ela-q1-l1",
+    "seed-k2-english-04",
+    "e0b"
+   ]
   },
   {
    "id": "g1-science-q1",
@@ -54,10 +98,31 @@
    "standards": [
     "1-PS4-1 to 1-PS4-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can show that sound is made by vibrations.",
+    "I can show that we see things when light shines on them.",
+    "I can test how different materials block or let light through.",
+    "I can use light or sound to send a message."
+   ],
+   "weekPlan": [
+    "Week 1: Sound makers - vibrations we can feel",
+    "Week 2: Vibrating materials - rubber bands and drums",
+    "Week 3: Seeing with light - dark box investigation",
+    "Week 4: Light and materials - clear, see-through, solid",
+    "Week 5: Mirrors - reflecting light",
+    "Week 6: Shadows - blocking light",
+    "Week 7: Sending signals - flashlight and drum codes",
+    "Week 8: Review and end-of-unit check - light and sound share"
+   ],
+   "assessments": {
+    "preCheck": "Tell what makes sound and why we cannot see in total darkness.",
+    "midUnit": "Sort materials by how much light passes through them.",
+    "endOfUnit": "Explain vibrations, light, materials and signals at 80% or better."
+   },
+   "lessons": [
+    "g1-science-q1-l1",
+    "seed-g0-science"
+   ]
   },
   {
    "id": "g1-history-q1",
@@ -70,10 +135,31 @@
    "standards": [
     "D2.Civ.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell why rules are needed at school and home.",
+    "I can name my responsibilities at school and home.",
+    "I can tell what happens when rules are not followed.",
+    "I can name symbols of our country and what they stand for."
+   ],
+   "weekPlan": [
+    "Week 1: Rules at school - why we need them",
+    "Week 2: Rules at home - family rules",
+    "Week 3: Responsibilities - jobs I can do",
+    "Week 4: Consequences - what happens when rules are broken",
+    "Week 5: Making fair rules - class vote",
+    "Week 6: Good citizens - helping, sharing, being honest",
+    "Week 7: American symbols - flag, bald eagle, Liberty Bell",
+    "Week 8: Review and end-of-unit check - good citizen share"
+   ],
+   "assessments": {
+    "preCheck": "Name one school rule, one home rule and one responsibility.",
+    "midUnit": "Explain one consequence of breaking a rule.",
+    "endOfUnit": "Explain rules, responsibilities and good citizenship at 80% or better."
+   },
+   "lessons": [
+    "g1-history-q1-l1",
+    "seed-g1-history"
+   ]
   },
   {
    "id": "g1-math-q2",
@@ -87,10 +173,32 @@
     "1.NBT.1–3",
     "1.OA.7–8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can show numbers to 120 as tens and ones.",
+    "I can compare two-digit numbers with >, < and =.",
+    "I can find the missing number in an equation.",
+    "I can tell if an equation is true or false."
+   ],
+   "weekPlan": [
+    "Week 1: Counting to 120 - hundreds chart patterns",
+    "Week 2: Tens and ones - bundling sticks",
+    "Week 3: Two-digit numbers - base-ten blocks",
+    "Week 4: Comparing numbers - greater than, less than, equal",
+    "Week 5: The equal sign - balance scale",
+    "Week 6: True or false equations - sorting cards",
+    "Week 7: Missing numbers - mystery box equations",
+    "Week 8: Review and end-of-unit check - place value stations"
+   ],
+   "assessments": {
+    "preCheck": "Show three numbers with tens and ones blocks and count from 85 to 120.",
+    "midUnit": "Compare four pairs of numbers using >, < or =.",
+    "endOfUnit": "Use place value, compare numbers and find unknowns at 80% or better."
+   },
+   "lessons": [
+    "g1-math-q2-l1",
+    "seed-g1-math",
+    "campus-e_math_1"
+   ]
   },
   {
    "id": "g1-ela-q2",
@@ -105,10 +213,30 @@
     "RI.1.5–7",
     "W.1.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read words with long vowels and silent e.",
+    "I can use text features like headings and pictures to learn.",
+    "I can tell the main topic and key details of a nonfiction text.",
+    "I can write facts about a topic."
+   ],
+   "weekPlan": [
+    "Week 1: Silent e - cap to cape, kit to kite",
+    "Week 2: Long vowel words - a_e, i_e, o_e, u_e",
+    "Week 3: Nonfiction books - what makes them different",
+    "Week 4: Text features - titles, headings, labels and captions",
+    "Week 5: Main topic and key details - topic web",
+    "Week 6: Learning from pictures and words together",
+    "Week 7: Informative writing - all about a topic",
+    "Week 8: Review and end-of-unit check - phonics and nonfiction check"
+   ],
+   "assessments": {
+    "preCheck": "Read five silent-e words and name one text feature.",
+    "midUnit": "Name the main topic and two key details of a short nonfiction text.",
+    "endOfUnit": "Read long-vowel words, use text features and write facts at 80% or better."
+   },
+   "lessons": [
+    "g1-ela-q2-l1"
+   ]
   },
   {
    "id": "g1-science-q2",
@@ -122,10 +250,31 @@
     "1-LS1-1",
     "1-LS1-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can name parts of plants and animals and what they do.",
+    "I can design something that copies how a plant or animal survives.",
+    "I can tell how parents help their babies survive.",
+    "I can use observations to explain ideas."
+   ],
+   "weekPlan": [
+    "Week 1: Plant parts - roots, stem, leaves, flowers",
+    "Week 2: What plant parts do - celery color experiment",
+    "Week 3: Animal body parts - eyes, ears, claws, shells",
+    "Week 4: How parts help animals survive - matching game",
+    "Week 5: Copying nature - helmets like turtle shells",
+    "Week 6: Design challenge - build a tool that copies an animal part",
+    "Week 7: Parents and babies - how animals care for young",
+    "Week 8: Review and end-of-unit check - plant and animal parts share"
+   ],
+   "assessments": {
+    "preCheck": "Label four plant parts and name one animal part that protects it.",
+    "midUnit": "Explain how a design copies a plant or animal part.",
+    "endOfUnit": "Describe how plant and animal parts and parent care help survival at 80% or better."
+   },
+   "lessons": [
+    "g1-science-q2-l1",
+    "seed-g1-science"
+   ]
   },
   {
    "id": "g1-history-q2",
@@ -138,10 +287,31 @@
    "standards": [
     "D2.His.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can compare family life long ago and today.",
+    "I can use pictures and stories as clues about the past.",
+    "I can make a timeline of my life.",
+    "I can tell how some things change and some stay the same."
+   ],
+   "weekPlan": [
+    "Week 1: Long ago and today - photo comparisons",
+    "Week 2: Homes then and now",
+    "Week 3: School then and now - one-room schoolhouse",
+    "Week 4: Toys and games then and now",
+    "Week 5: Clues from the past - photos and objects",
+    "Week 6: My timeline - important events in my life",
+    "Week 7: Interviewing a grown-up - family memories",
+    "Week 8: Review and end-of-unit check - then and now museum"
+   ],
+   "assessments": {
+    "preCheck": "Tell one way life long ago was different from today.",
+    "midUnit": "Put four events of my life in order on a timeline.",
+    "endOfUnit": "Compare past and present family life using evidence at 80% or better."
+   },
+   "lessons": [
+    "g1-history-q2-l1",
+    "seed-k2-history-07"
+   ]
   },
   {
    "id": "g1-math-q3",
@@ -155,10 +325,30 @@
     "1.NBT.4–6",
     "1.MD.1–2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add a two-digit number and a one-digit number or a ten.",
+    "I can find 10 more and 10 less in my head.",
+    "I can order three objects by length.",
+    "I can measure length using same-size units."
+   ],
+   "weekPlan": [
+    "Week 1: 10 more and 10 less - hundreds chart moves",
+    "Week 2: Adding tens - base-ten blocks",
+    "Week 3: Adding ones to a two-digit number - making a new ten",
+    "Week 4: Adding within 100 with drawings - tens and ones sketches",
+    "Week 5: Comparing and ordering lengths - longest to shortest",
+    "Week 6: Measuring with units - paper clips and cubes",
+    "Week 7: Measuring with no gaps or overlaps - measuring the classroom",
+    "Week 8: Review and end-of-unit check - add and measure stations"
+   ],
+   "assessments": {
+    "preCheck": "Find 10 more and 10 less for three numbers and order three objects by length.",
+    "midUnit": "Add two-digit and one-digit numbers with a drawing and measure one object in cubes.",
+    "endOfUnit": "Add within 100 and measure length correctly at 80% or better."
+   },
+   "lessons": [
+    "g1-math-q3-l1"
+   ]
   },
   {
    "id": "g1-ela-q3",
@@ -174,10 +364,30 @@
     "RI.1.9",
     "W.1.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read words with vowel teams like ai, ee and oa.",
+    "I can read two-syllable words.",
+    "I can compare two texts on the same topic.",
+    "I can write my opinion with a reason."
+   ],
+   "weekPlan": [
+    "Week 1: Vowel teams ai and ay - rain and day",
+    "Week 2: Vowel teams ee, ea and oa - feet, sea, boat",
+    "Week 3: Syllables - clapping word parts",
+    "Week 4: Reading two-syllable words - rabbit, napkin",
+    "Week 5: Two texts, one topic - alike and different",
+    "Week 6: Comparing characters in two stories - Venn diagram",
+    "Week 7: Opinion writing - I think... because...",
+    "Week 8: Review and end-of-unit check - reading and opinion share"
+   ],
+   "assessments": {
+    "preCheck": "Read eight vowel-team words and clap syllables in five words.",
+    "midUnit": "Tell one way two texts on the same topic are alike and one way they differ.",
+    "endOfUnit": "Read vowel teams and two-syllable words and write an opinion with a reason at 80% or better."
+   },
+   "lessons": [
+    "g1-ela-q3-l1"
+   ]
   },
   {
    "id": "g1-science-q3",
@@ -190,10 +400,30 @@
    "standards": [
     "1-LS3-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell how young plants and animals are like their parents.",
+    "I can tell how young are different from their parents.",
+    "I can tell that animals of the same kind are not exactly alike.",
+    "I can use evidence from pictures to explain my ideas."
+   ],
+   "weekPlan": [
+    "Week 1: Babies and parents - matching pictures",
+    "Week 2: Alike - how puppies look like dogs",
+    "Week 3: Different - how baby animals change as they grow",
+    "Week 4: Plants and their parents - seedlings and adult plants",
+    "Week 5: Same kind, not exactly alike - observing classmates' dogs and pets",
+    "Week 6: Variation in plants - comparing leaves",
+    "Week 7: Evidence from observations - making claims",
+    "Week 8: Review and end-of-unit check - parent and offspring share"
+   ],
+   "assessments": {
+    "preCheck": "Match baby animals to their parents.",
+    "midUnit": "Tell one way a young animal is like and one way it is different from its parent.",
+    "endOfUnit": "Explain likeness and differences between parents and offspring at 80% or better."
+   },
+   "lessons": [
+    "g1-science-q3-l1"
+   ]
   },
   {
    "id": "g1-history-q3",
@@ -206,10 +436,32 @@
    "standards": [
     "D2.Geo.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell what a community is.",
+    "I can name places and workers in my community.",
+    "I can use a map and a map key.",
+    "I can find land and water on a globe."
+   ],
+   "weekPlan": [
+    "Week 1: What is a community - people living and working together",
+    "Week 2: Places in a community - homes, schools, stores, parks",
+    "Week 3: Community workers - who helps us",
+    "Week 4: Maps of our community - streets and buildings",
+    "Week 5: Map keys and symbols - reading a map key",
+    "Week 6: Cardinal directions - north, south, east, west",
+    "Week 7: Globes - land and water on Earth",
+    "Week 8: Review and end-of-unit check - build a community map"
+   ],
+   "assessments": {
+    "preCheck": "Name three places in a community and point to land and water on a globe.",
+    "midUnit": "Use a map key to find three places on a community map.",
+    "endOfUnit": "Describe a community and read a map with a key and directions at 80% or better."
+   },
+   "lessons": [
+    "g1-history-q3-l1",
+    "seed-g1-geography",
+    "seed-k2-geography-09"
+   ]
   },
   {
    "id": "g1-math-q4",
@@ -223,10 +475,31 @@
     "1.MD.3–4",
     "1.G.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell time to the hour and half hour.",
+    "I can sort data and answer questions about it.",
+    "I can name shapes by their attributes.",
+    "I can split circles and rectangles into halves and fourths."
+   ],
+   "weekPlan": [
+    "Week 1: Clocks - hour hand and minute hand",
+    "Week 2: Time to the hour - matching clocks to daily events",
+    "Week 3: Time to the half hour - half past",
+    "Week 4: Collecting data - class surveys and tally marks",
+    "Week 5: Reading charts - how many more, how many fewer",
+    "Week 6: Shapes and attributes - sides and corners",
+    "Week 7: Halves and fourths - folding paper shapes",
+    "Week 8: Review and end-of-unit check - time, data and shape stations"
+   ],
+   "assessments": {
+    "preCheck": "Tell time to the hour on two clocks and name a shape's sides and corners.",
+    "midUnit": "Read a class chart and answer a how-many-more question.",
+    "endOfUnit": "Tell time, read data and split shapes into equal parts at 80% or better."
+   },
+   "lessons": [
+    "g1-math-q4-l1",
+    "campus-e_math_3"
+   ]
   },
   {
    "id": "g1-ela-q4",
@@ -240,10 +513,31 @@
     "RF.1.4",
     "W.1.7"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read grade 1 text smoothly and with expression.",
+    "I can reread to fix mistakes.",
+    "I can help my class research a question.",
+    "I can share facts I found."
+   ],
+   "weekPlan": [
+    "Week 1: What fluent reading sounds like - teacher modeling",
+    "Week 2: Reading with expression - punctuation clues",
+    "Week 3: Partner reading - echo and choral reading",
+    "Week 4: Self-checking - does it make sense",
+    "Week 5: Shared research - choosing a class question",
+    "Week 6: Shared research - gathering facts from books",
+    "Week 7: Shared research - writing and presenting a class book",
+    "Week 8: Review and end-of-unit check - fluency check and research share"
+   ],
+   "assessments": {
+    "preCheck": "Read a short grade 1 passage aloud to the teacher.",
+    "midUnit": "Reread a passage with expression and add one fact to class research.",
+    "endOfUnit": "Read about 60 words a minute accurately and share researched facts at 80% or better."
+   },
+   "lessons": [
+    "g1-ela-q4-l1",
+    "seed-g1-english"
+   ]
   },
   {
    "id": "g1-science-q4",
@@ -257,10 +551,30 @@
     "1-ESS1-1",
     "1-ESS1-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe patterns of the sun, moon and stars.",
+    "I can predict when the sun will rise and set.",
+    "I can compare the amount of daylight in different seasons.",
+    "I can record observations in a chart."
+   ],
+   "weekPlan": [
+    "Week 1: The sun in the sky - morning, noon and evening",
+    "Week 2: Sun patterns - tracking shadows during the day",
+    "Week 3: The moon - what it looks like on different nights",
+    "Week 4: Moon patterns - drawing the moon for two weeks",
+    "Week 5: Stars - seen at night, not in the day",
+    "Week 6: Daylight in different seasons - sunrise and sunset charts",
+    "Week 7: Making predictions from patterns - what comes next",
+    "Week 8: Review and end-of-unit check - sky patterns share"
+   ],
+   "assessments": {
+    "preCheck": "Tell where the sun is in the morning and evening and when we see stars.",
+    "midUnit": "Use a chart to compare daylight in winter and summer.",
+    "endOfUnit": "Describe and predict sky patterns at 80% or better."
+   },
+   "lessons": [
+    "g1-science-q4-l1"
+   ]
   },
   {
    "id": "g1-history-q4",
@@ -273,10 +587,30 @@
    "standards": [
     "D2.Eco.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell the difference between goods and services.",
+    "I can tell how people buy and sell things.",
+    "I can explain why people save money.",
+    "I can make a choice when I cannot buy everything."
+   ],
+   "weekPlan": [
+    "Week 1: Goods - things people make or grow",
+    "Week 2: Services - work people do for others",
+    "Week 3: Producers and consumers - who makes and who buys",
+    "Week 4: Buying and selling - class store",
+    "Week 5: Money - coins and bills",
+    "Week 6: Saving - why and how we save",
+    "Week 7: Making choices - spending or saving",
+    "Week 8: Review and end-of-unit check - goods and services fair"
+   ],
+   "assessments": {
+    "preCheck": "Sort pictures into goods and services.",
+    "midUnit": "Explain why someone might save money instead of spending it.",
+    "endOfUnit": "Explain goods, services, buying, selling and saving at 80% or better."
+   },
+   "lessons": [
+    "g1-history-q4-l1"
+   ]
   }
  ]
 }

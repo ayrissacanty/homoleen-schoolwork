@@ -21,10 +21,30 @@
     "F-IF",
     "F-BF.4–5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can find the inverse of a function and check it by composition.",
+    "I can tell whether a function has an inverse using the horizontal line test.",
+    "I can use exponential and logarithmic functions as inverses to solve problems.",
+    "I can choose a linear, quadratic or exponential model that fits a data set."
+   ],
+   "weekPlan": [
+    "Week 1: Function notation and key features review",
+    "Week 2: Composition of functions - build f(g(x)) from real situations",
+    "Week 3: Inverse functions - find, graph and verify",
+    "Week 4: One-to-one functions and restricted domains - mid-unit check",
+    "Week 5: Exponential and logarithmic functions as inverses",
+    "Week 6: Choosing a model - linear, quadratic or exponential from data",
+    "Week 7: Modeling project - fit and defend a model for a real data set",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on evaluating functions and reading key features of graphs.",
+    "midUnit": "Week 4 quiz on composition and inverse functions; below 80% joins the reteach group.",
+    "endOfUnit": "Week 8 test plus modeling project (F-IF, F-BF.4-5); 80% to move on, retake in week 9."
+   },
+   "lessons": [
+    "g12-math-q1-l1"
+   ]
   },
   {
    "id": "g12-ela-q1",
@@ -37,10 +57,30 @@
    "standards": [
     "RL.11-12.1–4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the features of an epic and an epic hero, using Beowulf.",
+    "I can explain how oral tradition shaped Old English poetry.",
+    "I can analyze how Chaucer uses a frame story and characters to comment on society.",
+    "I can cite strong evidence to support an interpretation of an early text."
+   ],
+   "weekPlan": [
+    "Week 1: Anglo-Saxon England and oral tradition",
+    "Week 2: Beowulf, part 1 - Grendel and the epic hero",
+    "Week 3: Beowulf, part 2 - kennings, boasts and fate",
+    "Week 4: Beowulf, part 3 - the dragon and the hero's death - mid-unit check",
+    "Week 5: Medieval England and Middle English",
+    "Week 6: The Canterbury Tales - the General Prologue",
+    "Week 7: A Canterbury tale and Sir Gawain - analyzing satire and chivalry",
+    "Week 8: Analytical essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on theme, character and figurative language.",
+    "midUnit": "Week 4 Beowulf analysis paragraph with cited evidence.",
+    "endOfUnit": "Week 8 analytical essay (RL.11-12.1-4) on the shared rubric."
+   },
+   "lessons": [
+    "g12-ela-q1-l1"
+   ]
   },
   {
    "id": "g12-science-q1",
@@ -53,10 +93,30 @@
    "standards": [
     "HS-ESS1-1 to HS-ESS1-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how nuclear fusion in the Sun's core produces energy.",
+    "I can describe how a star's mass determines its life cycle.",
+    "I can explain three pieces of evidence for the Big Bang.",
+    "I can explain how stars make the chemical elements."
+   ],
+   "weekPlan": [
+    "Week 1: The Sun - structure and energy",
+    "Week 2: Nuclear fusion - from hydrogen to helium",
+    "Week 3: Light from stars - spectra and composition",
+    "Week 4: Life cycles of stars - mid-unit check",
+    "Week 5: The expanding universe - redshift",
+    "Week 6: The Big Bang - cosmic background radiation and light elements",
+    "Week 7: Stellar nucleosynthesis - where the elements came from",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on atoms, light and gravity.",
+    "midUnit": "Week 4 quiz on fusion and stellar life cycles.",
+    "endOfUnit": "Week 8 test and evidence explanation (HS-ESS1-1 to HS-ESS1-3); 80% bar."
+   },
+   "lessons": [
+    "g12-science-q1-l1"
+   ]
   },
   {
    "id": "g12-history-q1",
@@ -69,10 +129,31 @@
    "standards": [
     "D2.Civ.1–8.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the principles of the Constitution: popular sovereignty, limited government, separation of powers, checks and balances and federalism.",
+    "I can explain why the Articles of Confederation failed.",
+    "I can describe the powers of the three branches.",
+    "I can analyze arguments in the Federalist Papers."
+   ],
+   "weekPlan": [
+    "Week 1: Ideas behind government - Locke, Montesquieu and the Declaration",
+    "Week 2: The Articles of Confederation - why it failed",
+    "Week 3: The Constitutional Convention - compromises",
+    "Week 4: Principles of the Constitution - mid-unit check",
+    "Week 5: Federalists and Anti-Federalists - Federalist No. 10 and No. 51",
+    "Week 6: The three branches - powers and limits",
+    "Week 7: Federalism - national, state and local government",
+    "Week 8: Review and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Eight questions on the Declaration, the Constitution and the branches.",
+    "midUnit": "Week 4 quiz on the Constitution's principles with a document analysis.",
+    "endOfUnit": "Week 8 test and short argument (D2.Civ.1-8.9-12); 80% bar."
+   },
+   "lessons": [
+    "g12-history-q1-l1",
+    "seed-g12-history"
+   ]
   },
   {
    "id": "g12-math-q2",
@@ -85,10 +166,30 @@
    "standards": [
     "F-TF.3–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can convert between degrees and radians and use the unit circle.",
+    "I can prove and use the Pythagorean identity sin^2 θ + cos^2 θ = 1.",
+    "I can use sum and difference formulas to find exact values.",
+    "I can solve trigonometric equations and model periodic situations."
+   ],
+   "weekPlan": [
+    "Week 1: Radians and the unit circle review",
+    "Week 2: Graphs of all six trigonometric functions",
+    "Week 3: Inverse trigonometric functions - restricted domains",
+    "Week 4: The Pythagorean identity - mid-unit check",
+    "Week 5: Sum and difference formulas - exact values",
+    "Week 6: Double-angle formulas and simplifying expressions",
+    "Week 7: Solving trigonometric equations and periodic models",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on right-triangle trigonometry and special triangles.",
+    "midUnit": "Week 4 quiz on unit-circle values, inverse functions and the Pythagorean identity.",
+    "endOfUnit": "Week 8 test on F-TF.3-9 identities and equations; 80% bar."
+   },
+   "lessons": [
+    "g12-math-q2-l1"
+   ]
   },
   {
    "id": "g12-ela-q2",
@@ -102,10 +203,31 @@
     "RL.11-12.5",
     "RI.11-12.8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can identify the structure of a Shakespearean sonnet and iambic pentameter.",
+    "I can analyze how Shakespeare structures a play to build tension.",
+    "I can explain how Enlightenment writers used reason and satire to argue for change.",
+    "I can evaluate the reasoning in a seminal text."
+   ],
+   "weekPlan": [
+    "Week 1: The English Renaissance - context",
+    "Week 2: Shakespeare's sonnets - form and the volta",
+    "Week 3: Macbeth, acts 1-2 - ambition and the witches",
+    "Week 4: Macbeth, acts 3-4 - mid-unit check",
+    "Week 5: Macbeth, act 5 - structure and tragedy",
+    "Week 6: The Enlightenment - Locke and natural rights",
+    "Week 7: Satire and argument - Swift's 'A Modest Proposal' and Wollstonecraft",
+    "Week 8: Essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on poetic devices and meter.",
+    "midUnit": "Week 4 Macbeth reading check and passage analysis.",
+    "endOfUnit": "Week 8 essay on structure or argument (RL.11-12.5, RI.11-12.8), shared rubric."
+   },
+   "lessons": [
+    "g12-ela-q2-l1",
+    "seed-g12-english"
+   ]
   },
   {
    "id": "g12-science-q2",
@@ -120,10 +242,30 @@
     "HS-ESS1-6",
     "HS-ESS2-1 to HS-ESS2-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how scientists know Earth is about 4.6 billion years old.",
+    "I can use evidence to explain plate motion and the age of ocean crust.",
+    "I can describe what happens at divergent, convergent and transform boundaries.",
+    "I can explain how Earth's internal and surface processes shape landforms."
+   ],
+   "weekPlan": [
+    "Week 1: Earth's early history - meteorites and the oldest rocks",
+    "Week 2: Radiometric dating - half-life lab",
+    "Week 3: Earth's layers and mantle convection",
+    "Week 4: Plate tectonics evidence - mid-unit check",
+    "Week 5: Plate boundaries - earthquakes and volcanoes",
+    "Week 6: Feedbacks between Earth's systems - erosion and uplift",
+    "Week 7: Mapping a plate boundary - data project",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on rocks, the rock cycle and Earth's layers.",
+    "midUnit": "Week 4 half-life lab report and quiz.",
+    "endOfUnit": "Week 8 test on HS-ESS1-5, HS-ESS1-6 and HS-ESS2-1 to 2-3; 80% bar."
+   },
+   "lessons": [
+    "g12-science-q2-l1"
+   ]
   },
   {
    "id": "g12-history-q2",
@@ -136,10 +278,30 @@
    "standards": [
     "D2.Civ.9–14.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the rights protected by the Bill of Rights and the 14th Amendment.",
+    "I can analyze how Supreme Court cases have defined those rights.",
+    "I can describe how a bill becomes a law.",
+    "I can plan a civic action on an issue I care about."
+   ],
+   "weekPlan": [
+    "Week 1: The Bill of Rights - the five freedoms of the First Amendment",
+    "Week 2: Due process and the rights of the accused",
+    "Week 3: Equal protection - the 14th Amendment",
+    "Week 4: Landmark Supreme Court cases - mid-unit check",
+    "Week 5: How a bill becomes a law - simulation",
+    "Week 6: Elections and voting - the 26th Amendment",
+    "Week 7: Civic action project - plan and act",
+    "Week 8: Civic project presentation and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the Bill of Rights and the branches.",
+    "midUnit": "Week 4 mock Supreme Court case brief.",
+    "endOfUnit": "Week 8 civic action project and test (D2.Civ.9-14.9-12); 80% bar."
+   },
+   "lessons": [
+    "g12-history-q2-l1"
+   ]
   },
   {
    "id": "g12-math-q3",
@@ -153,10 +315,30 @@
     "N-VM.1–12",
     "F-BF.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add, subtract and scale vectors and find their magnitude.",
+    "I can add and multiply matrices and use them to solve problems.",
+    "I can write arithmetic and geometric sequences both recursively and explicitly.",
+    "I can find the sum of a finite arithmetic or geometric series."
+   ],
+   "weekPlan": [
+    "Week 1: Vectors - magnitude, direction and components",
+    "Week 2: Vector operations - navigation and force problems",
+    "Week 3: Matrices - adding, scaling and multiplying",
+    "Week 4: Matrices for systems and transformations - mid-unit check",
+    "Week 5: Arithmetic sequences - recursive and explicit rules",
+    "Week 6: Geometric sequences - growth and decay patterns",
+    "Week 7: Series and sigma notation - savings and loan applications",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on coordinates, the distance formula and patterns.",
+    "midUnit": "Week 4 quiz on vector and matrix operations.",
+    "endOfUnit": "Week 8 test on N-VM.1-12 and F-BF.2; 80% bar."
+   },
+   "lessons": [
+    "g12-math-q3-l1"
+   ]
   },
   {
    "id": "g12-ela-q3",
@@ -169,10 +351,30 @@
    "standards": [
     "RL.11-12.6–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can analyze point of view, irony and satire in modern literature.",
+    "I can explain how a novel responds to its historical moment, such as colonialism or totalitarianism.",
+    "I can compare two or more versions or translations of a work.",
+    "I can connect world literature to American foundational ideas."
+   ],
+   "weekPlan": [
+    "Week 1: Modern literature - a century of change",
+    "Week 2: Kafka's 'The Metamorphosis' - the absurd",
+    "Week 3: Orwell's 1984 - power and language",
+    "Week 4: Satire and dystopia - mid-unit check",
+    "Week 5: Achebe's Things Fall Apart, part 1 - Igbo life",
+    "Week 6: Things Fall Apart, parts 2-3 - colonialism and tragedy",
+    "Week 7: Comparing translations and adaptations",
+    "Week 8: Comparative essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on point of view and irony.",
+    "midUnit": "Week 4 analysis of a passage from 1984.",
+    "endOfUnit": "Week 8 comparative essay (RL.11-12.6-9) on the shared rubric."
+   },
+   "lessons": [
+    "g12-ela-q3-l1"
+   ]
   },
   {
    "id": "g12-science-q3",
@@ -186,10 +388,32 @@
     "HS-ESS2-4 to HS-ESS2-7",
     "HS-ESS3-1 to HS-ESS3-6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the greenhouse effect and the evidence for recent climate change.",
+    "I can describe how water's properties shape weather, climate and landforms.",
+    "I can analyze how human use of resources affects Earth's systems.",
+    "I can evaluate solutions that reduce human impact using data."
+   ],
+   "weekPlan": [
+    "Week 1: Earth's energy budget - the greenhouse effect",
+    "Week 2: Climate evidence - ice cores and CO2 records",
+    "Week 3: Water and its properties - erosion lab",
+    "Week 4: Feedbacks and climate models - mid-unit check",
+    "Week 5: Natural resources and hazards",
+    "Week 6: Human impact and sustainability",
+    "Week 7: Evaluating solutions - cost, benefit and tradeoffs",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the water cycle and weather.",
+    "midUnit": "Week 4 quiz on the greenhouse effect and climate evidence.",
+    "endOfUnit": "Week 8 test plus solution evaluation (HS-ESS2-4 to 2-7, HS-ESS3-1 to 3-6); 80% bar."
+   },
+   "lessons": [
+    "g12-science-q3-l1",
+    "seed-912-science-42",
+    "seed-g12-science"
+   ]
   },
   {
    "id": "g12-history-q3",
@@ -202,10 +426,30 @@
    "standards": [
     "D2.Eco.1–8.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain scarcity and opportunity cost with real choices.",
+    "I can use supply and demand to predict changes in price.",
+    "I can describe how incentives and competition shape markets.",
+    "I can explain how GDP, unemployment and inflation measure an economy."
+   ],
+   "weekPlan": [
+    "Week 1: Scarcity, choices and opportunity cost",
+    "Week 2: Supply and demand - market simulation",
+    "Week 3: Equilibrium and shifts - mid-unit check prep",
+    "Week 4: Market structures and competition - mid-unit check",
+    "Week 5: Government in the economy - externalities and public goods",
+    "Week 6: Measuring the economy - GDP, unemployment and inflation",
+    "Week 7: The Federal Reserve and money",
+    "Week 8: Review and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on needs, wants and reading graphs.",
+    "midUnit": "Week 4 quiz on supply, demand and equilibrium.",
+    "endOfUnit": "Week 8 test and economic analysis (D2.Eco.1-8.9-12); 80% bar."
+   },
+   "lessons": [
+    "g12-history-q3-l1"
+   ]
   },
   {
    "id": "g12-math-q4",
@@ -216,10 +460,31 @@
    "weeks": "28-35",
    "title": "Limits and an introduction to calculus",
    "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can estimate a limit from a table or a graph.",
+    "I can find limits algebraically by factoring and simplifying.",
+    "I can explain the derivative as an instantaneous rate of change and the slope of a tangent line.",
+    "I can use the power rule to find simple derivatives."
+   ],
+   "weekPlan": [
+    "Week 1: Average rate of change - from slope to speed",
+    "Week 2: Limits from tables and graphs",
+    "Week 3: Limits algebraically - factor and simplify",
+    "Week 4: Continuity - mid-unit check",
+    "Week 5: The tangent line problem - from secants to tangents",
+    "Week 6: The derivative - limit definition",
+    "Week 7: The power rule and applications - velocity and optimization",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on slope, function values and factoring.",
+    "midUnit": "Week 4 quiz on limits from tables, graphs and algebra.",
+    "endOfUnit": "Week 8 test on limits and derivatives; 80% to finish the course."
+   },
+   "lessons": [
+    "g12-math-q4-l1",
+    "seed-g12-math"
+   ]
   },
   {
    "id": "g12-ela-q4",
@@ -233,10 +498,31 @@
     "W.11-12.1–9",
     "SL.11-12.4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can design and carry out a senior research project on a question tied to my future.",
+    "I can write an argument that addresses counterclaims fairly.",
+    "I can write a personal statement that shows growth through a specific story.",
+    "I can present my findings clearly to an audience."
+   ],
+   "weekPlan": [
+    "Week 1: Choosing a capstone question - interests and futures",
+    "Week 2: Research plan and sources",
+    "Week 3: Argument and counterclaims - drafting",
+    "Week 4: Capstone draft - mid-unit conference",
+    "Week 5: The personal statement - story and reflection",
+    "Week 6: Résumés and cover letters",
+    "Week 7: Presentation skills - rehearsal and feedback",
+    "Week 8: Capstone presentation and portfolio"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on thesis statements and citing sources.",
+    "midUnit": "Week 4 full capstone draft reviewed in a conference.",
+    "endOfUnit": "Week 8 capstone paper and presentation (W.11-12.1-9, SL.11-12.4), shared rubric."
+   },
+   "lessons": [
+    "g12-ela-q4-l1",
+    "campus-hs_cw_2"
+   ]
   },
   {
    "id": "g12-science-q4",
@@ -249,10 +535,30 @@
    "standards": [
     "HS-ETS1-1 to HS-ETS1-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can define a real-world problem with criteria and constraints.",
+    "I can break a complex problem into smaller problems I can solve.",
+    "I can evaluate solutions by weighing cost, safety, reliability and impacts.",
+    "I can use a model or simulation to test a solution before building it."
+   ],
+   "weekPlan": [
+    "Week 1: Choosing a problem - local issues and global challenges",
+    "Week 2: Criteria and constraints - writing a design brief",
+    "Week 3: Research and breaking the problem down",
+    "Week 4: Designing solutions - mid-unit check",
+    "Week 5: Modeling and simulation",
+    "Week 6: Prototype and test",
+    "Week 7: Evaluate and improve - data analysis",
+    "Week 8: Capstone presentation and report"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on the engineering design process.",
+    "midUnit": "Week 4 design brief and solution sketches reviewed.",
+    "endOfUnit": "Week 8 capstone report and presentation (HS-ETS1-1 to HS-ETS1-4), shared rubric."
+   },
+   "lessons": [
+    "g12-science-q4-l1"
+   ]
   },
   {
    "id": "g12-history-q4",
@@ -265,10 +571,30 @@
    "standards": [
     "D2.Eco.9–15.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can build a monthly budget and a savings plan.",
+    "I can use compound interest to compare saving and borrowing.",
+    "I can explain how credit scores, loans and inflation affect my choices.",
+    "I can explain how trade and comparative advantage connect the global economy."
+   ],
+   "weekPlan": [
+    "Week 1: Budgeting - income, needs and wants",
+    "Week 2: Saving and compound interest",
+    "Week 3: Credit, loans and credit scores",
+    "Week 4: Paying for college and careers - mid-unit check",
+    "Week 5: Inflation and protecting your money",
+    "Week 6: Trade and comparative advantage",
+    "Week 7: Exchange rates and the global economy",
+    "Week 8: Personal finance plan and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on percents and simple interest.",
+    "midUnit": "Week 4 quiz on budgets, compound interest and credit.",
+    "endOfUnit": "Week 8 personal finance plan and test (D2.Eco.9-15.9-12); 80% bar."
+   },
+   "lessons": [
+    "g12-history-q4-l1"
+   ]
   }
  ]
 }

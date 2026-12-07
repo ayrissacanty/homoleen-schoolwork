@@ -51,7 +51,10 @@
       "K.CC.1–5",
       "K.G.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-math-q1-l1",
+      "seed-g0-math"
+     ]
     },
     {
      "id": "gk-ela-q1",
@@ -64,7 +67,11 @@
       "W.K.3",
       "SL.K.1"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-ela-q1-l1",
+      "seed-g0-english",
+      "campus-k_read_1"
+     ]
     },
     {
      "id": "gk-science-q1",
@@ -76,7 +83,11 @@
       "K-PS3-1",
       "K-PS3-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-science-q1-l1",
+      "seed-k2-science-05",
+      "s0b"
+     ]
     },
     {
      "id": "gk-history-q1",
@@ -86,7 +97,10 @@
      "standards": [
       "D2.Civ.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-history-q1-l1",
+      "h0a"
+     ]
     },
     {
      "id": "gk-math-q2",
@@ -97,7 +111,10 @@
       "K.CC.6–7",
       "K.OA.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-math-q2-l1",
+      "m0a"
+     ]
     },
     {
      "id": "gk-ela-q2",
@@ -109,7 +126,12 @@
       "RI.K.1–4",
       "W.K.1"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-ela-q2-l1",
+      "campus-k_read_2",
+      "e0a",
+      "seed-k2-english-03"
+     ]
     },
     {
      "id": "gk-science-q2",
@@ -120,7 +142,9 @@
       "K-PS2-1",
       "K-PS2-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-science-q2-l1"
+     ]
     },
     {
      "id": "gk-history-q2",
@@ -130,7 +154,10 @@
      "standards": [
       "D2.His.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-history-q2-l1",
+      "seed-g0-history"
+     ]
     },
     {
      "id": "gk-math-q3",
@@ -141,7 +168,9 @@
       "K.OA.3–5",
       "K.NBT.1"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-math-q3-l1"
+     ]
     },
     {
      "id": "gk-ela-q3",
@@ -154,7 +183,10 @@
       "RL.K.9",
       "W.K.2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-ela-q3-l1",
+      "campus-k_read_3"
+     ]
     },
     {
      "id": "gk-science-q3",
@@ -166,7 +198,11 @@
       "K-ESS2-2",
       "K-ESS3-1"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-science-q3-l1",
+      "seed-k2-science-06",
+      "s0a"
+     ]
     },
     {
      "id": "gk-history-q3",
@@ -176,7 +212,11 @@
      "standards": [
       "D2.Geo.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-history-q3-l1",
+      "seed-g0-geography",
+      "h0b"
+     ]
     },
     {
      "id": "gk-math-q4",
@@ -188,7 +228,11 @@
       "K.CC.1",
       "K.G.4–6"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-math-q4-l1",
+      "m0b",
+      "seed-k2-math-01"
+     ]
     },
     {
      "id": "gk-ela-q4",
@@ -200,7 +244,9 @@
       "W.K.7",
       "W.K.3"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-ela-q4-l1"
+     ]
     },
     {
      "id": "gk-science-q4",
@@ -211,7 +257,9 @@
       "K-ESS3-2",
       "K-ESS3-3"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-science-q4-l1"
+     ]
     },
     {
      "id": "gk-history-q4",
@@ -221,7 +269,9 @@
      "standards": [
       "D2.Eco.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "gk-history-q4-l1"
+     ]
     }
    ]
   },
@@ -245,7 +295,11 @@
      "standards": [
       "1.OA.1–6"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-math-q1-l1",
+      "seed-k2-math-02",
+      "campus-e_math_2"
+     ]
     },
     {
      "id": "g1-ela-q1",
@@ -257,7 +311,11 @@
       "RL.1.1–3",
       "W.1.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-ela-q1-l1",
+      "seed-k2-english-04",
+      "e0b"
+     ]
     },
     {
      "id": "g1-science-q1",
@@ -267,7 +325,10 @@
      "standards": [
       "1-PS4-1 to 1-PS4-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-science-q1-l1",
+      "seed-g0-science"
+     ]
     },
     {
      "id": "g1-history-q1",
@@ -277,7 +338,10 @@
      "standards": [
       "D2.Civ.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-history-q1-l1",
+      "seed-g1-history"
+     ]
     },
     {
      "id": "g1-math-q2",
@@ -288,7 +352,11 @@
       "1.NBT.1–3",
       "1.OA.7–8"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-math-q2-l1",
+      "seed-g1-math",
+      "campus-e_math_1"
+     ]
     },
     {
      "id": "g1-ela-q2",
@@ -300,7 +368,9 @@
       "RI.1.5–7",
       "W.1.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-ela-q2-l1"
+     ]
     },
     {
      "id": "g1-science-q2",
@@ -311,7 +381,10 @@
       "1-LS1-1",
       "1-LS1-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-science-q2-l1",
+      "seed-g1-science"
+     ]
     },
     {
      "id": "g1-history-q2",
@@ -321,7 +394,10 @@
      "standards": [
       "D2.His.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-history-q2-l1",
+      "seed-k2-history-07"
+     ]
     },
     {
      "id": "g1-math-q3",
@@ -332,7 +408,9 @@
       "1.NBT.4–6",
       "1.MD.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-math-q3-l1"
+     ]
     },
     {
      "id": "g1-ela-q3",
@@ -345,7 +423,9 @@
       "RI.1.9",
       "W.1.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-ela-q3-l1"
+     ]
     },
     {
      "id": "g1-science-q3",
@@ -355,7 +435,9 @@
      "standards": [
       "1-LS3-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-science-q3-l1"
+     ]
     },
     {
      "id": "g1-history-q3",
@@ -365,7 +447,11 @@
      "standards": [
       "D2.Geo.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-history-q3-l1",
+      "seed-g1-geography",
+      "seed-k2-geography-09"
+     ]
     },
     {
      "id": "g1-math-q4",
@@ -376,7 +462,10 @@
       "1.MD.3–4",
       "1.G.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-math-q4-l1",
+      "campus-e_math_3"
+     ]
     },
     {
      "id": "g1-ela-q4",
@@ -387,7 +476,10 @@
       "RF.1.4",
       "W.1.7"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-ela-q4-l1",
+      "seed-g1-english"
+     ]
     },
     {
      "id": "g1-science-q4",
@@ -398,7 +490,9 @@
       "1-ESS1-1",
       "1-ESS1-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-science-q4-l1"
+     ]
     },
     {
      "id": "g1-history-q4",
@@ -408,7 +502,9 @@
      "standards": [
       "D2.Eco.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g1-history-q4-l1"
+     ]
     }
    ]
   },
@@ -433,7 +529,10 @@
       "2.OA.1–2",
       "2.NBT.5"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-math-q1-l1",
+      "seed-g2-math"
+     ]
     },
     {
      "id": "g2-ela-q1",
@@ -445,7 +544,9 @@
       "RL.2.3",
       "W.2.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-ela-q1-l1"
+     ]
     },
     {
      "id": "g2-science-q1",
@@ -455,7 +556,10 @@
      "standards": [
       "2-PS1-1 to 2-PS1-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-science-q1-l1",
+      "seed-g2-science"
+     ]
     },
     {
      "id": "g2-history-q1",
@@ -465,7 +569,10 @@
      "standards": [
       "D2.Civ.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-history-q1-l1",
+      "seed-k2-history-08"
+     ]
     },
     {
      "id": "g2-math-q2",
@@ -476,7 +583,9 @@
       "2.NBT.1–4",
       "2.NBT.7–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-math-q2-l1"
+     ]
     },
     {
      "id": "g2-ela-q2",
@@ -487,7 +596,10 @@
       "RI.2.1–2",
       "W.2.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-ela-q2-l1",
+      "seed-g2-english"
+     ]
     },
     {
      "id": "g2-science-q2",
@@ -499,7 +611,9 @@
       "2-LS2-2",
       "2-LS4-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-science-q2-l1"
+     ]
     },
     {
      "id": "g2-history-q2",
@@ -509,7 +623,11 @@
      "standards": [
       "D2.Geo.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-history-q2-l1",
+      "seed-k2-geography-10",
+      "seed-g2-geography"
+     ]
     },
     {
      "id": "g2-math-q3",
@@ -520,7 +638,9 @@
       "2.MD.1–8",
       "2.MD.9–10"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-math-q3-l1"
+     ]
     },
     {
      "id": "g2-ela-q3",
@@ -532,7 +652,9 @@
       "RL.2.9",
       "W.2.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-ela-q3-l1"
+     ]
     },
     {
      "id": "g2-science-q3",
@@ -543,7 +665,9 @@
       "2-ESS1-1",
       "2-ESS2-1 to 2-ESS2-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-science-q3-l1"
+     ]
     },
     {
      "id": "g2-history-q3",
@@ -553,7 +677,10 @@
      "standards": [
       "D2.His.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-history-q3-l1",
+      "seed-g2-history"
+     ]
     },
     {
      "id": "g2-math-q4",
@@ -564,7 +691,9 @@
       "2.OA.3–4",
       "2.G.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-math-q4-l1"
+     ]
     },
     {
      "id": "g2-ela-q4",
@@ -575,7 +704,9 @@
       "W.2.7–8",
       "RL.2.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-ela-q4-l1"
+     ]
     },
     {
      "id": "g2-science-q4",
@@ -585,7 +716,9 @@
      "standards": [
       "K-2-ETS1-1 to K-2-ETS1-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-science-q4-l1"
+     ]
     },
     {
      "id": "g2-history-q4",
@@ -595,7 +728,9 @@
      "standards": [
       "D2.Eco.K-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g2-history-q4-l1"
+     ]
     }
    ]
   },
@@ -620,7 +755,12 @@
       "3.OA.1–4",
       "3.NBT.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-math-q1-l1",
+      "seed-35-math-13",
+      "seed-g3-math",
+      "m1b"
+     ]
     },
     {
      "id": "g3-ela-q1",
@@ -631,7 +771,10 @@
       "RL.3.1–3",
       "W.3.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-ela-q1-l1",
+      "seed-g3-english"
+     ]
     },
     {
      "id": "g3-science-q1",
@@ -641,7 +784,10 @@
      "standards": [
       "3-PS2-1 to 3-PS2-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-science-q1-l1",
+      "seed-g3-science"
+     ]
     },
     {
      "id": "g3-history-q1",
@@ -651,7 +797,9 @@
      "standards": [
       "D2.Civ.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-history-q1-l1"
+     ]
     },
     {
      "id": "g3-math-q2",
@@ -662,7 +810,10 @@
       "3.OA.5–7",
       "3.MD.5–7"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-math-q2-l1",
+      "m1a"
+     ]
     },
     {
      "id": "g3-ela-q2",
@@ -674,7 +825,12 @@
       "RI.3.8",
       "W.3.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-ela-q2-l1",
+      "seed-35-english-15",
+      "e1b",
+      "seed-35-english-16"
+     ]
     },
     {
      "id": "g3-science-q2",
@@ -686,7 +842,11 @@
       "3-LS3-1",
       "3-LS3-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-science-q2-l1",
+      "campus-e_sci_1",
+      "s1a"
+     ]
     },
     {
      "id": "g3-history-q2",
@@ -696,7 +856,13 @@
      "standards": [
       "D2.Geo.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-history-q2-l1",
+      "seed-35-geography-21",
+      "campus-e_ss_1",
+      "seed-g3-geography",
+      "h1a"
+     ]
     },
     {
      "id": "g3-math-q3",
@@ -707,7 +873,10 @@
       "3.NF.1–3",
       "3.OA.8–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-math-q3-l1",
+      "seed-35-math-14"
+     ]
     },
     {
      "id": "g3-ela-q3",
@@ -719,7 +888,9 @@
       "RL.3.9",
       "W.3.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-ela-q3-l1"
+     ]
     },
     {
      "id": "g3-science-q3",
@@ -730,7 +901,10 @@
       "3-LS2-1",
       "3-LS4-1 to 3-LS4-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-science-q3-l1",
+      "campus-e_sci_3"
+     ]
     },
     {
      "id": "g3-history-q3",
@@ -740,7 +914,10 @@
      "standards": [
       "D2.His.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-history-q3-l1",
+      "seed-g3-history"
+     ]
     },
     {
      "id": "g3-math-q4",
@@ -752,7 +929,9 @@
       "3.MD.8",
       "3.G.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-math-q4-l1"
+     ]
     },
     {
      "id": "g3-ela-q4",
@@ -763,7 +942,9 @@
       "W.3.7",
       "SL.3.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-ela-q4-l1"
+     ]
     },
     {
      "id": "g3-science-q4",
@@ -775,7 +956,9 @@
       "3-ESS2-2",
       "3-ESS3-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-science-q4-l1"
+     ]
     },
     {
      "id": "g3-history-q4",
@@ -785,7 +968,9 @@
      "standards": [
       "D2.Eco.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g3-history-q4-l1"
+     ]
     }
    ]
   },
@@ -809,7 +994,9 @@
      "standards": [
       "4.NBT.1–4"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-math-q1-l1"
+     ]
     },
     {
      "id": "g4-ela-q1",
@@ -820,7 +1007,11 @@
       "RL.4.2",
       "W.4.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-ela-q1-l1",
+      "seed-g4-english",
+      "theme"
+     ]
     },
     {
      "id": "g4-science-q1",
@@ -830,7 +1021,10 @@
      "standards": [
       "4-PS3-1 to 4-PS3-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-science-q1-l1",
+      "seed-g4-science"
+     ]
     },
     {
      "id": "g4-history-q1",
@@ -841,7 +1035,9 @@
       "D2.Geo.3-5",
       "D2.His.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-history-q1-l1"
+     ]
     },
     {
      "id": "g4-math-q2",
@@ -852,7 +1048,10 @@
       "4.NBT.5–6",
       "4.OA.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-math-q2-l1",
+      "seed-g4-math"
+     ]
     },
     {
      "id": "g4-ela-q2",
@@ -863,7 +1062,9 @@
       "RI.4.5–6",
       "W.4.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-ela-q2-l1"
+     ]
     },
     {
      "id": "g4-science-q2",
@@ -874,7 +1075,9 @@
       "4-PS4-1",
       "4-PS4-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-science-q2-l1"
+     ]
     },
     {
      "id": "g4-history-q2",
@@ -882,7 +1085,10 @@
      "quarter": 2,
      "title": "State history II: colony to statehood",
      "standards": [],
-     "lessons": []
+     "lessons": [
+      "g4-history-q2-l1",
+      "campus-e_ss_2"
+     ]
     },
     {
      "id": "g4-math-q3",
@@ -893,7 +1099,10 @@
       "4.NF.1–4",
       "4.NF.5–7"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-math-q3-l1",
+      "fractions"
+     ]
     },
     {
      "id": "g4-ela-q3",
@@ -904,7 +1113,9 @@
       "W.4.1",
       "RL.4.9"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-ela-q3-l1"
+     ]
     },
     {
      "id": "g4-science-q3",
@@ -916,7 +1127,9 @@
       "4-LS1-1",
       "4-LS1-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-science-q3-l1"
+     ]
     },
     {
      "id": "g4-history-q3",
@@ -926,7 +1139,10 @@
      "standards": [
       "D2.Civ.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-history-q3-l1",
+      "campus-e_ss_3"
+     ]
     },
     {
      "id": "g4-math-q4",
@@ -938,7 +1154,9 @@
       "4.MD.5–7",
       "4.G.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-math-q4-l1"
+     ]
     },
     {
      "id": "g4-ela-q4",
@@ -949,7 +1167,9 @@
       "W.4.7–9",
       "RL.4.5"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-ela-q4-l1"
+     ]
     },
     {
      "id": "g4-science-q4",
@@ -963,7 +1183,9 @@
       "4-ESS3-1",
       "4-ESS3-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-science-q4-l1"
+     ]
     },
     {
      "id": "g4-history-q4",
@@ -973,7 +1195,9 @@
      "standards": [
       "D2.Eco.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g4-history-q4-l1"
+     ]
     }
    ]
   },
@@ -998,7 +1222,9 @@
       "5.NBT.1–4",
       "5.NBT.5–6"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-math-q1-l1"
+     ]
     },
     {
      "id": "g5-ela-q1",
@@ -1009,7 +1235,9 @@
       "RL.5.2–3",
       "W.5.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-ela-q1-l1"
+     ]
     },
     {
      "id": "g5-science-q1",
@@ -1019,7 +1247,12 @@
      "standards": [
       "5-PS1-1 to 5-PS1-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-science-q1-l1",
+      "campus-e_sci_2",
+      "seed-g5-science",
+      "s1b"
+     ]
     },
     {
      "id": "g5-history-q1",
@@ -1029,7 +1262,10 @@
      "standards": [
       "D2.His.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-history-q1-l1",
+      "h1b"
+     ]
     },
     {
      "id": "g5-math-q2",
@@ -1040,7 +1276,10 @@
       "5.NBT.7",
       "5.NF.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-math-q2-l1",
+      "seed-g5-math"
+     ]
     },
     {
      "id": "g5-ela-q2",
@@ -1051,7 +1290,9 @@
       "RI.5.6",
       "W.5.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-ela-q2-l1"
+     ]
     },
     {
      "id": "g5-science-q2",
@@ -1063,7 +1304,10 @@
       "5-LS1-1",
       "5-LS2-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-science-q2-l1",
+      "seed-35-science-18"
+     ]
     },
     {
      "id": "g5-history-q2",
@@ -1074,7 +1318,10 @@
       "D2.His.3-5",
       "D2.Geo.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-history-q2-l1",
+      "seed-35-history-20"
+     ]
     },
     {
      "id": "g5-math-q3",
@@ -1085,7 +1332,9 @@
       "5.NF.3–7",
       "5.MD.3–5"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-math-q3-l1"
+     ]
     },
     {
      "id": "g5-ela-q3",
@@ -1096,7 +1345,9 @@
       "RI.5.8",
       "W.5.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-ela-q3-l1"
+     ]
     },
     {
      "id": "g5-science-q3",
@@ -1108,7 +1359,10 @@
       "5-ESS2-2",
       "5-ESS3-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-science-q3-l1",
+      "seed-35-science-17"
+     ]
     },
     {
      "id": "g5-history-q3",
@@ -1119,7 +1373,10 @@
       "D2.Civ.3-5",
       "D2.His.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-history-q3-l1",
+      "seed-g5-history"
+     ]
     },
     {
      "id": "g5-math-q4",
@@ -1132,7 +1389,9 @@
       "5.G.3–4",
       "5.MD.1–2"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-math-q4-l1"
+     ]
     },
     {
      "id": "g5-ela-q4",
@@ -1143,7 +1402,10 @@
       "W.5.7–9",
       "RL.5.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-ela-q4-l1",
+      "seed-g5-english"
+     ]
     },
     {
      "id": "g5-science-q4",
@@ -1155,7 +1417,9 @@
       "5-ESS1-1",
       "5-ESS1-2"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-science-q4-l1"
+     ]
     },
     {
      "id": "g5-history-q4",
@@ -1166,7 +1430,13 @@
       "D2.Civ.3-5",
       "D2.Eco.3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g5-history-q4-l1",
+      "seed-g4-history",
+      "seed-35-geography-22",
+      "seed-g4-geography",
+      "seed-g5-geography"
+     ]
     }
    ]
   },
@@ -1190,7 +1460,11 @@
      "standards": [
       "6.RP.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-math-q1-l1",
+      "seed-68-math-25",
+      "campus-m_math_1"
+     ]
     },
     {
      "id": "g6-ela-q1",
@@ -1201,7 +1475,9 @@
       "RL.6.1–3",
       "W.6.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-ela-q1-l1"
+     ]
     },
     {
      "id": "g6-science-q1",
@@ -1211,7 +1487,10 @@
      "standards": [
       "MS-ESS1-1 to MS-ESS1-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-science-q1-l1",
+      "campus-m_sci_1"
+     ]
     },
     {
      "id": "g6-history-q1",
@@ -1221,7 +1500,11 @@
      "standards": [
       "D2.Geo.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-history-q1-l1",
+      "seed-68-geography-33",
+      "seed-68-geography-34"
+     ]
     },
     {
      "id": "g6-math-q2",
@@ -1232,7 +1515,10 @@
       "6.NS.1–4",
       "6.NS.5–8"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-math-q2-l1",
+      "campus-m_math_2"
+     ]
     },
     {
      "id": "g6-ela-q2",
@@ -1244,7 +1530,9 @@
       "RI.6.5",
       "W.6.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-ela-q2-l1"
+     ]
     },
     {
      "id": "g6-science-q2",
@@ -1255,7 +1543,10 @@
       "MS-ESS2-4 to MS-ESS2-6",
       "MS-ESS3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-science-q2-l1",
+      "campus-m_sci_3"
+     ]
     },
     {
      "id": "g6-history-q2",
@@ -1265,7 +1556,11 @@
      "standards": [
       "D2.His.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-history-q2-l1",
+      "seed-68-history-32",
+      "h2a"
+     ]
     },
     {
      "id": "g6-math-q3",
@@ -1275,7 +1570,11 @@
      "standards": [
       "6.EE.1–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-math-q3-l1",
+      "campus-m_math_3",
+      "m2b"
+     ]
     },
     {
      "id": "g6-ela-q3",
@@ -1286,7 +1585,11 @@
       "RI.6.8",
       "W.6.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-ela-q3-l1",
+      "seed-68-english-27",
+      "e2b"
+     ]
     },
     {
      "id": "g6-science-q3",
@@ -1297,7 +1600,10 @@
       "MS-ESS1-4",
       "MS-ESS2-1 to MS-ESS2-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-science-q3-l1",
+      "seed-68-science-30"
+     ]
     },
     {
      "id": "g6-history-q3",
@@ -1308,7 +1614,10 @@
       "D2.His.6-8",
       "D2.Civ.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-history-q3-l1",
+      "seed-g6-history"
+     ]
     },
     {
      "id": "g6-math-q4",
@@ -1319,7 +1628,9 @@
       "6.G.1–4",
       "6.SP.1–5"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-math-q4-l1"
+     ]
     },
     {
      "id": "g6-ela-q4",
@@ -1330,7 +1641,11 @@
       "W.6.7–8",
       "SL.6.5"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-ela-q4-l1",
+      "seed-g6-english",
+      "campus-m_ela_3"
+     ]
     },
     {
      "id": "g6-science-q4",
@@ -1341,7 +1656,9 @@
       "MS-ESS3-1 to MS-ESS3-4",
       "MS-ETS1-1 to MS-ETS1-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-science-q4-l1"
+     ]
     },
     {
      "id": "g6-history-q4",
@@ -1352,7 +1669,10 @@
       "D2.His.6-8",
       "D2.Eco.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g6-history-q4-l1",
+      "seed-g6-geography"
+     ]
     }
    ]
   },
@@ -1376,7 +1696,10 @@
      "standards": [
       "7.NS.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-math-q1-l1",
+      "seed-g6-math"
+     ]
     },
     {
      "id": "g7-ela-q1",
@@ -1387,7 +1710,11 @@
       "RL.7.2–3",
       "W.7.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-ela-q1-l1",
+      "seed-g7-english",
+      "campus-m_ela_1"
+     ]
     },
     {
      "id": "g7-science-q1",
@@ -1397,7 +1724,11 @@
      "standards": [
       "MS-LS1-1 to MS-LS1-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-science-q1-l1",
+      "seed-g6-science",
+      "campus-m_sci_2"
+     ]
     },
     {
      "id": "g7-history-q1",
@@ -1407,7 +1738,9 @@
      "standards": [
       "D2.His.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-history-q1-l1"
+     ]
     },
     {
      "id": "g7-math-q2",
@@ -1417,7 +1750,10 @@
      "standards": [
       "7.EE.1–4"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-math-q2-l1",
+      "seed-68-math-26"
+     ]
     },
     {
      "id": "g7-ela-q2",
@@ -1428,7 +1764,9 @@
       "RI.7.3",
       "W.7.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-ela-q2-l1"
+     ]
     },
     {
      "id": "g7-science-q2",
@@ -1440,7 +1778,10 @@
       "MS-LS1-7",
       "MS-LS2-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-science-q2-l1",
+      "photosynthesis"
+     ]
     },
     {
      "id": "g7-history-q2",
@@ -1451,7 +1792,11 @@
       "D2.His.6-8",
       "D2.Geo.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-history-q2-l1",
+      "seed-g7-history",
+      "silkroad"
+     ]
     },
     {
      "id": "g7-math-q3",
@@ -1461,7 +1806,10 @@
      "standards": [
       "7.RP.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-math-q3-l1",
+      "m2a"
+     ]
     },
     {
      "id": "g7-ela-q3",
@@ -1472,7 +1820,10 @@
       "RI.7.8",
       "W.7.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-ela-q3-l1",
+      "seed-68-english-28"
+     ]
     },
     {
      "id": "g7-science-q3",
@@ -1485,7 +1836,10 @@
       "MS-LS2-4",
       "MS-LS2-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-science-q3-l1",
+      "seed-g7-science"
+     ]
     },
     {
      "id": "g7-history-q3",
@@ -1496,7 +1850,9 @@
       "D2.His.6-8",
       "D2.Eco.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-history-q3-l1"
+     ]
     },
     {
      "id": "g7-math-q4",
@@ -1507,7 +1863,10 @@
       "7.G.1–6",
       "7.SP.1–8"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-math-q4-l1",
+      "seed-g7-math"
+     ]
     },
     {
      "id": "g7-ela-q4",
@@ -1518,7 +1877,9 @@
       "W.7.7",
       "RL.7.9"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-ela-q4-l1"
+     ]
     },
     {
      "id": "g7-science-q4",
@@ -1532,7 +1893,10 @@
       "MS-LS3-2",
       "MS-LS4-1 to MS-LS4-6"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-science-q4-l1",
+      "seed-g8-science"
+     ]
     },
     {
      "id": "g7-history-q4",
@@ -1543,7 +1907,9 @@
       "D2.His.6-8",
       "D2.Geo.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g7-history-q4-l1"
+     ]
     }
    ]
   },
@@ -1568,7 +1934,9 @@
       "8.NS.1–2",
       "8.EE.1–4"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-math-q1-l1"
+     ]
     },
     {
      "id": "g8-ela-q1",
@@ -1579,7 +1947,9 @@
       "RL.8.3",
       "W.8.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-ela-q1-l1"
+     ]
     },
     {
      "id": "g8-science-q1",
@@ -1589,7 +1959,10 @@
      "standards": [
       "MS-PS1-1 to MS-PS1-6"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-science-q1-l1",
+      "seed-68-science-29"
+     ]
     },
     {
      "id": "g8-history-q1",
@@ -1600,7 +1973,11 @@
       "D2.His.6-8",
       "D2.Civ.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-history-q1-l1",
+      "seed-68-history-31",
+      "campus-m_ss_3"
+     ]
     },
     {
      "id": "g8-math-q2",
@@ -1610,7 +1987,10 @@
      "standards": [
       "8.EE.5–8"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-math-q2-l1",
+      "seed-g8-math"
+     ]
     },
     {
      "id": "g8-ela-q2",
@@ -1622,7 +2002,10 @@
       "RI.8.9",
       "W.8.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-ela-q2-l1",
+      "seed-g8-english"
+     ]
     },
     {
      "id": "g8-science-q2",
@@ -1632,7 +2015,10 @@
      "standards": [
       "MS-PS2-1 to MS-PS2-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-science-q2-l1",
+      "s2a"
+     ]
     },
     {
      "id": "g8-history-q2",
@@ -1642,7 +2028,11 @@
      "standards": [
       "D2.Civ.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-history-q2-l1",
+      "campus-m_ss_2",
+      "h2b"
+     ]
     },
     {
      "id": "g8-math-q3",
@@ -1652,7 +2042,9 @@
      "standards": [
       "8.F.1–5"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-math-q3-l1"
+     ]
     },
     {
      "id": "g8-ela-q3",
@@ -1663,7 +2055,10 @@
       "RI.8.8",
       "W.8.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-ela-q3-l1",
+      "campus-m_ela_2"
+     ]
     },
     {
      "id": "g8-science-q3",
@@ -1673,7 +2068,9 @@
      "standards": [
       "MS-PS3-1 to MS-PS3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-science-q3-l1"
+     ]
     },
     {
      "id": "g8-history-q3",
@@ -1685,7 +2082,9 @@
       "D2.Geo.6-8",
       "D2.Eco.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-history-q3-l1"
+     ]
     },
     {
      "id": "g8-math-q4",
@@ -1696,7 +2095,9 @@
       "8.G.1–9",
       "8.SP.1–4"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-math-q4-l1"
+     ]
     },
     {
      "id": "g8-ela-q4",
@@ -1707,7 +2108,9 @@
       "W.8.7",
       "SL.8.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-ela-q4-l1"
+     ]
     },
     {
      "id": "g8-science-q4",
@@ -1717,7 +2120,9 @@
      "standards": [
       "MS-PS4-1 to MS-PS4-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-science-q4-l1"
+     ]
     },
     {
      "id": "g8-history-q4",
@@ -1727,7 +2132,11 @@
      "standards": [
       "D2.His.6-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g8-history-q4-l1",
+      "seed-g8-history",
+      "campus-m_ss_1"
+     ]
     }
    ]
   },
@@ -1753,7 +2162,10 @@
       "A-CED.1–4",
       "A-REI.1–3"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-math-q1-l1",
+      "seed-g9-math"
+     ]
     },
     {
      "id": "g9-ela-q1",
@@ -1764,7 +2176,11 @@
       "RL.9-10.1–3",
       "W.9-10.3"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-ela-q1-l1",
+      "seed-g9-english",
+      "campus-hs_cw_1"
+     ]
     },
     {
      "id": "g9-science-q1",
@@ -1774,7 +2190,10 @@
      "standards": [
       "HS-LS1-1 to HS-LS1-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-science-q1-l1",
+      "seed-g9-science"
+     ]
     },
     {
      "id": "g9-history-q1",
@@ -1784,7 +2203,12 @@
      "standards": [
       "D2.Geo.1–3.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-history-q1-l1",
+      "campus-hs_geo_1",
+      "seed-g9-geography",
+      "campus-hs_geo_3"
+     ]
     },
     {
      "id": "g9-math-q2",
@@ -1796,7 +2220,11 @@
       "F-BF.1",
       "A-REI.5–6"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-math-q2-l1",
+      "campus-hs_alg_1",
+      "campus-hs_alg_2"
+     ]
     },
     {
      "id": "g9-ela-q2",
@@ -1807,7 +2235,9 @@
       "RI.9-10.1–8",
       "W.9-10.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-ela-q2-l1"
+     ]
     },
     {
      "id": "g9-science-q2",
@@ -1818,7 +2248,10 @@
       "HS-LS1-5 to HS-LS1-7",
       "HS-LS2-3 to HS-LS2-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-science-q2-l1",
+      "campus-hs_bio_2"
+     ]
     },
     {
      "id": "g9-history-q2",
@@ -1828,7 +2261,11 @@
      "standards": [
       "D2.Geo.7–8.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-history-q2-l1",
+      "seed-912-geography-45",
+      "seed-g10-geography"
+     ]
     },
     {
      "id": "g9-math-q3",
@@ -1840,7 +2277,9 @@
       "F-LE.1–5",
       "A-APR.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-math-q3-l1"
+     ]
     },
     {
      "id": "g9-ela-q3",
@@ -1851,7 +2290,10 @@
       "RL.9-10.5",
       "RL.9-10.9"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-ela-q3-l1",
+      "campus-hs_lit_1"
+     ]
     },
     {
      "id": "g9-science-q3",
@@ -1863,7 +2305,10 @@
       "HS-LS2-2",
       "HS-LS2-6 to HS-LS2-8"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-science-q3-l1",
+      "campus-hs_bio_3"
+     ]
     },
     {
      "id": "g9-history-q3",
@@ -1873,7 +2318,10 @@
      "standards": [
       "D2.Geo.4–6.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-history-q3-l1",
+      "campus-hs_geo_2"
+     ]
     },
     {
      "id": "g9-math-q4",
@@ -1886,7 +2334,12 @@
       "F-IF.8",
       "S-ID.1–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-math-q4-l1",
+      "seed-912-math-37",
+      "campus-hs_alg_3",
+      "seed-912-math-38"
+     ]
     },
     {
      "id": "g9-ela-q4",
@@ -1897,7 +2350,10 @@
       "W.9-10.7–9",
       "RL.9-10.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-ela-q4-l1",
+      "campus-hs_cw_3"
+     ]
     },
     {
      "id": "g9-science-q4",
@@ -1908,7 +2364,10 @@
       "HS-LS3-1 to HS-LS3-3",
       "HS-LS4-1 to HS-LS4-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-science-q4-l1",
+      "campus-hs_bio_1"
+     ]
     },
     {
      "id": "g9-history-q4",
@@ -1918,7 +2377,10 @@
      "standards": [
       "D2.Geo.9–12.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g9-history-q4-l1",
+      "seed-912-geography-46"
+     ]
     }
    ]
   },
@@ -1942,7 +2404,10 @@
      "standards": [
       "G-CO.1–13"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-math-q1-l1",
+      "seed-g10-math"
+     ]
     },
     {
      "id": "g10-ela-q1",
@@ -1953,7 +2418,11 @@
       "RL.9-10.2",
       "RL.9-10.6"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-ela-q1-l1",
+      "seed-g10-english",
+      "campus-hs_lit_3"
+     ]
     },
     {
      "id": "g10-science-q1",
@@ -1963,7 +2432,11 @@
      "standards": [
       "HS-PS1-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-science-q1-l1",
+      "seed-g10-science",
+      "campus-hs_chem_1"
+     ]
     },
     {
      "id": "g10-history-q1",
@@ -1973,7 +2446,11 @@
      "standards": [
       "D2.His.1–5.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-history-q1-l1",
+      "seed-g9-history",
+      "seed-912-history-43"
+     ]
     },
     {
      "id": "g10-math-q2",
@@ -1983,7 +2460,9 @@
      "standards": [
       "G-SRT.1–8"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-math-q2-l1"
+     ]
     },
     {
      "id": "g10-ela-q2",
@@ -1995,7 +2474,10 @@
       "RI.9-10.8",
       "W.9-10.1"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-ela-q2-l1",
+      "seed-912-english-39"
+     ]
     },
     {
      "id": "g10-science-q2",
@@ -2007,7 +2489,10 @@
       "HS-PS1-4",
       "HS-PS1-7"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-science-q2-l1",
+      "campus-hs_chem_2"
+     ]
     },
     {
      "id": "g10-history-q2",
@@ -2017,7 +2502,9 @@
      "standards": [
       "D2.His.6–11.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-history-q2-l1"
+     ]
     },
     {
      "id": "g10-math-q3",
@@ -2028,7 +2515,9 @@
       "G-C.1–5",
       "G-GPE.1–7"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-math-q3-l1"
+     ]
     },
     {
      "id": "g10-ela-q3",
@@ -2038,7 +2527,9 @@
      "standards": [
       "RL.9-10.1–5"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-ela-q3-l1"
+     ]
     },
     {
      "id": "g10-science-q3",
@@ -2049,7 +2540,10 @@
       "HS-PS1-5",
       "HS-PS1-6"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-science-q3-l1",
+      "campus-hs_chem_3"
+     ]
     },
     {
      "id": "g10-history-q3",
@@ -2059,7 +2553,11 @@
      "standards": [
       "D2.His.12–17.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-history-q3-l1",
+      "seed-g10-history",
+      "seed-912-history-44"
+     ]
     },
     {
      "id": "g10-math-q4",
@@ -2071,7 +2569,9 @@
       "G-MG.1–3",
       "S-CP.1–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-math-q4-l1"
+     ]
     },
     {
      "id": "g10-ela-q4",
@@ -2081,7 +2581,10 @@
      "standards": [
       "W.9-10.7–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-ela-q4-l1",
+      "seed-912-english-40"
+     ]
     },
     {
      "id": "g10-science-q4",
@@ -2092,7 +2595,9 @@
       "HS-PS1-8",
       "HS-PS3-1"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-science-q4-l1"
+     ]
     },
     {
      "id": "g10-history-q4",
@@ -2103,7 +2608,9 @@
       "D2.His.1–17.9-12",
       "D2.Civ.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g10-history-q4-l1"
+     ]
     }
    ]
   },
@@ -2128,7 +2635,9 @@
       "F-BF.3",
       "F-IF.4–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-math-q1-l1"
+     ]
     },
     {
      "id": "g11-ela-q1",
@@ -2139,7 +2648,9 @@
       "RI.11-12.6",
       "RI.11-12.9"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-ela-q1-l1"
+     ]
     },
     {
      "id": "g11-science-q1",
@@ -2149,7 +2660,10 @@
      "standards": [
       "HS-PS2-1 to HS-PS2-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-science-q1-l1",
+      "seed-912-science-41"
+     ]
     },
     {
      "id": "g11-history-q1",
@@ -2159,7 +2673,10 @@
      "standards": [
       "D2.His.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-history-q1-l1",
+      "campus-hs_hist_3"
+     ]
     },
     {
      "id": "g11-math-q2",
@@ -2170,7 +2687,9 @@
       "N-CN.1–9",
       "A-REI.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-math-q2-l1"
+     ]
     },
     {
      "id": "g11-ela-q2",
@@ -2180,7 +2699,9 @@
      "standards": [
       "RL.11-12.1–6"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-ela-q2-l1"
+     ]
     },
     {
      "id": "g11-science-q2",
@@ -2190,7 +2711,10 @@
      "standards": [
       "HS-PS3-1 to HS-PS3-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-science-q2-l1",
+      "seed-g11-science"
+     ]
     },
     {
      "id": "g11-history-q2",
@@ -2201,7 +2725,11 @@
       "D2.His.9-12",
       "D2.Eco.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-history-q2-l1",
+      "campus-hs_hist_2",
+      "seed-g11-history"
+     ]
     },
     {
      "id": "g11-math-q3",
@@ -2213,7 +2741,10 @@
       "A-REI.2",
       "A-REI.11"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-math-q3-l1",
+      "seed-g11-math"
+     ]
     },
     {
      "id": "g11-ela-q3",
@@ -2224,7 +2755,11 @@
       "RL.11-12.7",
       "RL.11-12.9"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-ela-q3-l1",
+      "campus-hs_lit_2",
+      "seed-g11-english"
+     ]
     },
     {
      "id": "g11-science-q3",
@@ -2234,7 +2769,9 @@
      "standards": [
       "HS-PS4-1 to HS-PS4-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-science-q3-l1"
+     ]
     },
     {
      "id": "g11-history-q3",
@@ -2244,7 +2781,9 @@
      "standards": [
       "D2.His.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-history-q3-l1"
+     ]
     },
     {
      "id": "g11-math-q4",
@@ -2256,7 +2795,9 @@
       "F-TF.1–8",
       "S-IC.1–6"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-math-q4-l1"
+     ]
     },
     {
      "id": "g11-ela-q4",
@@ -2266,7 +2807,9 @@
      "standards": [
       "W.11-12.7–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-ela-q4-l1"
+     ]
     },
     {
      "id": "g11-science-q4",
@@ -2278,7 +2821,9 @@
       "HS-PS2-5",
       "HS-PS3-5"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-science-q4-l1"
+     ]
     },
     {
      "id": "g11-history-q4",
@@ -2289,7 +2834,10 @@
       "D2.His.9-12",
       "D2.Civ.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g11-history-q4-l1",
+      "campus-hs_hist_1"
+     ]
     }
    ]
   },
@@ -2314,7 +2862,9 @@
       "F-IF",
       "F-BF.4–5"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-math-q1-l1"
+     ]
     },
     {
      "id": "g12-ela-q1",
@@ -2324,7 +2874,9 @@
      "standards": [
       "RL.11-12.1–4"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-ela-q1-l1"
+     ]
     },
     {
      "id": "g12-science-q1",
@@ -2334,7 +2886,9 @@
      "standards": [
       "HS-ESS1-1 to HS-ESS1-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-science-q1-l1"
+     ]
     },
     {
      "id": "g12-history-q1",
@@ -2344,7 +2898,10 @@
      "standards": [
       "D2.Civ.1–8.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-history-q1-l1",
+      "seed-g12-history"
+     ]
     },
     {
      "id": "g12-math-q2",
@@ -2354,7 +2911,9 @@
      "standards": [
       "F-TF.3–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-math-q2-l1"
+     ]
     },
     {
      "id": "g12-ela-q2",
@@ -2365,7 +2924,10 @@
       "RL.11-12.5",
       "RI.11-12.8"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-ela-q2-l1",
+      "seed-g12-english"
+     ]
     },
     {
      "id": "g12-science-q2",
@@ -2377,7 +2939,9 @@
       "HS-ESS1-6",
       "HS-ESS2-1 to HS-ESS2-3"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-science-q2-l1"
+     ]
     },
     {
      "id": "g12-history-q2",
@@ -2387,7 +2951,9 @@
      "standards": [
       "D2.Civ.9–14.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-history-q2-l1"
+     ]
     },
     {
      "id": "g12-math-q3",
@@ -2398,7 +2964,9 @@
       "N-VM.1–12",
       "F-BF.2"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-math-q3-l1"
+     ]
     },
     {
      "id": "g12-ela-q3",
@@ -2408,7 +2976,9 @@
      "standards": [
       "RL.11-12.6–9"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-ela-q3-l1"
+     ]
     },
     {
      "id": "g12-science-q3",
@@ -2419,7 +2989,11 @@
       "HS-ESS2-4 to HS-ESS2-7",
       "HS-ESS3-1 to HS-ESS3-6"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-science-q3-l1",
+      "seed-912-science-42",
+      "seed-g12-science"
+     ]
     },
     {
      "id": "g12-history-q3",
@@ -2429,7 +3003,9 @@
      "standards": [
       "D2.Eco.1–8.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-history-q3-l1"
+     ]
     },
     {
      "id": "g12-math-q4",
@@ -2437,7 +3013,10 @@
      "quarter": 4,
      "title": "Limits and an introduction to calculus",
      "standards": [],
-     "lessons": []
+     "lessons": [
+      "g12-math-q4-l1",
+      "seed-g12-math"
+     ]
     },
     {
      "id": "g12-ela-q4",
@@ -2448,7 +3027,10 @@
       "W.11-12.1–9",
       "SL.11-12.4"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-ela-q4-l1",
+      "campus-hs_cw_2"
+     ]
     },
     {
      "id": "g12-science-q4",
@@ -2458,7 +3040,9 @@
      "standards": [
       "HS-ETS1-1 to HS-ETS1-4"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-science-q4-l1"
+     ]
     },
     {
      "id": "g12-history-q4",
@@ -2468,7 +3052,9 @@
      "standards": [
       "D2.Eco.9–15.9-12"
      ],
-     "lessons": []
+     "lessons": [
+      "g12-history-q4-l1"
+     ]
     }
    ]
   }
@@ -2476,6 +3062,19 @@
  "gapModules": "curriculum/gap-modules.json",
  "electives": "curriculum/electives.json",
  "lessonFiles": [
+  "curriculum/lessons/grade-1.json",
+  "curriculum/lessons/grade-10.json",
+  "curriculum/lessons/grade-11.json",
+  "curriculum/lessons/grade-12.json",
+  "curriculum/lessons/grade-2.json",
+  "curriculum/lessons/grade-3.json",
+  "curriculum/lessons/grade-4.json",
+  "curriculum/lessons/grade-5.json",
+  "curriculum/lessons/grade-6.json",
+  "curriculum/lessons/grade-7.json",
+  "curriculum/lessons/grade-8.json",
+  "curriculum/lessons/grade-9.json",
+  "curriculum/lessons/grade-k.json",
   "curriculum/lessons/imported.json"
  ]
 }

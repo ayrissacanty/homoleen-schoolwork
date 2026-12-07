@@ -1,0 +1,144 @@
+{
+ "note": "Courses and extra lessons outside the four core subjects, plus imported lessons no core unit uses.",
+ "courses": [
+  {
+   "band": "3-5",
+   "name": "Extra lessons",
+   "subject": "history",
+   "lessons": [
+    "seed-35-history-19",
+    "e1a"
+   ]
+  },
+  {
+   "band": "3-5",
+   "name": "Life Skills",
+   "subject": "life",
+   "lessons": [
+    "seed-35-lifeskills-23",
+    "seed-35-lifeskills-24",
+    "seed-g3-life-skills",
+    "seed-g4-life-skills",
+    "seed-g5-life-skills"
+   ]
+  },
+  {
+   "band": "6-8",
+   "name": "Extra lessons",
+   "subject": "ela",
+   "lessons": [
+    "e2a",
+    "s2b"
+   ]
+  },
+  {
+   "band": "6-8",
+   "name": "Geography",
+   "subject": "history",
+   "lessons": [
+    "seed-g7-geography",
+    "seed-g8-geography"
+   ]
+  },
+  {
+   "band": "6-8",
+   "name": "Life Skills",
+   "subject": "life",
+   "lessons": [
+    "seed-68-lifeskills-35",
+    "seed-68-lifeskills-36",
+    "seed-g6-life-skills",
+    "seed-g7-life-skills",
+    "seed-g8-life-skills"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Concert Band & Music Theory",
+   "subject": "art",
+   "lessons": [
+    "campus-hs_music_1",
+    "campus-hs_music_2"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Gap Foundations",
+   "subject": "math",
+   "lessons": [
+    "campus-gap_1",
+    "campus-gap_2",
+    "campus-gap_3"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Geography",
+   "subject": "history",
+   "lessons": [
+    "seed-g11-geography",
+    "seed-g12-geography"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Intro to Computer Science",
+   "subject": "tech",
+   "lessons": [
+    "campus-hs_cs_1",
+    "campus-hs_cs_2",
+    "campus-hs_cs_3"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Life Skills",
+   "subject": "life",
+   "lessons": [
+    "seed-912-lifeskills-47",
+    "seed-912-lifeskills-48",
+    "seed-g9-life-skills",
+    "seed-g10-life-skills",
+    "seed-g11-life-skills",
+    "seed-g12-life-skills"
+   ]
+  },
+  {
+   "band": "9-12",
+   "name": "Studio Art",
+   "subject": "art",
+   "lessons": [
+    "campus-hs_art_1",
+    "campus-hs_art_2"
+   ]
+  },
+  {
+   "band": "all grades",
+   "name": "Careers",
+   "subject": "careers",
+   "lessons": [
+    "find"
+   ]
+  },
+  {
+   "band": "all grades",
+   "name": "Life Skills",
+   "subject": "life",
+   "lessons": [
+    "money"
+   ]
+  },
+  {
+   "band": "K-2",
+   "name": "Life Skills",
+   "subject": "life",
+   "lessons": [
+    "seed-k2-lifeskills-11",
+    "seed-k2-lifeskills-12",
+    "seed-g0-life-skills",
+    "seed-g1-life-skills",
+    "seed-g2-life-skills"
+   ]
+  }
+ ]
+}

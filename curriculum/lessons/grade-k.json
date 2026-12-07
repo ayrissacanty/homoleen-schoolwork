@@ -1,1 +1,2097 @@
-[]
+[
+ {
+  "id": "gk-math-q1-l1",
+  "subject": "math",
+  "title": "Counting to 10: one number for each thing",
+  "blurb": "Count objects, tell how many, and spot shapes.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-math-q1",
+  "standards": [
+   "K.CC.1–5",
+   "K.G.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Good morning, counters! Today we are going to count things all around us. When we count, every thing gets one number, and the last number tells us how many.",
+  "points": [
+   "We say the numbers in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+   "Each object gets exactly one number when we count",
+   "The last number we say tells how many there are",
+   "Moving objects around does not change how many there are",
+   "Zero means none at all"
+  ],
+  "examples": [
+   "Three apples on a plate: we touch each one and say 1, 2, 3. There are 3 apples.",
+   "Five blocks in a line or in a pile are still 5 blocks.",
+   "An empty basket has 0 eggs."
+  ],
+  "wrap": "Touch each thing once, say one number for it, and the last number tells how many.",
+  "homework": "Count the spoons in your kitchen drawer. Draw them and write the number.",
+  "glossary": {
+   "count": "Say numbers in order, one for each thing.",
+   "number": "A word or symbol that tells how many.",
+   "zero": "None at all.",
+   "how many": "The total amount of things.",
+   "circle": "A round flat shape with no corners."
+  },
+  "whys": [
+   "Giving each thing one number keeps us from counting something twice.",
+   "The last number tells how many because we have counted every thing.",
+   "Knowing how many helps us share fairly."
+  ],
+  "script": [
+   {
+    "say": "Hello, friends! Let's count our fingers together. Ready? 1, 2, 3, 4, 5!",
+    "mood": "joy",
+    "gesture": "wave"
+   },
+   {
+    "say": "Now the other hand: 6, 7, 8, 9, 10! We have 10 fingers.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How to count",
+     "lines": [
+      "Say the numbers in order",
+      "Touch each thing once",
+      "The last number tells how many"
+     ]
+    }
+   },
+   {
+    "say": "Watch me count these bears. I touch each bear and say one number: 1, 2, 3, 4. How many bears?",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Four bears! The last number I said was 4, so there are 4 bears.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Now I move the bears far apart. Did the number change? Let's count again: 1, 2, 3, 4. Still 4!",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Shapes we know",
+     "lines": [
+      "Circle: round, no corners",
+      "Square: 4 equal sides",
+      "Triangle: 3 sides",
+      "Rectangle: 4 sides, 2 long and 2 short"
+     ]
+    }
+   },
+   {
+    "say": "Look around the room. Can you find a circle? The clock is a circle!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Great counting today. Remember: one number for each thing, and the last number tells how many.",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "You count 1, 2, 3, 4, 5 dogs. How many dogs are there?",
+    "c": [
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which shape has 3 sides?",
+    "c": [
+     "Circle",
+     "Square",
+     "Triangle"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A box has no crayons in it. How many crayons?",
+    "c": [
+     "0",
+     "1",
+     "10"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-ela-q1-l1",
+  "subject": "ela",
+  "title": "Letters, sounds and how books work",
+  "blurb": "Hold a book the right way, meet letters and their sounds, and tell a story.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-ela-q1",
+  "standards": [
+   "RF.K.1–3",
+   "RL.K.1–3",
+   "W.K.3",
+   "SL.K.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Good morning, readers! Today we will look at how a book works and meet some letters and their sounds. Letters are the building blocks of every word we read.",
+  "points": [
+   "A book has a front cover, a title and an author",
+   "We read words from left to right and top to bottom",
+   "Every letter has a name and a sound",
+   "Letters come in uppercase (big) and lowercase (small)",
+   "Words are made of letters, and spaces separate words"
+  ],
+  "examples": [
+   "The letter M says /m/, like in moon and milk.",
+   "The title of a book is on the front cover.",
+   "In the sentence 'I see a cat' there are four words with spaces between them."
+  ],
+  "wrap": "Books go front to back and left to right, and every letter has a name and a sound.",
+  "homework": "Find three things at home that start with the same sound as your name. Draw them.",
+  "glossary": {
+   "letter": "A symbol we use to write words.",
+   "sound": "The noise a letter makes when we read it.",
+   "title": "The name of a book.",
+   "author": "The person who wrote the book.",
+   "word": "A group of letters that means something."
+  },
+  "whys": [
+   "Knowing letter sounds lets us read new words.",
+   "Reading left to right keeps the words in the right order.",
+   "Spaces show us where one word ends and the next begins."
+  ],
+  "script": [
+   {
+    "say": "Look at my book. Where is the front cover? Point with me!",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Parts of a book",
+     "lines": [
+      "Front cover",
+      "Title: the book's name",
+      "Author: who wrote it",
+      "Read left to right"
+     ]
+    }
+   },
+   {
+    "say": "I read from left to right, like this, and then I go down to the next line.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now letters. This is M. M says /m/. Mmm, like yummy milk!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Letter sounds",
+     "lines": [
+      "M says /m/ - moon",
+      "S says /s/ - sun",
+      "T says /t/ - top",
+      "A says /a/ - apple"
+     ]
+    }
+   },
+   {
+    "say": "What sound does S make? Let's hiss like a snake.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Sss! S says /s/, like sun and sock.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember, every letter has a name and a sound, and we read left to right.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where do we start reading a line of words?",
+    "c": [
+     "On the right",
+     "On the left",
+     "In the middle"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What sound does M make?",
+    "c": [
+     "/s/",
+     "/t/",
+     "/m/"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Who writes a book?",
+    "c": [
+     "The author",
+     "The title",
+     "The cover"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-science-q1-l1",
+  "subject": "science",
+  "title": "Sunshine and weather",
+  "blurb": "Watch the weather and find out how sunlight warms things.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-science-q1",
+  "standards": [
+   "K-ESS2-1",
+   "K-PS3-1",
+   "K-PS3-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Good morning, weather watchers! Look out the window. Is it sunny, cloudy, rainy or windy? Today we will learn about weather and how the sun warms our world.",
+  "points": [
+   "Weather is what the air outside is like each day",
+   "Weather can be sunny, cloudy, rainy, windy or snowy",
+   "We can record the weather to find patterns",
+   "Sunlight warms the land, water and air",
+   "Shade blocks sunlight, so things in shade stay cooler"
+  ],
+  "examples": [
+   "A sidewalk in the sun feels warmer than one in the shade.",
+   "If we chart the weather for a month, we can count the rainy days.",
+   "An umbrella makes shade and keeps us cooler at the beach."
+  ],
+  "wrap": "Weather changes from day to day, and sunlight warms things while shade keeps them cooler.",
+  "homework": "Look outside each morning for three days. Draw the weather and tell a grown-up if it was warm or cool.",
+  "glossary": {
+   "weather": "What the air outside is like.",
+   "sunlight": "Light and warmth from the sun.",
+   "shade": "A place where sunlight is blocked.",
+   "temperature": "How hot or cold something is.",
+   "pattern": "Something that repeats."
+  },
+  "whys": [
+   "Knowing the weather helps us pick what to wear.",
+   "Things in sunlight get warm because the sun gives off heat.",
+   "Shade keeps us cool because it blocks the sunlight."
+  ],
+  "script": [
+   {
+    "say": "Let's look outside. What is the weather like today?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good observing! We will put that on our weather chart.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Kinds of weather",
+     "lines": [
+      "Sunny",
+      "Cloudy",
+      "Rainy",
+      "Windy",
+      "Snowy"
+     ]
+    }
+   },
+   {
+    "say": "I put one rock in the sun and one in the shade this morning. Let's feel them.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The sunny rock is warm and the shady rock is cool. Sunlight warms things!",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sun and shade",
+     "lines": [
+      "Sunlight warms the ground",
+      "Shade blocks sunlight",
+      "Things in shade stay cooler"
+     ]
+    }
+   },
+   {
+    "say": "How could we keep an ice cube from melting fast on a sunny day?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Build it a shade! A little roof of paper could block the sun.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Great scientists! Weather changes, and sunlight warms our world.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which one is a kind of weather?",
+    "c": [
+     "Rainy",
+     "Happy",
+     "Square"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A rock in the sun feels...",
+    "c": [
+     "colder",
+     "warmer",
+     "wetter"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does shade do?",
+    "c": [
+     "Makes things hotter",
+     "Blocks sunlight",
+     "Makes rain"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-history-q1-l1",
+  "subject": "history",
+  "title": "Rules, roles and feelings in our classroom",
+  "blurb": "Why rules matter, who helps at school, and naming our feelings.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-history-q1",
+  "standards": [
+   "D2.Civ.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome to our classroom family! A classroom works best when everyone knows the rules, does their job and is kind. Today we will learn about rules, roles and feelings.",
+  "points": [
+   "Rules help keep us safe and fair",
+   "Everyone at school has a role, or job",
+   "Classroom jobs help our room run smoothly",
+   "Everyone has feelings, like happy, sad, mad and scared",
+   "Kind words and taking turns make school a happy place"
+  ],
+  "examples": [
+   "Walking in the hallway is a rule that keeps us safe.",
+   "The school nurse helps when we feel sick.",
+   "If a friend looks sad, we can ask, 'Are you okay?'"
+  ],
+  "wrap": "Rules keep us safe and fair, everyone has a job, and we care about each other's feelings.",
+  "homework": "Ask a grown-up about one rule at home and why you have it. Draw it.",
+  "glossary": {
+   "rule": "Something we agree to do to stay safe and fair.",
+   "role": "A job a person has.",
+   "feelings": "How we feel inside, like happy or sad.",
+   "fair": "Treating everyone in the right way.",
+   "community": "A group of people who live or work together."
+  },
+  "whys": [
+   "Rules stop people from getting hurt.",
+   "When everyone does their job, things get done.",
+   "Knowing feelings helps us be kind."
+  ],
+  "script": [
+   {
+    "say": "Good morning, class family! What would happen if everyone ran in the halls?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Someone could get hurt! That is why we have rules.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Our class rules",
+     "lines": [
+      "Walk inside",
+      "Use kind words",
+      "Raise your hand to talk",
+      "Take turns"
+     ]
+    }
+   },
+   {
+    "say": "Who helps us at school? The principal, the nurse, the cooks and the custodians all have important jobs.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Feelings",
+     "lines": [
+      "Happy",
+      "Sad",
+      "Mad",
+      "Scared"
+     ]
+    }
+   },
+   {
+    "say": "Show me a happy face. Now a sad face. Everyone has feelings, and all feelings are okay.",
+    "mood": "smile"
+   },
+   {
+    "say": "If a friend is sad, what can you do?",
+    "mood": "thinking"
+   },
+   {
+    "say": "You can ask if they are okay or invite them to play. That is being a good friend!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Rules, jobs and kindness make our classroom a great place.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why do we have rules?",
+    "c": [
+     "To keep us safe and fair",
+     "To make school boring",
+     "To stop all fun"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who helps when you feel sick at school?",
+    "c": [
+     "The nurse",
+     "The bus",
+     "The mail carrier"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If a friend is sad, you can...",
+    "c": [
+     "laugh at them",
+     "ask if they are okay",
+     "walk away"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-math-q2-l1",
+  "subject": "math",
+  "title": "Putting together and taking away within 5",
+  "blurb": "Add and subtract small numbers with objects and stories.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-math-q2",
+  "standards": [
+   "K.CC.6–7",
+   "K.OA.1–2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, math friends! Today we will put things together and take things away. We will use our fingers, counters and stories to find out how many.",
+  "points": [
+   "Adding means putting groups together",
+   "Subtracting means taking some away",
+   "The plus sign + means add and the minus sign - means take away",
+   "The equal sign = means is the same as",
+   "We can use fingers or counters to solve"
+  ],
+  "examples": [
+   "2 ducks are in a pond and 1 more swims in. 2 + 1 = 3 ducks.",
+   "You have 5 grapes and eat 2. 5 - 2 = 3 grapes left.",
+   "4 is more than 2 because 4 comes later when we count."
+  ],
+  "wrap": "When we put together we add, when we take away we subtract, and counting tells us the answer.",
+  "homework": "Tell a grown-up a story where you add two small groups, like 2 socks and 2 socks. Draw it and write the number sentence.",
+  "glossary": {
+   "add": "Put groups together to find how many in all.",
+   "subtract": "Take some away to find how many are left.",
+   "more": "A bigger amount.",
+   "fewer": "A smaller amount.",
+   "equal": "The same amount.",
+   "plus": "The sign + that means add."
+  },
+  "whys": [
+   "Adding helps us know how many when groups join.",
+   "Subtracting helps us know what is left.",
+   "Comparing tells us who has more so we can share fairly."
+  ],
+  "script": [
+   {
+    "say": "Let's start with a story. Two birds sit on a branch. One more bird flies over. How many birds now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Three birds! Two and one more make three.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding",
+     "lines": [
+      "Put groups together",
+      "2 + 1 = 3",
+      "+ means add, = means is the same as"
+     ]
+    }
+   },
+   {
+    "say": "Hold up 3 fingers on one hand and 2 on the other. Count them all. 1, 2, 3, 4, 5. So 3 + 2 = 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now a take-away story. I have 4 cookies and I eat 1. How many are left?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Three cookies are left. 4 take away 1 is 3.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Taking away",
+     "lines": [
+      "Start with a group",
+      "Take some away",
+      "4 - 1 = 3",
+      "- means take away"
+     ]
+    }
+   },
+   {
+    "say": "Which is more, 5 or 2? Count to check: 5 comes later, so 5 is more.",
+    "mood": "smile"
+   },
+   {
+    "say": "Wonderful work! Adding puts together, subtracting takes away.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2 + 2 = ?",
+    "c": [
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 1
+   },
+   {
+    "q": "You have 5 balloons and 1 pops. How many are left?",
+    "c": [
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which number is more?",
+    "c": [
+     "3",
+     "1",
+     "5"
+    ],
+    "a": 2
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-ela-q2-l1",
+  "subject": "ela",
+  "title": "Rhymes and blending sounds",
+  "blurb": "Hear rhymes and blend sounds to read short words.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-ela-q2",
+  "standards": [
+   "RF.K.2–3",
+   "RI.K.1–4",
+   "W.K.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, word wizards! Today we will play with sounds. We will find words that rhyme and push sounds together to read short words.",
+  "points": [
+   "Rhyming words end with the same sound, like cat and hat",
+   "Words are made of sounds",
+   "Blending means sliding sounds together to make a word",
+   "CVC words have a consonant, a vowel and a consonant, like sun",
+   "Changing one sound makes a new word"
+  ],
+  "examples": [
+   "Cat, hat and bat all rhyme.",
+   "/s/ /u/ /n/ blends to make sun.",
+   "Change the /c/ in cat to /m/ and you get mat."
+  ],
+  "wrap": "Rhymes end the same, and we read short words by blending their sounds together.",
+  "homework": "Say three pairs of rhyming words to a grown-up, like dog and log.",
+  "glossary": {
+   "rhyme": "Words that end with the same sound.",
+   "blend": "Slide sounds together to say a word.",
+   "sound": "A noise a letter makes.",
+   "vowel": "The letters a, e, i, o and u.",
+   "word": "Sounds joined together that mean something."
+  },
+  "whys": [
+   "Hearing sounds in words helps us read and spell.",
+   "Blending lets us read words we have never seen.",
+   "Rhymes help us notice word patterns."
+  ],
+  "script": [
+   {
+    "say": "Listen: cat, hat. Do they rhyme? Thumbs up if they do!",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes! Cat and hat both end in -at.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Rhymes",
+     "lines": [
+      "cat - hat - bat",
+      "sun - fun - run",
+      "dog - log - frog"
+     ]
+    }
+   },
+   {
+    "say": "Now we blend. I say the sounds slowly: /m/ /a/ /p/. Push them together: map!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Blend it",
+     "lines": [
+      "/s/ /u/ /n/ = sun",
+      "/p/ /i/ /g/ = pig",
+      "/h/ /o/ /t/ = hot"
+     ]
+    }
+   },
+   {
+    "say": "Your turn. /b/ /e/ /d/. What word?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Bed! Great blending.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "If I change the /b/ in bed to /r/, what new word do I get? Red!",
+    "mood": "surprised"
+   },
+   {
+    "say": "Wonderful! Rhymes end the same, and blending sounds helps us read.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which word rhymes with cat?",
+    "c": [
+     "dog",
+     "hat",
+     "cup"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Blend /s/ /u/ /n/. What word?",
+    "c": [
+     "sun",
+     "sit",
+     "sad"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which two words rhyme?",
+    "c": [
+     "sun and sit",
+     "pig and pen",
+     "log and frog"
+    ],
+    "a": 2
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-science-q2-l1",
+  "subject": "science",
+  "title": "Pushes and pulls make things move",
+  "blurb": "Explore how pushes and pulls start, stop and steer things.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-science-q2",
+  "standards": [
+   "K-PS2-1",
+   "K-PS2-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, scientists! How do you get a swing to move? You push it! Today we will find out how pushes and pulls make things move.",
+  "points": [
+   "A push moves something away from you",
+   "A pull moves something toward you",
+   "Pushes and pulls are forces",
+   "A bigger push makes something move faster or farther",
+   "A push or pull can change which way something moves"
+  ],
+  "examples": [
+   "Pushing a shopping cart moves it away from you.",
+   "Pulling a wagon brings it toward you.",
+   "Kicking a rolling ball can send it a new way."
+  ],
+  "wrap": "Pushes and pulls make things start, stop, speed up and change direction.",
+  "homework": "Find two things at home you push and two things you pull. Draw them.",
+  "glossary": {
+   "push": "Moving something away from you.",
+   "pull": "Moving something toward you.",
+   "force": "A push or a pull.",
+   "direction": "The way something moves.",
+   "motion": "Moving from one place to another."
+  },
+  "whys": [
+   "Things do not start moving by themselves; something has to push or pull them.",
+   "A bigger push gives more force, so things go farther.",
+   "Changing direction helps us steer, like in soccer."
+  ],
+  "script": [
+   {
+    "say": "Watch this toy car. It is sitting still. How can I make it move?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A push! When I push it, it rolls away from me.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Forces",
+     "lines": [
+      "Push: away from you",
+      "Pull: toward you",
+      "Pushes and pulls are forces"
+     ]
+    }
+   },
+   {
+    "say": "Now I give a tiny push. The car goes a little way. Now a big push. It goes far!",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Our test",
+     "lines": [
+      "Gentle push: short distance",
+      "Hard push: long distance",
+      "Change only one thing"
+     ]
+    }
+   },
+   {
+    "say": "If the car is rolling and I push it from the side, what happens?",
+    "mood": "thinking"
+   },
+   {
+    "say": "It changes direction! Pushes can steer things.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember, every time something moves, a push or a pull started it.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Opening a drawer toward you is a...",
+    "c": [
+     "push",
+     "pull",
+     "spin"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A harder push makes a ball go...",
+    "c": [
+     "farther",
+     "shorter",
+     "nowhere"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Pushes and pulls are called...",
+    "c": [
+     "colors",
+     "forces",
+     "shapes"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-history-q2-l1",
+  "subject": "history",
+  "title": "Families and traditions",
+  "blurb": "Every family is special, and families keep traditions.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-history-q2",
+  "standards": [
+   "D2.His.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, friends! Every one of us belongs to a family. Today we will share how families are alike and different, and talk about traditions families keep.",
+  "points": [
+   "A family is a group of people who love and care for each other",
+   "Families can be big or small and look different",
+   "A tradition is something a family does again and again",
+   "Traditions can be holidays, foods, songs or special days",
+   "Life long ago was different from life today"
+  ],
+  "examples": [
+   "Some families have grandparents living with them.",
+   "A family might eat a special meal every birthday.",
+   "Long ago, children played with wooden toys instead of video games."
+  ],
+  "wrap": "Families are different but all care for each other, and traditions connect us to our past.",
+  "homework": "Ask a grown-up about a tradition in your family. Draw it to share with the class.",
+  "glossary": {
+   "family": "People who love and take care of each other.",
+   "tradition": "Something a family does again and again.",
+   "long ago": "A time far in the past.",
+   "today": "The time we live in now.",
+   "celebrate": "Do something special for a happy day."
+  },
+  "whys": [
+   "Learning about families helps us respect each other.",
+   "Traditions help families remember where they come from.",
+   "Comparing long ago and today shows how life changes."
+  ],
+  "script": [
+   {
+    "say": "Let's talk about families. Who lives in your home?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Wonderful! Some families are big and some are small. All families care for each other.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Families",
+     "lines": [
+      "Big or small",
+      "Different people",
+      "All care for each other"
+     ]
+    }
+   },
+   {
+    "say": "A tradition is something a family does again and again, like a special birthday breakfast.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Long ago and today",
+     "lines": [
+      "Long ago: candles for light",
+      "Today: light bulbs",
+      "Long ago: wooden toys",
+      "Today: many kinds of toys"
+     ]
+    }
+   },
+   {
+    "say": "Long ago, people did not have cars. They walked or rode horses. Isn't that surprising?",
+    "mood": "surprised"
+   },
+   {
+    "say": "Your family stories are part of history. You can ask your grown-ups about long ago.",
+    "mood": "smile"
+   },
+   {
+    "say": "Thank you for sharing your families. Every family is special!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Something a family does again and again is a...",
+    "c": [
+     "tradition",
+     "storm",
+     "shape"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Long ago, many people got around by...",
+    "c": [
+     "airplane",
+     "horse",
+     "rocket"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Are all families the same?",
+    "c": [
+     "Yes, they are all the same",
+     "No, families are different",
+     "Families are only big"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-math-q3-l1",
+  "subject": "math",
+  "title": "Making 10 and teen numbers",
+  "blurb": "Break numbers apart, find partners of 10, and build teen numbers.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-math-q3",
+  "standards": [
+   "K.OA.3–5",
+   "K.NBT.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hi, number builders! Today we will learn that numbers can be broken into parts, and that 10 has special partner pairs. Then we will build teen numbers out of a ten and some ones.",
+  "points": [
+   "A number can be broken into two parts in different ways",
+   "Partners of 10 are pairs that make 10, like 7 and 3",
+   "A ten frame has 10 boxes, so we can see how many more make 10",
+   "Teen numbers are one ten and some ones",
+   "13 means 10 and 3 more"
+  ],
+  "examples": [
+   "5 can be 4 and 1, 3 and 2, or 5 and 0.",
+   "A ten frame with 6 dots has 4 empty boxes, so 6 + 4 = 10.",
+   "A bundle of 10 straws and 4 more straws make 14."
+  ],
+  "wrap": "Numbers can be split into parts, partners make 10, and teen numbers are ten and some more.",
+  "homework": "Use 10 small things like buttons. Split them into two piles in three different ways and draw each way.",
+  "glossary": {
+   "ten frame": "A box with 10 spaces in two rows of 5.",
+   "partners": "Two numbers that join to make a number.",
+   "teen number": "A number from 11 to 19.",
+   "ones": "Single things counted one at a time.",
+   "ten": "A group of 10 ones."
+  },
+  "whys": [
+   "Knowing partners of 10 makes adding faster.",
+   "Seeing teen numbers as a ten and ones helps us read big numbers later.",
+   "Breaking numbers apart shows that the total stays the same."
+  ],
+  "script": [
+   {
+    "say": "Here are 5 beans, some red and some white. I shake them and spill them. 3 red and 2 white. Still 5 beans!",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ways to make 5",
+     "lines": [
+      "5 and 0",
+      "4 and 1",
+      "3 and 2"
+     ]
+    }
+   },
+   {
+    "say": "Look at this ten frame. I put in 7 dots. How many empty boxes are left?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Three empty boxes! 7 and 3 make 10. They are partners of 10.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Partners of 10",
+     "lines": [
+      "1 and 9",
+      "2 and 8",
+      "3 and 7",
+      "4 and 6",
+      "5 and 5"
+     ]
+    }
+   },
+   {
+    "say": "Now teen numbers. A full ten frame is 10. If I add 2 more dots outside, I have 12. Twelve is ten and two.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Fifteen is ten and how many more? Ten and five!",
+    "mood": "joy"
+   },
+   {
+    "say": "Great building today. Numbers can split into parts, and teen numbers are a ten and some ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which pair makes 10?",
+    "c": [
+     "6 and 3",
+     "8 and 2",
+     "5 and 4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "14 is ten and how many ones?",
+    "c": [
+     "1",
+     "4",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a way to make 5?",
+    "c": [
+     "3 and 2",
+     "3 and 3",
+     "1 and 1"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-ela-q3-l1",
+  "subject": "ela",
+  "title": "Who, where and what happened: story elements",
+  "blurb": "Find the characters, setting and events in a story.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-ela-q3",
+  "standards": [
+   "RF.K.3–4",
+   "RL.K.3",
+   "RL.K.9",
+   "W.K.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, story detectives! Every story has people or animals in it, a place where it happens, and things that happen. Today we will find all three.",
+  "points": [
+   "Characters are the people or animals in a story",
+   "The setting is where and when a story happens",
+   "Events are the things that happen",
+   "Stories have a beginning, a middle and an end",
+   "Pictures give us clues about the story"
+  ],
+  "examples": [
+   "In The Three Little Pigs, the characters are three pigs and a wolf.",
+   "A story at the beach in summer has a beach setting.",
+   "Beginning: the pigs build houses. Middle: the wolf blows. End: the brick house stays up."
+  ],
+  "wrap": "Characters are who, setting is where and when, and events are what happens from beginning to end.",
+  "homework": "Tell a grown-up about your favorite story. Name one character and the setting.",
+  "glossary": {
+   "character": "A person or animal in a story.",
+   "setting": "Where and when a story happens.",
+   "event": "Something that happens in a story.",
+   "beginning": "The start of a story.",
+   "end": "How a story finishes."
+  },
+  "whys": [
+   "Knowing the characters tells us who the story is about.",
+   "The setting helps us picture the story.",
+   "Putting events in order helps us retell the story."
+  ],
+  "script": [
+   {
+    "say": "Today I will read a story about a little red hen. Listen for who is in the story.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "The little red hen asked her friends to help plant wheat, but the cat, dog and duck said no. So she did it herself.",
+    "mood": "smile"
+   },
+   {
+    "say": "Who are the characters in this story?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The hen, the cat, the dog and the duck! They are the characters.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Story parts",
+     "lines": [
+      "Characters: who",
+      "Setting: where and when",
+      "Events: what happens"
+     ]
+    }
+   },
+   {
+    "say": "The setting is a farm. Look at the barn in the picture. Pictures are clues!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The Little Red Hen",
+     "lines": [
+      "Beginning: she finds wheat",
+      "Middle: no one helps",
+      "End: she eats the bread herself"
+     ]
+    }
+   },
+   {
+    "say": "Now you can retell the story using beginning, middle and end.",
+    "mood": "smile"
+   },
+   {
+    "say": "Great detective work! Who, where and what happened tell us the whole story.",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The people or animals in a story are the...",
+    "c": [
+     "setting",
+     "characters",
+     "title"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where a story happens is the...",
+    "c": [
+     "setting",
+     "ending",
+     "author"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In The Little Red Hen, who did all the work?",
+    "c": [
+     "The cat",
+     "The hen",
+     "The duck"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-science-q3-l1",
+  "subject": "science",
+  "title": "What living things need",
+  "blurb": "Discover what plants and animals need to stay alive.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-science-q3",
+  "standards": [
+   "K-LS1-1",
+   "K-ESS2-2",
+   "K-ESS3-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, nature scientists! A puppy, a tree and you are all alive. Today we will find out what living things need to stay alive and grow.",
+  "points": [
+   "Living things grow, change and need food or energy",
+   "Animals need food, water, air and shelter",
+   "Plants need sunlight, water and air",
+   "Animals live in places that give them what they need",
+   "Living things can change the place where they live"
+  ],
+  "examples": [
+   "A fish needs water to live in.",
+   "A bean plant in a dark closet grows weak and pale.",
+   "A beaver cuts trees to build a dam, which changes the stream."
+  ],
+  "wrap": "All living things need water and air; animals need food and shelter, and plants need sunlight.",
+  "homework": "Pick one pet or wild animal. Draw where it lives and show its food and water.",
+  "glossary": {
+   "living": "Alive; it grows and needs food or energy.",
+   "nonliving": "Not alive.",
+   "shelter": "A safe place to live.",
+   "habitat": "The home where a plant or animal lives.",
+   "plant": "A living thing that makes its own food from sunlight."
+  },
+  "whys": [
+   "Animals eat food to get energy to move and grow.",
+   "Plants need sunlight to make their food.",
+   "Animals live in habitats that meet their needs."
+  ],
+  "script": [
+   {
+    "say": "Is a rock alive? Is a dog alive? Let's think about it.",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "say": "A dog grows, eats and breathes, so it is living. A rock does not, so it is nonliving.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Animals need",
+     "lines": [
+      "Food",
+      "Water",
+      "Air",
+      "Shelter"
+     ]
+    }
+   },
+   {
+    "say": "What does a plant need? It cannot eat a sandwich!",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Plants need sunlight, water and air. They make their own food using sunlight.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Plants need",
+     "lines": [
+      "Sunlight",
+      "Water",
+      "Air"
+     ]
+    }
+   },
+   {
+    "say": "A beaver builds a dam with sticks. That changes the river. Living things change their homes!",
+    "mood": "surprised"
+   },
+   {
+    "say": "Great job! All living things need water and air, and each one has its own needs.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is living?",
+    "c": [
+     "A rock",
+     "A tree",
+     "A spoon"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What do plants need to make food?",
+    "c": [
+     "Sunlight",
+     "Candy",
+     "Shoes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A safe place where an animal lives is called...",
+    "c": [
+     "food",
+     "shelter",
+     "air"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-history-q3-l1",
+  "subject": "history",
+  "title": "Maps of my school and neighborhood",
+  "blurb": "Learn what a map is and use it to find places.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-history-q3",
+  "standards": [
+   "D2.Geo.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, explorers! Imagine you are a bird flying over our school. What would you see? A map shows a place as if we are looking down from the sky.",
+  "points": [
+   "A map is a drawing of a place from above",
+   "Maps use symbols, small pictures that stand for things",
+   "A map key tells what each symbol means",
+   "Location words like near, far, left and right help us find places",
+   "Maps help us get where we want to go"
+  ],
+  "examples": [
+   "On our classroom map, a small square stands for each table.",
+   "The library is near the office and far from the playground.",
+   "A tree symbol on a map shows where a park is."
+  ],
+  "wrap": "A map shows a place from above, and symbols and location words help us find our way.",
+  "homework": "Draw a map of your bedroom from above. Show your bed and door.",
+  "glossary": {
+   "map": "A drawing of a place from above.",
+   "symbol": "A small picture that stands for something.",
+   "key": "The box that tells what map symbols mean.",
+   "near": "Close by.",
+   "far": "A long way away."
+  },
+  "whys": [
+   "Maps help us find places without getting lost.",
+   "Symbols keep maps simple and easy to read.",
+   "Location words let us tell others where things are."
+  ],
+  "script": [
+   {
+    "say": "If you were a bird looking down at our classroom, what would the tables look like?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They would look like squares and rectangles! That is a bird's-eye view.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "A map",
+     "lines": [
+      "A drawing from above",
+      "Uses symbols",
+      "Has a key"
+     ]
+    }
+   },
+   {
+    "say": "Here is our classroom map. This square is my desk. Where is the door?",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Location words",
+     "lines": [
+      "Near and far",
+      "Left and right",
+      "Above and below"
+     ]
+    }
+   },
+   {
+    "say": "The reading rug is near the window and far from the door.",
+    "mood": "smile"
+   },
+   {
+    "say": "On a neighborhood map, a tree symbol shows a park and a house symbol shows homes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Great map reading, explorers! Maps help us find our way.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A map shows a place from...",
+    "c": [
+     "below",
+     "above",
+     "inside a box"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A small picture on a map is a...",
+    "c": [
+     "symbol",
+     "letter",
+     "flag"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Close by means...",
+    "c": [
+     "far",
+     "near",
+     "below"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-math-q4-l1",
+  "subject": "math",
+  "title": "Measure it, sort it, count to 100",
+  "blurb": "Compare lengths, sort objects, count by tens and name solid shapes.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-math-q4",
+  "standards": [
+   "K.MD.1–3",
+   "K.CC.1",
+   "K.G.4–6"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, math explorers! Today we will compare things to see which is longer or heavier, sort things into groups, and count all the way to 100.",
+  "points": [
+   "Line objects up at the same starting point to compare length",
+   "Heavier things pull a balance scale down",
+   "Sorting means putting things that are alike together",
+   "We can count to 100 by tens: 10, 20, 30 up to 100",
+   "Solid shapes are not flat: cube, sphere, cone and cylinder"
+  ],
+  "examples": [
+   "A pencil is longer than a crayon when both start at the same line.",
+   "Sort buttons by color, then count: 4 red, 3 blue.",
+   "A ball is a sphere, a can is a cylinder, an ice cream cone is a cone."
+  ],
+  "wrap": "We compare by lining things up, we sort by what is alike, and we can count to 100 by tens.",
+  "homework": "Find three things at home and put them in order from shortest to longest. Draw them.",
+  "glossary": {
+   "longer": "Takes up more length from end to end.",
+   "heavier": "Weighs more.",
+   "sort": "Put alike things into groups.",
+   "sphere": "A solid shape like a ball.",
+   "cylinder": "A solid shape like a can.",
+   "cube": "A solid shape like a block with 6 square faces."
+  },
+  "whys": [
+   "We start at the same line so the comparison is fair.",
+   "Sorting helps us count and find things.",
+   "Counting by tens is faster than counting by ones."
+  ],
+  "script": [
+   {
+    "say": "I have a crayon and a marker. Which is longer? Let's line them up at the same start.",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "say": "The marker sticks out farther, so the marker is longer.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Compare",
+     "lines": [
+      "Start at the same line",
+      "Longer / shorter",
+      "Heavier / lighter"
+     ]
+    }
+   },
+   {
+    "say": "Now let's sort these shapes. Circles here, squares there. How many circles do we have?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes! Now let's count to 100 by tens. 10, 20, 30, 40, 50, 60, 70, 80, 90, 100!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Solid shapes",
+     "lines": [
+      "Cube: like a block",
+      "Sphere: like a ball",
+      "Cone: like a party hat",
+      "Cylinder: like a can"
+     ]
+    }
+   },
+   {
+    "say": "Is a soup can a sphere or a cylinder?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A cylinder! Fantastic thinking. You compared, sorted, counted and named shapes today.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "To compare length fairly, the objects should...",
+    "c": [
+     "start at the same line",
+     "be the same color",
+     "be in a box"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which comes after 60 when counting by tens?",
+    "c": [
+     "61",
+     "70",
+     "80"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A ball is shaped like a...",
+    "c": [
+     "cube",
+     "cone",
+     "sphere"
+    ],
+    "a": 2
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-ela-q4-l1",
+  "subject": "ela",
+  "title": "Writing my own story",
+  "blurb": "Plan and tell a story with a beginning, middle and end.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-ela-q4",
+  "standards": [
+   "RF.K.4",
+   "W.K.7",
+   "W.K.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, authors! You have heard many stories this year. Today you will plan your own story with a beginning, a middle and an end.",
+  "points": [
+   "A story tells about something that happened",
+   "The beginning tells who and where",
+   "The middle tells what happened",
+   "The end tells how it finished or how someone felt",
+   "A sentence starts with a capital letter and ends with a period"
+  ],
+  "examples": [
+   "Beginning: I went to the park with my dad.",
+   "Middle: I went down the big slide.",
+   "End: I felt brave and happy."
+  ],
+  "wrap": "A good story has a beginning, a middle and an end, and each sentence starts with a capital and ends with a period.",
+  "homework": "Draw three boxes. Draw the beginning, middle and end of something fun you did this week, and tell it to a grown-up.",
+  "glossary": {
+   "story": "Telling about something that happened.",
+   "beginning": "The first part of a story.",
+   "middle": "The part where things happen.",
+   "end": "The last part of a story.",
+   "period": "The dot at the end of a sentence.",
+   "capital": "A big letter at the start of a sentence."
+  },
+  "whys": [
+   "Order helps the reader understand what happened.",
+   "Capital letters and periods show where a sentence starts and stops.",
+   "Planning in pictures helps us remember our ideas."
+  ],
+  "script": [
+   {
+    "say": "Authors, today you will write a story about something you did. First we plan.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "My story plan",
+     "lines": [
+      "Beginning: who and where",
+      "Middle: what happened",
+      "End: how it finished"
+     ]
+    }
+   },
+   {
+    "say": "Here is my story. Beginning: I went to the beach with my sister.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Middle: we built a big sandcastle. End: a wave knocked it down and we laughed.",
+    "mood": "joy"
+   },
+   {
+    "say": "What could you write about? Think of something fun you did.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sentence rules",
+     "lines": [
+      "Start with a capital letter",
+      "Put spaces between words",
+      "End with a period."
+     ]
+    }
+   },
+   {
+    "say": "Watch me write: 'I went to the beach.' Capital I at the start, a period at the end.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now draw your three boxes and tell your story to a partner.",
+    "mood": "smile"
+   },
+   {
+    "say": "You are real authors! Beginning, middle and end make a story.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What goes at the end of a telling sentence?",
+    "c": [
+     "A period",
+     "A capital",
+     "A space"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which part of a story tells how it finished?",
+    "c": [
+     "Beginning",
+     "Middle",
+     "End"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A sentence starts with...",
+    "c": [
+     "a period",
+     "a capital letter",
+     "a number"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-science-q4-l1",
+  "subject": "science",
+  "title": "Caring for Earth and staying safe in storms",
+  "blurb": "Learn how people change the Earth and how to prepare for severe weather.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-science-q4",
+  "standards": [
+   "K-ESS3-2",
+   "K-ESS3-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, Earth helpers! People use land, water and air every day. Today we will learn how to take care of the Earth and how to stay safe when big storms come.",
+  "points": [
+   "People change the Earth when they build, farm and make trash",
+   "We can reduce, reuse and recycle to make less trash",
+   "Severe weather includes thunderstorms, hurricanes, tornadoes and floods",
+   "Weather forecasts warn us before a storm comes",
+   "Families make a plan and a kit to stay safe"
+  ],
+  "examples": [
+   "Picking up litter keeps animals from eating trash.",
+   "Using both sides of paper is a way to reuse.",
+   "Before a hurricane, families store water, flashlights and food."
+  ],
+  "wrap": "We can protect the Earth by making less trash, and we stay safe in storms by listening to forecasts and having a plan.",
+  "homework": "With a grown-up, find two things at home that could go in a storm safety kit.",
+  "glossary": {
+   "recycle": "Turn old things into new things.",
+   "reuse": "Use something again.",
+   "pollution": "Trash or dirt that harms land, water or air.",
+   "forecast": "A guess about what the weather will be.",
+   "hurricane": "A huge storm with strong winds and heavy rain."
+  },
+  "whys": [
+   "Less trash keeps land and water clean for people and animals.",
+   "Forecasts give us time to get ready.",
+   "A plan helps families stay calm and safe."
+  ],
+  "script": [
+   {
+    "say": "Look at this picture of a park with trash on the ground. How does it make you feel?",
+    "mood": "frown",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Trash can hurt animals and make water dirty. People can help!",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Earth helpers",
+     "lines": [
+      "Reduce: use less",
+      "Reuse: use again",
+      "Recycle: make into new things"
+     ]
+    }
+   },
+   {
+    "say": "Now let's talk about big storms. Have you ever heard thunder boom?",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Severe weather",
+     "lines": [
+      "Thunderstorm",
+      "Hurricane",
+      "Tornado",
+      "Flood"
+     ]
+    }
+   },
+   {
+    "say": "Weather reporters tell us when a storm is coming. Then families get ready.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "A safety kit has water, food, a flashlight and batteries.",
+    "mood": "smile"
+   },
+   {
+    "say": "You are Earth helpers and storm-safety experts! Great work.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Using a jar again is called...",
+    "c": [
+     "reusing",
+     "polluting",
+     "flooding"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is severe weather?",
+    "c": [
+     "A sunny day",
+     "A hurricane",
+     "A light breeze"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What should go in a storm kit?",
+    "c": [
+     "A flashlight",
+     "A sandcastle",
+     "A kite"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "gk-history-q4-l1",
+  "subject": "history",
+  "title": "Needs, wants and jobs",
+  "blurb": "Tell needs from wants and learn why people work.",
+  "grade": "K",
+  "grades": "K",
+  "band": 0,
+  "unit": "gk-history-q4",
+  "standards": [
+   "D2.Eco.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, smart shoppers! Some things we must have to live, and some things are just nice to have. Today we will learn about needs, wants and the jobs people do.",
+  "points": [
+   "Needs are things we must have to live: food, water, clothing and shelter",
+   "Wants are things we would like but can live without",
+   "People work at jobs to earn money",
+   "Money is used to buy needs first, then wants",
+   "We cannot have everything, so we make choices"
+  ],
+  "examples": [
+   "Water is a need. A toy robot is a want.",
+   "A baker makes bread to sell, and a doctor helps sick people.",
+   "If you have one dollar, you might choose an apple or a sticker, but not both."
+  ],
+  "wrap": "Needs come first, wants come second, and people work to earn money to buy them.",
+  "homework": "Cut or draw pictures of two needs and two wants from a store flyer.",
+  "glossary": {
+   "need": "Something we must have to live.",
+   "want": "Something we would like but do not need.",
+   "job": "Work a person does.",
+   "money": "What people use to buy things.",
+   "choice": "Picking one thing instead of another."
+  },
+  "whys": [
+   "We need food, water, clothes and shelter to stay alive and safe.",
+   "People work so they can buy what their families need.",
+   "Choosing carefully helps money last."
+  ],
+  "script": [
+   {
+    "say": "If you were very hungry, which would you choose: a sandwich or a toy?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The sandwich! Food is a need. The toy is a want.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Needs",
+     "lines": [
+      "Food",
+      "Water",
+      "Clothing",
+      "Shelter"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Wants",
+     "lines": [
+      "Toys",
+      "Games",
+      "Candy",
+      "Stickers"
+     ]
+    }
+   },
+   {
+    "say": "Grown-ups go to work to earn money. A firefighter, a farmer and a teacher all have jobs.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Sometimes we cannot buy everything we want, so we choose. That is a choice.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Let's play store! You have three play coins. What will you buy first, a need or a want?",
+    "mood": "smile"
+   },
+   {
+    "say": "Great choices, shoppers! Needs first, then wants.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a need?",
+    "c": [
+     "Water",
+     "A video game",
+     "Candy"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why do people work at jobs?",
+    "c": [
+     "To earn money",
+     "To take naps",
+     "To watch TV"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A toy car is a...",
+    "c": [
+     "need",
+     "want",
+     "job"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ }
+]

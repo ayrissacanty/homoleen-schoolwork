@@ -21,10 +21,31 @@
     "2.OA.1–2",
     "2.NBT.5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add and subtract within 20 from memory.",
+    "I can add and subtract within 100 using place value.",
+    "I can solve one- and two-step word problems.",
+    "I can tell if a number is even or odd."
+   ],
+   "weekPlan": [
+    "Week 1: Fact fluency within 20 - fact games and strategies",
+    "Week 2: Even and odd - pairing objects",
+    "Week 3: Adding within 100 - tens and ones",
+    "Week 4: Adding within 100 with regrouping - base-ten blocks",
+    "Week 5: Subtracting within 100 - tens and ones",
+    "Week 6: Subtracting within 100 with regrouping - trading a ten",
+    "Week 7: One- and two-step word problems - bar models",
+    "Week 8: Review and end-of-unit check - math stations"
+   ],
+   "assessments": {
+    "preCheck": "Solve 20 facts within 20 and two problems within 100.",
+    "midUnit": "Solve two-digit addition and subtraction with regrouping and one word problem.",
+    "endOfUnit": "Show fluency within 20 and solve problems within 100 at 80% or better."
+   },
+   "lessons": [
+    "g2-math-q1-l1",
+    "seed-g2-math"
+   ]
   },
   {
    "id": "g2-ela-q1",
@@ -39,10 +60,30 @@
     "RL.2.3",
     "W.2.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can decode longer words with prefixes, suffixes and syllables.",
+    "I can describe how characters respond to big events.",
+    "I can write a story with details and an ending.",
+    "I can use time words like first, then and finally."
+   ],
+   "weekPlan": [
+    "Week 1: Syllable types - closed and open syllables",
+    "Week 2: Prefixes and suffixes - un-, re-, -ful, -less",
+    "Week 3: Reading longer words - breaking words into parts",
+    "Week 4: Characters - how they feel and act",
+    "Week 5: Character responses to challenges - character charts",
+    "Week 6: Narrative planning - beginning, middle, end with details",
+    "Week 7: Narrative writing - time words and feelings",
+    "Week 8: Review and end-of-unit check - decoding check and story publishing"
+   ],
+   "assessments": {
+    "preCheck": "Read ten two-syllable words and describe a character's feeling.",
+    "midUnit": "Read words with prefixes and suffixes and tell how a character responded to a problem.",
+    "endOfUnit": "Decode longer words, describe character responses and write a detailed story at 80% or better."
+   },
+   "lessons": [
+    "g2-ela-q1-l1"
+   ]
   },
   {
    "id": "g2-science-q1",
@@ -55,10 +96,31 @@
    "standards": [
     "2-PS1-1 to 2-PS1-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe and sort materials by their properties.",
+    "I can test which materials work best for a purpose.",
+    "I can show that an object made of small pieces can be rebuilt into something new.",
+    "I can tell that heating or cooling can change materials."
+   ],
+   "weekPlan": [
+    "Week 1: Properties of materials - color, texture, hardness, flexibility",
+    "Week 2: Sorting materials - sorting trays",
+    "Week 3: Testing materials - which is waterproof",
+    "Week 4: Choosing the best material - design an umbrella",
+    "Week 5: Building with pieces - take apart and rebuild block structures",
+    "Week 6: Heating and cooling - melting chocolate and freezing water",
+    "Week 7: Changes that can and cannot be undone - cooking an egg",
+    "Week 8: Review and end-of-unit check - materials investigation share"
+   ],
+   "assessments": {
+    "preCheck": "Sort objects by two properties.",
+    "midUnit": "Explain test results showing which material is waterproof.",
+    "endOfUnit": "Describe properties, choose materials and explain heating and cooling changes at 80% or better."
+   },
+   "lessons": [
+    "g2-science-q1-l1",
+    "seed-g2-science"
+   ]
   },
   {
    "id": "g2-history-q1",
@@ -71,10 +133,31 @@
    "standards": [
     "D2.Civ.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell what makes a good citizen.",
+    "I can name community helpers and the services they give.",
+    "I can explain how people make rules and laws.",
+    "I can show how I can help my community."
+   ],
+   "weekPlan": [
+    "Week 1: Good citizens - honesty, respect and responsibility",
+    "Week 2: Rights and responsibilities at school",
+    "Week 3: Community helpers - firefighters, police, nurses, librarians",
+    "Week 4: Leaders in our community - mayor and city council",
+    "Week 5: Rules and laws - why communities make laws",
+    "Week 6: Voting - making a group decision",
+    "Week 7: Helping our community - service project planning",
+    "Week 8: Review and end-of-unit check - citizen of the week share"
+   ],
+   "assessments": {
+    "preCheck": "Name two traits of a good citizen and two community helpers.",
+    "midUnit": "Explain why communities have laws.",
+    "endOfUnit": "Describe citizenship, community helpers and laws at 80% or better."
+   },
+   "lessons": [
+    "g2-history-q1-l1",
+    "seed-k2-history-08"
+   ]
   },
   {
    "id": "g2-math-q2",
@@ -88,10 +171,30 @@
     "2.NBT.1–4",
     "2.NBT.7–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can show three-digit numbers as hundreds, tens and ones.",
+    "I can count by 5s, 10s and 100s to 1,000.",
+    "I can compare three-digit numbers.",
+    "I can add and subtract within 1,000 using place value."
+   ],
+   "weekPlan": [
+    "Week 1: Hundreds, tens and ones - base-ten blocks",
+    "Week 2: Reading and writing numbers to 1,000 - expanded form",
+    "Week 3: Skip counting by 5s, 10s and 100s - number lines",
+    "Week 4: Comparing three-digit numbers - >, < and =",
+    "Week 5: 10 more, 10 less, 100 more, 100 less - mental math",
+    "Week 6: Adding within 1,000 - place value strategies",
+    "Week 7: Subtracting within 1,000 - place value strategies",
+    "Week 8: Review and end-of-unit check - place value stations"
+   ],
+   "assessments": {
+    "preCheck": "Show two three-digit numbers with blocks and compare them.",
+    "midUnit": "Write numbers in expanded form and find 100 more and 100 less.",
+    "endOfUnit": "Use place value to compare, add and subtract within 1,000 at 80% or better."
+   },
+   "lessons": [
+    "g2-math-q2-l1"
+   ]
   },
   {
    "id": "g2-ela-q2",
@@ -105,10 +208,31 @@
     "RI.2.1–2",
     "W.2.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can name the main topic of a nonfiction text.",
+    "I can find key details that support the main topic.",
+    "I can ask and answer who, what, where, when, why and how questions about a text.",
+    "I can write an informative piece with facts and a closing."
+   ],
+   "weekPlan": [
+    "Week 1: Main topic - what the whole text is about",
+    "Week 2: Main topic of each paragraph - sticky-note summaries",
+    "Week 3: Key details - detail detectives",
+    "Week 4: Asking questions before, during and after reading",
+    "Week 5: Text features to find answers - index and glossary",
+    "Week 6: Informative writing - topic sentence and facts",
+    "Week 7: Informative writing - adding a closing sentence",
+    "Week 8: Review and end-of-unit check - nonfiction reading and writing check"
+   ],
+   "assessments": {
+    "preCheck": "Name the main topic of a short article and answer two questions about it.",
+    "midUnit": "Find two key details that support the main topic.",
+    "endOfUnit": "Identify main topic and details and write an informative paragraph at 80% or better."
+   },
+   "lessons": [
+    "g2-ela-q2-l1",
+    "seed-g2-english"
+   ]
   },
   {
    "id": "g2-science-q2",
@@ -123,10 +247,30 @@
     "2-LS2-2",
     "2-LS4-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell what plants need to grow.",
+    "I can explain how animals help plants spread seeds and pollen.",
+    "I can compare the plants and animals living in different habitats.",
+    "I can plan and run a test about plant growth."
+   ],
+   "weekPlan": [
+    "Week 1: What plants need - light and water tests",
+    "Week 2: Plant growth investigation - setting up a fair test",
+    "Week 3: Recording plant growth - measuring and charting",
+    "Week 4: Seeds and pollen - how they move",
+    "Week 5: Animals as helpers - bees, birds and squirrels",
+    "Week 6: Design a seed disperser - model an animal's help",
+    "Week 7: Habitats - comparing ocean, desert, forest and marsh",
+    "Week 8: Review and end-of-unit check - habitat and plant test share"
+   ],
+   "assessments": {
+    "preCheck": "Name what plants need and two habitats.",
+    "midUnit": "Explain the results of a plant growth test.",
+    "endOfUnit": "Explain plant needs, pollination and seed dispersal and compare habitats at 80% or better."
+   },
+   "lessons": [
+    "g2-science-q2-l1"
+   ]
   },
   {
    "id": "g2-history-q2",
@@ -139,10 +283,32 @@
    "standards": [
     "D2.Geo.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can name landforms and bodies of water.",
+    "I can use a map with a title, key, compass rose and grid.",
+    "I can find the continents and oceans on a globe.",
+    "I can describe the land and water near where I live."
+   ],
+   "weekPlan": [
+    "Week 1: Landforms - mountains, hills, plains, islands",
+    "Week 2: Bodies of water - oceans, rivers, lakes, marshes",
+    "Week 3: Map parts - title, key and compass rose",
+    "Week 4: Map grids - finding places with letters and numbers",
+    "Week 5: Globes - the 7 continents",
+    "Week 6: Globes - the 5 oceans",
+    "Week 7: Our state's land and water - coast, rivers and islands",
+    "Week 8: Review and end-of-unit check - landform model and map share"
+   ],
+   "assessments": {
+    "preCheck": "Name three landforms and point to one ocean on a globe.",
+    "midUnit": "Use a map key and compass rose to answer three questions.",
+    "endOfUnit": "Identify landforms, water, continents and oceans and use map parts at 80% or better."
+   },
+   "lessons": [
+    "g2-history-q2-l1",
+    "seed-k2-geography-10",
+    "seed-g2-geography"
+   ]
   },
   {
    "id": "g2-math-q3",
@@ -156,10 +322,31 @@
     "2.MD.1–8",
     "2.MD.9–10"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can measure length in inches, feet, centimeters and meters.",
+    "I can estimate lengths and compare measurements.",
+    "I can count coins and bills and solve money problems.",
+    "I can tell time to the nearest 5 minutes.",
+    "I can make and read picture graphs and bar graphs."
+   ],
+   "weekPlan": [
+    "Week 1: Inches and feet - rulers and yardsticks",
+    "Week 2: Centimeters and meters - metric rulers",
+    "Week 3: Estimating and comparing lengths - how much longer",
+    "Week 4: Telling time to 5 minutes - a.m. and p.m.",
+    "Week 5: Coins - pennies, nickels, dimes and quarters",
+    "Week 6: Money word problems - class store",
+    "Week 7: Picture graphs and bar graphs - class surveys",
+    "Week 8: Review and end-of-unit check - measure, money and graph stations"
+   ],
+   "assessments": {
+    "preCheck": "Measure two objects with a ruler and count a set of coins.",
+    "midUnit": "Tell time to 5 minutes and answer questions from a bar graph.",
+    "endOfUnit": "Measure, solve money problems, tell time and read graphs at 80% or better."
+   },
+   "lessons": [
+    "g2-math-q3-l1"
+   ]
   },
   {
    "id": "g2-ela-q3",
@@ -174,10 +361,30 @@
     "RL.2.9",
     "W.2.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can retell fables and folktales.",
+    "I can find the central message or lesson of a story.",
+    "I can compare two versions of the same story.",
+    "I can write an opinion with reasons and linking words."
+   ],
+   "weekPlan": [
+    "Week 1: What is a fable - animal characters and a lesson",
+    "Week 2: Folktales - stories passed down",
+    "Week 3: Finding the central message - lesson detective",
+    "Week 4: Two versions of one story - Cinderella around the world",
+    "Week 5: Comparing versions - Venn diagram",
+    "Week 6: Opinion writing - stating an opinion with reasons",
+    "Week 7: Opinion writing - linking words because, also, and",
+    "Week 8: Review and end-of-unit check - fable theater and opinion share"
+   ],
+   "assessments": {
+    "preCheck": "Retell a fable and say its lesson.",
+    "midUnit": "Compare two versions of a folktale with two similarities and differences.",
+    "endOfUnit": "Find central messages, compare versions and write an opinion with reasons at 80% or better."
+   },
+   "lessons": [
+    "g2-ela-q3-l1"
+   ]
   },
   {
    "id": "g2-science-q3",
@@ -191,10 +398,30 @@
     "2-ESS1-1",
     "2-ESS2-1 to 2-ESS2-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell that some Earth changes happen fast and some happen slowly.",
+    "I can describe how wind and water change the land.",
+    "I can compare ways to slow or stop wind and water from changing the land.",
+    "I can find land and water on a map."
+   ],
+   "weekPlan": [
+    "Week 1: Changes on Earth - fast and slow",
+    "Week 2: Fast changes - earthquakes, volcanoes, floods",
+    "Week 3: Slow changes - erosion and weathering",
+    "Week 4: Wind and water shape the land - sand tray models",
+    "Week 5: Slowing erosion - plants, walls and fences test",
+    "Week 6: Mapping land and water - reading maps",
+    "Week 7: Where water is found - oceans, rivers, lakes and ice",
+    "Week 8: Review and end-of-unit check - Earth changes share"
+   ],
+   "assessments": {
+    "preCheck": "Name one fast and one slow change to the land.",
+    "midUnit": "Explain how a design slowed erosion in a model.",
+    "endOfUnit": "Describe fast and slow Earth changes and model land and water at 80% or better."
+   },
+   "lessons": [
+    "g2-science-q3-l1"
+   ]
   },
   {
    "id": "g2-history-q3",
@@ -207,10 +434,31 @@
    "standards": [
     "D2.His.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can compare my community long ago and today.",
+    "I can use primary sources like old photos as evidence.",
+    "I can name people and inventions that changed communities.",
+    "I can put events in order on a timeline."
+   ],
+   "weekPlan": [
+    "Week 1: Our community long ago - old photos and maps",
+    "Week 2: Primary sources - photos, letters and objects",
+    "Week 3: Then and now - transportation and buildings",
+    "Week 4: Inventions that changed life - light bulb, telephone, car",
+    "Week 5: People who made a difference in our community",
+    "Week 6: Timelines - ordering community events",
+    "Week 7: Interviews - asking older community members",
+    "Week 8: Review and end-of-unit check - community museum"
+   ],
+   "assessments": {
+    "preCheck": "Tell one way our community was different long ago.",
+    "midUnit": "Use an old photo as evidence to describe life in the past.",
+    "endOfUnit": "Compare past and present communities using sources and timelines at 80% or better."
+   },
+   "lessons": [
+    "g2-history-q3-l1",
+    "seed-g2-history"
+   ]
   },
   {
    "id": "g2-math-q4",
@@ -224,10 +472,30 @@
     "2.OA.3–4",
     "2.G.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use arrays and repeated addition to find totals.",
+    "I can name shapes by their sides and angles.",
+    "I can split shapes into equal parts like halves, thirds and fourths.",
+    "I can split a rectangle into rows and columns of squares."
+   ],
+   "weekPlan": [
+    "Week 1: Equal groups - repeated addition",
+    "Week 2: Arrays - rows and columns",
+    "Week 3: Writing equations for arrays - 3 + 3 + 3 + 3",
+    "Week 4: Shapes by sides and angles - triangles, quadrilaterals, pentagons, hexagons",
+    "Week 5: Cubes and solid shapes - faces",
+    "Week 6: Partitioning rectangles into squares - counting rows",
+    "Week 7: Halves, thirds and fourths - equal shares",
+    "Week 8: Review and end-of-unit check - arrays and shapes stations"
+   ],
+   "assessments": {
+    "preCheck": "Find the total in an array and name three shapes by their sides.",
+    "midUnit": "Write a repeated addition equation for an array and split a shape into thirds.",
+    "endOfUnit": "Use arrays and equal groups and identify and partition shapes at 80% or better."
+   },
+   "lessons": [
+    "g2-math-q4-l1"
+   ]
   },
   {
    "id": "g2-ela-q4",
@@ -241,10 +509,30 @@
     "W.2.7–8",
     "RL.2.4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can work with my class to research a topic.",
+    "I can take notes and use them to write facts.",
+    "I can read and describe how poems use rhythm and rhyme.",
+    "I can present what I learned."
+   ],
+   "weekPlan": [
+    "Week 1: Choosing a research question - class topics",
+    "Week 2: Finding sources - books and safe websites",
+    "Week 3: Taking notes - key words, not whole sentences",
+    "Week 4: Writing a report - organizing facts",
+    "Week 5: Poetry - rhythm, rhyme and repeated lines",
+    "Week 6: Poetry - how words make us feel",
+    "Week 7: Presenting - sharing research and reading poems aloud",
+    "Week 8: Review and end-of-unit check - research fair and poetry café"
+   ],
+   "assessments": {
+    "preCheck": "Choose a question and find one fact in a book.",
+    "midUnit": "Take three notes and turn them into sentences.",
+    "endOfUnit": "Complete a research report and describe rhythm and rhyme in a poem at 80% or better on the rubric."
+   },
+   "lessons": [
+    "g2-ela-q4-l1"
+   ]
   },
   {
    "id": "g2-science-q4",
@@ -257,10 +545,30 @@
    "standards": [
     "K-2-ETS1-1 to K-2-ETS1-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can define a problem that people want to solve.",
+    "I can sketch and build a model to solve a problem.",
+    "I can test and compare two solutions.",
+    "I can improve my design based on test results."
+   ],
+   "weekPlan": [
+    "Week 1: What engineers do - solving problems",
+    "Week 2: Defining the problem - what we need and limits",
+    "Week 3: Brainstorming ideas - sketching solutions",
+    "Week 4: Choosing a plan - picking the best idea",
+    "Week 5: Building a model - bridge for toy cars",
+    "Week 6: Testing - how much weight can it hold",
+    "Week 7: Improving the design - redesign and retest",
+    "Week 8: Review and end-of-unit check - engineering showcase"
+   ],
+   "assessments": {
+    "preCheck": "Name a problem and draw one idea to solve it.",
+    "midUnit": "Explain test results for my model.",
+    "endOfUnit": "Define a problem, build, test and improve a solution at 80% or better on the design rubric."
+   },
+   "lessons": [
+    "g2-science-q4-l1"
+   ]
   },
   {
    "id": "g2-history-q4",
@@ -273,10 +581,30 @@
    "standards": [
     "D2.Eco.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the difference between producers and consumers.",
+    "I can describe how goods are made and sold.",
+    "I can explain why people trade.",
+    "I can tell how people depend on each other for goods and services."
+   ],
+   "weekPlan": [
+    "Week 1: Producers and consumers - who makes and who uses",
+    "Week 2: From farm to table - how food gets to us",
+    "Week 3: Goods and services review",
+    "Week 4: Trade and barter - swapping goods",
+    "Week 5: Money makes trading easier",
+    "Week 6: Depending on each other - community and world trade",
+    "Week 7: Class market - making and selling products",
+    "Week 8: Review and end-of-unit check - market day reflection"
+   ],
+   "assessments": {
+    "preCheck": "Sort people into producers and consumers.",
+    "midUnit": "Explain how a good goes from producer to consumer.",
+    "endOfUnit": "Explain producers, consumers and trade at 80% or better."
+   },
+   "lessons": [
+    "g2-history-q4-l1"
+   ]
   }
  ]
 }

@@ -21,10 +21,30 @@
     "5.NBT.1–4",
     "5.NBT.5–6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain that a digit is worth 10 times as much as the same digit one place to its right, and 1/10 as much as the place to its left.",
+    "I can use whole-number exponents to show powers of 10.",
+    "I can read, write, compare and round decimals to thousandths.",
+    "I can multiply multi-digit whole numbers and divide by two-digit divisors."
+   ],
+   "weekPlan": [
+    "Week 1: Place value patterns - 10 times and 1/10 of",
+    "Week 2: Powers of 10 and exponents - patterns of zeros",
+    "Week 3: Decimals to thousandths - read, write, expanded form",
+    "Week 4: Comparing and rounding decimals",
+    "Week 5: Multi-digit multiplication - standard algorithm",
+    "Week 6: Dividing by two-digit divisors - partial quotients",
+    "Week 7: Problem solving with whole numbers - estimate and check",
+    "Week 8: Review and end-of-unit assessment - place value and operations test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on place value, decimals to hundredths and 2-digit multiplication.",
+    "midUnit": "A mid-unit check on powers of 10 and decimal comparison.",
+    "endOfUnit": "An end-of-unit test on place value, powers of 10, decimals, multiplication and division; 80% to move on."
+   },
+   "lessons": [
+    "g5-math-q1-l1"
+   ]
   },
   {
    "id": "g5-ela-q1",
@@ -38,10 +58,30 @@
     "RL.5.2–3",
     "W.5.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can compare and contrast two or more characters, settings or events using specific details.",
+    "I can determine a theme and summarize a text.",
+    "I can explain how a character responds to challenges.",
+    "I can write a narrative with pacing, description and a satisfying conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: Character study - traits and challenges",
+    "Week 2: Comparing two characters - evidence charts",
+    "Week 3: Comparing settings and events",
+    "Week 4: Theme from how characters respond to challenges",
+    "Week 5: Summarizing longer texts",
+    "Week 6: Narrative planning - plot diagram",
+    "Week 7: Drafting with pacing and description - revising leads and endings",
+    "Week 8: Review and end-of-unit assessment - compare characters and publish a narrative"
+   ],
+   "assessments": {
+    "preCheck": "A short story with a compare question, a theme question and a writing sample.",
+    "midUnit": "A mid-unit check comparing two characters with evidence.",
+    "endOfUnit": "An end-of-unit reading test and a narrative on the shared rubric; 80% to move on."
+   },
+   "lessons": [
+    "g5-ela-q1-l1"
+   ]
   },
   {
    "id": "g5-science-q1",
@@ -54,10 +94,33 @@
    "standards": [
     "5-PS1-1 to 5-PS1-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can model that matter is made of particles too small to be seen.",
+    "I can measure and show that the total weight of matter stays the same when it changes or is mixed.",
+    "I can identify materials by their properties, like color, hardness, magnetism and solubility.",
+    "I can investigate whether mixing two substances makes a new substance."
+   ],
+   "weekPlan": [
+    "Week 1: What is matter? - mass and volume",
+    "Week 2: Particles too small to see - evidence from air and dissolving",
+    "Week 3: Properties of materials - test and sort",
+    "Week 4: States of matter - solids, liquids, gases",
+    "Week 5: Mixtures and solutions - salt water and sand",
+    "Week 6: Conservation of matter - weigh before and after",
+    "Week 7: Chemical changes - is a new substance formed?",
+    "Week 8: Review and end-of-unit assessment - matter lab practical"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on solids, liquids, gases and properties.",
+    "midUnit": "A mid-unit check explaining a dissolving investigation.",
+    "endOfUnit": "An end-of-unit test and lab practical on properties and conservation of matter; 80% to move on."
+   },
+   "lessons": [
+    "g5-science-q1-l1",
+    "campus-e_sci_2",
+    "seed-g5-science",
+    "s1b"
+   ]
   },
   {
    "id": "g5-history-q1",
@@ -70,10 +133,31 @@
    "standards": [
     "D2.His.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe how the first people may have arrived in the Americas and the diverse nations that developed.",
+    "I can compare American Indian cultures in different regions of North America.",
+    "I can explain why Europeans explored the Americas: goods, gold, glory and God.",
+    "I can explain the effects of exploration, including the Columbian Exchange, on American Indians and Europeans."
+   ],
+   "weekPlan": [
+    "Week 1: First peoples of the Americas - migration theories",
+    "Week 2: Cultural regions of North America - environment and way of life",
+    "Week 3: Comparing nations - Eastern Woodlands, Plains, Southwest, Pacific Northwest",
+    "Week 4: Why Europeans explored - trade routes and new technology",
+    "Week 5: Explorers - Columbus, Cabot, de Soto and others",
+    "Week 6: The Columbian Exchange - plants, animals and disease",
+    "Week 7: Effects of exploration - perspectives of different groups",
+    "Week 8: Review and end-of-unit assessment - exploration project"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on continents, maps and American Indian nations.",
+    "midUnit": "A mid-unit check comparing two cultural regions.",
+    "endOfUnit": "An end-of-unit test and exploration perspectives project; 80% to move on."
+   },
+   "lessons": [
+    "g5-history-q1-l1",
+    "h1b"
+   ]
   },
   {
    "id": "g5-math-q2",
@@ -87,10 +171,31 @@
     "5.NBT.7",
     "5.NF.1–2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add, subtract, multiply and divide decimals to hundredths.",
+    "I can explain my decimal strategy using place value models.",
+    "I can add and subtract fractions with unlike denominators by finding common denominators.",
+    "I can solve word problems with fractions and check if my answer is reasonable."
+   ],
+   "weekPlan": [
+    "Week 1: Adding and subtracting decimals - line up place value",
+    "Week 2: Multiplying decimals - models and patterns",
+    "Week 3: Dividing decimals - money and measurement problems",
+    "Week 4: Equivalent fractions review - common multiples",
+    "Week 5: Adding fractions with unlike denominators",
+    "Week 6: Subtracting fractions and mixed numbers",
+    "Week 7: Fraction word problems - benchmarks and estimation",
+    "Week 8: Review and end-of-unit assessment - decimals and fractions test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on decimal place value and equivalent fractions.",
+    "midUnit": "A mid-unit check on decimal operations.",
+    "endOfUnit": "An end-of-unit test on decimal operations and unlike-denominator fractions; 80% to move on."
+   },
+   "lessons": [
+    "g5-math-q2-l1",
+    "seed-g5-math"
+   ]
   },
   {
    "id": "g5-ela-q2",
@@ -104,10 +209,30 @@
     "RI.5.6",
     "W.5.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can analyze several accounts of the same event and note similarities and differences in point of view.",
+    "I can explain relationships between people, events and ideas in informational texts.",
+    "I can integrate information from several texts to write knowledgeably.",
+    "I can write an informative essay with an introduction, grouped information, precise vocabulary and a conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: Point of view in nonfiction - who wrote this and why?",
+    "Week 2: Two accounts of one event - compare details",
+    "Week 3: Primary and secondary sources",
+    "Week 4: Explaining relationships - cause, effect and sequence",
+    "Week 5: Gathering facts from several texts - notes grid",
+    "Week 6: Informative essay planning - topics and subtopics",
+    "Week 7: Drafting and revising with precise vocabulary",
+    "Week 8: Review and end-of-unit assessment - compare accounts and publish an essay"
+   ],
+   "assessments": {
+    "preCheck": "Two short accounts with a compare question and a writing sample.",
+    "midUnit": "A mid-unit check comparing points of view.",
+    "endOfUnit": "An end-of-unit reading test and informative essay on the shared rubric; 80% to move on."
+   },
+   "lessons": [
+    "g5-ela-q2-l1"
+   ]
   },
   {
    "id": "g5-science-q2",
@@ -122,10 +247,31 @@
     "5-LS1-1",
     "5-LS2-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain that the energy in animals' food was once energy from the Sun.",
+    "I can argue that plants get the materials they need for growth mostly from air and water.",
+    "I can model how matter moves among plants, animals, decomposers and the environment.",
+    "I can describe food chains and food webs in a local ecosystem like the salt marsh."
+   ],
+   "weekPlan": [
+    "Week 1: What do plants need? - air, water and light",
+    "Week 2: Where does a plant's mass come from? - investigation",
+    "Week 3: Energy from the Sun - food chains",
+    "Week 4: Producers, consumers and decomposers",
+    "Week 5: Food webs of the salt marsh",
+    "Week 6: Matter cycles - decomposers return nutrients",
+    "Week 7: Modeling an ecosystem - build a food web model",
+    "Week 8: Review and end-of-unit assessment - ecosystem test and model"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on what plants need and who eats whom.",
+    "midUnit": "A mid-unit check drawing a food chain with energy arrows.",
+    "endOfUnit": "An end-of-unit test and ecosystem model; 80% to move on."
+   },
+   "lessons": [
+    "g5-science-q2-l1",
+    "seed-35-science-18"
+   ]
   },
   {
    "id": "g5-history-q2",
@@ -139,10 +285,31 @@
     "D2.His.3-5",
     "D2.Geo.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can compare the New England, Middle and Southern colonies by geography, economy and way of life.",
+    "I can explain why people came to the colonies.",
+    "I can describe the lives of different people in the colonies, including enslaved Africans and American Indians.",
+    "I can use maps to explain how geography shaped each colonial region."
+   ],
+   "weekPlan": [
+    "Week 1: Why settle? - reasons people came",
+    "Week 2: Jamestown and Plymouth - first English colonies",
+    "Week 3: New England colonies - towns, fishing, religion",
+    "Week 4: Middle colonies - farms and trade",
+    "Week 5: Southern colonies - plantations, including South Carolina",
+    "Week 6: Daily life and slavery in the colonies",
+    "Week 7: Colonial government - town meetings and assemblies",
+    "Week 8: Review and end-of-unit assessment - colonial regions comparison"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on maps and why people move.",
+    "midUnit": "A mid-unit check comparing two colonial regions.",
+    "endOfUnit": "An end-of-unit test and colonial regions chart; 80% to move on."
+   },
+   "lessons": [
+    "g5-history-q2-l1",
+    "seed-35-history-20"
+   ]
   },
   {
    "id": "g5-math-q3",
@@ -156,10 +323,30 @@
     "5.NF.3–7",
     "5.MD.3–5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain a fraction as division, like 3/4 = 3 / 4.",
+    "I can multiply a fraction by a whole number or a fraction, and explain it with a model.",
+    "I can divide unit fractions by whole numbers and whole numbers by unit fractions.",
+    "I can find the volume of rectangular prisms with cubes and with the formulas V = l x w x h and V = B x h."
+   ],
+   "weekPlan": [
+    "Week 1: Fractions as division - sharing problems",
+    "Week 2: Multiplying a fraction by a whole number",
+    "Week 3: Multiplying fractions - area models",
+    "Week 4: Multiplication as scaling - bigger or smaller?",
+    "Week 5: Dividing with unit fractions - models and stories",
+    "Week 6: Volume - counting unit cubes",
+    "Week 7: Volume formulas - l x w x h and B x h",
+    "Week 8: Review and end-of-unit assessment - fractions and volume test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on equivalent fractions and area of rectangles.",
+    "midUnit": "A mid-unit check on multiplying fractions.",
+    "endOfUnit": "An end-of-unit test on multiplying and dividing fractions and volume; 80% to move on."
+   },
+   "lessons": [
+    "g5-math-q3-l1"
+   ]
   },
   {
    "id": "g5-ela-q3",
@@ -173,10 +360,30 @@
     "RI.5.8",
     "W.5.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how an author uses reasons and evidence to support points.",
+    "I can tell which reasons are supported by strong evidence.",
+    "I can write an argument that states a claim, gives logically ordered reasons and supports them with facts and details.",
+    "I can use linking words like consequently and specifically, and write a strong conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: What is an argument? - claims vs opinions",
+    "Week 2: Reasons and evidence - judging strength",
+    "Week 3: Reading arguments - how authors persuade",
+    "Week 4: Planning an argument - claim, reasons, evidence",
+    "Week 5: Counterclaims - what would someone else say?",
+    "Week 6: Drafting with linking words",
+    "Week 7: Revising and debating - class debate",
+    "Week 8: Review and end-of-unit assessment - evaluate and write an argument"
+   ],
+   "assessments": {
+    "preCheck": "A short persuasive text with questions on claim and evidence, plus a writing sample.",
+    "midUnit": "A mid-unit check rating evidence as strong or weak.",
+    "endOfUnit": "An end-of-unit argument essay on the shared rubric and a reading test; 80% to move on."
+   },
+   "lessons": [
+    "g5-ela-q3-l1"
+   ]
   },
   {
    "id": "g5-science-q3",
@@ -191,10 +398,31 @@
     "5-ESS2-2",
     "5-ESS3-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe Earth's four systems: geosphere, hydrosphere, atmosphere and biosphere, and how they interact.",
+    "I can describe how much of Earth's water is salt water, fresh water and frozen.",
+    "I can explain the water cycle.",
+    "I can explain ways communities protect Earth's resources and environment."
+   ],
+   "weekPlan": [
+    "Week 1: Earth's four spheres - systems that interact",
+    "Week 2: The geosphere and atmosphere - rocks and air",
+    "Week 3: The hydrosphere - oceans, rivers, ice and groundwater",
+    "Week 4: Graphing Earth's water - salt vs fresh",
+    "Week 5: The water cycle - evaporation, condensation, precipitation",
+    "Week 6: Spheres interacting - storms, erosion and living things",
+    "Week 7: Protecting resources - community solutions",
+    "Week 8: Review and end-of-unit assessment - Earth systems test and project"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the water cycle and where water is found.",
+    "midUnit": "A mid-unit check graphing Earth's water distribution.",
+    "endOfUnit": "An end-of-unit test and a community solution project; 80% to move on."
+   },
+   "lessons": [
+    "g5-science-q3-l1",
+    "seed-35-science-17"
+   ]
   },
   {
    "id": "g5-history-q3",
@@ -208,10 +436,31 @@
     "D2.Civ.3-5",
     "D2.His.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the causes of the American Revolution, like taxes without representation.",
+    "I can describe key events and people of the Revolution, including events in South Carolina.",
+    "I can explain the main ideas of the Declaration of Independence.",
+    "I can describe the weaknesses of the Articles of Confederation."
+   ],
+   "weekPlan": [
+    "Week 1: After the French and Indian War - new British taxes",
+    "Week 2: Colonists protest - Stamp Act, Boston Tea Party",
+    "Week 3: The road to war - Lexington and Concord",
+    "Week 4: The Declaration of Independence - main ideas",
+    "Week 5: Fighting the war - Saratoga, Valley Forge and the South",
+    "Week 6: South Carolina's battles - Sullivan's Island, Kings Mountain, Cowpens; Yorktown 1781",
+    "Week 7: The Articles of Confederation - a weak first government",
+    "Week 8: Review and end-of-unit assessment - Revolution timeline and test"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on colonies, taxes and important dates.",
+    "midUnit": "A mid-unit check on causes of the Revolution.",
+    "endOfUnit": "An end-of-unit test and Revolution timeline project; 80% to move on."
+   },
+   "lessons": [
+    "g5-history-q3-l1",
+    "seed-g5-history"
+   ]
   },
   {
    "id": "g5-math-q4",
@@ -227,10 +476,31 @@
     "5.G.3–4",
     "5.MD.1–2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can graph points on the coordinate plane and explain the x- and y-coordinates.",
+    "I can generate two number patterns and graph them as ordered pairs.",
+    "I can write and evaluate expressions with parentheses.",
+    "I can classify two-dimensional figures in a hierarchy by their properties.",
+    "I can convert among measurement units within one system."
+   ],
+   "weekPlan": [
+    "Week 1: The coordinate plane - axes, origin, ordered pairs",
+    "Week 2: Graphing real-world points - maps and grids",
+    "Week 3: Numerical patterns - rules and ordered pairs",
+    "Week 4: Expressions - parentheses and order of operations",
+    "Week 5: Classifying triangles and quadrilaterals",
+    "Week 6: Shape hierarchy - squares are rectangles",
+    "Week 7: Unit conversions - metric and customary",
+    "Week 8: Review and end-of-unit assessment - graphing, shapes and conversion test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on reading a grid, naming shapes and simple conversions.",
+    "midUnit": "A mid-unit check on graphing ordered pairs.",
+    "endOfUnit": "An end-of-unit test on the coordinate plane, patterns, expressions, shapes and conversions; 80% to move on."
+   },
+   "lessons": [
+    "g5-math-q4-l1"
+   ]
   },
   {
    "id": "g5-ela-q4",
@@ -244,10 +514,31 @@
     "W.5.7–9",
     "RL.5.4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can conduct a research project using several sources and summarize or paraphrase information.",
+    "I can list my sources and avoid plagiarism.",
+    "I can explain figurative language in poems, like similes, metaphors and personification.",
+    "I can explain how stanzas fit together to make a poem's structure."
+   ],
+   "weekPlan": [
+    "Week 1: Research questions and planning",
+    "Week 2: Evaluating sources - is it trustworthy?",
+    "Week 3: Paraphrasing, quoting and listing sources",
+    "Week 4: Writing and presenting the research report",
+    "Week 5: Poetry: imagery and sound",
+    "Week 6: Figurative language: similes, metaphors, personification",
+    "Week 7: Poetry structure - stanzas and line breaks; write a poem",
+    "Week 8: Review and end-of-unit assessment - report, poetry reading and test"
+   ],
+   "assessments": {
+    "preCheck": "Identify a simile and a metaphor and paraphrase one sentence.",
+    "midUnit": "A mid-unit check on paraphrasing and source lists.",
+    "endOfUnit": "A research report on the shared rubric and a poetry reading test; 80% to move on."
+   },
+   "lessons": [
+    "g5-ela-q4-l1",
+    "seed-g5-english"
+   ]
   },
   {
    "id": "g5-science-q4",
@@ -262,10 +553,30 @@
     "5-ESS1-1",
     "5-ESS1-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain that the Sun is a star that looks brighter than others because it is closer to Earth.",
+    "I can explain that Earth's gravity pulls objects toward the center of the planet.",
+    "I can use data to show patterns in shadows, day and night, and star positions through the year.",
+    "I can explain how Earth's rotation causes day and night."
+   ],
+   "weekPlan": [
+    "Week 1: The Sun is a star - size and distance",
+    "Week 2: Brightness and distance - flashlight investigation",
+    "Week 3: Gravity - why things fall down",
+    "Week 4: Earth's rotation - day and night",
+    "Week 5: Shadows - measure a shadow over a day",
+    "Week 6: Seasons and the night sky - star patterns change",
+    "Week 7: Graphing sky data - day length and shadow length",
+    "Week 8: Review and end-of-unit assessment - space science test"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the Sun, day and night and shadows.",
+    "midUnit": "A mid-unit check graphing shadow data.",
+    "endOfUnit": "An end-of-unit test on stars, gravity and patterns in the sky; 80% to move on."
+   },
+   "lessons": [
+    "g5-science-q4-l1"
+   ]
   },
   {
    "id": "g5-history-q4",
@@ -279,10 +590,34 @@
     "D2.Civ.3-5",
     "D2.Eco.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how the Constitution created a stronger national government with three branches.",
+    "I can describe the rights protected by the Bill of Rights.",
+    "I can explain how the United States grew to 1850, including the Louisiana Purchase and westward expansion.",
+    "I can describe how growth affected American Indians and the debate over slavery."
+   ],
+   "weekPlan": [
+    "Week 1: The Constitutional Convention - 1787",
+    "Week 2: Three branches and checks and balances",
+    "Week 3: The Bill of Rights - 1791",
+    "Week 4: The Louisiana Purchase and Lewis and Clark",
+    "Week 5: Westward expansion - trails and pioneers",
+    "Week 6: Effects on American Indians - Indian Removal and the Trail of Tears",
+    "Week 7: A growing nation divides - slavery and new states",
+    "Week 8: Review and end-of-unit assessment - Constitution and expansion test"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the three branches and US geography.",
+    "midUnit": "A mid-unit check on the Constitution and Bill of Rights.",
+    "endOfUnit": "An end-of-unit test and westward expansion map project; 80% to move on."
+   },
+   "lessons": [
+    "g5-history-q4-l1",
+    "seed-g4-history",
+    "seed-35-geography-22",
+    "seed-g4-geography",
+    "seed-g5-geography"
+   ]
   }
  ]
 }

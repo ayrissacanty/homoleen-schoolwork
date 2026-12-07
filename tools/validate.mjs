@@ -56,6 +56,7 @@ for (const g of GRADES) {
     if (!u.lessons?.length) err(`${where}: no lessons`);
     for (const id of u.lessons || []) {
       if (!lessons.has(id)) err(`${where}: lesson ${id} does not exist`);
+      if (used.has(id)) err(`${where}: lesson ${id} is already placed in another unit`);
       used.add(id);
     }
   }

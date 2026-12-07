@@ -20,10 +20,31 @@
    "standards": [
     "G-CO.1–13"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe translations, reflections and rotations precisely using coordinates.",
+    "I can use rigid motions to decide whether two figures are congruent.",
+    "I can prove triangles congruent using SSS, SAS, ASA and AAS.",
+    "I can write proofs about lines, angles and triangles."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and geometry vocabulary - points, lines, planes and definitions",
+    "Week 2: Translations and reflections - coordinate rules on graph paper",
+    "Week 3: Rotations and symmetry - rotate figures 90, 180 and 270 degrees",
+    "Week 4: Congruence through rigid motions - map one figure onto another",
+    "Week 5: Triangle congruence shortcuts - SSS, SAS, ASA and AAS; mid-unit check",
+    "Week 6: Writing proofs - two-column and paragraph proofs about angles",
+    "Week 7: Proofs about triangles and parallelograms - CPCTC and properties",
+    "Week 8: Review and end-of-unit assessment - proof portfolio and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on angle pairs, plotting points and naming polygons.",
+    "midUnit": "Decide which shortcut proves each of four triangle pairs congruent, or explain why none does.",
+    "endOfUnit": "Unit test on transformations and congruence including two proofs, with 80% to move on."
+   },
+   "lessons": [
+    "g10-math-q1-l1",
+    "seed-g10-math"
+   ]
   },
   {
    "id": "g10-ela-q1",
@@ -37,10 +58,32 @@
     "RL.9-10.2",
     "RL.9-10.6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can determine a theme in a work of world literature and trace how it develops.",
+    "I can analyze a point of view or cultural experience reflected in literature from outside the United States.",
+    "I can explain how an author's cultural and historical context shapes a story.",
+    "I can write an analysis that supports a theme with well-chosen evidence."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and reading the world - why read literature from other cultures",
+    "Week 2: Theme in a short story from Africa - Chinua Achebe or a similar author",
+    "Week 3: Theme in a story from Asia - context and translation",
+    "Week 4: Point of view and cultural experience - narrator and perspective",
+    "Week 5: Comparing themes across two cultures; mid-unit check",
+    "Week 6: Myths and folktales from around the world - archetypes",
+    "Week 7: Writing the theme analysis - thesis, evidence and commentary",
+    "Week 8: Review and end-of-unit assessment - final analysis essay"
+   ],
+   "assessments": {
+    "preCheck": "Read a short folktale and write its theme as a full sentence with one piece of evidence.",
+    "midUnit": "Compare the themes of two stories from different cultures in a paragraph.",
+    "endOfUnit": "A theme analysis essay on a work of world literature scored on the shared rubric, with 80% to move on."
+   },
+   "lessons": [
+    "g10-ela-q1-l1",
+    "seed-g10-english",
+    "campus-hs_lit_3"
+   ]
   },
   {
    "id": "g10-science-q1",
@@ -53,10 +96,32 @@
    "standards": [
     "HS-PS1-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the structure of an atom and the particles in it.",
+    "I can use the periodic table to predict properties of elements from their outer electrons.",
+    "I can explain trends in atomic radius, ionization energy and reactivity.",
+    "I can trace how evidence changed models of the atom over time."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and lab safety - matter, elements and compounds",
+    "Week 2: Models of the atom - from Dalton to the cloud model",
+    "Week 3: Protons, neutrons and electrons - isotopes and atomic mass",
+    "Week 4: Electron arrangement - energy levels and valence electrons; flame test lab",
+    "Week 5: Organization of the periodic table - groups, periods and families; mid-unit check",
+    "Week 6: Periodic trends - radius, ionization energy and electronegativity",
+    "Week 7: Reactivity patterns - alkali metals, halogens and noble gases",
+    "Week 8: Review and end-of-unit assessment - trend predictions and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on atoms, elements, compounds and states of matter.",
+    "midUnit": "Use the periodic table to give protons, neutrons, electrons and valence electrons for five elements.",
+    "endOfUnit": "Unit test plus a written explanation of a periodic trend using atomic structure, with 80% to move on."
+   },
+   "lessons": [
+    "g10-science-q1-l1",
+    "seed-g10-science",
+    "campus-hs_chem_1"
+   ]
   },
   {
    "id": "g10-history-q1",
@@ -69,10 +134,32 @@
    "standards": [
     "D2.His.1–5.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how the first civilizations developed in river valleys.",
+    "I can compare the governments, beliefs and achievements of early civilizations.",
+    "I can analyze how trade and empires connected regions before 1450.",
+    "I can use primary sources to make and support a historical claim."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and how historians think - sources, chronology and perspective",
+    "Week 2: The Neolithic Revolution - farming and the first cities",
+    "Week 3: River valley civilizations - Mesopotamia, Egypt, the Indus and China",
+    "Week 4: Classical empires - Persia, Greece, Rome, the Maurya and the Han",
+    "Week 5: World religions and belief systems spread; mid-unit check",
+    "Week 6: Post-classical worlds - the Islamic caliphates, Byzantium and Song China",
+    "Week 7: Africa and the Americas - Mali, Great Zimbabwe, the Maya and the Inca",
+    "Week 8: Review and end-of-unit assessment - document-based question and test"
+   ],
+   "assessments": {
+    "preCheck": "Read a short primary source and answer who wrote it, when, why and what it shows.",
+    "midUnit": "Compare two classical empires on government, economy and beliefs in a chart and paragraph.",
+    "endOfUnit": "A document-based essay plus unit test, with 80% to move on."
+   },
+   "lessons": [
+    "g10-history-q1-l1",
+    "seed-g9-history",
+    "seed-912-history-43"
+   ]
   },
   {
    "id": "g10-math-q2",
@@ -85,10 +172,30 @@
    "standards": [
     "G-SRT.1–8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use dilations and scale factors to describe similar figures.",
+    "I can prove triangles similar using AA, SAS and SSS similarity.",
+    "I can use the Pythagorean theorem and special right triangles to solve problems.",
+    "I can use sine, cosine and tangent to find missing sides and angles in right triangles."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and dilations - scale drawings and scale factors",
+    "Week 2: Similar figures - proportions and AA similarity",
+    "Week 3: Similarity proofs and the side-splitter theorem",
+    "Week 4: The Pythagorean theorem and its converse",
+    "Week 5: Special right triangles: 45-45-90 and 30-60-90; mid-unit check",
+    "Week 6: Sine, cosine and tangent - SOH CAH TOA",
+    "Week 7: Angles of elevation and depression - measure a flagpole with a clinometer",
+    "Week 8: Review and end-of-unit assessment - trig field task and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on ratios, proportions, square roots and the Pythagorean theorem.",
+    "midUnit": "Solve similarity and special right triangle problems and justify each step.",
+    "endOfUnit": "Unit test plus a real measurement task using trigonometry, with 80% to move on."
+   },
+   "lessons": [
+    "g10-math-q2-l1"
+   ]
   },
   {
    "id": "g10-ela-q2",
@@ -103,10 +210,31 @@
     "RI.9-10.8",
     "W.9-10.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can identify an author's purpose and point of view in a speech or essay.",
+    "I can analyze how ethos, pathos and logos are used to persuade.",
+    "I can evaluate an argument's reasoning and identify fallacies.",
+    "I can write an argument that uses rhetorical appeals responsibly."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the rhetorical situation - speaker, audience, purpose, context",
+    "Week 2: Ethos, pathos and logos - sort appeals in ads and speeches",
+    "Week 3: Rhetorical devices - repetition, parallelism, rhetorical questions",
+    "Week 4: Analyzing a famous speech - such as Martin Luther King Jr.'s 'I Have a Dream'",
+    "Week 5: Fallacies and flawed reasoning; mid-unit check",
+    "Week 6: Writing a rhetorical analysis",
+    "Week 7: Writing and delivering a persuasive speech",
+    "Week 8: Review and end-of-unit assessment - rhetorical analysis essay and speech"
+   ],
+   "assessments": {
+    "preCheck": "Identify the speaker, audience and purpose of a short ad and one appeal it uses.",
+    "midUnit": "Label ethos, pathos, logos and one fallacy in a speech excerpt and explain each.",
+    "endOfUnit": "A rhetorical analysis essay and a short persuasive speech scored on the shared rubric, with 80% to move on."
+   },
+   "lessons": [
+    "g10-ela-q2-l1",
+    "seed-912-english-39"
+   ]
   },
   {
    "id": "g10-science-q2",
@@ -121,10 +249,31 @@
     "HS-PS1-4",
     "HS-PS1-7"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain ionic, covalent and metallic bonding using valence electrons.",
+    "I can predict formulas of simple compounds and name them.",
+    "I can balance chemical equations and explain the conservation of mass.",
+    "I can classify reactions as synthesis, decomposition, single replacement, double replacement or combustion."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and why atoms bond - the octet rule",
+    "Week 2: Ionic bonding - ions, formulas and naming",
+    "Week 3: Covalent bonding - Lewis structures and molecular shapes",
+    "Week 4: Metallic bonding and properties of compounds - conductivity lab",
+    "Week 5: Chemical equations and conservation of mass; mid-unit check",
+    "Week 6: Balancing equations - practice with models",
+    "Week 7: Types of reactions - stations lab with safe reactions",
+    "Week 8: Review and end-of-unit assessment - lab report and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on valence electrons, the periodic table and physical versus chemical changes.",
+    "midUnit": "Write formulas for five ionic compounds and draw Lewis structures for three molecules.",
+    "endOfUnit": "Unit test on bonding and reactions plus a lab report, with 80% to move on."
+   },
+   "lessons": [
+    "g10-science-q2-l1",
+    "campus-hs_chem_2"
+   ]
   },
   {
    "id": "g10-history-q2",
@@ -137,10 +286,30 @@
    "standards": [
     "D2.His.6–11.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how the Columbian Exchange transformed both hemispheres.",
+    "I can analyze the causes and effects of European exploration and colonization.",
+    "I can describe the Atlantic slave trade and its lasting impact on Africa and the Americas.",
+    "I can compare how land-based empires such as the Ottoman, Mughal and Ming states rose and governed."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the world in 1450 - Afro-Eurasian trade networks",
+    "Week 2: Why Europeans explored - technology, wealth and religion",
+    "Week 3: The Columbian Exchange - plants, animals, people and disease",
+    "Week 4: Conquest and colonization in the Americas",
+    "Week 5: The Atlantic slave trade and the Middle Passage; mid-unit check",
+    "Week 6: Gunpowder empires - Ottoman, Safavid and Mughal",
+    "Week 7: East Asia - Ming and Qing China and Tokugawa Japan",
+    "Week 8: Review and end-of-unit assessment - document-based essay and test"
+   ],
+   "assessments": {
+    "preCheck": "Five items on world maps, trade and the location of major empires.",
+    "midUnit": "Explain three effects of the Columbian Exchange using a primary source and a map.",
+    "endOfUnit": "A document-based essay on global connections plus unit test, with 80% to move on."
+   },
+   "lessons": [
+    "g10-history-q2-l1"
+   ]
   },
   {
    "id": "g10-math-q3",
@@ -154,10 +323,30 @@
     "G-C.1–5",
     "G-GPE.1–7"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can identify and use relationships among chords, tangents, radii, arcs and inscribed angles.",
+    "I can find arc length and sector area using radians or degrees.",
+    "I can write the equation of a circle from its center and radius.",
+    "I can use coordinates to prove simple geometric facts, such as slopes of parallel and perpendicular lines and the distance and midpoint formulas."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and circle vocabulary - radius, chord, arc and tangent",
+    "Week 2: Central and inscribed angles - the inscribed angle theorem",
+    "Week 3: Tangents and chords - properties and proofs",
+    "Week 4: Arc length and sector area - pizza slice problems",
+    "Week 5: Equations of circles - center and radius from equations; mid-unit check",
+    "Week 6: Distance and midpoint formulas - map problems",
+    "Week 7: Coordinate proofs - parallel and perpendicular slopes, classify quadrilaterals",
+    "Week 8: Review and end-of-unit assessment - coordinate proof and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on the area and circumference of a circle and plotting points.",
+    "midUnit": "Find arc lengths, sector areas and inscribed angles in four diagrams.",
+    "endOfUnit": "Unit test plus a coordinate proof, with 80% to move on."
+   },
+   "lessons": [
+    "g10-math-q3-l1"
+   ]
   },
   {
    "id": "g10-ela-q3",
@@ -170,10 +359,30 @@
    "standards": [
     "RL.9-10.1–5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can follow how a novel's plot, characters and setting develop over a long work.",
+    "I can analyze how an author's structure, such as pacing, flashback or parallel plots, creates effects like tension.",
+    "I can trace a motif or symbol across a novel and connect it to theme.",
+    "I can lead and join a discussion using evidence from the whole text."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and launching the novel - context and reading schedule",
+    "Week 2: Characters and setting - character maps and setting's role",
+    "Week 3: Structure - pacing, flashback and foreshadowing",
+    "Week 4: Motifs and symbols - track one across chapters",
+    "Week 5: Midpoint seminar - Socratic discussion; mid-unit check",
+    "Week 6: Conflict and climax - how the author builds tension",
+    "Week 7: Resolution and theme - connect motifs to meaning",
+    "Week 8: Review and end-of-unit assessment - literary analysis essay"
+   ],
+   "assessments": {
+    "preCheck": "Read the first chapter and answer five questions about character, setting and conflict.",
+    "midUnit": "Participate in a Socratic seminar citing at least two passages.",
+    "endOfUnit": "A literary analysis essay on structure or a motif scored on the shared rubric, with 80% to move on."
+   },
+   "lessons": [
+    "g10-ela-q3-l1"
+   ]
   },
   {
    "id": "g10-science-q3",
@@ -187,10 +396,31 @@
     "HS-PS1-5",
     "HS-PS1-6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how temperature, concentration, surface area and catalysts affect reaction rate using collision theory.",
+    "I can describe dynamic equilibrium and predict shifts using Le Chatelier's principle.",
+    "I can use moles and balanced equations to calculate amounts of reactants and products.",
+    "I can design a change to a reaction system that increases the amount of product."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and collision theory - Alka-Seltzer rate lab",
+    "Week 2: Factors that affect rate - temperature, concentration and surface area",
+    "Week 3: Catalysts and enzymes - hydrogen peroxide and yeast",
+    "Week 4: Reversible reactions and equilibrium - modeling with beads",
+    "Week 5: Le Chatelier's principle - predicting shifts; mid-unit check",
+    "Week 6: The mole and molar mass - counting atoms by weighing",
+    "Week 7: Stoichiometry - mole ratios and limiting reactants (s'mores model)",
+    "Week 8: Review and end-of-unit assessment - design challenge and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on balanced equations, ratios and unit conversions.",
+    "midUnit": "Predict how three changes shift an equilibrium and explain with collision theory.",
+    "endOfUnit": "Unit test including stoichiometry problems plus a design proposal, with 80% to move on."
+   },
+   "lessons": [
+    "g10-science-q3-l1",
+    "campus-hs_chem_3"
+   ]
   },
   {
    "id": "g10-history-q3",
@@ -203,10 +433,32 @@
    "standards": [
     "D2.His.12–17.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the causes and effects of the American, French, Haitian and Latin American revolutions.",
+    "I can analyze how Enlightenment ideas inspired revolutions.",
+    "I can explain how the Industrial Revolution changed work, cities and society.",
+    "I can analyze the motives for and effects of imperialism in Africa and Asia."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the Enlightenment - Locke, Montesquieu and Rousseau",
+    "Week 2: The American and French Revolutions - compare causes and outcomes",
+    "Week 3: The Haitian Revolution and Latin American independence",
+    "Week 4: The Industrial Revolution begins - textiles, steam and factories",
+    "Week 5: Industrial society - workers, cities and reform; mid-unit check",
+    "Week 6: Nationalism - unification of Italy and Germany",
+    "Week 7: Imperialism - the scramble for Africa and empire in Asia",
+    "Week 8: Review and end-of-unit assessment - document-based essay and test"
+   ],
+   "assessments": {
+    "preCheck": "Five items on government types, rights and basic timeline skills.",
+    "midUnit": "Compare two revolutions' causes and results using primary sources.",
+    "endOfUnit": "A document-based essay on industrialization or imperialism plus unit test, with 80% to move on."
+   },
+   "lessons": [
+    "g10-history-q3-l1",
+    "seed-g10-history",
+    "seed-912-history-44"
+   ]
   },
   {
    "id": "g10-math-q4",
@@ -221,10 +473,30 @@
     "G-MG.1–3",
     "S-CP.1–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain and use volume formulas for prisms, cylinders, pyramids, cones and spheres.",
+    "I can use geometric shapes and their measures to model real objects and solve design problems.",
+    "I can find probabilities of compound events, including independent and dependent events.",
+    "I can use two-way tables and conditional probability to make decisions."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and volume of prisms and cylinders - Cavalieri's principle",
+    "Week 2: Pyramids and cones - the one-third relationship with a water test",
+    "Week 3: Spheres and composite solids",
+    "Week 4: Modeling with geometry - design a container with the least material",
+    "Week 5: Probability basics and sample spaces; mid-unit check",
+    "Week 6: Compound events - independent and dependent, and and or",
+    "Week 7: Two-way tables and conditional probability",
+    "Week 8: Review and end-of-unit assessment - design project and final exam review"
+   ],
+   "assessments": {
+    "preCheck": "Six items on area, simple probability and fractions.",
+    "midUnit": "Find the volume of three composite solids and explain the formulas used.",
+    "endOfUnit": "Unit test on volume and probability plus a container design project, with 80% to move on."
+   },
+   "lessons": [
+    "g10-math-q4-l1"
+   ]
   },
   {
    "id": "g10-ela-q4",
@@ -237,10 +509,31 @@
    "standards": [
     "W.9-10.7–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can conduct a research project that answers a question and synthesizes several sources.",
+    "I can evaluate sources for credibility and bias.",
+    "I can integrate evidence smoothly and cite it in MLA format.",
+    "I can write a research essay with a clear thesis, logical organization and a strong conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and choosing a question - from interest to inquiry",
+    "Week 2: Searching and evaluating sources - databases and bias checks",
+    "Week 3: Synthesis - connecting sources that agree and disagree",
+    "Week 4: Thesis and outline - organizing by idea, not by source",
+    "Week 5: Integrating quotations - signal phrases and commentary; mid-unit check",
+    "Week 6: Drafting the essay",
+    "Week 7: Revising and MLA formatting - peer review and works cited",
+    "Week 8: Review and end-of-unit assessment - final essay and presentation"
+   ],
+   "assessments": {
+    "preCheck": "Write a research question and evaluate one source for credibility and bias.",
+    "midUnit": "Submit an annotated bibliography of five sources and a working thesis.",
+    "endOfUnit": "A finished research essay with works cited, scored on the shared rubric, with 80% to move on."
+   },
+   "lessons": [
+    "g10-ela-q4-l1",
+    "seed-912-english-40"
+   ]
   },
   {
    "id": "g10-science-q4",
@@ -254,10 +547,30 @@
     "HS-PS1-8",
     "HS-PS3-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe fission, fusion and radioactive decay and the particles involved.",
+    "I can explain why nuclear reactions release far more energy than chemical reactions.",
+    "I can use half-life to calculate how much of a radioactive sample remains.",
+    "I can calculate energy changes in chemical reactions and explain exothermic and endothermic processes."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the nucleus - strong force and isotopes",
+    "Week 2: Radioactive decay - alpha, beta and gamma",
+    "Week 3: Half-life - penny or candy decay simulation",
+    "Week 4: Fission and fusion - power plants and the Sun",
+    "Week 5: Energy in chemical reactions - exothermic and endothermic labs; mid-unit check",
+    "Week 6: Measuring heat - calorimetry with a coffee-cup calorimeter",
+    "Week 7: Nuclear energy debate - benefits and risks",
+    "Week 8: Review and end-of-unit assessment - final exam review and test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on atomic structure, isotopes and energy forms.",
+    "midUnit": "Solve three half-life problems and classify five reactions as exothermic or endothermic.",
+    "endOfUnit": "Unit test plus an evidence-based position on nuclear energy, with 80% to move on."
+   },
+   "lessons": [
+    "g10-science-q4-l1"
+   ]
   },
   {
    "id": "g10-history-q4",
@@ -271,10 +584,30 @@
     "D2.His.1–17.9-12",
     "D2.Civ.9-12"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain the causes and consequences of World War I and World War II.",
+    "I can analyze genocide, including the Holocaust, and how the world responded.",
+    "I can explain the Cold War, decolonization and the rise of new nations.",
+    "I can connect 20th-century events to challenges and civic choices today."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the causes of World War I - MAIN",
+    "Week 2: World War I and its aftermath - the Treaty of Versailles",
+    "Week 3: Revolution and dictatorship - Russia, fascism and the Depression",
+    "Week 4: World War II - global war and the home front",
+    "Week 5: The Holocaust and genocide - remembrance and responsibility; mid-unit check",
+    "Week 6: The Cold War - a divided world",
+    "Week 7: Decolonization, globalization and today's world",
+    "Week 8: Review and end-of-unit assessment - civic inquiry project and final exam"
+   ],
+   "assessments": {
+    "preCheck": "Five items on maps of Europe and Asia and 19th-century imperialism.",
+    "midUnit": "Analyze the causes of World War II using two primary sources.",
+    "endOfUnit": "Unit test plus a civic inquiry connecting a 20th-century event to today, with 80% to move on."
+   },
+   "lessons": [
+    "g10-history-q4-l1"
+   ]
   }
  ]
 }

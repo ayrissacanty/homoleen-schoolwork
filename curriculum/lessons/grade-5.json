@@ -1,1 +1,2112 @@
-[]
+[
+ {
+  "id": "g5-math-q1-l1",
+  "subject": "math",
+  "title": "Powers of 10: sliding digits",
+  "blurb": "Multiplying or dividing by 10 moves digits one place.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-math-q1",
+  "standards": [
+   "5.NBT.1–4",
+   "5.NBT.5–6"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Mathematicians, multiplying by 10, 100 or 1,000 can be done in a flash once you know the secret. Today we watch digits slide across the place value chart.",
+  "points": [
+   "Each place is 10 times the place to its right and 1/10 of the place to its left",
+   "10 to the 2nd power, written 10^2, means 10 x 10 = 100",
+   "Multiplying by 10 slides every digit one place to the left",
+   "Dividing by 10 slides every digit one place to the right",
+   "The exponent tells how many places the digits slide"
+  ],
+  "examples": [
+   "4.5 x 10 = 45, and 4.5 x 100 = 450.",
+   "10^3 = 10 x 10 x 10 = 1,000.",
+   "360 / 10 = 36, and 360 / 100 = 3.6."
+  ],
+  "wrap": "Powers of 10 slide digits: multiply to slide left, divide to slide right, and the exponent tells how many places.",
+  "homework": "Make a chart: start with 7.25 and multiply by 10, 100 and 1,000. Then start with 725 and divide by 10, 100 and 1,000.",
+  "glossary": {
+   "exponent": "A small number that tells how many times to multiply a base by itself.",
+   "power of 10": "A number like 10, 100 or 1,000 made by multiplying 10s.",
+   "base": "The number being multiplied in a power.",
+   "place value": "The value of a digit based on its position.",
+   "thousandth": "One of 1,000 equal parts."
+  },
+  "whys": [
+   "Knowing powers of 10 makes mental math fast.",
+   "Scientists use powers of 10 to write very big and very small numbers.",
+   "It explains how our place value system works."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What is 37 times 10? Shout it out!",
+    "mood": "joy",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "370! Did you notice the digits slid one place to the left?",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Powers of 10",
+     "lines": [
+      "10^1 = 10",
+      "10^2 = 10 x 10 = 100",
+      "10^3 = 10 x 10 x 10 = 1,000",
+      "Exponent = number of 10s"
+     ]
+    }
+   },
+   {
+    "say": "The small raised number is the exponent. It tells how many tens we multiply. Ten cubed is one thousand.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sliding digits",
+     "lines": [
+      "4.5 x 10 = 45",
+      "4.5 x 100 = 450",
+      "360 / 10 = 36",
+      "360 / 100 = 3.6"
+     ]
+    }
+   },
+   {
+    "say": "If we divide 520 by 100, which way do the digits slide, and how far?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Right two places: 5.2! Dividing slides right.",
+    "mood": "joy"
+   },
+   {
+    "say": "Every place is ten times the place to its right. That one idea makes all of this work.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is 10^3?",
+    "c": [
+     "30",
+     "1,000",
+     "100"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is 6.4 x 100?",
+    "c": [
+     "64",
+     "640",
+     "6,400"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is 850 / 10?",
+    "c": [
+     "85",
+     "8.5",
+     "8,500"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-math-q2-l1",
+  "subject": "math",
+  "title": "Adding fractions with unlike denominators",
+  "blurb": "Make the pieces the same size, then add.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-math-q2",
+  "standards": [
+   "5.NBT.7",
+   "5.NF.1–2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Bakers, if one recipe needs 1/2 cup of sugar and another needs 1/3 cup, how much sugar do you need in all? Today we learn to add fractions whose pieces are different sizes.",
+  "points": [
+   "You can only add fractions when the pieces are the same size",
+   "Find a common denominator: a multiple both denominators share",
+   "Rewrite each fraction as an equivalent fraction with that denominator",
+   "Add the numerators and keep the common denominator",
+   "Simplify the answer and check it with benchmarks like 1/2 and 1"
+  ],
+  "examples": [
+   "1/2 + 1/3: common denominator 6, so 3/6 + 2/6 = 5/6.",
+   "3/4 - 1/8: rewrite as 6/8 - 1/8 = 5/8.",
+   "2/5 + 1/2: common denominator 10, so 4/10 + 5/10 = 9/10, which is close to 1, as an estimate predicts."
+  ],
+  "wrap": "To add or subtract fractions with unlike denominators, make the pieces the same size with a common denominator, then combine the numerators.",
+  "homework": "Solve 2/3 + 1/4, 5/6 - 1/2 and 1 1/2 + 2/3. Show the common denominator for each.",
+  "glossary": {
+   "denominator": "The bottom number; how many equal parts make a whole.",
+   "common denominator": "A denominator shared by two or more fractions.",
+   "equivalent fractions": "Fractions that name the same amount.",
+   "multiple": "The product of a number and a whole number.",
+   "benchmark": "A familiar number like 0, 1/2 or 1 used to estimate."
+  },
+  "whys": [
+   "Pieces must be the same size to count them together.",
+   "Equivalent fractions let us change the look without changing the amount.",
+   "Estimating with benchmarks catches mistakes."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I eat 1/2 of a pizza and my friend eats 1/3 of the same size pizza, can we just add 1 + 1 and 2 + 3 to get 2/5?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! 2/5 is less than 1/2, so that can't be right. The pieces are different sizes.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Make the pieces match",
+     "lines": [
+      "1/2 = 3/6",
+      "1/3 = 2/6",
+      "3/6 + 2/6 = 5/6"
+     ]
+    }
+   },
+   {
+    "say": "Six is a multiple of both 2 and 3. So we cut both pizzas into sixths. Now the pieces match, and we can add.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Steps",
+     "lines": [
+      "1. Find a common denominator",
+      "2. Rewrite equivalent fractions",
+      "3. Add or subtract the numerators",
+      "4. Simplify and estimate"
+     ]
+    }
+   },
+   {
+    "say": "Your turn: 3/4 minus 1/8. What common denominator works?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Eight! 6/8 minus 1/8 is 5/8. Excellent baking math!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Same size pieces first, then add. That's the whole secret.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is 1/2 + 1/4?",
+    "c": [
+     "2/6",
+     "3/4",
+     "1/8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A common denominator for 2/3 and 1/5 is...",
+    "c": [
+     "8",
+     "15",
+     "5"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is 5/6 - 1/3?",
+    "c": [
+     "4/3",
+     "1/2",
+     "4/6"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g5-math-q3-l1",
+  "subject": "math",
+  "title": "Volume: filling boxes with cubes",
+  "blurb": "Volume counts the cubes that fill a 3-D shape.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-math-q3",
+  "standards": [
+   "5.NF.3–7",
+   "5.MD.3–5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Engineers, how much will a shipping box hold? Today we measure the space inside 3-D shapes. That space is called volume.",
+  "points": [
+   "Volume is the amount of space inside a 3-D object",
+   "We measure volume in cubic units, like cubic centimeters or cubic inches",
+   "Count the cubes that fill a shape with no gaps or overlaps",
+   "For a rectangular prism, V = length x width x height",
+   "V = B x h also works, where B is the area of the base"
+  ],
+  "examples": [
+   "A box 4 cubes long, 3 cubes wide and 2 cubes tall holds 4 x 3 x 2 = 24 cubic units.",
+   "A fish tank 50 cm by 30 cm by 40 cm has a volume of 60,000 cubic centimeters.",
+   "If a box's base has an area of 12 square inches and it is 5 inches tall, V = 12 x 5 = 60 cubic inches."
+  ],
+  "wrap": "Volume is the number of cubes that fill a shape; for a rectangular prism, multiply length, width and height.",
+  "homework": "Find a box at home. Measure its length, width and height in inches and calculate its volume. Show your multiplication.",
+  "glossary": {
+   "volume": "The amount of space inside a 3-D object.",
+   "cubic unit": "A cube 1 unit on each side used to measure volume.",
+   "rectangular prism": "A 3-D shape with six rectangle faces.",
+   "base": "The bottom face of a 3-D shape.",
+   "height": "How tall a 3-D shape is."
+  },
+  "whys": [
+   "Volume tells us how much a container can hold.",
+   "Multiplying is faster than counting every cube.",
+   "Builders and shippers use volume to plan space."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you had to fill this box with sugar cubes, how could you figure out how many fit without filling it?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Clever ideas! Let's count one layer, then count the layers.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Volume of a prism",
+     "lines": [
+      "Layer: 4 x 3 = 12 cubes",
+      "2 layers tall",
+      "12 x 2 = 24 cubic units",
+      "V = l x w x h"
+     ]
+    }
+   },
+   {
+    "say": "One layer is 4 long and 3 wide, so 12 cubes. Two layers make 24. That's length times width times height!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Another way",
+     "lines": [
+      "V = B x h",
+      "B = area of the base",
+      "B = 12, h = 5, so V = 60"
+     ]
+    }
+   },
+   {
+    "say": "A box has a base area of 20 square inches and is 3 inches tall. What is its volume?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Sixty cubic inches! Remember, volume units are cubic.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Area is flat squares; volume is stacked cubes.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the volume of a prism 5 x 2 x 3?",
+    "c": [
+     "10 cubic units",
+     "30 cubic units",
+     "25 cubic units"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Volume is measured in...",
+    "c": [
+     "cubic units",
+     "square units",
+     "meters only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "V = B x h. If B = 15 and h = 4, V = ?",
+    "c": [
+     "19",
+     "60",
+     "45"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g5-math-q4-l1",
+  "subject": "math",
+  "title": "The coordinate plane: a map for numbers",
+  "blurb": "Ordered pairs tell exactly where a point is.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-math-q4",
+  "standards": [
+   "5.G.1–2",
+   "5.OA.1–3",
+   "5.G.3–4",
+   "5.MD.1–2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Navigators, ship captains find places using a grid of lines. Today we learn mathematicians' version: the coordinate plane.",
+  "points": [
+   "The coordinate plane has two number lines: the x-axis across and the y-axis up",
+   "The axes meet at the origin, (0, 0)",
+   "An ordered pair (x, y) gives a point's location",
+   "Always move across the x-axis first, then up the y-axis",
+   "Patterns of ordered pairs can make a line on the graph"
+  ],
+  "examples": [
+   "To plot (3, 5), start at the origin, move 3 to the right, then 5 up.",
+   "(5, 3) is a different point from (3, 5), so order matters.",
+   "The pattern add 2 for x and add 4 for y gives (0, 0), (2, 4), (4, 8), which line up on a straight line."
+  ],
+  "wrap": "The coordinate plane is a map for numbers: from the origin, go across for x, then up for y.",
+  "homework": "Draw a coordinate grid from 0 to 10. Plot five points to make a simple picture, like a star or a boat, and list the ordered pairs.",
+  "glossary": {
+   "coordinate plane": "A grid made by two number lines that cross.",
+   "x-axis": "The horizontal number line.",
+   "y-axis": "The vertical number line.",
+   "origin": "The point (0, 0) where the axes meet.",
+   "ordered pair": "Two numbers (x, y) that locate a point."
+  },
+  "whys": [
+   "Maps, video games and GPS all use coordinates.",
+   "Order matters, so everyone finds the same spot.",
+   "Graphs show patterns we can see at a glance."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I told you a treasure is buried at 3 and 5, would you know exactly where to dig?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not yet! We need to know which number means across and which means up.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Coordinate plane",
+     "lines": [
+      "x-axis: across",
+      "y-axis: up",
+      "Origin: (0, 0)",
+      "Ordered pair: (x, y)"
+     ]
+    }
+   },
+   {
+    "say": "Here's a trick: you walk across the hall before you climb the stairs. X first, then Y.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Plot (3, 5)",
+     "lines": [
+      "Start at (0, 0)",
+      "Move 3 right",
+      "Move 5 up",
+      "(3, 5) is not the same as (5, 3)!"
+     ]
+    }
+   },
+   {
+    "say": "Is (5, 3) the same point as (3, 5)?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! Order matters. That's why they are called ordered pairs.",
+    "mood": "joy"
+   },
+   {
+    "say": "Now let's plot our class treasure map.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The point (0, 0) is called the...",
+    "c": [
+     "origin",
+     "axis",
+     "vertex"
+    ],
+    "a": 0
+   },
+   {
+    "q": "To plot (4, 2), you move...",
+    "c": [
+     "4 right, then 2 up",
+     "4 up, then 2 right",
+     "2 right, then 4 up"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which axis runs up and down?",
+    "c": [
+     "x-axis",
+     "y-axis",
+     "both"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g5-ela-q1-l1",
+  "subject": "ela",
+  "title": "Comparing characters",
+  "blurb": "How two characters are alike, different and changed.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-ela-q1",
+  "standards": [
+   "RL.5.2–3",
+   "W.5.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, two characters can face the same problem and act completely differently. Today we compare characters and use their choices to discover the story's theme.",
+  "points": [
+   "Compare means tell how things are alike; contrast means tell how they are different",
+   "Look at what characters say, do, think and how others react to them",
+   "Use a Venn diagram or T-chart to organize evidence",
+   "How a character responds to a challenge often reveals the theme",
+   "Always support comparisons with specific details and quotes"
+  ],
+  "examples": [
+   "In The Tortoise and the Hare, both want to win, but the hare is overconfident while the tortoise is steady.",
+   "Two siblings move to a new town: one makes friends quickly; the other stays shy until she joins the swim team.",
+   "Theme from comparing them: being brave in small steps can help you belong."
+  ],
+  "wrap": "Comparing characters with evidence shows how their choices are alike and different, and those choices point to the theme.",
+  "homework": "Choose two characters from a book or movie. Make a T-chart with three ways they are alike and three ways they are different, with evidence.",
+  "glossary": {
+   "compare": "To tell how things are alike.",
+   "contrast": "To tell how things are different.",
+   "venn diagram": "Two overlapping circles used to compare.",
+   "theme": "The message or lesson of a story.",
+   "evidence": "Details from the text that support an idea."
+  },
+  "whys": [
+   "Comparing helps us notice details we might miss.",
+   "Characters' different choices teach us about life.",
+   "Evidence makes our comparisons convincing."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of two characters who wanted the same thing but went about it differently. Who comes to mind?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great examples! Today we become experts at comparing characters.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Compare and contrast",
+     "lines": [
+      "Compare: how they are alike",
+      "Contrast: how they are different",
+      "Use evidence: says, does, thinks"
+     ]
+    }
+   },
+   {
+    "say": "The tortoise and the hare both want to win the race. That's a similarity. But how they race is very different.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Tortoise vs Hare",
+     "lines": [
+      "Alike: both want to win",
+      "Hare: fast, brags, naps",
+      "Tortoise: slow, steady, never stops",
+      "Theme: steady effort beats overconfidence"
+     ]
+    }
+   },
+   {
+    "say": "What does the hare's nap tell us about him?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "He was overconfident! His choice led to his loss, and that points us to the theme.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember: compare, contrast, prove it, and look for what the choices teach.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Contrast means...",
+    "c": [
+     "tell how things are different",
+     "tell how things are alike",
+     "draw a picture"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is the best evidence of a character's trait?",
+    "c": [
+     "what the character does",
+     "the book's price",
+     "the font size"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A character's response to a challenge often reveals the...",
+    "c": [
+     "theme",
+     "page count",
+     "author's address"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-ela-q2-l1",
+  "subject": "ela",
+  "title": "One event, many accounts",
+  "blurb": "Compare how different writers tell the same event.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-ela-q2",
+  "standards": [
+   "RI.5.6",
+   "W.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, when something big happens, many people write about it, and their stories do not always match. Today we compare several accounts of one event and ask why they are different.",
+  "points": [
+   "An account is someone's telling of an event",
+   "Each writer has a point of view shaped by where they were and what they cared about",
+   "Compare accounts by looking at which details each one includes or leaves out",
+   "Primary sources come from people who were there; secondary sources come later",
+   "Reading many accounts gives a fuller, fairer picture"
+  ],
+  "examples": [
+   "A soldier's letter and a newspaper article about the same battle include different details.",
+   "A fan of the home team and a fan of the visiting team describe the same game very differently.",
+   "A news report about a hurricane gives wind speeds; a family's interview tells how it felt to evacuate."
+  ],
+  "wrap": "Different accounts of one event show different points of view, and comparing them helps us understand what really happened.",
+  "homework": "Ask two family members to describe the same family event. Write down one detail they agree on and one they tell differently.",
+  "glossary": {
+   "account": "A description of an event.",
+   "point of view": "The way a person sees and tells about something.",
+   "primary source": "A source made by someone who was there.",
+   "secondary source": "A source written later by someone who studied the event.",
+   "bias": "Favoring one side over another."
+  },
+  "whys": [
+   "Comparing accounts helps us find the truth.",
+   "Knowing point of view helps us notice bias.",
+   "Using several sources makes our own writing more accurate."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you and a friend watched the same soccer game but cheered for different teams, would you tell the story the same way?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Probably not! That is point of view, and it shapes every account.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Comparing accounts",
+     "lines": [
+      "Who wrote it? Were they there?",
+      "What details are included?",
+      "What is left out?",
+      "Why might they tell it this way?"
+     ]
+    }
+   },
+   {
+    "say": "Let's read two accounts of the same hurricane. One is a news report. One is a girl's diary.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Hurricane accounts",
+     "lines": [
+      "News report: winds of 110 mph, roads closed, 3,000 without power",
+      "Diary: we packed the car, I held the cat, I was scared",
+      "Both: the storm was powerful and people left"
+     ]
+    }
+   },
+   {
+    "say": "Which account helps you know the facts, and which helps you know the feelings?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly! Together they tell the whole story.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Smart readers always ask: who is telling, and why?",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Point of view is...",
+    "c": [
+     "how a person sees and tells something",
+     "the title",
+     "a type of map"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A diary from someone who was there is a...",
+    "c": [
+     "primary source",
+     "secondary source",
+     "fiction story"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why read several accounts?",
+    "c": [
+     "to get a fuller, fairer picture",
+     "to waste time",
+     "because one is always lying"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-ela-q3-l1",
+  "subject": "ela",
+  "title": "Building a strong argument",
+  "blurb": "A claim backed by reasons and evidence.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-ela-q3",
+  "standards": [
+   "RI.5.8",
+   "W.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Debaters, anyone can say what they think. Convincing someone takes more: a clear claim, good reasons and strong evidence. Today we learn to build an argument that stands up.",
+  "points": [
+   "A claim is the main point you want others to believe",
+   "Reasons explain why your claim is true",
+   "Evidence, like facts, numbers and quotes, proves your reasons",
+   "Strong evidence is accurate, specific and from a trusted source",
+   "A counterclaim is the other side; answering it makes your argument stronger"
+  ],
+  "examples": [
+   "Claim: Our school should start a recycling program. Reason: it reduces trash. Evidence: our cafeteria throws away about 200 plastic bottles a day.",
+   "Weak evidence: everyone knows recycling is good. Strong evidence: a count of bottles collected in one week.",
+   "Counterclaim: recycling costs money. Answer: selling aluminum cans can help pay for bins."
+  ],
+  "wrap": "A strong argument has a clear claim, reasons that make sense and evidence that proves them, and it answers the other side.",
+  "homework": "Write a claim about a rule you would change at home or school. Give two reasons and one piece of strong evidence for each.",
+  "glossary": {
+   "claim": "The main point an argument tries to prove.",
+   "reason": "Why the claim is true.",
+   "evidence": "Facts or examples that prove a reason.",
+   "counterclaim": "An opposing point of view.",
+   "persuade": "To convince someone to believe or do something."
+  },
+  "whys": [
+   "Strong arguments help us make change in our community.",
+   "Judging evidence protects us from being fooled.",
+   "Answering the other side shows we thought carefully."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you wanted your family to get a dog, what would you say to convince them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Those are reasons! A strong argument needs a claim, reasons and evidence.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Argument structure",
+     "lines": [
+      "Claim: what you want people to believe",
+      "Reasons: why it's true",
+      "Evidence: facts that prove it",
+      "Counterclaim + answer"
+     ]
+    }
+   },
+   {
+    "say": "Claim: our school should start a recycling program. Our class counted about 200 bottles thrown away each day. That number is strong evidence.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Strong or weak?",
+     "lines": [
+      "Weak: everyone knows it's good",
+      "Strong: we counted 200 bottles a day",
+      "Strong evidence is specific and checkable"
+     ]
+    }
+   },
+   {
+    "say": "Someone says recycling costs too much. How could we answer that counterclaim?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Smart! Selling cans could help pay for bins. Answering the other side makes us more convincing.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Claim, reasons, evidence, and a respectful answer to the other side.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The main point of an argument is the...",
+    "c": [
+     "claim",
+     "title",
+     "counterclaim"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is the strongest evidence?",
+    "c": [
+     "We counted 50 bottles in one lunch.",
+     "Lots of people like recycling.",
+     "I think it's good."
+    ],
+    "a": 0
+   },
+   {
+    "q": "A counterclaim is...",
+    "c": [
+     "the other side's point",
+     "your own reason",
+     "a quote from your friend"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-ela-q4-l1",
+  "subject": "ela",
+  "title": "Figurative language in poetry",
+  "blurb": "Similes, metaphors and personification paint pictures.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-ela-q4",
+  "standards": [
+   "W.5.7–9",
+   "RL.5.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Poets, words can do more than say what they mean. They can paint pictures in our minds. Today we explore the figurative language poets use to make us see and feel.",
+  "points": [
+   "Figurative language means more than the words literally say",
+   "A simile compares two things using like or as",
+   "A metaphor compares two things by saying one is the other",
+   "Personification gives human actions to things that are not human",
+   "Poets use these tools to create images and feelings"
+  ],
+  "examples": [
+   "Simile: The marsh grass swayed like dancers in the wind.",
+   "Metaphor: The moon was a silver coin over the Beaufort River.",
+   "Personification: The old oak tree whispered secrets to the breeze."
+  ],
+  "wrap": "Similes compare with like or as, metaphors say one thing is another, and personification makes things act human, all to paint pictures with words.",
+  "homework": "Write a short poem about a place you love. Include at least one simile, one metaphor and one example of personification, and label them.",
+  "glossary": {
+   "figurative language": "Words used in an imaginative, non-literal way.",
+   "simile": "A comparison using like or as.",
+   "metaphor": "A comparison saying one thing is another.",
+   "personification": "Giving human qualities to non-human things.",
+   "imagery": "Words that appeal to the senses.",
+   "stanza": "A group of lines in a poem."
+  },
+  "whys": [
+   "Figurative language makes writing vivid and memorable.",
+   "Understanding it helps us read poems more deeply.",
+   "We use it every day, like saying 'it's raining cats and dogs.'"
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I say the night sky was a blanket of diamonds, do I mean someone covered the sky with jewelry?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! That's figurative language. It paints a picture.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three tools",
+     "lines": [
+      "Simile: like or as",
+      "Metaphor: one thing IS another",
+      "Personification: things act human"
+     ]
+    }
+   },
+   {
+    "say": "Listen: the marsh grass swayed like dancers in the wind. Which tool is that?",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A simile! It uses the word like.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Lowcountry examples",
+     "lines": [
+      "Simile: swayed like dancers",
+      "Metaphor: the moon was a silver coin",
+      "Personification: the oak tree whispered"
+     ]
+    }
+   },
+   {
+    "say": "The oak tree whispered secrets to the breeze. Trees can't really whisper, so it's personification.",
+    "mood": "smile"
+   },
+   {
+    "say": "Now close your eyes and imagine your favorite place. What would you compare it to?",
+    "mood": "thinking",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Her smile was as bright as the sun' is a...",
+    "c": [
+     "simile",
+     "metaphor",
+     "personification"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'The wind howled at the door' is an example of...",
+    "c": [
+     "personification",
+     "simile",
+     "rhyme"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Time is a thief' is a...",
+    "c": [
+     "metaphor",
+     "simile",
+     "stanza"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-science-q1-l1",
+  "subject": "science",
+  "title": "Matter never disappears",
+  "blurb": "When matter changes or mixes, its total weight stays the same.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-science-q1",
+  "standards": [
+   "5-PS1-1 to 5-PS1-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, when sugar dissolves in water, it seems to disappear. Does it? Today we investigate what happens to matter when it mixes and changes.",
+  "points": [
+   "Matter is anything that has mass and takes up space",
+   "Matter is made of particles too small to see",
+   "When sugar dissolves, its particles spread out in the water but are still there",
+   "In mixing, melting or dissolving, the total weight stays the same: this is conservation of matter",
+   "Sometimes mixing makes a new substance with new properties: a chemical change"
+  ],
+  "examples": [
+   "100 grams of water plus 10 grams of salt makes 110 grams of salt water.",
+   "An ice cube weighs the same as the water it melts into.",
+   "Baking soda and vinegar fizz and make a new substance: carbon dioxide gas."
+  ],
+  "wrap": "Matter is made of tiny particles, and when it mixes or changes, the total amount stays the same.",
+  "homework": "With an adult, weigh a cup of water on a kitchen scale, add a spoonful of salt you also weighed, stir and weigh again. Did the total change?",
+  "glossary": {
+   "matter": "Anything that has mass and takes up space.",
+   "particle": "A tiny piece of matter.",
+   "dissolve": "To mix completely into a liquid.",
+   "solution": "A mixture where one substance dissolves into another.",
+   "conservation of matter": "The idea that matter is not created or destroyed in a change.",
+   "chemical change": "A change that makes a new substance."
+  },
+  "whys": [
+   "It explains why cooking and mixing follow rules.",
+   "Scientists use it to track materials in experiments.",
+   "It shows that things that seem to vanish are still there."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I stir sugar into water and it vanishes, where did the sugar go?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Let's taste-test, carefully, with clean spoons. It's sweet! So the sugar is still there.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Particles",
+     "lines": [
+      "Matter = particles too small to see",
+      "Dissolving spreads particles out",
+      "They are still there!"
+     ]
+    }
+   },
+   {
+    "say": "The sugar broke into particles too small to see, spread out among the water particles.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Conservation of matter",
+     "lines": [
+      "100 g water + 10 g salt = 110 g salt water",
+      "Ice melts: same weight",
+      "Total weight stays the same"
+     ]
+    }
+   },
+   {
+    "say": "If I weigh 100 grams of water and 10 grams of salt, then mix them, what will the scale show?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "110 grams! Matter is not lost when it mixes.",
+    "mood": "joy"
+   },
+   {
+    "say": "Even when vinegar and baking soda fizz, the gas is new matter made from the old. Nothing vanishes.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Matter is anything that...",
+    "c": [
+     "has mass and takes up space",
+     "is alive",
+     "is a liquid only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "50 g of water plus 5 g of sugar mixed weighs...",
+    "c": [
+     "50 g",
+     "55 g",
+     "45 g"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which makes a new substance?",
+    "c": [
+     "vinegar and baking soda fizzing",
+     "ice melting",
+     "salt dissolving"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-science-q2-l1",
+  "subject": "science",
+  "title": "Energy from the Sun in the salt marsh",
+  "blurb": "Food chains carry the Sun's energy through living things.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-science-q2",
+  "standards": [
+   "5-PS3-1",
+   "5-LS1-1",
+   "5-LS2-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, the salt marsh outside Beaufort is one of the most productive places on Earth. Today we follow energy from the Sun all the way to a dolphin's dinner.",
+  "points": [
+   "Almost all energy in food chains starts with the Sun",
+   "Producers, like marsh grass, use sunlight to make their own food",
+   "Consumers get energy by eating other living things",
+   "Decomposers, like bacteria and fungi, break down dead things and return nutrients to the soil and water",
+   "Arrows in a food chain point in the direction energy flows"
+  ],
+  "examples": [
+   "Sun -> cordgrass -> grasshopper -> marsh wren -> hawk.",
+   "Phytoplankton -> zooplankton -> shrimp -> red drum fish -> bottlenose dolphin.",
+   "Fallen cordgrass is broken down by decomposers into food for fiddler crabs and snails."
+  ],
+  "wrap": "Energy flows from the Sun to producers, then to consumers, while decomposers recycle matter back into the ecosystem.",
+  "homework": "Draw a food chain of at least four living things from the salt marsh or your backyard. Add arrows showing energy flow and label each producer and consumer.",
+  "glossary": {
+   "producer": "A living thing that makes its own food from sunlight.",
+   "consumer": "A living thing that eats other living things.",
+   "decomposer": "A living thing that breaks down dead things.",
+   "food chain": "A path showing how energy moves from one living thing to another.",
+   "food web": "Many food chains connected together.",
+   "ecosystem": "Living and nonliving things interacting in one place."
+  },
+  "whys": [
+   "Every living thing depends on energy from the Sun.",
+   "Decomposers keep nutrients cycling so new life can grow.",
+   "Understanding food webs helps us protect the marsh."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When a dolphin eats a fish, where did that energy first come from?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Believe it or not, the Sun! Let's trace the path.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Salt marsh food chain",
+     "lines": [
+      "Sun",
+      "-> cordgrass (producer)",
+      "-> grasshopper (consumer)",
+      "-> marsh wren (consumer)",
+      "-> hawk (consumer)"
+     ]
+    }
+   },
+   {
+    "say": "Cordgrass uses sunlight to make food. That makes it a producer. Everything else here is a consumer.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Who does what?",
+     "lines": [
+      "Producers: make food from sunlight",
+      "Consumers: eat other living things",
+      "Decomposers: break down dead things",
+      "Arrows show energy flow"
+     ]
+    }
+   },
+   {
+    "say": "When marsh grass dies in winter, it doesn't just pile up forever. Who cleans it up?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Decomposers! Bacteria and fungi break it down and recycle nutrients so new grass can grow.",
+    "mood": "joy"
+   },
+   {
+    "say": "Many food chains connect into a food web. The marsh is one giant, busy web.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In a food chain, energy starts with...",
+    "c": [
+     "the Sun",
+     "the hawk",
+     "the decomposer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Marsh cordgrass is a...",
+    "c": [
+     "producer",
+     "consumer",
+     "decomposer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Decomposers...",
+    "c": [
+     "break down dead things and recycle nutrients",
+     "make food from sunlight",
+     "only eat hawks"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-science-q3-l1",
+  "subject": "science",
+  "title": "Earth's spheres and its water",
+  "blurb": "Land, water, air and life all work together.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-science-q3",
+  "standards": [
+   "5-ESS2-1",
+   "5-ESS2-2",
+   "5-ESS3-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, Earth is like a team with four players: land, water, air and living things. Today we meet the four spheres and find out where all of Earth's water is.",
+  "points": [
+   "The geosphere is rock, soil and land",
+   "The hydrosphere is all of Earth's water",
+   "The atmosphere is the layer of air around Earth",
+   "The biosphere is all living things",
+   "About 97% of Earth's water is salt water; most of the small amount of fresh water is frozen in ice and glaciers"
+  ],
+  "examples": [
+   "Rain (hydrosphere) wears down rocks (geosphere) into soil.",
+   "Plants (biosphere) take in carbon dioxide from the air (atmosphere).",
+   "If all of Earth's water filled a 100-cup pot, only about 3 cups would be fresh, and most of those would be frozen."
+  ],
+  "wrap": "Earth's four spheres constantly interact, and only a tiny share of Earth's water is fresh water we can use, so we must protect it.",
+  "homework": "Find one example of two spheres interacting near your home, like rain on a garden. Draw it and label the spheres.",
+  "glossary": {
+   "geosphere": "Earth's rock, soil and land.",
+   "hydrosphere": "All of Earth's water.",
+   "atmosphere": "The air surrounding Earth.",
+   "biosphere": "All living things on Earth.",
+   "glacier": "A huge, slow-moving mass of ice.",
+   "fresh water": "Water that is not salty."
+  },
+  "whys": [
+   "Understanding the spheres explains weather, erosion and life.",
+   "Knowing how little fresh water exists shows why we must save it.",
+   "Changes in one sphere affect all the others."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you could fill a pot with all the water on Earth, how much do you think would be fresh water we could drink?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Let's find out. It's much less than most people think!",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Earth's four spheres",
+     "lines": [
+      "Geosphere: land and rock",
+      "Hydrosphere: water",
+      "Atmosphere: air",
+      "Biosphere: living things"
+     ]
+    }
+   },
+   {
+    "say": "These spheres work together. Rain falls from the atmosphere into the hydrosphere and shapes the geosphere.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Earth's water",
+     "lines": [
+      "About 97%: salt water (oceans)",
+      "About 3%: fresh water",
+      "Most fresh water: frozen in ice and glaciers",
+      "Small amount: rivers, lakes, groundwater"
+     ]
+    }
+   },
+   {
+    "say": "So if Earth's water were 100 cups, only about 3 cups would be fresh, and most of that is ice. How should that change how we use water?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "We should save it and keep it clean! Great thinking.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Every drop counts, from the Beaufort River to the faucet.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The hydrosphere is...",
+    "c": [
+     "all of Earth's water",
+     "all living things",
+     "the air"
+    ],
+    "a": 0
+   },
+   {
+    "q": "About how much of Earth's water is salt water?",
+    "c": [
+     "97%",
+     "50%",
+     "3%"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Plants taking in carbon dioxide is the biosphere interacting with the...",
+    "c": [
+     "atmosphere",
+     "geosphere only",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-science-q4-l1",
+  "subject": "science",
+  "title": "Shadows, the Sun and our spinning Earth",
+  "blurb": "Earth's rotation makes day, night and moving shadows.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-science-q4",
+  "standards": [
+   "5-PS2-1",
+   "5-ESS1-1",
+   "5-ESS1-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, the Sun seems to rise, cross the sky and set every day. But is the Sun really moving? Today we use shadows to discover what is really going on.",
+  "points": [
+   "The Sun is a star; it looks bigger and brighter than other stars because it is much closer",
+   "Earth rotates, or spins, once about every 24 hours",
+   "Rotation causes day and night and makes the Sun seem to move across the sky",
+   "Shadows form when an object blocks sunlight",
+   "Shadows are longest in the morning and evening and shortest around midday"
+  ],
+  "examples": [
+   "At 8 a.m. a flagpole's shadow is long and points west; around noon it is short; in the late afternoon it is long and points east.",
+   "When it is daytime in Beaufort, it is nighttime in China, on the other side of the spinning Earth.",
+   "The Sun is about 150 million kilometers from Earth; the next closest star is about 4 light-years away."
+  ],
+  "wrap": "Earth spins once a day, making day and night and moving shadows, and the Sun shines brightest of all stars because it is closest.",
+  "homework": "With an adult, place a stick in the ground on a sunny day. Mark the end of its shadow at three times of day and measure each shadow's length.",
+  "glossary": {
+   "star": "A giant ball of hot gas that gives off light.",
+   "rotation": "Spinning on an axis.",
+   "axis": "An imaginary line through Earth's center that it spins around.",
+   "shadow": "A dark shape made when an object blocks light.",
+   "gravity": "A force that pulls objects toward each other, like toward Earth's center."
+  },
+  "whys": [
+   "Rotation explains why we have day and night.",
+   "Shadows let us tell time with sundials.",
+   "Understanding distance explains why stars look different in brightness."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Does the Sun really travel across the sky every day?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It looks that way, but it's actually Earth that's moving! Let's find out how.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Earth's rotation",
+     "lines": [
+      "Earth spins on its axis",
+      "One spin = about 24 hours",
+      "Side facing Sun: day",
+      "Side facing away: night"
+     ]
+    }
+   },
+   {
+    "say": "I'll be the Sun with this flashlight, and this globe is Earth. As I spin the globe, watch Beaufort go from day to night.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Shadows during the day",
+     "lines": [
+      "Morning: long, pointing west",
+      "Midday: short",
+      "Evening: long, pointing east"
+     ]
+    }
+   },
+   {
+    "say": "If the Sun is in the east in the morning, which way will a flagpole's shadow point?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "West! Shadows point away from the light.",
+    "mood": "joy"
+   },
+   {
+    "say": "And the Sun looks so big and bright only because it's the closest star to us.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Day and night are caused by...",
+    "c": [
+     "Earth's rotation",
+     "the Sun moving around Earth",
+     "clouds"
+    ],
+    "a": 0
+   },
+   {
+    "q": "When are shadows shortest?",
+    "c": [
+     "around midday",
+     "early morning",
+     "late evening"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Sun looks brighter than other stars because it is...",
+    "c": [
+     "closer to Earth",
+     "the only real star",
+     "made of fire"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-history-q1-l1",
+  "subject": "history",
+  "title": "The Columbian Exchange",
+  "blurb": "How exploration swapped plants, animals and germs between worlds.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-history-q1",
+  "standards": [
+   "D2.His.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians, when Christopher Columbus sailed to the Americas in 1492, he started something no one expected: a giant swap of plants, animals, people and diseases. Today we explore the Columbian Exchange.",
+  "points": [
+   "In 1492, Columbus reached islands in the Caribbean while looking for a sea route to Asia",
+   "The Columbian Exchange was the transfer of plants, animals and diseases between the Americas and Europe, Africa and Asia",
+   "From the Americas came corn, potatoes, tomatoes, peanuts and chocolate",
+   "From Europe came horses, cattle, pigs, wheat and sugarcane",
+   "Diseases like smallpox spread to the Americas and killed huge numbers of American Indians, who had no immunity"
+  ],
+  "examples": [
+   "Potatoes from South America became a main food in Ireland and Europe.",
+   "Horses brought by Spanish explorers changed life for Plains nations, who became skilled riders.",
+   "Tomatoes, from the Americas, later became central to Italian cooking."
+  ],
+  "wrap": "The Columbian Exchange connected the world, bringing new foods and animals but also deadly diseases that devastated American Indian nations.",
+  "homework": "Look in your kitchen for three foods that came from the Americas and three that came to the Americas from other continents. Make a two-column list.",
+  "glossary": {
+   "explorer": "A person who travels to find new places.",
+   "columbian exchange": "The transfer of plants, animals and diseases between the Americas and other continents after 1492.",
+   "immunity": "The body's protection against a disease.",
+   "trade route": "A path used by traders to move goods.",
+   "continent": "One of Earth's seven large land masses."
+  },
+  "whys": [
+   "It explains why foods from around the world are on our tables.",
+   "It shows how exploration changed lives on every continent.",
+   "Understanding the harm done helps us see history from many perspectives."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine Italian food with no tomatoes, or a world with no French fries. That was Europe before 1492!",
+    "mood": "surprised",
+    "gesture": "wave"
+   },
+   {
+    "say": "Tomatoes and potatoes came from the Americas. How did they get to Europe?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Through the Columbian Exchange, which began when Columbus sailed in 1492.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From the Americas",
+     "lines": [
+      "Corn",
+      "Potatoes",
+      "Tomatoes",
+      "Peanuts and chocolate"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "To the Americas",
+     "lines": [
+      "Horses, cattle, pigs",
+      "Wheat and sugarcane",
+      "Diseases like smallpox"
+     ]
+    }
+   },
+   {
+    "say": "New foods helped populations grow. But diseases like smallpox killed millions of American Indians, who had never been exposed to them.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "Why do you think horses changed life so much for nations of the Great Plains?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Horses made hunting buffalo and traveling much faster. One exchange changed whole ways of life.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which food came FROM the Americas?",
+    "c": [
+     "potatoes",
+     "wheat",
+     "sugarcane"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Columbus first reached the Americas in...",
+    "c": [
+     "1492",
+     "1776",
+     "1607"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What caused the greatest harm to American Indians in the exchange?",
+    "c": [
+     "diseases like smallpox",
+     "chocolate",
+     "corn"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-history-q2-l1",
+  "subject": "history",
+  "title": "Three colonial regions",
+  "blurb": "How geography shaped New England, the Middle and the Southern colonies.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-history-q2",
+  "standards": [
+   "D2.His.3-5",
+   "D2.Geo.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians, by the 1700s, thirteen English colonies stretched along the Atlantic coast. Each region lived differently because of its land and climate. Today we compare them.",
+  "points": [
+   "The 13 colonies are grouped into New England, Middle and Southern colonies",
+   "New England had rocky soil and long winters, so people fished, built ships and traded",
+   "The Middle colonies had rich soil and were called the breadbasket for their wheat",
+   "The Southern colonies had a long growing season and large plantations growing tobacco, rice and indigo",
+   "Southern plantations depended on the forced labor of enslaved Africans"
+  ],
+  "examples": [
+   "Massachusetts, in New England, was known for fishing and shipbuilding.",
+   "Pennsylvania, a Middle colony, grew wheat and had the busy port of Philadelphia.",
+   "South Carolina, a Southern colony, grew rice and indigo in the Lowcountry."
+  ],
+  "wrap": "Geography shaped each colonial region: New England fished and traded, the Middle colonies farmed grain, and the South grew cash crops on plantations worked by enslaved people.",
+  "homework": "Make a chart comparing the three colonial regions: climate, jobs and one colony from each. Add a small drawing for each region.",
+  "glossary": {
+   "colony": "A settlement ruled by a faraway country.",
+   "region": "An area with shared features.",
+   "breadbasket": "A region that grows a lot of grain.",
+   "plantation": "A large farm, often worked by enslaved people.",
+   "cash crop": "A crop grown to sell.",
+   "economy": "How people earn a living and trade."
+  },
+  "whys": [
+   "Geography explains why people lived and worked differently.",
+   "These differences shaped American history for centuries.",
+   "Our own state's past is part of the Southern colonies' story."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you lived where the soil was rocky and winters were long, how would you make a living?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Fishing and trading! That's exactly what New Englanders did.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Colonial regions",
+     "lines": [
+      "New England: rocky soil, fishing, shipbuilding",
+      "Middle: rich soil, wheat, 'breadbasket'",
+      "Southern: warm, plantations, tobacco, rice, indigo"
+     ]
+    }
+   },
+   {
+    "say": "Each region's land and climate shaped its jobs. That's geography at work.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "South Carolina",
+     "lines": [
+      "Southern colony",
+      "Rice and indigo in the Lowcountry",
+      "Forced labor of enslaved Africans",
+      "Port of Charles Town"
+     ]
+    }
+   },
+   {
+    "say": "Our own South Carolina was a Southern colony. Rice grew in wet Lowcountry fields. Who did most of that hard work?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Enslaved Africans, many of whom already knew how to grow rice. Their knowledge and labor built that wealth, without pay or freedom.",
+    "mood": "stern"
+   },
+   {
+    "say": "Geography shaped the colonies, and the colonies shaped our nation.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which region was called the breadbasket?",
+    "c": [
+     "Middle colonies",
+     "New England",
+     "Southern colonies"
+    ],
+    "a": 0
+   },
+   {
+    "q": "South Carolina was part of the...",
+    "c": [
+     "Southern colonies",
+     "New England colonies",
+     "Middle colonies"
+    ],
+    "a": 0
+   },
+   {
+    "q": "New England's main jobs included...",
+    "c": [
+     "fishing and shipbuilding",
+     "growing rice",
+     "mining gold"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-history-q3-l1",
+  "subject": "history",
+  "title": "The Declaration of Independence",
+  "blurb": "Why the colonies broke away and what they believed.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-history-q3",
+  "standards": [
+   "D2.Civ.3-5",
+   "D2.His.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Patriots, on July 4, 1776, leaders from 13 colonies announced to the world that they were free from Britain. Today we read the big ideas of the Declaration of Independence.",
+  "points": [
+   "Colonists were angry about taxes passed by Britain's Parliament, where they had no representatives",
+   "Their slogan was 'no taxation without representation'",
+   "Thomas Jefferson wrote most of the Declaration, adopted on July 4, 1776",
+   "It says all men are created equal with rights to life, liberty and the pursuit of happiness",
+   "Those rights did not apply to everyone then, including enslaved people and women, and Americans have worked to expand them ever since"
+  ],
+  "examples": [
+   "The Stamp Act of 1765 taxed newspapers, legal papers and playing cards.",
+   "In the Boston Tea Party of 1773, colonists dumped British tea into Boston Harbor to protest a tax.",
+   "Four South Carolinians signed the Declaration, including Edward Rutledge and Thomas Heyward Jr."
+  ],
+  "wrap": "The Declaration of Independence explained why the colonies broke from Britain and stated that people have rights to life, liberty and the pursuit of happiness.",
+  "homework": "Write the phrase 'life, liberty and the pursuit of happiness' and explain in three sentences what it means to you today.",
+  "glossary": {
+   "declaration": "An official announcement.",
+   "independence": "Freedom from control by others.",
+   "representation": "Having someone speak and vote for you in government.",
+   "liberty": "Freedom.",
+   "patriot": "A colonist who supported independence.",
+   "parliament": "Britain's lawmaking body."
+  },
+  "whys": [
+   "The Declaration's ideas still guide our country.",
+   "It explains why the colonies chose to fight.",
+   "Knowing who was left out helps us understand the fight for equal rights."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If someone made rules for you and charged you money, but you never got a vote, how would you feel?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Unfair! That's how many colonists felt about British taxes.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Road to independence",
+     "lines": [
+      "1765: Stamp Act",
+      "1773: Boston Tea Party",
+      "1775: Lexington and Concord",
+      "July 4, 1776: Declaration adopted"
+     ]
+    }
+   },
+   {
+    "say": "Their slogan was 'no taxation without representation.' They wanted a say.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Big ideas",
+     "lines": [
+      "All men are created equal",
+      "Rights: life, liberty, pursuit of happiness",
+      "Government should protect rights",
+      "People can change an unfair government"
+     ]
+    }
+   },
+   {
+    "say": "Thomas Jefferson wrote that all men are created equal. Did those words apply to everyone in 1776?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No. Enslaved people and women were left out. Americans have worked for centuries to make those words true for all.",
+    "mood": "stern"
+   },
+   {
+    "say": "Four South Carolinians signed it too. The Declaration's ideas still guide us today.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Declaration of Independence was adopted on...",
+    "c": [
+     "July 4, 1776",
+     "December 25, 1800",
+     "May 23, 1788"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who wrote most of the Declaration?",
+    "c": [
+     "Thomas Jefferson",
+     "George Washington",
+     "Abraham Lincoln"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'No taxation without representation' meant colonists wanted...",
+    "c": [
+     "a vote in the laws that taxed them",
+     "no government at all",
+     "more tea"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g5-history-q4-l1",
+  "subject": "history",
+  "title": "The Constitution and the Bill of Rights",
+  "blurb": "The plan for our government and the rights it protects.",
+  "grade": "5",
+  "grades": "5",
+  "band": 1,
+  "unit": "g5-history-q4",
+  "standards": [
+   "D2.Civ.3-5",
+   "D2.Eco.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Citizens, after the Revolution, the new country needed a plan for its government. Today we learn about the Constitution, written in 1787, and the Bill of Rights added in 1791.",
+  "points": [
+   "The Articles of Confederation made the national government too weak",
+   "In 1787, leaders met in Philadelphia and wrote the Constitution",
+   "The Constitution created three branches: legislative, executive and judicial",
+   "Checks and balances let each branch limit the others",
+   "The Bill of Rights, the first 10 amendments, was added in 1791 to protect individual rights"
+  ],
+  "examples": [
+   "The First Amendment protects freedom of speech, religion, press, assembly and petition.",
+   "The President can veto a law, and Congress can override a veto with a two-thirds vote: checks and balances.",
+   "The Constitution was signed on September 17, 1787, now celebrated as Constitution Day."
+  ],
+  "wrap": "The Constitution set up a government of three branches that check each other, and the Bill of Rights protects the freedoms of every citizen.",
+  "homework": "Choose one right from the Bill of Rights. Draw a picture of someone using it and write two sentences explaining why it matters.",
+  "glossary": {
+   "constitution": "A written plan for a government.",
+   "amendment": "A change or addition to the Constitution.",
+   "bill of rights": "The first ten amendments, which protect individual rights.",
+   "checks and balances": "A system that lets each branch limit the others.",
+   "veto": "To reject a bill."
+  },
+  "whys": [
+   "The Constitution is still the plan for our government today.",
+   "Checks and balances prevent any one branch from becoming too powerful.",
+   "The Bill of Rights protects freedoms we use every day."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine a team where no one is in charge and no one can make the rules stick. Would it work?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not well! That was the problem with the Articles of Confederation. So in 1787, leaders wrote a new plan.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Constitution, 1787",
+     "lines": [
+      "Legislative: Congress makes laws",
+      "Executive: President carries out laws",
+      "Judicial: Courts decide what laws mean",
+      "Checks and balances"
+     ]
+    }
+   },
+   {
+    "say": "Each branch can limit the others. The President can veto a law. Congress can override with two-thirds of the votes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Bill of Rights, 1791",
+     "lines": [
+      "1st: speech, religion, press, assembly, petition",
+      "4th: no unreasonable searches",
+      "6th: right to a fair and speedy trial",
+      "First 10 amendments"
+     ]
+    }
+   },
+   {
+    "say": "Which right from the First Amendment do you use every day?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Freedom of speech! Even saying your opinion in class is protected.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "The Constitution is more than 230 years old, and it still guides our country.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Constitution was written in...",
+    "c": [
+     "1787",
+     "1492",
+     "1865"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Bill of Rights is the first ___ amendments.",
+    "c": [
+     "10",
+     "3",
+     "50"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which branch makes laws?",
+    "c": [
+     "legislative",
+     "executive",
+     "judicial"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

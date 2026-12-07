@@ -1,1 +1,2108 @@
-[]
+[
+ {
+  "id": "g4-math-q1-l1",
+  "subject": "math",
+  "title": "Place value to a million",
+  "blurb": "Each place is ten times the place to its right.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-math-q1",
+  "standards": [
+   "4.NBT.1–4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Mathematicians, today we work with really big numbers, all the way to one million! The secret to reading any big number is place value.",
+  "points": [
+   "Our number system uses ten digits, 0 through 9",
+   "Each place is 10 times the value of the place to its right",
+   "Commas split big numbers into groups of three: thousands and ones",
+   "A digit's value depends on its place: the 4 in 4,000 is worth four thousand",
+   "Compare numbers by starting at the greatest place"
+  ],
+  "examples": [
+   "In 352,817, the 5 is in the ten thousands place, so it is worth 50,000.",
+   "10 hundreds make 1 thousand, and 10 thousands make 1 ten thousand.",
+   "To compare 48,215 and 48,512, look at the hundreds: 2 is less than 5, so 48,215 < 48,512."
+  ],
+  "wrap": "Every place is ten times the place to its right, and a digit's value depends on where it sits.",
+  "homework": "Find a big number at home, like a car's mileage or a population fact. Write it in standard, expanded and word form.",
+  "glossary": {
+   "digit": "One of the symbols 0 through 9.",
+   "place value": "The value of a digit based on where it is in a number.",
+   "expanded form": "A number written as a sum of each digit's value.",
+   "standard form": "A number written with digits, like 45,120.",
+   "period": "A group of three places, like the thousands."
+  },
+  "whys": [
+   "Place value lets just ten digits name any number.",
+   "Knowing each place is ten times bigger helps with multiplying and dividing.",
+   "Comparing from the greatest place is the fastest way to see which number is bigger."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "About 9,000 people live in Beaufort. Charleston has about 150,000. How would we read even bigger numbers?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "With place value! Each place has a name and a value.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Place value chart",
+     "lines": [
+      "hundred thousands | ten thousands | thousands",
+      "hundreds | tens | ones",
+      "352,817 = 300,000 + 50,000 + 2,000 + 800 + 10 + 7"
+     ]
+    }
+   },
+   {
+    "say": "Here is the big idea. Each place is ten times the place to its right. Ten ones make a ten, ten tens make a hundred, and so on.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Comparing",
+     "lines": [
+      "48,215 vs 48,512",
+      "Same ten thousands and thousands",
+      "Hundreds: 2 < 5",
+      "So 48,215 < 48,512"
+     ]
+    }
+   },
+   {
+    "say": "What is the value of the 5 in 352,817?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Fifty thousand! It sits in the ten thousands place.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Big numbers are easy when you know the places.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the value of the 7 in 274,031?",
+    "c": [
+     "7,000",
+     "70,000",
+     "700"
+    ],
+    "a": 1
+   },
+   {
+    "q": "10 hundreds equal...",
+    "c": [
+     "1 thousand",
+     "10 thousands",
+     "1 hundred"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is greater?",
+    "c": [
+     "63,409",
+     "63,490",
+     "they are equal"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g4-math-q2-l1",
+  "subject": "math",
+  "title": "The area model for big multiplication",
+  "blurb": "Break numbers apart to multiply them easily.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-math-q2",
+  "standards": [
+   "4.NBT.5–6",
+   "4.OA.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Mathematicians, how would you solve 23 times 14 in your head? It seems hard, but today we learn a trick: break the numbers apart and use a rectangle.",
+  "points": [
+   "Break each number into tens and ones: 23 = 20 + 3",
+   "Draw a rectangle and split it into parts, one for each pair",
+   "Multiply each part, then add the partial products",
+   "The area model works because of the distributive property",
+   "Check with an estimate: 23 x 14 is about 20 x 15 = 300"
+  ],
+  "examples": [
+   "23 x 14: 20 x 10 = 200, 20 x 4 = 80, 3 x 10 = 30, 3 x 4 = 12; total 322.",
+   "4 x 156: 4 x 100 = 400, 4 x 50 = 200, 4 x 6 = 24; total 624.",
+   "A theater has 32 rows of 25 seats: 30 x 25 = 750 and 2 x 25 = 50, so 800 seats."
+  ],
+  "wrap": "Break numbers into tens and ones, multiply each part, and add the partial products.",
+  "homework": "Use the area model to solve 34 x 12 and 5 x 243. Check each answer with an estimate.",
+  "glossary": {
+   "partial product": "The answer to one part of a multiplication problem.",
+   "area model": "A rectangle split into parts to show multiplication.",
+   "distributive property": "Multiplying a sum by multiplying each part and adding.",
+   "estimate": "A close guess using rounded numbers.",
+   "factor": "A number being multiplied."
+  },
+  "whys": [
+   "Small pieces are easier to multiply than big numbers.",
+   "The rectangle helps us keep track of every part.",
+   "Estimating catches mistakes before they become problems."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A Beaufort school orders 23 boxes of pencils with 14 pencils in each box. How could we find the total?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "We need 23 times 14. Let's make it easier by breaking the numbers apart.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "23 x 14 area model",
+     "lines": [
+      "20 x 10 = 200",
+      "20 x 4 = 80",
+      "3 x 10 = 30",
+      "3 x 4 = 12",
+      "200 + 80 + 30 + 12 = 322"
+     ]
+    }
+   },
+   {
+    "say": "Each box in the rectangle is a small, friendly problem. We add the partial products at the end.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Does 322 make sense? Let's estimate: about 20 times 15.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Three hundred! Our answer, 322, is close, so it makes sense.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Steps",
+     "lines": [
+      "1. Break into tens and ones",
+      "2. Draw and fill the rectangle",
+      "3. Multiply each part",
+      "4. Add partial products",
+      "5. Check with an estimate"
+     ]
+    }
+   },
+   {
+    "say": "You just multiplied two two-digit numbers. Great work!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "23 x 14 split into parts: which is NOT a partial product?",
+    "c": [
+     "20 x 10",
+     "3 x 4",
+     "23 + 14"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is 4 x 156?",
+    "c": [
+     "604",
+     "624",
+     "644"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A good estimate for 31 x 19 is...",
+    "c": [
+     "30 x 20 = 600",
+     "3 x 2 = 6",
+     "31 + 19 = 50"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-math-q3-l1",
+  "subject": "math",
+  "title": "Fractions become decimals",
+  "blurb": "Tenths and hundredths can be written as decimals.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-math-q3",
+  "standards": [
+   "4.NF.1–4",
+   "4.NF.5–7"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Mathematicians, you see decimals every day on price tags and stopwatches. Today we discover that decimals are just a new way of writing tenths and hundredths.",
+  "points": [
+   "A tenth is 1 of 10 equal parts; a hundredth is 1 of 100 equal parts",
+   "3/10 can be written as the decimal 0.3",
+   "45/100 can be written as 0.45",
+   "Tenths are equivalent to hundredths: 3/10 = 30/100 = 0.30",
+   "Compare decimals place by place, starting with the tenths"
+  ],
+  "examples": [
+   "A dollar has 100 cents, so 25 cents is 25/100 of a dollar, or $0.25.",
+   "A 10-by-10 grid with 7 squares shaded shows 7/100 = 0.07.",
+   "0.5 is greater than 0.45 because 5 tenths is more than 4 tenths."
+  ],
+  "wrap": "Decimals are fractions with denominators of 10 or 100 written in place value, and we compare them starting with the tenths.",
+  "homework": "Find three prices at home or in an ad. Write each cents amount as a fraction of a dollar and as a decimal.",
+  "glossary": {
+   "decimal": "A number with a decimal point that shows parts of a whole.",
+   "tenth": "One of ten equal parts.",
+   "hundredth": "One of one hundred equal parts.",
+   "decimal point": "The dot that separates whole numbers from parts.",
+   "equivalent": "Having the same value."
+  },
+  "whys": [
+   "Decimals make money and measurements easy to write.",
+   "Decimals and fractions are two names for the same amounts.",
+   "Comparing tenths first works because tenths are bigger than hundredths."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a snack costs 75 cents, how much of a dollar is that?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "75 out of 100 cents! That is 75 hundredths, and we write it as 0.75.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fractions and decimals",
+     "lines": [
+      "3/10 = 0.3",
+      "45/100 = 0.45",
+      "7/100 = 0.07",
+      "3/10 = 30/100 = 0.30"
+     ]
+    }
+   },
+   {
+    "say": "Look at this grid of 100 squares. Each square is one hundredth. A whole row of ten squares is one tenth.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Comparing decimals",
+     "lines": [
+      "0.5 vs 0.45",
+      "Tenths: 5 > 4",
+      "So 0.5 > 0.45"
+     ]
+    }
+   },
+   {
+    "say": "Which is greater, 0.5 or 0.45?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "0.5! Five tenths beats four tenths, even though 45 looks bigger. Always start with the tenths.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Fractions and decimals are partners: two names for the same amount.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "6/10 as a decimal is...",
+    "c": [
+     "0.06",
+     "0.6",
+     "6.0"
+    ],
+    "a": 1
+   },
+   {
+    "q": "0.28 means...",
+    "c": [
+     "28 hundredths",
+     "28 tenths",
+     "2 and 8"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is greater?",
+    "c": [
+     "0.7",
+     "0.65",
+     "they are equal"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-math-q4-l1",
+  "subject": "math",
+  "title": "Angles: measuring the turn",
+  "blurb": "Acute, right and obtuse angles measured in degrees.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-math-q4",
+  "standards": [
+   "4.MD.1–3",
+   "4.MD.5–7",
+   "4.G.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Architects, today we look at corners and turns. Angles are everywhere, from the hands on a clock to the roof of a house, and we can measure them in degrees.",
+  "points": [
+   "An angle is made by two rays that share an endpoint called the vertex",
+   "Angles are measured in degrees with a protractor",
+   "A right angle measures exactly 90 degrees, like the corner of paper",
+   "An acute angle is less than 90 degrees; an obtuse angle is more than 90 but less than 180",
+   "A straight angle measures 180 degrees"
+  ],
+  "examples": [
+   "The corner of a book is a right angle: 90 degrees.",
+   "Clock hands at 2:00 make an acute angle of 60 degrees.",
+   "A partly open laptop screen leaning back might make an obtuse angle of about 120 degrees."
+  ],
+  "wrap": "Angles measure turns in degrees: acute is less than 90, right is exactly 90, and obtuse is between 90 and 180.",
+  "homework": "Find five angles at home. Sketch each one and label it acute, right or obtuse.",
+  "glossary": {
+   "angle": "Two rays that share an endpoint.",
+   "vertex": "The point where two rays meet.",
+   "degree": "The unit used to measure angles.",
+   "protractor": "A tool for measuring angles.",
+   "acute angle": "An angle less than 90 degrees.",
+   "obtuse angle": "An angle greater than 90 and less than 180 degrees.",
+   "right angle": "An angle of exactly 90 degrees."
+  },
+  "whys": [
+   "Builders need exact angles so walls stand straight.",
+   "Knowing 90 degrees gives us a benchmark to compare all other angles.",
+   "Degrees let everyone measure turns the same way."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Make an L with your thumb and pointer finger. What do you notice about that corner?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It is a square corner, a right angle! It measures exactly 90 degrees.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Kinds of angles",
+     "lines": [
+      "Acute: less than 90 degrees",
+      "Right: exactly 90 degrees",
+      "Obtuse: more than 90, less than 180",
+      "Straight: 180 degrees"
+     ]
+    }
+   },
+   {
+    "say": "An angle is two rays that meet at a point called the vertex. We measure how far apart they open, in degrees.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Using a protractor",
+     "lines": [
+      "1. Put the center on the vertex",
+      "2. Line up one ray with 0",
+      "3. Read where the other ray crosses"
+     ]
+    }
+   },
+   {
+    "say": "At 2:00, the clock hands make an angle. Is it acute, right or obtuse?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Acute! It is 60 degrees, smaller than a right angle.",
+    "mood": "joy"
+   },
+   {
+    "say": "Now you can measure any turn in the world.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An angle of 45 degrees is...",
+    "c": [
+     "acute",
+     "right",
+     "obtuse"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A right angle measures...",
+    "c": [
+     "45 degrees",
+     "90 degrees",
+     "180 degrees"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which tool measures angles?",
+    "c": [
+     "ruler",
+     "protractor",
+     "scale"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g4-ela-q1-l1",
+  "subject": "ela",
+  "title": "Summary and theme",
+  "blurb": "Tell what happened in a few sentences, then find the lesson.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-ela-q1",
+  "standards": [
+   "RL.4.2",
+   "W.4.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, a summary tells the most important events of a story in just a few sentences. The theme is the lesson the story teaches. Today we practice both.",
+  "points": [
+   "A summary tells only the most important events, in order and in your own words",
+   "Somebody-Wanted-But-So-Then is a frame that helps you summarize",
+   "A theme is the message or lesson of a story, stated as a sentence",
+   "Find the theme by looking at how the main character changes and what they learn",
+   "Support your theme with evidence from the text"
+  ],
+  "examples": [
+   "The Ant and the Grasshopper summary: The grasshopper wanted to play all summer, but winter came, so he had no food, then he asked the ant for help.",
+   "Theme of The Ant and the Grasshopper: It is wise to prepare for the future.",
+   "A topic is one word, like friendship; a theme is a sentence, like 'True friends stick together in hard times.'"
+  ],
+  "wrap": "A summary tells what happened in a few sentences; a theme tells what the story teaches.",
+  "homework": "Choose a book, movie or fable. Write a Somebody-Wanted-But-So-Then summary and one sentence stating its theme.",
+  "glossary": {
+   "summary": "A short telling of the most important events.",
+   "theme": "The message or lesson of a story.",
+   "evidence": "Details from the text that support an idea.",
+   "sequence": "The order in which events happen.",
+   "fable": "A short story that teaches a lesson, often with animals."
+  },
+  "whys": [
+   "Summaries help us remember and share what we read.",
+   "Themes connect stories to our own lives.",
+   "Evidence proves our theme is based on the story, not a guess."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If your friend asked what a movie was about, would you tell them every single scene?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! You would tell the most important parts. That is a summary.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Summary frame",
+     "lines": [
+      "Somebody (character)",
+      "Wanted (goal)",
+      "But (problem)",
+      "So (what they did)",
+      "Then (how it ended)"
+     ]
+    }
+   },
+   {
+    "say": "Let's try The Ant and the Grasshopper. The grasshopper wanted to play all summer, but winter came with no food, so he begged the ant, then he learned his lesson.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Theme",
+     "lines": [
+      "Theme = the lesson, as a sentence",
+      "Topic: preparing",
+      "Theme: It is wise to prepare for the future.",
+      "Evidence: the ant had food all winter"
+     ]
+    }
+   },
+   {
+    "say": "What lesson does the grasshopper learn?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "To get ready for hard times! That message is the theme.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Summary tells what happened; theme tells why it matters.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A summary should include...",
+    "c": [
+     "every detail",
+     "the most important events",
+     "only the ending"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a theme?",
+    "c": [
+     "kindness",
+     "Being kind makes others want to help you.",
+     "a fox and a crow"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In Somebody-Wanted-But-So-Then, 'But' tells the...",
+    "c": [
+     "problem",
+     "setting",
+     "title"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-ela-q2-l1",
+  "subject": "ela",
+  "title": "Firsthand and secondhand accounts",
+  "blurb": "Compare an eyewitness telling with a report written later.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-ela-q2",
+  "standards": [
+   "RI.4.5–6",
+   "W.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians and reporters, when something happens, some people tell about it because they were there, and some tell about it later. Today we compare these two kinds of accounts.",
+  "points": [
+   "A firsthand account is told by someone who was there, using I and we",
+   "A secondhand account is told by someone who learned about it from others or from research",
+   "Firsthand accounts share feelings and details only an eyewitness knows",
+   "Secondhand accounts often give the bigger picture, facts and dates",
+   "Reading both gives the most complete understanding"
+  ],
+  "examples": [
+   "A diary written during a hurricane by a girl in Beaufort is a firsthand account.",
+   "An encyclopedia article about the same hurricane is a secondhand account.",
+   "An astronaut's interview about walking on the moon is firsthand; a textbook chapter on the moon landing is secondhand."
+  ],
+  "wrap": "Firsthand accounts give us what it felt like to be there; secondhand accounts give us the bigger picture.",
+  "homework": "Ask a family member about an event they lived through. Write their firsthand account, then write two sentences explaining how a textbook might describe it differently.",
+  "glossary": {
+   "account": "A description of an event.",
+   "firsthand": "Told by someone who saw or experienced it.",
+   "secondhand": "Told by someone who learned about it from others.",
+   "eyewitness": "A person who saw something happen.",
+   "perspective": "The way someone sees an event."
+  },
+  "whys": [
+   "Comparing accounts helps us find the truth.",
+   "Firsthand accounts show feelings and small details.",
+   "Secondhand accounts help us understand facts, causes and results."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you were at a big parade, and your cousin only read about it, who could tell the story better?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Both can help! You can tell what it felt like. Your cousin's article might have facts you missed.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Two kinds of accounts",
+     "lines": [
+      "Firsthand: I was there (I, we, feelings)",
+      "Secondhand: I learned about it (facts, dates)",
+      "Read both for the full story"
+     ]
+    }
+   },
+   {
+    "say": "Listen: 'The wind howled all night, and I hugged my dog under the table.' Is this firsthand or secondhand?",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Firsthand! The writer says I, and shares feelings.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Compare",
+     "lines": [
+      "Firsthand diary: wind howled, I was scared",
+      "Secondhand article: winds of 100 mph, 3,000 homes damaged",
+      "Same event, different focus"
+     ]
+    }
+   },
+   {
+    "say": "The article gives numbers and the big picture. The diary gives the feeling. Together they tell the whole story.",
+    "mood": "smile"
+   },
+   {
+    "say": "Great readers ask: who is telling this, and were they there?",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A letter written by a soldier during a battle is...",
+    "c": [
+     "firsthand",
+     "secondhand",
+     "fiction"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Secondhand accounts often include...",
+    "c": [
+     "only feelings",
+     "facts and the bigger picture",
+     "nothing true"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which word often signals a firsthand account?",
+    "c": [
+     "I",
+     "they",
+     "it"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-ela-q3-l1",
+  "subject": "ela",
+  "title": "Same story, different cultures",
+  "blurb": "Compare themes in folktales from around the world.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-ela-q3",
+  "standards": [
+   "W.4.1",
+   "RL.4.9"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Story lovers, people all over the world tell stories that sound surprisingly alike. Today we compare folktales from different cultures and find the themes they share.",
+  "points": [
+   "Folktales are stories passed down by telling them out loud",
+   "Many cultures have similar stories, like Cinderella tales",
+   "A pattern of events is how the story unfolds, such as a test, a helper and a reward",
+   "Stories from different cultures can share a theme, like kindness is rewarded",
+   "Compare the characters, setting, events and theme in a chart"
+  ],
+  "examples": [
+   "Yeh-Shen from China and Cinderella from Europe both feature a kind girl, a lost shoe and a reward.",
+   "Brer Rabbit trickster tales came to the Lowcountry through Gullah storytellers with African roots.",
+   "Anansi the spider from West African stories is a trickster, like Brer Rabbit, who wins by being clever."
+  ],
+  "wrap": "Folktales from different cultures often share patterns of events and themes, showing how much people everywhere have in common.",
+  "homework": "Ask a family member to tell you a story they heard as a child. Write its theme and compare it to one folktale from class.",
+  "glossary": {
+   "folktale": "A story passed down by telling it aloud.",
+   "culture": "The way of life and beliefs of a group of people.",
+   "trickster": "A clever character who uses tricks to win.",
+   "theme": "The message or lesson of a story.",
+   "pattern of events": "The order and type of events in a story."
+  },
+  "whys": [
+   "Comparing stories shows what people around the world value.",
+   "Recognizing patterns helps us predict and understand stories.",
+   "Gullah tales are part of our own Lowcountry heritage."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Raise your hand if you know a story about a girl who loses a shoe and marries a prince.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Cinderella! But did you know there are hundreds of Cinderella stories from all over the world?",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Yeh-Shen vs Cinderella",
+     "lines": [
+      "Both: kind girl treated unfairly",
+      "Both: magic helper (fish bones / fairy godmother)",
+      "Both: lost shoe leads to a reward",
+      "Theme: kindness is rewarded"
+     ]
+    }
+   },
+   {
+    "say": "Yeh-Shen comes from China and is more than a thousand years old. Look how many things match!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Tricksters",
+     "lines": [
+      "Anansi the spider: West Africa",
+      "Brer Rabbit: Gullah tales of the Lowcountry",
+      "Both small, both clever",
+      "Theme: brains can beat strength"
+     ]
+    }
+   },
+   {
+    "say": "Here in the Lowcountry, Gullah storytellers kept Brer Rabbit stories alive. Why might a small, clever hero be important in those stories?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great thinking! He shows that being smart can beat being big and strong.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Different places, shared themes. Stories connect us all.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A folktale is...",
+    "c": [
+     "a story passed down by telling it aloud",
+     "a science report",
+     "a newspaper article"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What do Anansi and Brer Rabbit have in common?",
+    "c": [
+     "they are both tricksters",
+     "they are both giants",
+     "they both live in space"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A shared theme of many Cinderella stories is...",
+    "c": [
+     "kindness is rewarded",
+     "never wear shoes",
+     "always stay home"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-ela-q4-l1",
+  "subject": "ela",
+  "title": "Poems, plays and stories",
+  "blurb": "How poetry, drama and prose are built differently.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-ela-q4",
+  "standards": [
+   "W.4.7–9",
+   "RL.4.5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, a poem, a play and a story are built in different ways, like a house, a boat and a treehouse are all made of wood but look nothing alike. Today we learn their parts.",
+  "points": [
+   "Prose is ordinary writing in sentences and paragraphs, like most stories",
+   "Poetry is written in lines called verse, grouped in stanzas",
+   "Poems often use rhythm, rhyme and figurative language",
+   "Drama is a story meant to be performed, with a cast of characters",
+   "Plays use dialogue and stage directions that tell actors what to do"
+  ],
+  "examples": [
+   "A poem stanza: 'The tide rolls in, the tide rolls out, / the marsh grass waves and turns about.'",
+   "Stage direction: (ROSA tiptoes to the door and peeks outside.)",
+   "Prose: Rosa tiptoed to the door and peeked outside to see if the storm had passed."
+  ],
+  "wrap": "Prose uses sentences and paragraphs, poetry uses lines and stanzas, and drama uses a cast, dialogue and stage directions.",
+  "homework": "Write a four-line poem about the beach or the marsh, then rewrite the same idea as two sentences of prose.",
+  "glossary": {
+   "prose": "Ordinary writing in sentences and paragraphs.",
+   "verse": "Writing arranged in lines, as in a poem.",
+   "stanza": "A group of lines in a poem.",
+   "dialogue": "The words characters speak.",
+   "stage directions": "Instructions in a play that tell actors how to move or speak.",
+   "cast": "The list of characters in a play."
+  },
+  "whys": [
+   "Knowing the parts helps us read each kind of writing well.",
+   "Stage directions help actors bring a story to life.",
+   "Poems pack big feelings into few words."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What is different about reading a poem, a play and a chapter book?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great noticing! They look different on the page because they are built differently.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three kinds of writing",
+     "lines": [
+      "Prose: sentences and paragraphs",
+      "Poetry: lines (verse) in stanzas",
+      "Drama: cast, dialogue, stage directions"
+     ]
+    }
+   },
+   {
+    "say": "Listen to this stanza: The tide rolls in, the tide rolls out, the marsh grass waves and turns about.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Which words rhyme?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Out and about! Rhyme and rhythm make poems musical.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Reading a play",
+     "lines": [
+      "ROSA: Is the storm over?",
+      "(ROSA tiptoes to the door.)",
+      "Words in parentheses = stage directions"
+     ]
+    }
+   },
+   {
+    "say": "In a play, stage directions are not read aloud. They tell the actor what to do. Let's act this one out together!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A group of lines in a poem is called a...",
+    "c": [
+     "stanza",
+     "chapter",
+     "cast"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Stage directions tell...",
+    "c": [
+     "actors how to move or speak",
+     "the theme",
+     "the page number"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Prose is written in...",
+    "c": [
+     "sentences and paragraphs",
+     "only rhymes",
+     "stage directions"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-science-q1-l1",
+  "subject": "science",
+  "title": "Speed, energy and collisions",
+  "blurb": "Faster objects carry more energy, and collisions pass it on.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-science-q1",
+  "standards": [
+   "4-PS3-1 to 4-PS3-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, a slow-rolling ball barely moves a block, but a fast one sends it flying. Why? Today we investigate how speed and energy are connected.",
+  "points": [
+   "Energy is the ability to make things move or change",
+   "Moving objects have energy of motion",
+   "The faster an object moves, the more energy it has",
+   "When objects collide, energy transfers from one to another",
+   "Some energy in a collision changes into sound and heat"
+  ],
+  "examples": [
+   "A ball rolled from high on a ramp moves faster and knocks a cup farther than a ball from low on the ramp.",
+   "When two bumper cars crash, energy passes from one car to the other.",
+   "The crack of a bat hitting a baseball is energy changing into sound."
+  ],
+  "wrap": "Faster objects have more energy, and in a collision energy moves between objects and changes into sound and heat.",
+  "homework": "Roll a ball down a ramp made from a book from two different heights. Measure how far it pushes a paper cup each time and write what you notice.",
+  "glossary": {
+   "energy": "The ability to make things move or change.",
+   "speed": "How fast something moves.",
+   "collision": "When objects crash into each other.",
+   "transfer": "To move from one place or object to another.",
+   "motion": "A change in position."
+  },
+  "whys": [
+   "Understanding energy helps engineers build safer cars.",
+   "Seeing energy transfer explains everyday events like crashes and sounds.",
+   "Measuring results lets us find patterns instead of guessing."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I roll a ball gently into a cup, and then roll it really fast, what will happen differently?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Let's test it! The fast ball pushes the cup much farther.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Speed and energy",
+     "lines": [
+      "Moving objects have energy",
+      "Faster = more energy",
+      "Ramp higher = ball faster"
+     ]
+    }
+   },
+   {
+    "say": "A faster ball carries more energy, so it can do more work, like pushing a cup.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Collisions",
+     "lines": [
+      "Energy moves from one object to another",
+      "Some becomes sound (crash!)",
+      "Some becomes heat"
+     ]
+    }
+   },
+   {
+    "say": "When the ball hits the cup, energy moves from the ball into the cup. Did you hear a sound?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes! Some energy turned into sound. Energy never disappears; it moves and changes.",
+    "mood": "joy"
+   },
+   {
+    "say": "Next we will measure how far the cup moves at different heights and look for a pattern.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which ball has more energy?",
+    "c": [
+     "a slow ball",
+     "a fast ball",
+     "a ball sitting still"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In a collision, energy...",
+    "c": [
+     "disappears",
+     "transfers between objects",
+     "only stays in one object"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The crash sound in a collision shows energy changing into...",
+    "c": [
+     "sound",
+     "water",
+     "light only"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-science-q2-l1",
+  "subject": "science",
+  "title": "Waves and secret codes",
+  "blurb": "Waves move energy, and patterns can send messages.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-science-q2",
+  "standards": [
+   "4-PS4-1",
+   "4-PS4-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, ocean waves roll onto our beaches, and sound waves carry our voices. Today we learn the parts of a wave and how patterns can carry secret messages.",
+  "points": [
+   "A wave is a pattern of motion that carries energy",
+   "Amplitude is the height of a wave from its resting position",
+   "Wavelength is the distance from one wave peak to the next",
+   "Waves can make objects move, like a boat bobbing on water",
+   "Patterns like Morse code or the 0s and 1s of computers carry information"
+  ],
+  "examples": [
+   "A boat in the Beaufort River bobs up and down as waves pass, but does not travel with them.",
+   "In Morse code, SOS is three short, three long, three short signals.",
+   "Computers send messages as long strings of 0s and 1s called binary."
+  ],
+  "wrap": "Waves carry energy through patterns of motion, and people use patterns to send information across distances.",
+  "homework": "Make up your own code of claps or flashlight blinks for five words. Send a message to a family member and see if they can decode it.",
+  "glossary": {
+   "wave": "A repeating motion that carries energy.",
+   "amplitude": "The height of a wave from its middle position.",
+   "wavelength": "The distance from one peak to the next.",
+   "peak": "The highest point of a wave.",
+   "code": "A system of signals that stand for letters or words.",
+   "binary": "A code that uses only 0s and 1s."
+  },
+  "whys": [
+   "Understanding waves helps us predict tides, sound and surf.",
+   "Codes let people send messages fast and far.",
+   "Every phone call and text uses patterns to send information."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you drop a pebble in a pond, what happens to the water?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Ripples spread out! Those ripples are waves carrying energy.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Parts of a wave",
+     "lines": [
+      "Peak: the top",
+      "Trough: the bottom",
+      "Amplitude: height from the middle",
+      "Wavelength: peak to peak"
+     ]
+    }
+   },
+   {
+    "say": "A bigger amplitude means more energy, like big storm waves crashing on the beach.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Here is a surprise: a boat on a wave bobs up and down, but the wave does not carry it away. Waves move energy, not the water itself.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sending messages",
+     "lines": [
+      "Morse code: dots and dashes",
+      "SOS = ... --- ...",
+      "Computers: binary, 0s and 1s"
+     ]
+    }
+   },
+   {
+    "say": "Listen to my claps: short, short, short, long, long, long, short, short, short. What message is that?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "SOS, a call for help! Patterns can carry messages.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The distance from one peak to the next is the...",
+    "c": [
+     "amplitude",
+     "wavelength",
+     "trough"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Waves carry...",
+    "c": [
+     "energy",
+     "only sand",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Binary code uses...",
+    "c": [
+     "0s and 1s",
+     "colors",
+     "pictures only"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-science-q3-l1",
+  "subject": "science",
+  "title": "How we see: light and the eye",
+  "blurb": "Light bounces off objects and into our eyes.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-science-q3",
+  "standards": [
+   "4-PS4-2",
+   "4-LS1-1",
+   "4-LS1-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, close your eyes in a dark closet and you cannot see a thing. Why? Today we discover the path light takes so that we can see.",
+  "points": [
+   "We see objects when light reflects off them and enters our eyes",
+   "Light travels in straight lines from a source, like the Sun or a lamp",
+   "Light enters the eye through the pupil",
+   "The eye sends signals along nerves to the brain, which makes sense of them",
+   "Without light, we cannot see objects, even if our eyes are open"
+  ],
+  "examples": [
+   "Sunlight hits an apple, bounces off and travels into your eye, so you see the apple.",
+   "In a dark room, there is no light to reflect, so nothing can be seen.",
+   "A mirror reflects light very well, so you can see your face in it."
+  ],
+  "wrap": "Light travels from a source, reflects off objects and enters our eyes, and our brain turns the signal into what we see.",
+  "homework": "Draw a diagram with arrows showing light traveling from a lamp to a book and into your eye. Label the source, the object and the eye.",
+  "glossary": {
+   "reflect": "To bounce off a surface.",
+   "light source": "Something that gives off its own light.",
+   "pupil": "The opening in the eye that lets light in.",
+   "nerve": "A pathway that carries signals to and from the brain.",
+   "senses": "Sight, hearing, touch, taste and smell."
+  },
+  "whys": [
+   "Knowing how we see explains why we need light to read.",
+   "It helps us understand why eyes need protecting.",
+   "Senses help animals and people stay safe and find food."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you are in a room with no windows and the lights go out, can you see your hand in front of your face?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! Even with open eyes. That means seeing needs light.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The path of light",
+     "lines": [
+      "1. Light leaves a source (Sun, lamp)",
+      "2. Light reflects off an object",
+      "3. Light enters the eye through the pupil",
+      "4. Nerves carry the signal to the brain"
+     ]
+    }
+   },
+   {
+    "say": "Arrows show light traveling in straight lines from the lamp, to the apple, into your eye.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Senses and the brain",
+     "lines": [
+      "Eyes: light",
+      "Ears: sound",
+      "Skin: touch",
+      "Brain makes sense of it all"
+     ]
+    }
+   },
+   {
+    "say": "Why can we see ourselves in a mirror but not in a piece of black paper?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A mirror reflects almost all the light back! Black paper absorbs most of it.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Our senses are amazing information collectors, and the brain is the boss.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "We see an object when light...",
+    "c": [
+     "reflects off it into our eyes",
+     "comes out of our eyes",
+     "stays inside the object"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Light enters the eye through the...",
+    "c": [
+     "pupil",
+     "ear",
+     "nose"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a light source?",
+    "c": [
+     "the Sun",
+     "a book",
+     "an apple"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-science-q4-l1",
+  "subject": "science",
+  "title": "Weathering and erosion: shaping the land",
+  "blurb": "How water, wind and ice break down and move rock.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-science-q4",
+  "standards": [
+   "4-ESS1-1",
+   "4-ESS2-1",
+   "4-ESS2-2",
+   "4-ESS3-1",
+   "4-ESS3-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, the land around us is always changing, even if it is too slow to see. Today we investigate the forces that break rock apart and carry it away.",
+  "points": [
+   "Weathering is the breaking down of rock into smaller pieces",
+   "Water, ice, wind and plant roots all cause weathering",
+   "Erosion is the moving of broken rock and soil to new places",
+   "Rivers, waves and wind are powerful agents of erosion",
+   "Deposition is when moved sediment is dropped in a new place"
+  ],
+  "examples": [
+   "Water freezes in a rock crack, expands, and splits the rock: weathering by ice.",
+   "Ocean waves wash sand away from South Carolina beaches, an example of erosion.",
+   "A river slows down and drops sand and mud at its mouth, building land through deposition."
+  ],
+  "wrap": "Weathering breaks rock down, erosion carries it away and deposition drops it somewhere new, slowly reshaping the land.",
+  "homework": "Make a small hill of sand or soil outside or in a tray. Pour water on it slowly and write what happens to the hill.",
+  "glossary": {
+   "weathering": "The breaking down of rock into smaller pieces.",
+   "erosion": "The moving of rock and soil by water, wind or ice.",
+   "deposition": "The dropping of sediment in a new place.",
+   "sediment": "Bits of rock, sand and soil.",
+   "landform": "A natural feature of Earth's surface, like a hill or valley."
+  },
+  "whys": [
+   "Erosion can threaten homes on beaches and riverbanks.",
+   "Understanding these forces explains how canyons and beaches formed.",
+   "Engineers use this knowledge to protect land and buildings."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Have you ever built a sandcastle and watched the waves wash it away? What happened to the sand?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The water carried it away! That is erosion, and it shapes our whole planet.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Breaking down",
+     "lines": [
+      "Weathering = rock breaks into pieces",
+      "Ice in cracks",
+      "Plant roots",
+      "Rain and wind"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Moving and dropping",
+     "lines": [
+      "Erosion = moving the pieces",
+      "Deposition = dropping them somewhere new",
+      "Agents: rivers, waves, wind, ice"
+     ]
+    }
+   },
+   {
+    "say": "Here on our coast, waves move sand along beaches. Some islands lose sand, and other places gain it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Why might people plant sea oats on sand dunes?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Their roots hold the sand in place and slow erosion. Nature can help protect the land!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Slowly, slowly, water, wind and ice carve our world.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Breaking rock into smaller pieces is called...",
+    "c": [
+     "erosion",
+     "weathering",
+     "deposition"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Ocean waves carrying sand away is...",
+    "c": [
+     "erosion",
+     "melting",
+     "photosynthesis"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sea oats help sand dunes by...",
+    "c": [
+     "holding sand in place with roots",
+     "melting the sand",
+     "making waves bigger"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-history-q1-l1",
+  "subject": "history",
+  "title": "South Carolina's first peoples",
+  "blurb": "The Catawba, Cherokee and coastal nations of our state.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-history-q1",
+  "standards": [
+   "D2.Geo.3-5",
+   "D2.His.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians, the story of South Carolina did not begin with ships from Europe. It began thousands of years earlier with the American Indian nations who made this land their home.",
+  "points": [
+   "American Indian nations lived in South Carolina for thousands of years before Europeans arrived",
+   "Coastal peoples like the Cusabo and Yamasee fished, gathered oysters and farmed",
+   "The Catawba lived along rivers in the Piedmont and were known for pottery",
+   "The Cherokee lived in the mountains and had towns with council houses",
+   "Trade with Europeans brought new goods, but also disease and conflict, like the Yamasee War of 1715"
+  ],
+  "examples": [
+   "Catawba potters still make pottery today, a tradition thousands of years old.",
+   "Many South Carolina rivers and places have American Indian names, like the Combahee, Edisto and Congaree.",
+   "The deerskin trade sent hundreds of thousands of deerskins from Carolina to England."
+  ],
+  "wrap": "South Carolina's first peoples built rich cultures across the state, and their names and traditions are still part of our home today.",
+  "homework": "Find three South Carolina place names that come from American Indian nations. Write where each place is on a map.",
+  "glossary": {
+   "american indian nation": "A group of first peoples with its own government and culture.",
+   "archaeologist": "A scientist who studies objects left by people long ago.",
+   "council house": "A building where leaders met to make decisions.",
+   "trade": "Exchanging goods with others.",
+   "artifact": "An object made and used by people long ago."
+  },
+  "whys": [
+   "The first peoples are an important part of our state's story.",
+   "Their knowledge of the land helped later settlers survive.",
+   "Place names around us honor these nations."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The Edisto River, the Combahee River, the Congaree. Where do you think these names come from?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They come from American Indian nations who lived here long before Europeans arrived.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "First peoples of South Carolina",
+     "lines": [
+      "Coast: Cusabo, Edisto, Yamasee",
+      "Piedmont: Catawba",
+      "Mountains: Cherokee"
+     ]
+    }
+   },
+   {
+    "say": "Coastal peoples fished and gathered oysters. The Catawba made beautiful pottery, and the Cherokee built towns with council houses.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "When Europeans arrived",
+     "lines": [
+      "Trade: deerskins for cloth, tools and guns",
+      "Disease spread quickly",
+      "Conflict: Yamasee War, 1715"
+     ]
+    }
+   },
+   {
+    "say": "Trade brought new goods, but also sickness and fighting. How do you think life changed for these nations?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Very wise thinking. Many lost land and loved ones, yet nations like the Catawba still keep their traditions alive today.",
+    "mood": "smile"
+   },
+   {
+    "say": "When you see an American Indian place name, remember the people who named it.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which nation lived in South Carolina's mountains?",
+    "c": [
+     "Cherokee",
+     "Catawba",
+     "Cusabo"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Catawba are well known for their...",
+    "c": [
+     "pottery",
+     "skyscrapers",
+     "submarines"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Yamasee War happened in...",
+    "c": [
+     "1715",
+     "1865",
+     "1969"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-history-q2-l1",
+  "subject": "history",
+  "title": "From colony to state",
+  "blurb": "How Carolina became the eighth state.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-history-q2",
+  "standards": [],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians, South Carolina began as an English colony in 1670 and became the eighth state in 1788. Today we travel that path and meet the people who shaped it.",
+  "points": [
+   "In 1670, English colonists founded Charles Town, now called Charleston",
+   "Rice and indigo grown on Lowcountry plantations made some colonists very rich",
+   "That wealth came from the forced labor of enslaved Africans, many of whom knew how to grow rice",
+   "Enslaved Africans created Gullah Geechee culture, with its own language, food and stories",
+   "South Carolinians fought in the Revolution, and the state approved the Constitution on May 23, 1788, becoming the eighth state"
+  ],
+  "examples": [
+   "At Fort Moultrie on Sullivan's Island in 1776, a fort made of palmetto logs held off British warships; the palmetto is now on our state flag.",
+   "Gullah words like 'dayclean' (dawn) and dishes like red rice and shrimp and grits are part of Lowcountry life.",
+   "The Stono Rebellion of 1739 was one of the largest uprisings of enslaved people in the colonies."
+  ],
+  "wrap": "South Carolina grew from a colony built on rice, indigo and enslaved labor into the eighth state, and Gullah Geechee culture shaped the Lowcountry along the way.",
+  "homework": "Draw the South Carolina state flag. Write two sentences explaining why the palmetto tree is on it.",
+  "glossary": {
+   "colony": "A place ruled by a faraway country.",
+   "plantation": "A large farm worked by many laborers, often enslaved people.",
+   "indigo": "A plant used to make blue dye.",
+   "enslaved": "Forced to work without pay or freedom.",
+   "gullah geechee": "The culture and people descended from enslaved Africans of the Lowcountry coast.",
+   "ratify": "To formally approve."
+  },
+  "whys": [
+   "Knowing our state's past helps us understand our communities today.",
+   "Remembering enslaved people honors their strength and contributions.",
+   "The Revolution shows how ordinary people helped build a new country."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at our state flag. Do you know why there is a palmetto tree on it?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Let's find out by traveling back to colonial Carolina.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Colony to state timeline",
+     "lines": [
+      "1670: Charles Town founded",
+      "1739: Stono Rebellion",
+      "1776: Battle of Sullivan's Island",
+      "1788: South Carolina becomes the 8th state"
+     ]
+    }
+   },
+   {
+    "say": "Lowcountry plantations grew rice and indigo. That wealth came from the work and the farming knowledge of enslaved Africans.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Gullah Geechee culture",
+     "lines": [
+      "Created by enslaved Africans of the coast",
+      "Own language: Gullah",
+      "Food: red rice, okra, seafood",
+      "Stories: Brer Rabbit",
+      "Still alive in Beaufort today"
+     ]
+    }
+   },
+   {
+    "say": "Here in Beaufort and on the Sea Islands, Gullah Geechee culture is still alive, in food, words, baskets and stories.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "In 1776, soldiers in a fort made of palmetto logs on Sullivan's Island stopped British cannonballs. The soft wood absorbed the hits! Now what do you think about our flag?",
+    "mood": "surprised"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly. The palmetto stands for strength and courage. Then in 1788, South Carolina became the eighth state.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Charles Town was founded in...",
+    "c": [
+     "1670",
+     "1776",
+     "1788"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which crops made Lowcountry plantations rich?",
+    "c": [
+     "rice and indigo",
+     "apples and pears",
+     "wheat and corn only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "South Carolina became the ___ state.",
+    "c": [
+     "first",
+     "eighth",
+     "fiftieth"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g4-history-q3-l1",
+  "subject": "history",
+  "title": "South Carolina's three branches",
+  "blurb": "Who makes, carries out and judges our state laws.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-history-q3",
+  "standards": [
+   "D2.Civ.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Citizens, our state government works a lot like a team with three players, each with a different job. Today we learn the three branches of South Carolina's government.",
+  "points": [
+   "South Carolina's government is split into three branches so no one has too much power",
+   "The legislative branch, the General Assembly, makes laws",
+   "The General Assembly has two parts: a Senate with 46 members and a House of Representatives with 124 members",
+   "The executive branch, led by the governor, carries out the laws",
+   "The judicial branch, the courts led by the state Supreme Court, decides what laws mean"
+  ],
+  "examples": [
+   "The General Assembly meets at the State House in Columbia.",
+   "The governor can sign a bill to make it law or veto it.",
+   "If people disagree about what a law means, the courts decide."
+  ],
+  "wrap": "The legislative branch makes laws, the executive branch carries them out and the judicial branch decides what they mean.",
+  "homework": "Write a short letter to an imaginary state senator suggesting one new law you think would help kids, with two reasons.",
+  "glossary": {
+   "legislative branch": "The part of government that makes laws.",
+   "executive branch": "The part of government that carries out laws.",
+   "judicial branch": "The part of government that decides what laws mean.",
+   "general assembly": "South Carolina's lawmaking body.",
+   "governor": "The leader of a state's executive branch.",
+   "veto": "To reject a bill."
+  },
+  "whys": [
+   "Splitting power keeps any one person from ruling alone.",
+   "Knowing who does what helps citizens ask the right people for help.",
+   "Understanding laws helps us take part in our democracy."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If one person could make every rule, enforce every rule and judge every rule, would that be fair?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not fair! That's why our state government is split into three branches.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three branches",
+     "lines": [
+      "Legislative: makes laws (General Assembly)",
+      "Executive: carries out laws (Governor)",
+      "Judicial: decides what laws mean (Courts)"
+     ]
+    }
+   },
+   {
+    "say": "The General Assembly has a Senate with 46 members and a House with 124 members. They meet at the State House in Columbia.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "How a bill becomes a law",
+     "lines": [
+      "1. A lawmaker writes a bill",
+      "2. House and Senate debate and vote",
+      "3. Governor signs or vetoes",
+      "4. Signed bill becomes law"
+     ]
+    }
+   },
+   {
+    "say": "If the governor does not like a bill, what can the governor do?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Veto it! Then lawmakers can try to override the veto with enough votes. Checks and balances!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "And you can take part too, by writing to your lawmakers and, one day, by voting.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which branch makes laws?",
+    "c": [
+     "legislative",
+     "executive",
+     "judicial"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who leads the executive branch of South Carolina?",
+    "c": [
+     "the governor",
+     "the mayor",
+     "the principal"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The South Carolina Senate has how many members?",
+    "c": [
+     "46",
+     "124",
+     "50"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g4-history-q4-l1",
+  "subject": "history",
+  "title": "South Carolina's economy, then and now",
+  "blurb": "From rice fields to car factories and beaches.",
+  "grade": "4",
+  "grades": "4",
+  "band": 1,
+  "unit": "g4-history-q4",
+  "standards": [
+   "D2.Eco.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Economists, what South Carolinians make and sell has changed a lot over 350 years. Today we compare the state's economy long ago with the busy economy of today.",
+  "points": [
+   "In colonial times, rice and indigo were South Carolina's main crops",
+   "After 1800, cotton grew across the state and textile mills opened in the Piedmont",
+   "Ports like Charleston connect South Carolina to the world through trade",
+   "Today, the state makes cars and airplanes, grows crops and welcomes millions of tourists",
+   "Supply and demand helps set prices: when something is scarce and wanted, its price goes up"
+  ],
+  "examples": [
+   "BMW builds cars near Greer, and Boeing builds airplanes in North Charleston.",
+   "Visitors to Hilton Head, Myrtle Beach and Beaufort support hotels, restaurants and tour businesses.",
+   "In Beaufort County, Marine Corps Recruit Depot Parris Island and Marine Corps Air Station Beaufort employ many people."
+  ],
+  "wrap": "South Carolina's economy grew from rice, indigo and cotton to manufacturing, trade and tourism, and resources and ports have shaped it the whole way.",
+  "homework": "Make a two-column chart called Then and Now. List three jobs or products from long ago and three from today.",
+  "glossary": {
+   "economy": "How people make, buy and sell goods and services.",
+   "cash crop": "A crop grown to sell for money.",
+   "textile": "Cloth, or something made from cloth.",
+   "manufacturing": "Making products in factories.",
+   "tourism": "The business of serving visitors.",
+   "supply and demand": "How the amount available and the amount wanted affect price."
+  },
+  "whys": [
+   "Knowing our economy helps us understand the jobs around us.",
+   "History shows how economies change with new ideas and inventions.",
+   "Supply and demand explains why prices go up and down."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you visited South Carolina 300 years ago, what would most people be working on? And what about today?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Long ago, farming! Today, all kinds of jobs. Let's compare.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Then",
+     "lines": [
+      "Colonial: rice and indigo",
+      "1800s: cotton and textile mills",
+      "Trade through Charleston's port"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Now",
+     "lines": [
+      "Cars and airplanes",
+      "Tourism: beaches and historic towns",
+      "Farms: peaches, poultry, timber",
+      "Military: Parris Island, MCAS Beaufort"
+     ]
+    }
+   },
+   {
+    "say": "Did you know South Carolina grows more peaches than Georgia most years, even though Georgia is called the Peach State?",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "say": "Here's an economics puzzle. If a storm ruins half the shrimp catch, what happens to the price of shrimp?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It goes up! When supply drops and people still want shrimp, prices rise. That is supply and demand.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Our state's economy keeps changing, and you might invent its next big job.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which crops were most important in colonial South Carolina?",
+    "c": [
+     "rice and indigo",
+     "corn and potatoes",
+     "oranges"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which company builds airplanes in North Charleston?",
+    "c": [
+     "Boeing",
+     "a pizza shop",
+     "a bank"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If supply drops but demand stays the same, the price usually...",
+    "c": [
+     "goes up",
+     "goes down",
+     "disappears"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

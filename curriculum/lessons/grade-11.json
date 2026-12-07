@@ -1,1 +1,2227 @@
-[]
+[
+ {
+  "id": "g11-math-q1-l1",
+  "subject": "math",
+  "title": "Transforming functions: shifts, stretches and reflections",
+  "blurb": "How changing a rule moves, stretches or flips its graph.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-math-q1",
+  "standards": [
+   "F-BF.3",
+   "F-IF.4–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra II",
+  "intro": "Good morning, mathematicians! Every graph you know has a family, and today we learn how to move family members around without redrawing them from scratch. By the end you'll read a rule like (x - 3)^2 + 2 and see its graph in your head.",
+  "points": [
+   "f(x) + k shifts the graph up k units; f(x) - k shifts it down",
+   "f(x - h) shifts the graph right h units; f(x + h) shifts it left",
+   "a·f(x) stretches the graph vertically when |a| > 1 and compresses it when 0 < |a| < 1",
+   "A negative sign outside, -f(x), reflects over the x-axis; inside, f(-x), reflects over the y-axis",
+   "Read key features from any graph: domain, range, intercepts, where it increases or decreases, and its maximum or minimum"
+  ],
+  "examples": [
+   "g(x) = (x - 3)^2 + 2 is y = x^2 moved right 3 and up 2, so its vertex is (3, 2).",
+   "h(x) = -2|x| flips y = |x| upside down and makes it twice as steep; its vertex stays at (0, 0).",
+   "If f(x) = √x starts at (0, 0), then f(x + 4) starts at (-4, 0)."
+  ],
+  "wrap": "Outside the function moves things up, down and vertically; inside the function moves things left, right and horizontally, often the opposite way you expect.",
+  "homework": "Graph y = x^2, y = (x + 2)^2 - 1 and y = -0.5x^2 on the same axes. For each, write the vertex, the range and whether it opens up or down.",
+  "glossary": {
+   "parent function": "The simplest function in a family, like y = x^2 for quadratics.",
+   "transformation": "A change that shifts, stretches, compresses or reflects a graph.",
+   "vertex": "The turning point of a parabola or absolute value graph.",
+   "reflection": "A flip of a graph across a line, such as the x-axis.",
+   "domain": "All the input values a function can take.",
+   "range": "All the output values a function produces."
+  },
+  "whys": [
+   "Knowing transformations lets you graph hundreds of functions from a few parent shapes.",
+   "Inside changes act on x before the function does its work, which is why they feel backwards.",
+   "Real data, like a ball's flight, is usually a parent function that has been shifted and stretched."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's start with a question. If I slide a picture frame two feet to the right, does the picture inside change?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Right, the picture is the same, only its place changes. Graphs work the same way.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Shifts",
+     "lines": [
+      "f(x) + k: up k",
+      "f(x) - k: down k",
+      "f(x - h): right h",
+      "f(x + h): left h"
+     ]
+    }
+   },
+   {
+    "say": "Notice the inside shift looks backwards. In f(x - 3), the graph moves right 3, because x has to be 3 bigger to give the same output.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Stretches and flips",
+     "lines": [
+      "a·f(x), |a| > 1: taller and narrower",
+      "0 < |a| < 1: flatter",
+      "-f(x): flip over the x-axis",
+      "f(-x): flip over the y-axis"
+     ]
+    }
+   },
+   {
+    "say": "Here is one to try. Where is the vertex of y = (x + 1)^2 - 5?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Negative one, negative five. Left one, down five. You read the graph straight from the rule!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Last step: always name the key features. Domain, range, intercepts, and where the graph rises or falls.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which rule moves y = x^2 five units to the left?",
+    "c": [
+     "y = x^2 - 5",
+     "y = (x + 5)^2",
+     "y = (x - 5)^2",
+     "y = x^2 + 5"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the vertex of y = (x - 1)^2 - 4?",
+    "c": [
+     "(1, -4)",
+     "(-1, -4)",
+     "(1, 4)",
+     "(-1, 4)"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What does y = -f(x) do to the graph of f?",
+    "c": [
+     "Reflects it over the y-axis",
+     "Reflects it over the x-axis",
+     "Shifts it down 1",
+     "Stretches it"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-ela-q1-l1",
+  "subject": "ela",
+  "title": "The rhetoric of the founding: how the Declaration argues",
+  "blurb": "Ethos, pathos and logos in America's founding documents.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-ela-q1",
+  "standards": [
+   "RI.11-12.6",
+   "RI.11-12.9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English III (American literature)",
+  "intro": "Good morning, readers. In 1776 a small group of colonists had to convince the world, and each other, that breaking from a king was right. Today we study how they argued, so you can argue that well too.",
+  "points": [
+   "Rhetoric is the art of persuading an audience for a purpose",
+   "Ethos appeals to the speaker's credibility, pathos to emotion, and logos to logic and evidence",
+   "The Declaration of Independence is built like an argument: a premise, evidence, then a conclusion",
+   "An author's style, such as repetition and parallel structure, makes the purpose more powerful",
+   "Comparing founding texts shows how ideas like liberty and equality were argued in different ways"
+  ],
+  "examples": [
+   "'We hold these truths to be self-evident' states a premise the reader is asked to accept before any evidence.",
+   "The Declaration's long list of complaints against the king is logos: evidence for the conclusion that the colonies should be free.",
+   "Patrick Henry's 1775 cry 'Give me liberty, or give me death!' leans on pathos."
+  ],
+  "wrap": "Founding writers persuaded with credibility, emotion and logic, and you can find each appeal by asking what the writer wants the audience to feel, trust or conclude.",
+  "homework": "Choose one paragraph from the Declaration or Patrick Henry's speech. Label one example each of ethos, pathos and logos, and explain in three sentences which appeal is strongest.",
+  "glossary": {
+   "rhetoric": "The art of persuading an audience.",
+   "ethos": "An appeal based on the speaker's credibility or character.",
+   "pathos": "An appeal to the audience's emotions.",
+   "logos": "An appeal to logic, reasons and evidence.",
+   "premise": "A starting idea an argument builds on.",
+   "parallel structure": "Repeating the same grammatical pattern for rhythm and emphasis."
+  },
+  "whys": [
+   "Ads, speeches and social media posts use the same three appeals every day.",
+   "Knowing the appeals helps you see when you are being persuaded, and decide if you agree.",
+   "The founding documents still shape American law, so their reasoning still matters."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of the last ad that made you want something. Did it make you trust it, feel something, or think something?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great answers. Those are the three appeals: ethos, pathos and logos.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The three appeals",
+     "lines": [
+      "Ethos: trust the speaker",
+      "Pathos: feel the emotion",
+      "Logos: follow the logic"
+     ]
+    }
+   },
+   {
+    "say": "Now let's read the opening of the Declaration. 'We hold these truths to be self-evident.' What is it asking us to do?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes, to accept a starting idea. That's the premise.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "How the Declaration argues",
+     "lines": [
+      "Premise: all are created equal, with rights",
+      "Evidence: the list of grievances",
+      "Conclusion: the colonies are free and independent"
+     ]
+    }
+   },
+   {
+    "say": "The list of grievances is long on purpose. Each one is a piece of evidence. That's logos at work.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Patrick Henry, a year earlier, chose pathos: give me liberty, or give me death.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Today you'll be the analyst. Find the appeal, name it, and explain why it works.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An appeal to the speaker's credibility is called:",
+    "c": [
+     "Pathos",
+     "Logos",
+     "Ethos",
+     "Kairos"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In the Declaration, the list of grievances mainly works as:",
+    "c": [
+     "Evidence for the argument",
+     "A personal story",
+     "A joke",
+     "A counterargument"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who wrote the first draft of the Declaration of Independence?",
+    "c": [
+     "George Washington",
+     "Thomas Jefferson",
+     "Benjamin Franklin",
+     "Patrick Henry"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-science-q1-l1",
+  "subject": "science",
+  "title": "Newton's second law and momentum",
+  "blurb": "Force, mass, acceleration and why airbags save lives.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-science-q1",
+  "standards": [
+   "HS-PS2-1 to HS-PS2-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Physics",
+  "intro": "Welcome, physicists! Every car crash, soccer kick and rocket launch follows a few simple rules. Today you'll learn two of them, and see how engineers use them to keep people safe.",
+  "points": [
+   "Newton's second law: net force equals mass times acceleration, F = ma, measured in newtons",
+   "Momentum is mass times velocity, p = mv, measured in kg·m/s",
+   "In a closed system, total momentum before a collision equals total momentum after",
+   "Impulse is force times time, F·Δt, and it equals the change in momentum",
+   "Making a collision last longer lowers the force, which is how airbags and helmets work"
+  ],
+  "examples": [
+   "A 1,000 kg car accelerating at 2 m/s^2 needs a net force of 2,000 N.",
+   "A 0.15 kg baseball moving at 40 m/s has a momentum of 6 kg·m/s.",
+   "A 2 kg cart at 3 m/s hits a 1 kg cart at rest and they stick: 2 × 3 = 3 × v, so v = 2 m/s."
+  ],
+  "wrap": "Force changes motion according to F = ma, momentum is conserved in collisions, and stretching out the time of a collision softens the force.",
+  "homework": "Design a phone case on paper. Explain, using impulse, how your design lowers the force on the phone when it falls.",
+  "glossary": {
+   "net force": "The total of all forces acting on an object.",
+   "acceleration": "How fast velocity changes, in m/s^2.",
+   "momentum": "Mass times velocity, p = mv.",
+   "impulse": "Force times the time it acts, equal to the change in momentum.",
+   "newton": "The unit of force: 1 N = 1 kg·m/s^2.",
+   "closed system": "A group of objects with no outside force acting on them."
+  },
+  "whys": [
+   "F = ma lets engineers predict how vehicles and machines will move.",
+   "Conservation of momentum helps investigators reconstruct car crashes.",
+   "Safety gear works by spreading a hit over more time, which lowers the force."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Would you rather be hit by a ping-pong ball or a bowling ball, both moving at the same speed?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The ping-pong ball, of course. More mass means more momentum and more force to stop it.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Newton's second law",
+     "lines": [
+      "F = m × a",
+      "Force in newtons (N)",
+      "1,000 kg car × 2 m/s^2 = 2,000 N"
+     ]
+    }
+   },
+   {
+    "say": "If you push the same force on a heavier object, it speeds up less. Mass resists change.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Momentum",
+     "lines": [
+      "p = m × v (kg·m/s)",
+      "Total before = total after",
+      "Impulse: F × Δt = Δp"
+     ]
+    }
+   },
+   {
+    "say": "A two kilogram cart at three meters per second hits a one kilogram cart at rest and they stick. How fast do they move together?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Two meters per second. Six units of momentum shared by three kilograms.",
+    "mood": "joy"
+   },
+   {
+    "say": "Now the life-saving part. An airbag makes your stop take longer. Longer time means smaller force.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "That's why you'll design an egg-drop device this unit. Protect the egg with physics!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What net force accelerates a 5 kg object at 4 m/s^2?",
+    "c": [
+     "1.25 N",
+     "9 N",
+     "20 N",
+     "45 N"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is the unit of momentum?",
+    "c": [
+     "kg·m/s",
+     "N/m",
+     "J",
+     "m/s^2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Airbags reduce the force on a passenger by:",
+    "c": [
+     "Reducing the passenger's mass",
+     "Increasing the time of the collision",
+     "Increasing the car's speed",
+     "Removing momentum from the universe"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-history-q1-l1",
+  "subject": "history",
+  "title": "From the founding to Reconstruction: turning points",
+  "blurb": "How the nation was founded, split over slavery, and tried to rebuild.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-history-q1",
+  "standards": [
+   "D2.His.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "US History",
+  "intro": "Good morning, historians. In one hundred years, from 1776 to 1877, the United States declared freedom, wrote a constitution, tore itself apart over slavery, and tried to rebuild. Today we trace that story and the evidence behind it.",
+  "points": [
+   "The Declaration of Independence (1776) stated ideals of equality and rights; the Constitution (1787) and Bill of Rights (1791) built the government",
+   "As the nation expanded, compromises in 1820 and 1850 tried and failed to settle the conflict over slavery",
+   "The Civil War (1861-1865) ended with the Union restored and slavery abolished",
+   "The 13th (1865), 14th (1868) and 15th (1870) Amendments ended slavery, promised citizenship and equal protection, and protected voting regardless of race",
+   "Reconstruction ended in 1877 when federal troops left the South, and many of its gains were rolled back"
+  ],
+  "examples": [
+   "The 14th Amendment (1868) made everyone born in the United States a citizen and promised equal protection of the laws.",
+   "Frederick Douglass's 1852 speech 'What to the Slave Is the Fourth of July?' shows a very different view of the founding's ideals.",
+   "The Compromise of 1877 ended Reconstruction as federal troops withdrew from the South."
+  ],
+  "wrap": "The founding promised liberty and equality, the Civil War and Reconstruction tried to extend that promise, and its retreat in 1877 left work for later generations.",
+  "homework": "Read a short excerpt of Frederick Douglass's 1852 speech. Write a paragraph explaining his point of view and one piece of evidence he uses.",
+  "glossary": {
+   "constitution": "The written plan for a government.",
+   "compromise": "An agreement where each side gives up something.",
+   "emancipation": "Being freed from slavery.",
+   "reconstruction": "The period from 1865 to 1877 when the South was rebuilt and rejoined the Union.",
+   "amendment": "A change or addition to the Constitution.",
+   "primary source": "A document or object created at the time being studied."
+  },
+  "whys": [
+   "The Reconstruction amendments are still the basis of many civil rights cases today.",
+   "Following cause and effect explains why the Civil War happened, not just that it happened.",
+   "Comparing points of view shows how the same event meant different things to different people."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The Declaration says all men are created equal. In 1776, was that true for everyone in America?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No. Millions were enslaved. That gap between ideal and reality drives the whole century.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Founding",
+     "lines": [
+      "1776 Declaration of Independence",
+      "1787 Constitution written",
+      "1791 Bill of Rights"
+     ]
+    }
+   },
+   {
+    "say": "As the country grew west, every new state raised the question: slave or free?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "War and Reconstruction",
+     "lines": [
+      "1861-1865 Civil War",
+      "1865 13th Amendment ends slavery",
+      "1868 14th: citizenship, equal protection",
+      "1870 15th: voting rights",
+      "1877 Reconstruction ends"
+     ]
+    }
+   },
+   {
+    "say": "Frederick Douglass asked in 1852, what is the Fourth of July to an enslaved person? Why would that question sting?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because it held the nation to its own words. Historians call that a powerful point of view.",
+    "mood": "smile"
+   },
+   {
+    "say": "When Reconstruction ended in 1877, many of its promises were broken for nearly a century.",
+    "mood": "stern"
+   },
+   {
+    "say": "This unit, you'll read the documents yourself and build your own argument about this century.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which amendment abolished slavery?",
+    "c": [
+     "13th",
+     "14th",
+     "15th",
+     "19th"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In what year was the Constitution written?",
+    "c": [
+     "1776",
+     "1787",
+     "1791",
+     "1865"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Reconstruction ended in:",
+    "c": [
+     "1865",
+     "1870",
+     "1877",
+     "1896"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g11-math-q2-l1",
+  "subject": "math",
+  "title": "Solving every quadratic: the quadratic formula and complex numbers",
+  "blurb": "The quadratic formula, the discriminant and the imaginary unit i.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-math-q2",
+  "standards": [
+   "N-CN.1–9",
+   "A-REI.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra II",
+  "intro": "Welcome back! For years you've been told you can't take the square root of a negative number. Today we break that rule on purpose, and every quadratic equation in the world becomes solvable.",
+  "points": [
+   "The quadratic formula solves ax^2 + bx + c = 0: x = (-b ± √(b^2 - 4ac)) / (2a)",
+   "The discriminant b^2 - 4ac tells you the kind of solutions: positive gives two real, zero gives one real, negative gives two complex",
+   "The imaginary unit is i = √(-1), so i^2 = -1",
+   "A complex number has the form a + bi, with a real part a and an imaginary part bi",
+   "Add complex numbers by combining like parts; multiply them like binomials and replace i^2 with -1"
+  ],
+  "examples": [
+   "x^2 + 9 = 0 gives x^2 = -9, so x = 3i or x = -3i.",
+   "x^2 - 4x + 13 = 0 has discriminant 16 - 52 = -36, so x = (4 ± 6i)/2 = 2 ± 3i.",
+   "(2 + 3i)(1 - i) = 2 - 2i + 3i - 3i^2 = 2 + i + 3 = 5 + i."
+  ],
+  "wrap": "The quadratic formula always works, the discriminant tells you what kind of answers to expect, and i lets us write answers that live off the real number line.",
+  "homework": "Solve x^2 + 6x + 10 = 0 with the quadratic formula. Then multiply your two answers together and explain why the product is a real number.",
+  "glossary": {
+   "quadratic formula": "x = (-b ± √(b^2 - 4ac)) / (2a), the solutions of ax^2 + bx + c = 0.",
+   "discriminant": "b^2 - 4ac, which tells how many and what kind of solutions a quadratic has.",
+   "imaginary unit": "The number i, defined so that i^2 = -1.",
+   "complex number": "A number a + bi with a real part and an imaginary part.",
+   "conjugate": "The partner a - bi of a + bi; their product is real."
+  },
+  "whys": [
+   "Complex numbers make every polynomial equation solvable, which engineers rely on.",
+   "The discriminant saves time by telling you what to expect before you solve.",
+   "Electrical engineers use complex numbers every day to describe alternating current."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Quick question: what number times itself gives negative nine?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No real number does it. So mathematicians invented one. Meet i, where i squared is negative one.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The imaginary unit",
+     "lines": [
+      "i = √(-1)",
+      "i^2 = -1",
+      "√(-9) = 3i",
+      "Complex number: a + bi"
+     ]
+    }
+   },
+   {
+    "say": "Now the quadratic formula. It works for every quadratic, no matter how ugly.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Quadratic formula",
+     "lines": [
+      "ax^2 + bx + c = 0",
+      "x = (-b ± √(b^2 - 4ac)) / 2a",
+      "Discriminant: b^2 - 4ac",
+      "> 0 two real, = 0 one real, < 0 two complex"
+     ]
+    }
+   },
+   {
+    "say": "Let's solve x squared minus four x plus thirteen equals zero. The discriminant is sixteen minus fifty-two, which is negative thirty-six.",
+    "mood": "thinking"
+   },
+   {
+    "say": "So x equals four plus or minus six i, all over two. That's two plus or minus three i.",
+    "mood": "joy"
+   },
+   {
+    "say": "Your turn. How many real solutions does x squared plus two x plus five equal zero have?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "None! The discriminant is negative sixteen, so it has two complex solutions instead.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is i^2?",
+    "c": [
+     "1",
+     "-1",
+     "i",
+     "0"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many real solutions does x^2 + 2x + 5 = 0 have?",
+    "c": [
+     "Two",
+     "One",
+     "None; it has two complex solutions"
+    ],
+    "a": 2
+   },
+   {
+    "q": "(3 + 2i) + (1 - 5i) = ?",
+    "c": [
+     "4 - 3i",
+     "4 + 7i",
+     "2 - 3i",
+     "3 - 10i"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g11-ela-q2-l1",
+  "subject": "ela",
+  "title": "From Romanticism to Realism in American writing",
+  "blurb": "How American writers moved from imagination and nature to everyday life.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-ela-q2",
+  "standards": [
+   "RL.11-12.1–6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English III (American literature)",
+  "intro": "Welcome, readers. Between about 1820 and 1900, American writers changed their minds about what a story should do. Today we follow that change, from dreamers in the woods to writers who wanted to show life exactly as it was.",
+  "points": [
+   "Romanticism (about 1820-1860) valued emotion, imagination, nature and the individual",
+   "Transcendentalists like Ralph Waldo Emerson and Henry David Thoreau believed truth comes through intuition and nature",
+   "Dark Romantics like Edgar Allan Poe and Nathaniel Hawthorne explored guilt, madness and evil",
+   "After the Civil War, Realism showed ordinary people and everyday speech, as in Mark Twain's work",
+   "Strong analysis cites evidence and explains what a text states and what it implies"
+  ],
+  "examples": [
+   "Thoreau moved to Walden Pond in 1845 because, as he wrote, he 'wished to live deliberately.'",
+   "Poe's 'The Tell-Tale Heart' uses a narrator who insists he is sane while his own words prove otherwise.",
+   "Twain wrote Adventures of Huckleberry Finn in regional dialect so the characters would sound like real people."
+  ],
+  "wrap": "Romantics looked inward and to nature, Dark Romantics looked into the shadows, and Realists looked straight at everyday life.",
+  "homework": "Read a short excerpt from Emerson's 'Self-Reliance.' Write a paragraph explaining one Romantic idea in it, with one quotation as evidence.",
+  "glossary": {
+   "romanticism": "A movement that valued emotion, imagination, nature and the individual.",
+   "transcendentalism": "A belief that truth is found through intuition and nature rather than tradition.",
+   "realism": "Writing that shows ordinary life and people as they really are.",
+   "unreliable narrator": "A narrator whose account the reader cannot fully trust.",
+   "dialect": "The way a language is spoken in a particular region or group."
+  },
+  "whys": [
+   "Literary movements show how a country's ideas changed over time.",
+   "Knowing the movement helps you predict and explain an author's choices.",
+   "Citing evidence is the skill that makes any analysis believable."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine leaving your phone, your house and your town to live alone in the woods. Why might someone choose that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Thoreau did exactly that in 1845 at Walden Pond. He wanted to live deliberately.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "American Romanticism",
+     "lines": [
+      "Emotion and imagination",
+      "Nature as a teacher",
+      "The individual over the crowd",
+      "Writers: Emerson, Thoreau, Whitman"
+     ]
+    }
+   },
+   {
+    "say": "Not every Romantic was hopeful. Poe and Hawthorne looked at guilt and madness. We call them Dark Romantics.",
+    "mood": "thinking"
+   },
+   {
+    "say": "In 'The Tell-Tale Heart,' the narrator keeps telling us he is not mad. Why don't we believe him?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly, his own words give him away. That's an unreliable narrator.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Realism, after 1865",
+     "lines": [
+      "Ordinary people",
+      "Everyday speech and dialect",
+      "Life as it really is",
+      "Writers: Twain, Crane, Chopin"
+     ]
+    }
+   },
+   {
+    "say": "After the Civil War, many writers wanted truth, not dreams. Mark Twain made his characters talk the way real people talked.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your job today: find one sentence that shows which movement a text belongs to, and explain why.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who wrote the essay 'Self-Reliance'?",
+    "c": [
+     "Edgar Allan Poe",
+     "Ralph Waldo Emerson",
+     "Mark Twain",
+     "Herman Melville"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Realism mainly focuses on:",
+    "c": [
+     "Ghosts and the supernatural",
+     "Ordinary life as it really is",
+     "Ancient myths",
+     "Life in the far future"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which story has a famous unreliable narrator?",
+    "c": [
+     "The Tell-Tale Heart",
+     "Walden",
+     "Self-Reliance",
+     "Leaves of Grass"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g11-science-q2-l1",
+  "subject": "science",
+  "title": "Conservation of energy",
+  "blurb": "Kinetic and potential energy, work, and where energy goes.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-science-q2",
+  "standards": [
+   "HS-PS3-1 to HS-PS3-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Physics",
+  "intro": "Welcome back, scientists. Energy can't be made or destroyed, only moved and changed. Today we track it like money in a bank account, from a roller coaster's first hill to the heat in its brakes.",
+  "points": [
+   "In a closed system, total energy stays the same; it only changes form",
+   "Kinetic energy is energy of motion: KE = ½mv^2",
+   "Gravitational potential energy is stored energy of height: PE = mgh, with g = 9.8 m/s^2",
+   "Work, W = Fd, transfers energy into or out of a system",
+   "Thermal energy flows from hotter objects to colder ones until they reach the same temperature"
+  ],
+  "examples": [
+   "A 2 kg ball moving at 3 m/s has KE = ½ × 2 × 3^2 = 9 J.",
+   "Lifting a 10 kg box 2 m stores PE = 10 × 9.8 × 2 = 196 J.",
+   "A frictionless coaster dropping from 20 m reaches v = √(2gh) = √392 ≈ 19.8 m/s at the bottom."
+  ],
+  "wrap": "Energy changes between kinetic, potential and thermal forms, but the total stays the same, so we can predict motion by keeping the books.",
+  "homework": "A 50 kg skateboarder starts at rest at the top of a 4 m ramp. Ignoring friction, find their PE at the top and their speed at the bottom. Show your work.",
+  "glossary": {
+   "kinetic energy": "Energy of motion, ½mv^2.",
+   "potential energy": "Stored energy due to position, such as mgh.",
+   "work": "Energy transferred by a force over a distance, W = Fd.",
+   "joule": "The unit of energy.",
+   "conservation of energy": "The law that energy is never created or destroyed.",
+   "thermal energy": "Energy from the motion of particles, felt as heat."
+  },
+  "whys": [
+   "Engineers use energy conservation to design roller coasters, dams and car brakes.",
+   "Tracking 'lost' energy as heat explains why no machine is 100 percent efficient.",
+   "Energy is the common language of physics, chemistry and biology."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When a roller coaster climbs the first hill, where is its energy hiding?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In its height! That's gravitational potential energy.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Energy formulas",
+     "lines": [
+      "KE = ½ m v^2",
+      "PE = m g h (g = 9.8 m/s^2)",
+      "W = F d",
+      "Units: joules (J)"
+     ]
+    }
+   },
+   {
+    "say": "As the coaster drops, height turns into speed. Potential becomes kinetic.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "A two kilogram ball at three meters per second. What's its kinetic energy?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Nine joules. Half times two times nine.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Where does energy go?",
+     "lines": [
+      "PE ↔ KE as it rises and falls",
+      "Friction turns some into thermal energy",
+      "Total stays the same"
+     ]
+    }
+   },
+   {
+    "say": "Brakes don't destroy energy. They turn motion into heat. Touch a bike rim after braking and you'll feel it.",
+    "mood": "surprised"
+   },
+   {
+    "say": "This unit, you'll build a device that converts energy on purpose. Let's get to work.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the kinetic energy of a 4 kg object moving at 5 m/s?",
+    "c": [
+     "10 J",
+     "20 J",
+     "50 J",
+     "100 J"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The unit of energy is the:",
+    "c": [
+     "Newton",
+     "Watt",
+     "Joule",
+     "Meter"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Thermal energy flows:",
+    "c": [
+     "From colder to hotter objects",
+     "From hotter to colder objects",
+     "Only in liquids",
+     "Only upward"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-history-q2-l1",
+  "subject": "history",
+  "title": "Industrial America to World War I",
+  "blurb": "Railroads, immigrants, workers, reformers and a world war.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-history-q2",
+  "standards": [
+   "D2.His.9-12",
+   "D2.Eco.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "US History",
+  "intro": "Between the Civil War and World War I, America went from farms and small towns to factories and giant cities. Today we meet the builders, the workers and the reformers who fought over what that new America should look like.",
+  "points": [
+   "Railroads, steel and oil, led by figures like Andrew Carnegie and John D. Rockefeller, made the US an industrial giant",
+   "Millions of immigrants, many through Ellis Island after it opened in 1892, worked in factories and crowded cities",
+   "Workers formed unions such as the American Federation of Labor (1886) to fight for better pay and safer conditions",
+   "Progressive reformers pushed new laws, including the 16th, 17th and 19th Amendments",
+   "The United States entered World War I in April 1917 and helped the Allies win in 1918"
+  ],
+  "examples": [
+   "The transcontinental railroad was completed at Promontory Summit, Utah, in 1869.",
+   "Upton Sinclair's The Jungle (1906) exposed meatpacking conditions and helped pass the Meat Inspection Act and the Pure Food and Drug Act.",
+   "The 19th Amendment (1920) guaranteed women the right to vote."
+  ],
+  "wrap": "Industry made America rich and powerful, but workers, immigrants and reformers forced the nation to deal with the costs.",
+  "homework": "Look at a political cartoon from the Gilded Age. Write who made it, what it argues, and one detail that shows its point of view.",
+  "glossary": {
+   "industrialization": "The shift from farming and handmade goods to factories and machines.",
+   "union": "An organization of workers who bargain together for better conditions.",
+   "progressive": "A reformer in the early 1900s who wanted government to fix social problems.",
+   "muckraker": "A journalist who exposed corruption and abuse.",
+   "immigrant": "A person who moves to a new country to live."
+  },
+  "whys": [
+   "Laws we still rely on, like food safety and the income tax, came from this era.",
+   "The debate over workers' rights and big business continues today.",
+   "Many American families trace their arrival to this wave of immigration."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Raise your hand if you know someone who has moved to a new country. What was hard for them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Language, jobs, a new home. Millions of people faced those same problems around 1900.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The industrial boom",
+     "lines": [
+      "1869 transcontinental railroad",
+      "Steel: Carnegie",
+      "Oil: Rockefeller",
+      "1892 Ellis Island opens"
+     ]
+    }
+   },
+   {
+    "say": "Factories needed workers, and workers needed fair treatment. That's where unions came in.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Progressive reforms",
+     "lines": [
+      "1906 meat inspection and pure food laws",
+      "16th: income tax",
+      "17th: direct election of senators",
+      "19th: women's right to vote, 1920"
+     ]
+    }
+   },
+   {
+    "say": "A novel called The Jungle made readers sick about what was in their meat. What do you think happened next?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Congress passed food safety laws that same year, 1906. Writing changed the law.",
+    "mood": "joy"
+   },
+   {
+    "say": "Then in 1917, the United States entered World War I, and the home front changed again.",
+    "mood": "stern"
+   },
+   {
+    "say": "Let's look at the evidence: photos, cartoons and laws from this era.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Ellis Island opened in:",
+    "c": [
+     "1865",
+     "1892",
+     "1917",
+     "1929"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Upton Sinclair's The Jungle led to laws about:",
+    "c": [
+     "Food safety",
+     "Voting",
+     "Railroads",
+     "Income tax"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The United States entered World War I in:",
+    "c": [
+     "1914",
+     "1917",
+     "1919",
+     "1941"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-math-q3-l1",
+  "subject": "math",
+  "title": "Polynomials, rational expressions and radical equations",
+  "blurb": "The remainder theorem, zeros, rational expressions and extraneous solutions.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-math-q3",
+  "standards": [
+   "A-APR.2–7",
+   "A-REI.2",
+   "A-REI.11"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra II",
+  "intro": "Today we go beyond quadratics. Polynomials can have many turns, rational functions can have walls they never cross, and radical equations can hand you answers that are lies. Let's learn to catch them all.",
+  "points": [
+   "Remainder theorem: when p(x) is divided by (x - a), the remainder is p(a); if p(a) = 0, then (x - a) is a factor",
+   "The zeros of a polynomial come from its factors, and its end behavior comes from the leading term",
+   "Rational expressions simplify like fractions, but values that make a denominator zero are excluded",
+   "Solve a rational equation by multiplying both sides by the least common denominator, then check",
+   "Solve a radical equation by isolating the radical and squaring, then check for extraneous solutions"
+  ],
+  "examples": [
+   "p(x) = x^3 - 2x^2 - 5x + 6: p(1) = 1 - 2 - 5 + 6 = 0, so (x - 1) is a factor, and p(x) = (x - 1)(x - 3)(x + 2).",
+   "√(x + 3) = x - 3: squaring gives x^2 - 7x + 6 = 0, so x = 1 or x = 6. Only x = 6 checks; x = 1 is extraneous.",
+   "(x^2 - 9)/(x - 3) simplifies to x + 3 for every x except x = 3."
+  ],
+  "wrap": "Factors give zeros, the remainder theorem tests factors fast, and every rational or radical equation ends with a check.",
+  "homework": "Use the remainder theorem to test whether (x - 1) is a factor of x^3 + 4x^2 + x - 6. Then factor the polynomial completely and list all three zeros.",
+  "glossary": {
+   "polynomial": "A sum of terms like ax^n with whole-number exponents.",
+   "zero": "An input that makes a function equal 0.",
+   "remainder theorem": "The remainder of p(x) ÷ (x - a) equals p(a).",
+   "rational expression": "A fraction whose numerator and denominator are polynomials.",
+   "extraneous solution": "A solution that appears during solving but does not work in the original equation."
+  },
+  "whys": [
+   "The remainder theorem turns long division into one quick substitution.",
+   "Squaring both sides can create false answers, so checking is part of the solution, not an extra step.",
+   "Rational functions model things like average cost per item, which can never divide by zero."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here's a puzzle. I divide a polynomial by x minus two and want the remainder, without dividing. Any ideas?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Plug in two! That's the remainder theorem.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Remainder theorem",
+     "lines": [
+      "p(x) ÷ (x - a) leaves p(a)",
+      "p(a) = 0 means (x - a) is a factor",
+      "Factors give zeros"
+     ]
+    }
+   },
+   {
+    "say": "Let's test p of x equals x cubed minus two x squared minus five x plus six. P of one is zero, so x minus one is a factor.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Factoring all the way gives x minus one, times x minus three, times x plus two. Three zeros: one, three and negative two.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Radical equations",
+     "lines": [
+      "1. Isolate the radical",
+      "2. Square both sides",
+      "3. Solve",
+      "4. CHECK every answer"
+     ]
+    }
+   },
+   {
+    "say": "Watch this. Square root of x plus three equals x minus three gives x equals one or six. Does x equals one work?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! The left side is two and the right side is negative two. One is extraneous; only six works.",
+    "mood": "stern"
+   },
+   {
+    "say": "Remember: in rational and radical equations, the check is part of the answer.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the remainder when x^2 + 4x - 1 is divided by x - 2?",
+    "c": [
+     "11",
+     "3",
+     "-1",
+     "7"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Solve √(2x + 1) = 3.",
+    "c": [
+     "x = 4",
+     "x = 1",
+     "x = 5",
+     "No solution"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which value is excluded from 5/(x + 4)?",
+    "c": [
+     "x = 4",
+     "x = -4",
+     "x = 5",
+     "x = 0"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-ela-q3-l1",
+  "subject": "ela",
+  "title": "Modernism, Gatsby and the Harlem Renaissance",
+  "blurb": "How writers of the 1920s questioned the American Dream and found new voices.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-ela-q3",
+  "standards": [
+   "RL.11-12.7",
+   "RL.11-12.9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English III (American literature)",
+  "intro": "Welcome to the 1920s: jazz, skyscrapers, and a generation shaken by World War I. Today we meet the writers who asked whether the American Dream was real, and the Harlem artists who claimed it for themselves.",
+  "points": [
+   "Modernist writers after World War I felt disillusioned and broke old rules of form and storytelling",
+   "F. Scott Fitzgerald's The Great Gatsby (1925) questions whether wealth can buy the American Dream",
+   "The Harlem Renaissance (1920s-1930s) was a flowering of Black writing, art and music centered in Harlem, New York",
+   "Langston Hughes, Zora Neale Hurston and Claude McKay wrote about Black life, pride and struggle",
+   "Comparing a text with a film or performance shows how each version interprets the source"
+  ],
+  "examples": [
+   "Gatsby's green light across the bay stands for a dream that seems close but keeps moving away.",
+   "In 'Harlem' (1951), Langston Hughes asks, 'What happens to a dream deferred?'",
+   "Hurston's Their Eyes Were Watching God (1937) uses the dialect of Eatonville, Florida, to give her characters real voices."
+  ],
+  "wrap": "Modernists questioned the old dream, and Harlem Renaissance writers insisted on their right to it, often in new forms and real voices.",
+  "homework": "Write a paragraph comparing the dream in Hughes's 'Harlem' with Gatsby's dream. Use one quotation from each.",
+  "glossary": {
+   "modernism": "A movement after World War I that broke traditional forms and questioned old values.",
+   "disillusionment": "Disappointment after discovering that something is not as good as believed.",
+   "american dream": "The idea that anyone can succeed in America through hard work.",
+   "harlem renaissance": "A flowering of Black art, writing and music in Harlem in the 1920s and 1930s.",
+   "symbol": "An object that stands for a bigger idea."
+  },
+  "whys": [
+   "The question of who gets the American Dream is still debated today.",
+   "Harlem Renaissance writers shaped American music, poetry and civil rights thought.",
+   "Reading symbols helps you understand what a writer suggests without saying it outright."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What does the American Dream mean to you? Give me one word.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good words. Now imagine you had all of it, money, parties, a mansion, and still felt empty. That's Jay Gatsby.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Modernism",
+     "lines": [
+      "After World War I",
+      "Disillusion with old values",
+      "New forms: fragments, shifting views",
+      "Fitzgerald, Hemingway, Eliot"
+     ]
+    }
+   },
+   {
+    "say": "Gatsby stares at a green light across the water. What might it stand for?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes, a dream that looks close but always slips away. That's a symbol.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The Harlem Renaissance",
+     "lines": [
+      "1920s-1930s, Harlem, New York",
+      "Langston Hughes, Zora Neale Hurston, Claude McKay",
+      "Jazz, blues and pride",
+      "Claiming the dream"
+     ]
+    }
+   },
+   {
+    "say": "At the same time, uptown in Harlem, Black writers and musicians were creating something brand new.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Langston Hughes asked what happens to a dream deferred. Does it dry up like a raisin in the sun?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Today we'll put these two dreams side by side, Gatsby's and Hughes's, and see what each one teaches.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who wrote The Great Gatsby?",
+    "c": [
+     "Ernest Hemingway",
+     "F. Scott Fitzgerald",
+     "Langston Hughes",
+     "John Steinbeck"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The Harlem Renaissance was centered in:",
+    "c": [
+     "Chicago",
+     "New Orleans",
+     "Harlem, New York City",
+     "Atlanta"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which writer asked 'What happens to a dream deferred?'",
+    "c": [
+     "Zora Neale Hurston",
+     "Claude McKay",
+     "Langston Hughes",
+     "F. Scott Fitzgerald"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g11-science-q3-l1",
+  "subject": "science",
+  "title": "Waves and the electromagnetic spectrum",
+  "blurb": "Wave speed, the spectrum, and light as both wave and particle.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-science-q3",
+  "standards": [
+   "HS-PS4-1 to HS-PS4-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Physics",
+  "intro": "Right now you are surrounded by invisible waves: radio, Wi-Fi, infrared from your own body. Today we learn how all waves work, and why some light gives you a tan while other light is perfectly safe.",
+  "points": [
+   "Wave speed equals frequency times wavelength: v = f·λ",
+   "Electromagnetic waves travel through a vacuum at about 3.0 × 10^8 m/s, the speed of light",
+   "From low to high frequency, the spectrum runs radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+   "Higher frequency means more energy per photon, which is why UV, X-rays and gamma rays can damage cells",
+   "Light behaves like a wave (it spreads and interferes) and like a particle called a photon"
+  ],
+  "examples": [
+   "A 340 Hz sound wave traveling 340 m/s in air has a wavelength of 1 m.",
+   "An FM station at 100 MHz has wavelength 3.0 × 10^8 ÷ 1.0 × 10^8 = 3 m.",
+   "Sunscreen blocks ultraviolet light because UV photons carry enough energy to damage skin cells."
+  ],
+  "wrap": "All waves follow v = fλ, the electromagnetic spectrum is one family of waves sorted by frequency, and more frequency means more energy.",
+  "homework": "Your phone's Wi-Fi uses about 2.4 GHz. Calculate its wavelength in centimeters, and name the part of the spectrum it belongs to.",
+  "glossary": {
+   "wavelength": "The distance from one crest of a wave to the next, λ.",
+   "frequency": "How many waves pass a point each second, in hertz (Hz).",
+   "electromagnetic spectrum": "The full range of light waves, from radio to gamma rays.",
+   "photon": "A particle of light energy.",
+   "amplitude": "The height of a wave, related to its intensity."
+  },
+  "whys": [
+   "Every wireless technology, from radio to 5G, depends on wave physics.",
+   "Knowing which radiation is harmful keeps people safe in hospitals and in the sun.",
+   "Wave-particle duality opened the door to modern electronics and solar panels."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Name something in this room that sends out a wave you can't see.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Phones, Wi-Fi routers, even your own warm body sending out infrared. Waves are everywhere.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Wave equation",
+     "lines": [
+      "v = f × λ",
+      "f in hertz, λ in meters",
+      "340 Hz sound at 340 m/s: λ = 1 m"
+     ]
+    }
+   },
+   {
+    "say": "Speed equals frequency times wavelength. Squeeze the waves closer and you need more of them each second.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Electromagnetic spectrum",
+     "lines": [
+      "Radio → Microwave → Infrared",
+      "→ Visible → Ultraviolet → X-ray → Gamma",
+      "Low energy → High energy"
+     ]
+    }
+   },
+   {
+    "say": "Which do you think carries the most energy per photon?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Gamma rays. That's why hospitals shield X-ray and gamma sources carefully.",
+    "mood": "stern"
+   },
+   {
+    "say": "And here's the strange part: light acts like a wave and like a particle. Scientists call that wave-particle duality.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Let's calculate some real wavelengths, starting with your favorite radio station.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A wave has frequency 5 Hz and wavelength 2 m. What is its speed?",
+    "c": [
+     "2.5 m/s",
+     "7 m/s",
+     "10 m/s",
+     "3 m/s"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which electromagnetic wave carries the most energy per photon?",
+    "c": [
+     "Radio",
+     "Visible light",
+     "Infrared",
+     "Gamma rays"
+    ],
+    "a": 3
+   },
+   {
+    "q": "About how fast does light travel in a vacuum?",
+    "c": [
+     "300 m/s",
+     "300,000 km/s",
+     "3,000 km/s",
+     "30 km/s"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-history-q3-l1",
+  "subject": "history",
+  "title": "Depression, World War II and the Cold War",
+  "blurb": "From the 1929 crash to the edge of nuclear war.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-history-q3",
+  "standards": [
+   "D2.His.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "US History",
+  "intro": "In just over thirty years, Americans lived through the worst economic crash in their history, a world war, and a standoff that could have ended in nuclear war. Today we trace how each crisis led to the next.",
+  "points": [
+   "The stock market crashed in October 1929, and by 1933 about a quarter of American workers were unemployed",
+   "Franklin D. Roosevelt's New Deal created programs like Social Security (1935) and expanded the federal government's role",
+   "Japan's attack on Pearl Harbor on December 7, 1941, brought the United States into World War II",
+   "The war ended in 1945 after the defeat of Germany and the atomic bombings of Hiroshima and Nagasaki",
+   "In the Cold War, the US followed containment, trying to stop the spread of Soviet communism, as in Korea (1950-1953) and the Cuban Missile Crisis (1962)"
+  ],
+  "examples": [
+   "Social Security, created in 1935 as part of the New Deal, still sends checks to retirees today.",
+   "Women like the famous 'Rosie the Riveter' took factory jobs on the home front during World War II.",
+   "The Marshall Plan rebuilt Western Europe after the war, partly to keep communism from spreading there."
+  ],
+  "wrap": "The Depression made government bigger, World War II made America a superpower, and the Cold War shaped its choices for decades.",
+  "homework": "Interview an older relative or read a short oral history from the Depression or World War II. Write three facts and one feeling the person described.",
+  "glossary": {
+   "depression": "A long, severe drop in economic activity with high unemployment.",
+   "new deal": "Franklin D. Roosevelt's programs to fight the Great Depression.",
+   "home front": "Life and work at home while a country is at war.",
+   "containment": "The US policy of stopping the spread of communism.",
+   "cold war": "The long rivalry between the US and the Soviet Union, 1947-1991, without direct war between them."
+  },
+  "whys": [
+   "Programs from the New Deal still affect every worker's paycheck.",
+   "World War II reshaped borders and alliances that still exist.",
+   "Understanding the Cold War explains many conflicts and alliances in today's world."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine one out of every four adults you know suddenly lost their job. What would your town look like?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That was America in 1933, during the Great Depression.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Crisis and response",
+     "lines": [
+      "Oct 1929 stock market crash",
+      "1933 about 25% unemployed",
+      "New Deal: Social Security, 1935"
+     ]
+    }
+   },
+   {
+    "say": "President Roosevelt promised a New Deal. The federal government took on jobs it had never done before.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "War and Cold War",
+     "lines": [
+      "Dec 7, 1941 Pearl Harbor",
+      "1945 war ends",
+      "Containment of communism",
+      "1962 Cuban Missile Crisis"
+     ]
+    }
+   },
+   {
+    "say": "After Pearl Harbor, factories that made cars switched to tanks and planes almost overnight.",
+    "mood": "surprised"
+   },
+   {
+    "say": "When the war ended, the US and the Soviet Union became rivals. Why do you think they never fought each other directly?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Nuclear weapons. A direct war could have destroyed both. So they competed everywhere else.",
+    "mood": "stern"
+   },
+   {
+    "say": "Let's follow how each crisis led to the next, using the sources themselves.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Pearl Harbor was attacked on:",
+    "c": [
+     "December 7, 1941",
+     "June 6, 1944",
+     "October 29, 1929",
+     "August 6, 1945"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Social Security was created as part of:",
+    "c": [
+     "The Marshall Plan",
+     "The New Deal",
+     "Reconstruction",
+     "The Great Society"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The Cold War policy of containment meant:",
+    "c": [
+     "Invading the Soviet Union",
+     "Stopping the spread of communism",
+     "Ending all trade",
+     "Building a wall around the US"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-math-q4-l1",
+  "subject": "math",
+  "title": "Logarithms: undoing exponents",
+  "blurb": "What a logarithm means, its rules, and solving exponential equations.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-math-q4",
+  "standards": [
+   "F-LE.4",
+   "F-TF.1–8",
+   "S-IC.1–6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra II",
+  "intro": "Money in a savings account, bacteria in a dish and the loudness of a concert all grow with exponents. Today we learn the tool that answers the question 'how long until...?': the logarithm.",
+  "points": [
+   "log_b(x) = y means b^y = x; a logarithm is an exponent",
+   "Product rule: log(ab) = log a + log b; quotient rule: log(a/b) = log a - log b",
+   "Power rule: log(a^n) = n·log a, which brings an exponent down so we can solve for it",
+   "To solve a·b^t = c, divide by a, then take the log of both sides: t = log(c/a) / log b",
+   "The natural log ln x uses base e ≈ 2.718 and appears in continuous growth, A = Pe^(rt)"
+  ],
+  "examples": [
+   "log_2(8) = 3 because 2^3 = 8.",
+   "5·2^t = 80 gives 2^t = 16, so t = 4.",
+   "$1,000 growing 5% a year doubles when 1.05^t = 2, so t = log 2 / log 1.05 ≈ 14.2 years."
+  ],
+  "wrap": "A logarithm is just an exponent, and its power rule lets us pull an unknown exponent down to solve for it.",
+  "homework": "A town of 8,000 people grows 3% a year. Write the model and use logarithms to find when it reaches 12,000. Show each step.",
+  "glossary": {
+   "logarithm": "The exponent you put on a base to get a number: log_b(x) = y means b^y = x.",
+   "base": "The number being raised to a power.",
+   "natural log": "ln x, the logarithm with base e.",
+   "exponential growth": "Growth by the same percent each time period.",
+   "common log": "log x with base 10."
+  },
+  "whys": [
+   "Logarithms are the only way to solve for an unknown exponent.",
+   "Scales like decibels, pH and earthquake magnitude are logarithms, so each step means ten times more.",
+   "Loans, savings and population models all need 'how long' answers that logs provide."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two to what power is thirty-two?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Five! You just found a logarithm: log base two of thirty-two equals five.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What a log means",
+     "lines": [
+      "log_b(x) = y  ⇔  b^y = x",
+      "log_2(32) = 5",
+      "log_10(1000) = 3"
+     ]
+    }
+   },
+   {
+    "say": "A logarithm is an exponent in disguise. The rules of logs come straight from the rules of exponents.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Log rules",
+     "lines": [
+      "log(ab) = log a + log b",
+      "log(a/b) = log a - log b",
+      "log(a^n) = n·log a"
+     ]
+    }
+   },
+   {
+    "say": "Here's why we care. One thousand dollars at five percent. When does it double? One point oh five to the t equals two.",
+    "mood": "smile"
+   },
+   {
+    "say": "Take the log of both sides, bring t down with the power rule, and divide: about fourteen point two years.",
+    "mood": "joy"
+   },
+   {
+    "say": "Try one: ten to the x equals one thousand. What's x?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Three. Logs undo exponents, every time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "log_3(81) = ?",
+    "c": [
+     "3",
+     "4",
+     "27",
+     "9"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which expression equals log(ab)?",
+    "c": [
+     "log a · log b",
+     "log a + log b",
+     "log a - log b"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Solve 10^x = 1000.",
+    "c": [
+     "x = 2",
+     "x = 3",
+     "x = 100"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-ela-q4-l1",
+  "subject": "ela",
+  "title": "Building a research paper, from question to works cited",
+  "blurb": "Narrowing a question, judging sources and citing them honestly.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-ela-q4",
+  "standards": [
+   "W.11-12.7–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English III (American literature)",
+  "intro": "Good morning, researchers. Anyone can search the internet; few people can turn what they find into a clear, honest argument. Today you start a research paper the way professionals do: with a good question.",
+  "points": [
+   "A strong research question is focused enough to answer in one paper",
+   "Use several credible sources and judge each one's author, date, purpose and evidence",
+   "Paraphrase in your own words or quote exactly, and cite both",
+   "Plagiarism is using someone else's words or ideas without credit, even by accident",
+   "MLA style cites author and page in the text, such as (Smith 42), and lists full sources on a Works Cited page"
+  ],
+  "examples": [
+   "Too broad: 'Social media.' Focused: 'How has social media changed the way teenagers get news since 2015?'",
+   "A government health site written by researchers is usually more credible than an anonymous blog post selling a product.",
+   "Quote: 'Sleep improves memory' (Lee 12). Paraphrase: Lee explains that resting helps the brain store what we learn (12)."
+  ],
+  "wrap": "Good research starts with a focused question, uses credible sources, and gives credit for every borrowed word and idea.",
+  "homework": "Write one broad topic and narrow it into a focused research question. Then find two credible sources on it and write their MLA citations.",
+  "glossary": {
+   "research question": "The specific question a research paper sets out to answer.",
+   "credible source": "A trustworthy source with a qualified author and reliable evidence.",
+   "paraphrase": "Restating someone's idea in your own words, with credit.",
+   "plagiarism": "Using another person's words or ideas without giving credit.",
+   "works cited": "The list of all sources used, at the end of an MLA paper.",
+   "thesis": "The main claim a paper argues."
+  },
+  "whys": [
+   "College and many jobs expect research writing with honest citations.",
+   "Judging sources protects you from false information online.",
+   "A focused question makes the writing easier and the argument stronger."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I asked you to write a paper on 'sports,' where would you even start?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly, it's too big. We need to narrow it.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From topic to question",
+     "lines": [
+      "Topic: sports",
+      "Narrower: concussions in youth football",
+      "Question: Should tackle football be banned before age 14?"
+     ]
+    }
+   },
+   {
+    "say": "A good question is one you can answer with evidence in a few pages.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Is this source credible?",
+     "lines": [
+      "Who wrote it? Qualified?",
+      "When? Is it current?",
+      "Why? Inform or sell?",
+      "What evidence does it give?"
+     ]
+    }
+   },
+   {
+    "say": "Here are two sources: a medical journal and an anonymous blog selling helmets. Which do you trust more, and why?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Right, the journal: a qualified author, real evidence, and no product to sell.",
+    "mood": "joy"
+   },
+   {
+    "say": "Every borrowed idea gets credit, quoted or paraphrased. In MLA, that looks like the author and page in parentheses.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "Today, write your question and find your first two sources. You're on your way.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is the best research question?",
+    "c": [
+     "Technology",
+     "Is technology good?",
+     "How does screen time before bed affect teenagers' sleep?",
+     "Facts about phones"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Plagiarism is:",
+    "c": [
+     "Quoting with a citation",
+     "Using someone's words or ideas without credit",
+     "Paraphrasing with a citation",
+     "Reading many sources"
+    ],
+    "a": 1
+   },
+   {
+    "q": "An MLA in-text citation usually includes:",
+    "c": [
+     "The website's color",
+     "The author's last name and page number",
+     "The date you were born",
+     "Only the title"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-science-q4-l1",
+  "subject": "science",
+  "title": "Electric and magnetic fields",
+  "blurb": "Coulomb's law, Ohm's law, and how motion makes electricity.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-science-q4",
+  "standards": [
+   "HS-PS2-4",
+   "HS-PS2-5",
+   "HS-PS3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Physics",
+  "intro": "Flip a switch and a power plant miles away answers. Today we learn the forces and fields that make that possible, from a balloon sticking to your hair to a giant generator spinning in a dam.",
+  "points": [
+   "Like charges repel and opposite charges attract",
+   "Coulomb's law: electric force F = k·q1·q2 / r^2, so doubling the distance makes the force one fourth as strong",
+   "An electric current produces a magnetic field around the wire",
+   "A changing magnetic field through a coil produces an electric current; generators use this",
+   "Ohm's law relates voltage, current and resistance in a circuit: V = IR"
+  ],
+  "examples": [
+   "Double the distance between two charges and the force between them drops to one fourth.",
+   "A 12 V battery connected across a 4 Ω resistor drives a current of 12 ÷ 4 = 3 A.",
+   "A hydroelectric generator spins coils of wire inside magnetic fields to make the current that reaches your home."
+  ],
+  "wrap": "Charges push and pull with a force that weakens with the square of distance, currents make magnetic fields, and changing magnetic fields make currents.",
+  "homework": "Build a simple electromagnet at home or sketch one: a nail, a coil of wire and a battery. Explain why adding more coils makes it stronger.",
+  "glossary": {
+   "electric charge": "A property of matter that can be positive or negative.",
+   "field": "A region where a force acts on objects without touching them.",
+   "current": "The flow of electric charge, in amperes (A).",
+   "resistance": "How much a material opposes current, in ohms (Ω).",
+   "induction": "Producing a current with a changing magnetic field.",
+   "voltage": "The push that drives current, in volts (V)."
+  },
+  "whys": [
+   "Almost all the electricity we use is made by induction in generators.",
+   "Ohm's law lets electricians size wires and keep circuits safe.",
+   "The inverse-square pattern also appears in gravity, light and sound."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Rub a balloon on your hair and hold it near the wall. What happens?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It sticks! Charges moved, and opposite charges attract.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Coulomb's law",
+     "lines": [
+      "F = k q1 q2 / r^2",
+      "Like charges repel, opposite attract",
+      "Double distance → 1/4 force"
+     ]
+    }
+   },
+   {
+    "say": "Notice the r squared. Move twice as far away and the force drops to a quarter.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "If I triple the distance, what happens to the force?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It becomes one ninth. Three squared is nine.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Electricity and magnetism",
+     "lines": [
+      "Current → magnetic field",
+      "Changing magnetic field → current",
+      "Ohm's law: V = I × R"
+     ]
+    }
+   },
+   {
+    "say": "Here's the big idea. Moving magnets make electricity. That's every generator on Earth.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "say": "Today you'll build an electromagnet and test how coils change its strength.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If the distance between two charges doubles, the force becomes:",
+    "c": [
+     "Twice as strong",
+     "Half as strong",
+     "One fourth as strong",
+     "Four times as strong"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A 9 V battery is connected to a 3 Ω resistor. What is the current?",
+    "c": [
+     "27 A",
+     "3 A",
+     "6 A",
+     "12 A"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A generator produces current by:",
+    "c": [
+     "Heating wires",
+     "Changing the magnetic field through a coil",
+     "Storing charge in a battery",
+     "Blocking current with resistors"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-history-q4-l1",
+  "subject": "history",
+  "title": "Civil rights to the present",
+  "blurb": "How ordinary people changed the law, and the challenges of recent decades.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-history-q4",
+  "standards": [
+   "D2.His.9-12",
+   "D2.Civ.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "US History",
+  "intro": "Good morning, historians. Some of the biggest changes in American law didn't start in Congress; they started with students, churches and ordinary people willing to take a risk. Today we study how they did it, and what came after.",
+  "points": [
+   "Brown v. Board of Education (1954) ruled that segregated public schools were unconstitutional",
+   "The Montgomery Bus Boycott (1955-1956), sparked by Rosa Parks, showed the power of nonviolent protest",
+   "The Civil Rights Act of 1964 banned discrimination in public places and jobs; the Voting Rights Act of 1965 protected voting",
+   "The Vietnam War and the Watergate scandal, which led President Nixon to resign in 1974, shook Americans' trust in government",
+   "The Cold War ended with the Soviet Union's collapse in 1991, and the September 11, 2001 attacks reshaped security and foreign policy"
+  ],
+  "examples": [
+   "After Rosa Parks was arrested in 1955, Black residents of Montgomery refused to ride the city buses for over a year.",
+   "The 1963 March on Washington, where Martin Luther King Jr. gave his 'I Have a Dream' speech, helped build support for the Civil Rights Act.",
+   "Students sat at segregated lunch counters in Greensboro, North Carolina, in 1960, and sit-ins spread across the South."
+  ],
+  "wrap": "Civil rights victories came from organized ordinary people using courts, protest and votes, and those same tools are available to citizens today.",
+  "homework": "Pick a current issue you care about. Write three ways a high school student could take civic action on it, using a strategy from the civil rights movement.",
+  "glossary": {
+   "segregation": "Separating people by race by law or custom.",
+   "boycott": "Refusing to buy or use something as a protest.",
+   "civil disobedience": "Peacefully breaking an unjust law to protest it.",
+   "sit-in": "A protest where people sit in a place and refuse to leave.",
+   "civil rights": "The rights of citizens to equal treatment under the law."
+  },
+  "whys": [
+   "The laws passed in the 1960s still protect people from discrimination today.",
+   "The strategies of the movement show how citizens can change their government.",
+   "Recent history explains the news you see every day."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Can a teenager change the law? Think about it for a second.",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In 1960, four college students sat at a lunch counter in Greensboro. Within months, sit-ins spread across the South.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Civil rights milestones",
+     "lines": [
+      "1954 Brown v. Board",
+      "1955-56 Montgomery Bus Boycott",
+      "1964 Civil Rights Act",
+      "1965 Voting Rights Act"
+     ]
+    }
+   },
+   {
+    "say": "Notice the tools: courts, boycotts, marches and votes. Each one pushed the law forward.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Since then",
+     "lines": [
+      "Vietnam and protest",
+      "1974 Nixon resigns after Watergate",
+      "1991 Soviet Union collapses",
+      "2001 September 11 attacks"
+     ]
+    }
+   },
+   {
+    "say": "Why do you think Watergate made many Americans lose trust in government?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because the President himself was involved in covering up a crime. No one is above the law.",
+    "mood": "stern"
+   },
+   {
+    "say": "This unit ends with your own civic inquiry. You'll choose an issue and plan real action.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Brown v. Board of Education (1954) ruled that:",
+    "c": [
+     "Segregated public schools were unconstitutional",
+     "Women could vote",
+     "Slavery was illegal",
+     "The voting age was 18"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Voting Rights Act was passed in:",
+    "c": [
+     "1954",
+     "1960",
+     "1965",
+     "1974"
+    ],
+    "a": 2
+   },
+   {
+    "q": "President Nixon resigned in 1974 because of:",
+    "c": [
+     "The Vietnam War",
+     "The Watergate scandal",
+     "The Cuban Missile Crisis",
+     "An election loss"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

@@ -20,10 +20,31 @@
    "standards": [
     "7.NS.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add and subtract positive and negative numbers and show it on a number line.",
+    "I can multiply and divide positive and negative numbers using the sign rules.",
+    "I can convert a fraction to a decimal and tell if it terminates or repeats.",
+    "I can solve real-world problems with rational numbers."
+   ],
+   "weekPlan": [
+    "Week 1: Opposites and zero pairs - integer chips",
+    "Week 2: Adding integers - number lines and chips",
+    "Week 3: Subtracting integers - adding the opposite",
+    "Week 4: Multiplying integers - patterns and sign rules",
+    "Week 5: Dividing integers and rational numbers",
+    "Week 6: Fractions to decimals - terminating and repeating",
+    "Week 7: Real-world problems - temperatures, money and elevation",
+    "Week 8: End-of-unit assessment and review - rational number challenge"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the number line, absolute value and fraction operations.",
+    "midUnit": "A short quiz on adding and subtracting integers sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on all four operations with rational numbers, at the 80% bar."
+   },
+   "lessons": [
+    "g7-math-q1-l1",
+    "seed-g6-math"
+   ]
   },
   {
    "id": "g7-ela-q1",
@@ -37,10 +58,32 @@
     "RL.7.2–3",
     "W.7.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can determine a theme and trace how it develops over a story.",
+    "I can analyze how setting, conflict and characters interact.",
+    "I can write an objective summary of a story.",
+    "I can write a narrative that uses pacing, dialogue and a clear point of view."
+   ],
+   "weekPlan": [
+    "Week 1: Theme vs. topic - theme statements",
+    "Week 2: Tracing theme across a story with evidence",
+    "Week 3: How setting shapes characters",
+    "Week 4: Character development - motives and choices",
+    "Week 5: Objective summary of fiction",
+    "Week 6: Narrative writing - point of view and pacing",
+    "Week 7: Narrative writing - revising dialogue and endings",
+    "Week 8: End-of-unit assessment and review - theme essay and final narrative"
+   ],
+   "assessments": {
+    "preCheck": "A short story with five questions on theme and character.",
+    "midUnit": "A theme paragraph with two quotes, scored on the shared rubric.",
+    "endOfUnit": "A cold-read test plus the finished narrative, at the 80% bar."
+   },
+   "lessons": [
+    "g7-ela-q1-l1",
+    "seed-g7-english",
+    "campus-m_ela_1"
+   ]
   },
   {
    "id": "g7-science-q1",
@@ -53,10 +96,32 @@
    "standards": [
     "MS-LS1-1 to MS-LS1-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain that all living things are made of one or more cells.",
+    "I can describe the parts of a cell and what each part does.",
+    "I can explain how cells form tissues, organs and organ systems.",
+    "I can describe how body systems work together."
+   ],
+   "weekPlan": [
+    "Week 1: The cell theory - using microscopes",
+    "Week 2: Plant and animal cells - organelles",
+    "Week 3: Cell membrane and how materials move",
+    "Week 4: Unicellular and multicellular organisms",
+    "Week 5: Levels of organization - cells, tissues, organs, systems",
+    "Week 6: Body systems - digestive, circulatory and respiratory",
+    "Week 7: How systems work together - exercise investigation",
+    "Week 8: End-of-unit assessment and review - cell model presentation"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on living things and cells.",
+    "midUnit": "Students label plant and animal cells; errors go to reteach.",
+    "endOfUnit": "A unit test on cells, organization and body systems, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q1-l1",
+    "seed-g6-science",
+    "campus-m_sci_2"
+   ]
   },
   {
    "id": "g7-history-q1",
@@ -69,10 +134,30 @@
    "standards": [
     "D2.His.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain causes of the fall of the Western Roman Empire.",
+    "I can describe the Byzantine Empire and its achievements.",
+    "I can describe the rise of Islam and the spread of the Islamic world.",
+    "I can explain contributions of Islamic scholars to science, math and medicine."
+   ],
+   "weekPlan": [
+    "Week 1: Why the Western Roman Empire fell",
+    "Week 2: The Byzantine Empire - Constantinople and Justinian",
+    "Week 3: The Eastern Orthodox Church",
+    "Week 4: The rise of Islam - Muhammad and the Five Pillars",
+    "Week 5: The spread of the Islamic world - trade and empires",
+    "Week 6: The House of Wisdom - science, algebra and medicine",
+    "Week 7: Cities of the Islamic world - Baghdad and Córdoba",
+    "Week 8: End-of-unit assessment and review - contributions gallery walk"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on Rome and empires.",
+    "midUnit": "A short source analysis on Byzantium sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on the fall of Rome, Byzantium and the Islamic world, at the 80% bar."
+   },
+   "lessons": [
+    "g7-history-q1-l1"
+   ]
   },
   {
    "id": "g7-math-q2",
@@ -85,10 +170,31 @@
    "standards": [
     "7.EE.1–4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can combine like terms and use the distributive property to rewrite expressions.",
+    "I can solve two-step equations like 3x + 5 = 20.",
+    "I can write and solve two-step inequalities and graph the solutions.",
+    "I can use equations and inequalities to solve real-world problems."
+   ],
+   "weekPlan": [
+    "Week 1: Like terms - simplifying expressions",
+    "Week 2: Distributive property and factoring",
+    "Week 3: Equivalent expressions in context",
+    "Week 4: One-step review and two-step equations",
+    "Week 5: Equations with fractions and decimals",
+    "Week 6: Two-step inequalities - solving and graphing",
+    "Week 7: Word problems - writing equations from stories",
+    "Week 8: End-of-unit assessment and review - equation escape room"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on one-step equations and the distributive property.",
+    "midUnit": "A short quiz on two-step equations sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on expressions, equations and inequalities, at the 80% bar."
+   },
+   "lessons": [
+    "g7-math-q2-l1",
+    "seed-68-math-26"
+   ]
   },
   {
    "id": "g7-ela-q2",
@@ -102,10 +208,30 @@
     "RI.7.3",
     "W.7.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can analyze how people, ideas and events influence each other in a text.",
+    "I can find the central ideas of an informational text.",
+    "I can write an informative essay with relevant facts and precise words.",
+    "I can use transitions to connect ideas."
+   ],
+   "weekPlan": [
+    "Week 1: Central ideas in informational texts",
+    "Week 2: How individuals shape events",
+    "Week 3: How events shape ideas - cause and effect chains",
+    "Week 4: Comparing two articles on one topic",
+    "Week 5: Informative writing - research notes",
+    "Week 6: Informative writing - organizing and transitions",
+    "Week 7: Informative writing - precise language and revision",
+    "Week 8: End-of-unit assessment and review - informative essay"
+   ],
+   "assessments": {
+    "preCheck": "A short article with five questions on central idea.",
+    "midUnit": "An analysis paragraph of how one person shaped an event, scored on the shared rubric.",
+    "endOfUnit": "A nonfiction reading test plus the informative essay, at the 80% bar."
+   },
+   "lessons": [
+    "g7-ela-q2-l1"
+   ]
   },
   {
    "id": "g7-science-q2",
@@ -120,10 +246,31 @@
     "MS-LS1-7",
     "MS-LS2-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how plants use light energy to make food through photosynthesis.",
+    "I can explain how cells release energy from food through cellular respiration.",
+    "I can describe how matter cycles and energy flows through a food web.",
+    "I can model a food chain and food web."
+   ],
+   "weekPlan": [
+    "Week 1: Producers and consumers",
+    "Week 2: Photosynthesis - inputs and outputs",
+    "Week 3: Cellular respiration - getting energy from food",
+    "Week 4: Food chains and food webs",
+    "Week 5: Energy pyramids - the 10 percent rule",
+    "Week 6: Decomposers and the cycling of matter",
+    "Week 7: Modeling a local ecosystem food web",
+    "Week 8: End-of-unit assessment and review - energy flow model"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on what plants and animals need.",
+    "midUnit": "Students draw a food web; missing arrows or roles send them to reteach.",
+    "endOfUnit": "A unit test on photosynthesis, respiration and energy flow, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q2-l1",
+    "photosynthesis"
+   ]
   },
   {
    "id": "g7-history-q2",
@@ -137,10 +284,32 @@
     "D2.His.6-8",
     "D2.Geo.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the kingdoms of medieval West Africa and their trade.",
+    "I can describe achievements of medieval China and Japan.",
+    "I can explain feudalism and manor life in medieval Europe.",
+    "I can explain how trade routes connected Africa, Asia and Europe."
+   ],
+   "weekPlan": [
+    "Week 1: Ghana, Mali and Songhai - the gold and salt trade",
+    "Week 2: Mansa Musa and Timbuktu",
+    "Week 3: Medieval China - the Tang and Song dynasties",
+    "Week 4: Feudal Japan - samurai and shoguns",
+    "Week 5: Feudalism in Europe - lords, vassals and knights",
+    "Week 6: Manors, towns and the Church",
+    "Week 7: The Silk Road and connecting the world",
+    "Week 8: End-of-unit assessment and review - trade route map project"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on geography and medieval vocabulary.",
+    "midUnit": "A short comparison of African and European kingdoms sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on medieval Africa, Asia and Europe, at the 80% bar."
+   },
+   "lessons": [
+    "g7-history-q2-l1",
+    "seed-g7-history",
+    "silkroad"
+   ]
   },
   {
    "id": "g7-math-q3",
@@ -153,10 +322,31 @@
    "standards": [
     "7.RP.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can find unit rates with fractions.",
+    "I can tell if a relationship is proportional using a table, graph or equation.",
+    "I can write equations like y = kx for proportional relationships.",
+    "I can solve percent problems including tax, tips, discounts and percent change."
+   ],
+   "weekPlan": [
+    "Week 1: Unit rates with fractions",
+    "Week 2: Proportional or not - tables",
+    "Week 3: Proportional graphs - straight lines through the origin",
+    "Week 4: The constant of proportionality and y = kx",
+    "Week 5: Solving proportions",
+    "Week 6: Percent - tax, tips and discounts",
+    "Week 7: Percent increase and decrease; simple interest",
+    "Week 8: End-of-unit assessment and review - shopping math project"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on ratios and unit rates.",
+    "midUnit": "A short quiz on identifying proportional relationships sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on proportions and percent, at the 80% bar."
+   },
+   "lessons": [
+    "g7-math-q3-l1",
+    "m2a"
+   ]
   },
   {
    "id": "g7-ela-q3",
@@ -170,10 +360,31 @@
     "RI.7.8",
     "W.7.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can trace an author's argument and judge whether the reasoning is sound.",
+    "I can tell whether evidence is relevant and sufficient.",
+    "I can write an argument that acknowledges a counterclaim.",
+    "I can use credible sources and cite them."
+   ],
+   "weekPlan": [
+    "Week 1: Claims, reasons and evidence review",
+    "Week 2: Evaluating reasoning - is it sound?",
+    "Week 3: Relevant and sufficient evidence",
+    "Week 4: Counterclaims and rebuttals",
+    "Week 5: Credible sources",
+    "Week 6: Argument writing - planning",
+    "Week 7: Argument writing - drafting and revising",
+    "Week 8: End-of-unit assessment and review - argument essay"
+   ],
+   "assessments": {
+    "preCheck": "Six questions sorting claims, reasons and evidence.",
+    "midUnit": "Students judge the evidence in a short op-ed; weak responses go to reteach.",
+    "endOfUnit": "A reading test on argument plus the argument essay, at the 80% bar."
+   },
+   "lessons": [
+    "g7-ela-q3-l1",
+    "seed-68-english-28"
+   ]
   },
   {
    "id": "g7-science-q3",
@@ -189,10 +400,31 @@
     "MS-LS2-4",
     "MS-LS2-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how resources affect populations in an ecosystem.",
+    "I can describe predation, competition and mutualism.",
+    "I can explain how changes to one part of an ecosystem affect the others.",
+    "I can evaluate solutions for protecting biodiversity."
+   ],
+   "weekPlan": [
+    "Week 1: Ecosystems - biotic and abiotic factors",
+    "Week 2: Populations and limiting factors",
+    "Week 3: Interactions - predation, competition and symbiosis",
+    "Week 4: Patterns across ecosystems",
+    "Week 5: Disruptions - invasive species and natural events",
+    "Week 6: Biodiversity and why it matters",
+    "Week 7: Designing a solution to protect an ecosystem",
+    "Week 8: End-of-unit assessment and review - ecosystem case study"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on living and nonliving parts of ecosystems.",
+    "midUnit": "Students explain a predator-prey graph; errors go to reteach.",
+    "endOfUnit": "A unit test plus the ecosystem case study, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q3-l1",
+    "seed-g7-science"
+   ]
   },
   {
    "id": "g7-history-q3",
@@ -206,10 +438,30 @@
     "D2.His.6-8",
     "D2.Eco.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how the Renaissance changed art and ideas.",
+    "I can explain the causes and effects of the Reformation.",
+    "I can describe how the printing press spread ideas.",
+    "I can explain how the Columbian Exchange changed life on several continents."
+   ],
+   "weekPlan": [
+    "Week 1: The Renaissance - humanism in Italy",
+    "Week 2: Renaissance art and science",
+    "Week 3: The printing press",
+    "Week 4: The Reformation - Luther and the 95 Theses",
+    "Week 5: Effects of the Reformation",
+    "Week 6: Global exchange - trade before Columbus",
+    "Week 7: The Columbian Exchange - crops, animals and disease",
+    "Week 8: End-of-unit assessment and review - Renaissance fair presentations"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on medieval Europe and trade.",
+    "midUnit": "A short primary source analysis sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on the Renaissance, Reformation and global exchange, at the 80% bar."
+   },
+   "lessons": [
+    "g7-history-q3-l1"
+   ]
   },
   {
    "id": "g7-math-q4",
@@ -223,10 +475,32 @@
     "7.G.1–6",
     "7.SP.1–8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use scale drawings to find actual lengths and areas.",
+    "I can use angle relationships to find unknown angles.",
+    "I can find the circumference and area of a circle.",
+    "I can find and compare probabilities of simple and compound events.",
+    "I can use random samples to make inferences about a population."
+   ],
+   "weekPlan": [
+    "Week 1: Scale drawings and maps",
+    "Week 2: Angle relationships - complementary, supplementary, vertical",
+    "Week 3: Triangles - when do three lengths make a triangle?",
+    "Week 4: Circles - circumference and area",
+    "Week 5: Area, surface area and volume of prisms",
+    "Week 6: Probability of simple events and experiments",
+    "Week 7: Compound events and random samples",
+    "Week 8: End-of-unit assessment and review - geometry and probability carnival"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on area, angles and fractions.",
+    "midUnit": "A short quiz on circles and angles sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on geometry, probability and sampling, at the 80% bar."
+   },
+   "lessons": [
+    "g7-math-q4-l1",
+    "seed-g7-math"
+   ]
   },
   {
    "id": "g7-ela-q4",
@@ -240,10 +514,30 @@
     "W.7.7",
     "RL.7.9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can research a question and gather information from several sources.",
+    "I can compare a fictional portrayal of a time and place with a historical account.",
+    "I can explain how authors of fiction use or change history.",
+    "I can present research findings clearly."
+   ],
+   "weekPlan": [
+    "Week 1: Research questions from historical fiction",
+    "Week 2: Finding and evaluating sources",
+    "Week 3: Reading historical fiction",
+    "Week 4: Reading the history behind the story",
+    "Week 5: Comparing fiction and history",
+    "Week 6: Writing the research report",
+    "Week 7: Presenting findings",
+    "Week 8: End-of-unit assessment and review - research presentation"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on sources and note-taking.",
+    "midUnit": "Students compare one scene with a historical source; weak responses go to reteach.",
+    "endOfUnit": "A graded research report and presentation, at the 80% bar."
+   },
+   "lessons": [
+    "g7-ela-q4-l1"
+   ]
   },
   {
    "id": "g7-science-q4",
@@ -260,10 +554,31 @@
     "MS-LS3-2",
     "MS-LS4-1 to MS-LS4-6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how traits are passed from parents to offspring.",
+    "I can compare sexual and asexual reproduction.",
+    "I can use a Punnett square to predict inheritance.",
+    "I can explain natural selection with evidence from fossils and anatomy."
+   ],
+   "weekPlan": [
+    "Week 1: How organisms grow and reproduce",
+    "Week 2: Plant and animal reproduction behaviors",
+    "Week 3: Genes, chromosomes and traits",
+    "Week 4: Dominant and recessive traits; Punnett squares",
+    "Week 5: Mutations",
+    "Week 6: Natural selection - variation, competition, survival",
+    "Week 7: Evidence of change - fossils and similar structures",
+    "Week 8: End-of-unit assessment and review - adaptation case study"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on traits and families.",
+    "midUnit": "A short Punnett square quiz sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on heredity and natural selection, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q4-l1",
+    "seed-g8-science"
+   ]
   },
   {
    "id": "g7-history-q4",
@@ -277,10 +592,30 @@
     "D2.His.6-8",
     "D2.Geo.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain why Europeans explored the world and what they found.",
+    "I can describe the Aztec, Inca and Ottoman Empires.",
+    "I can explain the effects of exploration on Indigenous peoples.",
+    "I can explain the Atlantic slave trade and its impact."
+   ],
+   "weekPlan": [
+    "Week 1: Why explore - goods, God and glory",
+    "Week 2: Navigation technology",
+    "Week 3: The Aztec and Inca Empires",
+    "Week 4: Conquest and its effects on Indigenous peoples",
+    "Week 5: The Ottoman and Mughal Empires",
+    "Week 6: The Atlantic slave trade",
+    "Week 7: Global empires - a changing world map",
+    "Week 8: End-of-unit assessment and review - explorer document-based question"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on world geography and trade.",
+    "midUnit": "A short document analysis sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on exploration and early modern empires, at the 80% bar."
+   },
+   "lessons": [
+    "g7-history-q4-l1"
+   ]
   }
  ]
 }

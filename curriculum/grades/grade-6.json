@@ -20,10 +20,32 @@
    "standards": [
     "6.RP.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can write a ratio three ways: 3 to 4, 3:4 and 3/4.",
+    "I can find a unit rate and use it to compare deals.",
+    "I can fill in a ratio table and a double number line.",
+    "I can find a percent of a number and solve percent problems."
+   ],
+   "weekPlan": [
+    "Week 1: What a ratio compares - sorting classroom objects and writing ratios",
+    "Week 2: Equivalent ratios - building ratio tables with recipes",
+    "Week 3: Double number lines - scaling up and down",
+    "Week 4: Unit rates - price per item and speed per hour",
+    "Week 5: Comparing rates - which store has the better deal",
+    "Week 6: Percent as a rate per 100 - shading 10 by 10 grids",
+    "Week 7: Percent problems - finding the part, the whole and the percent",
+    "Week 8: End-of-unit assessment and review - ratio and rate challenge"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on fractions, multiplying and dividing to see who is ready for ratios.",
+    "midUnit": "A short quiz on ratio tables and unit rates sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on ratios, unit rates and percent; 80% or higher moves on."
+   },
+   "lessons": [
+    "g6-math-q1-l1",
+    "seed-68-math-25",
+    "campus-m_math_1"
+   ]
   },
   {
    "id": "g6-ela-q1",
@@ -37,10 +59,30 @@
     "RL.6.1–3",
     "W.6.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe how a plot unfolds in a series of episodes.",
+    "I can explain how a character responds and changes as the plot moves toward a resolution.",
+    "I can cite text evidence to support what I say about a story.",
+    "I can write a narrative with a clear sequence, dialogue and descriptive details."
+   ],
+   "weekPlan": [
+    "Week 1: Story structure - mapping exposition, rising action, climax, falling action and resolution",
+    "Week 2: Conflict - character versus self, others, nature and society",
+    "Week 3: Characterization - what a character says, does and thinks",
+    "Week 4: Character change - tracking a character from the first page to the last",
+    "Week 5: Citing evidence - quoting and explaining one line",
+    "Week 6: Narrative writing - planning a story with a plot map",
+    "Week 7: Narrative writing - dialogue and sensory details, then peer review",
+    "Week 8: End-of-unit assessment and review - short story response and final narrative"
+   ],
+   "assessments": {
+    "preCheck": "A short passage with five questions on plot words and quoting the text.",
+    "midUnit": "A one-paragraph response explaining how a character changed, scored on the shared rubric.",
+    "endOfUnit": "A cold-read story test plus the finished narrative, at the 80% bar."
+   },
+   "lessons": [
+    "g6-ela-q1-l1"
+   ]
   },
   {
    "id": "g6-science-q1",
@@ -53,10 +95,31 @@
    "standards": [
     "MS-ESS1-1 to MS-ESS1-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use a model to explain the phases of the moon and eclipses.",
+    "I can explain what causes the seasons on Earth.",
+    "I can describe how gravity holds the solar system together.",
+    "I can compare the scale and size of objects in the solar system."
+   ],
+   "weekPlan": [
+    "Week 1: Day and night - modeling Earth's rotation with a lamp",
+    "Week 2: Moon phases - the lamp and ball model",
+    "Week 3: Eclipses - when the sun, Earth and moon line up",
+    "Week 4: Seasons - the tilted axis and direct sunlight",
+    "Week 5: Gravity - why planets orbit the sun",
+    "Week 6: The solar system - planets, moons, asteroids and comets",
+    "Week 7: Scale - building a toilet paper solar system",
+    "Week 8: End-of-unit assessment and review - explain a model"
+   ],
+   "assessments": {
+    "preCheck": "Six picture questions on day, night and moon phases.",
+    "midUnit": "Students explain the seasons with a drawn model; misconceptions go to a reteach group.",
+    "endOfUnit": "A unit test on models of the sun, Earth and moon and on gravity, at the 80% bar."
+   },
+   "lessons": [
+    "g6-science-q1-l1",
+    "campus-m_sci_1"
+   ]
   },
   {
    "id": "g6-history-q1",
@@ -69,10 +132,32 @@
    "standards": [
     "D2.Geo.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use latitude and longitude to find places on a map.",
+    "I can read different kinds of maps and their keys.",
+    "I can explain how the five themes of geography describe a place.",
+    "I can describe how early humans lived and how farming changed their lives."
+   ],
+   "weekPlan": [
+    "Week 1: Map tools - compass rose, key, scale and grid",
+    "Week 2: Latitude and longitude - finding places on a globe",
+    "Week 3: Kinds of maps - physical, political and thematic",
+    "Week 4: The five themes of geography - location, place, region, movement, human-environment interaction",
+    "Week 5: How we know about early humans - archaeology and artifacts",
+    "Week 6: Hunter-gatherers - tools, fire and migration",
+    "Week 7: The farming revolution - why people settled down",
+    "Week 8: End-of-unit assessment and review - map skills and early humans"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on map parts and directions.",
+    "midUnit": "A map challenge with latitude and longitude coordinates sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on map skills and early human life, at the 80% bar."
+   },
+   "lessons": [
+    "g6-history-q1-l1",
+    "seed-68-geography-33",
+    "seed-68-geography-34"
+   ]
   },
   {
    "id": "g6-math-q2",
@@ -86,10 +171,32 @@
     "6.NS.1–4",
     "6.NS.5–8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can divide fractions and explain the answer with a model.",
+    "I can add, subtract, multiply and divide multi-digit decimals.",
+    "I can place positive and negative numbers on a number line and compare them.",
+    "I can find absolute value and use it for distance from zero.",
+    "I can plot points in all four quadrants of the coordinate plane."
+   ],
+   "weekPlan": [
+    "Week 1: Dividing fractions - how many groups of a fraction fit",
+    "Week 2: Dividing fractions - multiply by the reciprocal",
+    "Week 3: Decimal operations - adding, subtracting and multiplying",
+    "Week 4: Long division with decimals",
+    "Week 5: Negative numbers - temperatures, elevations and money",
+    "Week 6: Comparing and ordering rational numbers; absolute value",
+    "Week 7: The coordinate plane - all four quadrants and distance",
+    "Week 8: End-of-unit assessment and review - number system challenge"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on fraction multiplication and the number line.",
+    "midUnit": "A short quiz on dividing fractions and decimals.",
+    "endOfUnit": "A unit test on fraction division, decimals, negative numbers and the coordinate plane, at the 80% bar."
+   },
+   "lessons": [
+    "g6-math-q2-l1",
+    "campus-m_math_2"
+   ]
   },
   {
    "id": "g6-ela-q2",
@@ -104,10 +211,30 @@
     "RI.6.5",
     "W.6.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can find the central idea of a nonfiction text and how details develop it.",
+    "I can identify text structures: sequence, compare and contrast, cause and effect, problem and solution.",
+    "I can write an objective summary.",
+    "I can write an informative essay with an introduction, body paragraphs and conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: Central idea - finding what the whole text is mostly about",
+    "Week 2: Supporting details - which details matter most",
+    "Week 3: Objective summary - no opinions allowed",
+    "Week 4: Text structure - signal words and graphic organizers",
+    "Week 5: How one section fits the whole text",
+    "Week 6: Informative writing - planning with an outline",
+    "Week 7: Informative writing - drafting, transitions and revising",
+    "Week 8: End-of-unit assessment and review - cold read and final essay"
+   ],
+   "assessments": {
+    "preCheck": "A short article with five questions on main idea and details.",
+    "midUnit": "An objective summary of a new article, scored on the shared rubric.",
+    "endOfUnit": "A nonfiction reading test plus the informative essay, at the 80% bar."
+   },
+   "lessons": [
+    "g6-ela-q2-l1"
+   ]
   },
   {
    "id": "g6-science-q2",
@@ -121,10 +248,31 @@
     "MS-ESS2-4 to MS-ESS2-6",
     "MS-ESS3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how the sun's uneven heating causes wind and ocean currents.",
+    "I can describe the water cycle and its role in weather.",
+    "I can explain how air masses and fronts change the weather.",
+    "I can tell the difference between weather and climate and describe what affects climate."
+   ],
+   "weekPlan": [
+    "Week 1: Weather vs. climate - one day versus many years",
+    "Week 2: The atmosphere - layers and air pressure",
+    "Week 3: Uneven heating - land, water and wind",
+    "Week 4: The water cycle - evaporation, condensation, precipitation",
+    "Week 5: Air masses and fronts - reading a weather map",
+    "Week 6: Severe weather - hurricanes and thunderstorms",
+    "Week 7: Climate - latitude, oceans and mountains",
+    "Week 8: End-of-unit assessment and review - forecast challenge"
+   ],
+   "assessments": {
+    "preCheck": "Six questions sorting statements into weather or climate.",
+    "midUnit": "Students read a weather map and predict tomorrow; errors point to a reteach group.",
+    "endOfUnit": "A unit test on the water cycle, fronts and climate, at the 80% bar."
+   },
+   "lessons": [
+    "g6-science-q2-l1",
+    "campus-m_sci_3"
+   ]
   },
   {
    "id": "g6-history-q2",
@@ -137,10 +285,32 @@
    "standards": [
     "D2.His.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain why the first civilizations grew in river valleys.",
+    "I can describe the government, religion and writing of Mesopotamia.",
+    "I can describe how the Nile shaped life in ancient Egypt.",
+    "I can explain how Kush and Egypt traded and fought."
+   ],
+   "weekPlan": [
+    "Week 1: What makes a civilization - cities, government, religion, writing, jobs",
+    "Week 2: Mesopotamia - the Tigris and Euphrates",
+    "Week 3: Sumer - city-states, ziggurats and cuneiform",
+    "Week 4: Hammurabi's Code - reading primary source laws",
+    "Week 5: Ancient Egypt - the gift of the Nile",
+    "Week 6: Pharaohs, pyramids and hieroglyphs",
+    "Week 7: The kingdom of Kush - trade, iron and Meroë",
+    "Week 8: End-of-unit assessment and review - civilization comparison chart"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on rivers, farming and what makes a civilization.",
+    "midUnit": "A short source analysis of Hammurabi's Code sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test comparing Mesopotamia, Egypt and Kush, at the 80% bar."
+   },
+   "lessons": [
+    "g6-history-q2-l1",
+    "seed-68-history-32",
+    "h2a"
+   ]
   },
   {
    "id": "g6-math-q3",
@@ -153,10 +323,33 @@
    "standards": [
     "6.EE.1–9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can write and evaluate expressions with exponents and variables.",
+    "I can use the distributive property to write equivalent expressions.",
+    "I can write and solve one-step equations.",
+    "I can write and graph inequalities.",
+    "I can describe how two variables are related using a table, graph and equation."
+   ],
+   "weekPlan": [
+    "Week 1: Exponents and order of operations",
+    "Week 2: Variables and expressions - writing words as math",
+    "Week 3: Evaluating expressions - substituting values",
+    "Week 4: Equivalent expressions - distributive property and combining like terms",
+    "Week 5: One-step equations - keeping the balance",
+    "Week 6: Inequalities - writing and graphing on a number line",
+    "Week 7: Dependent and independent variables - tables and graphs",
+    "Week 8: End-of-unit assessment and review - expressions and equations challenge"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on order of operations and missing numbers.",
+    "midUnit": "A short quiz on writing and evaluating expressions.",
+    "endOfUnit": "A unit test on expressions, one-step equations and inequalities, at the 80% bar."
+   },
+   "lessons": [
+    "g6-math-q3-l1",
+    "campus-m_math_3",
+    "m2b"
+   ]
   },
   {
    "id": "g6-ela-q3",
@@ -170,10 +363,32 @@
     "RI.6.8",
     "W.6.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can trace and evaluate the argument and claims in a text.",
+    "I can tell which claims are supported by reasons and evidence and which are not.",
+    "I can write an argument with a claim, reasons and relevant evidence.",
+    "I can use a formal style and a concluding statement."
+   ],
+   "weekPlan": [
+    "Week 1: What is a claim - claims vs. facts vs. opinions",
+    "Week 2: Reasons and evidence - what makes evidence strong",
+    "Week 3: Tracing an argument in an article",
+    "Week 4: Evaluating evidence - relevant or not, enough or not",
+    "Week 5: Planning an argument - claim, reasons, evidence",
+    "Week 6: Writing body paragraphs - claim, evidence, explanation",
+    "Week 7: Introductions, conclusions and formal style",
+    "Week 8: End-of-unit assessment and review - argument essay"
+   ],
+   "assessments": {
+    "preCheck": "Six questions sorting sentences into fact, opinion or claim.",
+    "midUnit": "Students trace one argument and judge its evidence; weak responses go to reteach.",
+    "endOfUnit": "A reading test on argument plus the finished argument essay, at the 80% bar."
+   },
+   "lessons": [
+    "g6-ela-q3-l1",
+    "seed-68-english-27",
+    "e2b"
+   ]
   },
   {
    "id": "g6-science-q3",
@@ -187,10 +402,31 @@
     "MS-ESS1-4",
     "MS-ESS2-1 to MS-ESS2-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the rock cycle and how each type of rock forms.",
+    "I can explain how plate movements build mountains and cause earthquakes and volcanoes.",
+    "I can use fossils and rock layers to explain Earth's history.",
+    "I can explain that most geologic changes are slow, with some fast events."
+   ],
+   "weekPlan": [
+    "Week 1: Minerals and rocks - observing samples",
+    "Week 2: The rock cycle - igneous, sedimentary and metamorphic",
+    "Week 3: Earth's layers - crust, mantle and core",
+    "Week 4: Plate tectonics - evidence from fossils and continents",
+    "Week 5: Plate boundaries - mountains, earthquakes and volcanoes",
+    "Week 6: Rock layers - the law of superposition",
+    "Week 7: Fossils and the geologic time scale",
+    "Week 8: End-of-unit assessment and review - Earth's story model"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on rock types and Earth's layers.",
+    "midUnit": "Students use rock layer diagrams to order events; errors go to reteach.",
+    "endOfUnit": "A unit test on the rock cycle, plate tectonics and Earth's history, at the 80% bar."
+   },
+   "lessons": [
+    "g6-science-q3-l1",
+    "seed-68-science-30"
+   ]
   },
   {
    "id": "g6-history-q3",
@@ -204,10 +440,31 @@
     "D2.His.6-8",
     "D2.Civ.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe how geography shaped ancient India and China.",
+    "I can explain the main beliefs of Hinduism, Buddhism and Confucianism.",
+    "I can compare democracy in Athens with rule in Sparta.",
+    "I can explain lasting contributions of India, China and Greece."
+   ],
+   "weekPlan": [
+    "Week 1: Ancient India - the Indus Valley and the Ganges",
+    "Week 2: Hinduism and Buddhism - origins and beliefs",
+    "Week 3: Ancient China - rivers, dynasties and the Mandate of Heaven",
+    "Week 4: Confucius and the Great Wall",
+    "Week 5: Ancient Greece - mountains, sea and city-states",
+    "Week 6: Athens and Sparta - two ways to govern",
+    "Week 7: Greek ideas - philosophy, science, theater and the Olympics",
+    "Week 8: End-of-unit assessment and review - contributions museum"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on geography and early civilizations.",
+    "midUnit": "A short comparison of Athens and Sparta sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on India, China and Greece, at the 80% bar."
+   },
+   "lessons": [
+    "g6-history-q3-l1",
+    "seed-g6-history"
+   ]
   },
   {
    "id": "g6-math-q4",
@@ -221,10 +478,31 @@
     "6.G.1–4",
     "6.SP.1–5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can find the area of triangles, parallelograms and other polygons.",
+    "I can find the volume of rectangular prisms with fraction edges.",
+    "I can use nets to find surface area.",
+    "I can describe a data set with its center (mean, median) and spread (range, interquartile range).",
+    "I can display data in dot plots, histograms and box plots."
+   ],
+   "weekPlan": [
+    "Week 1: Area of parallelograms and triangles",
+    "Week 2: Area of trapezoids and composite shapes",
+    "Week 3: Nets and surface area",
+    "Week 4: Volume of rectangular prisms with fraction edges",
+    "Week 5: Statistical questions and data displays",
+    "Week 6: Mean and median - finding the center",
+    "Week 7: Range, interquartile range and box plots",
+    "Week 8: End-of-unit assessment and review - design a box and survey the class"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on area of rectangles and reading graphs.",
+    "midUnit": "A short quiz on area and surface area sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on area, surface area, volume and statistics, at the 80% bar."
+   },
+   "lessons": [
+    "g6-math-q4-l1"
+   ]
   },
   {
    "id": "g6-ela-q4",
@@ -238,10 +516,32 @@
     "W.6.7–8",
     "SL.6.5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can research a question using several print and digital sources.",
+    "I can quote or paraphrase sources and list where I found them.",
+    "I can present findings with multimedia to make my ideas clear.",
+    "I can analyze how poets and playwrights use structure, sound and figurative language."
+   ],
+   "weekPlan": [
+    "Week 1: Asking a research question",
+    "Week 2: Finding and judging sources",
+    "Week 3: Note-taking, quoting and paraphrasing",
+    "Week 4: Citing sources and avoiding plagiarism",
+    "Week 5: Creating a multimedia presentation",
+    "Week 6: Poetry - sound, imagery and figurative language",
+    "Week 7: Drama - scenes, stage directions and dialogue",
+    "Week 8: End-of-unit assessment and review - research presentation"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on finding information and source types.",
+    "midUnit": "Students show their notes with citations; weak notes go to a reteach group.",
+    "endOfUnit": "A graded research presentation plus a poetry and drama reading check, at the 80% bar."
+   },
+   "lessons": [
+    "g6-ela-q4-l1",
+    "seed-g6-english",
+    "campus-m_ela_3"
+   ]
   },
   {
    "id": "g6-science-q4",
@@ -255,10 +555,30 @@
     "MS-ESS3-1 to MS-ESS3-4",
     "MS-ETS1-1 to MS-ETS1-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how natural resources are unevenly distributed and why.",
+    "I can describe how humans affect land, water and air.",
+    "I can explain how scientists monitor natural hazards.",
+    "I can use the engineering design process to design and test a solution."
+   ],
+   "weekPlan": [
+    "Week 1: Natural resources - renewable and nonrenewable",
+    "Week 2: Where resources come from - minerals, fuels and groundwater",
+    "Week 3: Human impact - land use and habitat loss",
+    "Week 4: Water and air pollution",
+    "Week 5: Natural hazards - forecasting and warning systems",
+    "Week 6: The engineering design process - define the problem and criteria",
+    "Week 7: Design, test and improve - building a water filter",
+    "Week 8: End-of-unit assessment and review - design challenge report"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on renewable and nonrenewable resources.",
+    "midUnit": "Students write criteria and constraints for a design problem; weak responses go to reteach.",
+    "endOfUnit": "A unit test plus the design challenge report, at the 80% bar."
+   },
+   "lessons": [
+    "g6-science-q4-l1"
+   ]
   },
   {
    "id": "g6-history-q4",
@@ -272,10 +592,31 @@
     "D2.His.6-8",
     "D2.Eco.6-8"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe how Rome changed from a republic to an empire.",
+    "I can explain how Roman government and law influence us today.",
+    "I can explain how trade spread goods and ideas across the ancient world.",
+    "I can explain how Christianity began and spread in the Roman Empire."
+   ],
+   "weekPlan": [
+    "Week 1: The founding of Rome and the Roman Republic",
+    "Week 2: Republican government - senators, consuls and citizens",
+    "Week 3: Julius Caesar and the end of the republic",
+    "Week 4: The Roman Empire - roads, aqueducts and the Pax Romana",
+    "Week 5: Roman law and its legacy",
+    "Week 6: Trade and money in the ancient world",
+    "Week 7: The spread of Christianity",
+    "Week 8: End-of-unit assessment and review - Rome then and now"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on Greece and Rome vocabulary.",
+    "midUnit": "A short source analysis on the republic sorts students into reteach or extend groups.",
+    "endOfUnit": "A unit test on Rome, trade and ideas, at the 80% bar."
+   },
+   "lessons": [
+    "g6-history-q4-l1",
+    "seed-g6-geography"
+   ]
   }
  ]
 }

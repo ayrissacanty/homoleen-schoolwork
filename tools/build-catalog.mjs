@@ -77,6 +77,22 @@ for (const g of GRADES) {
     units: doc.units.map((u) => ({ id: u.id, subject: u.subject, quarter: u.quarter, title: u.title, standards: u.standards, lessons: u.lessons })) });
 }
 
+// electives and extras: imported lessons that no grade-level unit uses (life skills, careers, art, tech, geography, catch-up)
+{
+  const placed = new Set(catalog.grades.flatMap((g) => g.units.flatMap((u) => u.lessons)));
+  const imported = JSON.parse(readFileSync(path.join(ROOT, "curriculum/lessons/imported.json"), "utf8"));
+  const BANDS = ["K-2", "3-5", "6-8", "9-12"];
+  const groups = {};
+  for (const l of imported.filter((l) => !placed.has(l.id))) {
+    const bandName = typeof l.band === "number" ? BANDS[l.band] : "all grades";
+    const name = l.elective || l.course || { life: "Life Skills", careers: "Careers", art: "Art", tech: "Technology" }[l.subject] || "Extra lessons";
+    const key = `${bandName}|${name}`;
+    (groups[key] ||= { band: bandName, name, subject: l.subject, lessons: [] }).lessons.push(l.id);
+  }
+  const electives = Object.values(groups).sort((a, b) => a.band.localeCompare(b.band) || a.name.localeCompare(b.name));
+  writeFileSync(path.join(ROOT, "curriculum/electives.json"), JSON.stringify({ note: "Courses and extra lessons outside the four core subjects, plus imported lessons no core unit uses.", courses: electives }, null, 1) + "\n");
+}
+
 // lesson index: every lesson file and how many lessons each grade has
 const lessonFiles = existsSync(path.join(ROOT, "curriculum/lessons")) ? readdirSync(path.join(ROOT, "curriculum/lessons")).filter((f) => f.endsWith(".json")).sort() : [];
 catalog.lessonFiles = lessonFiles.map((f) => `curriculum/lessons/${f}`);

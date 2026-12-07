@@ -20,10 +20,30 @@
    "standards": [
     "4.NBT.1–4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read, write and compare numbers to 1,000,000.",
+    "I can explain that each place is 10 times the place to its right.",
+    "I can round multi-digit numbers to any place.",
+    "I can add and subtract multi-digit numbers with the standard algorithm."
+   ],
+   "weekPlan": [
+    "Week 1: Place value to the millions - read and write big numbers",
+    "Week 2: Each place is ten times bigger - place value patterns",
+    "Week 3: Expanded and word form - three ways to write a number",
+    "Week 4: Comparing and ordering - using <, > and =",
+    "Week 5: Rounding to any place - number line and rules",
+    "Week 6: Adding with the standard algorithm - regrouping",
+    "Week 7: Subtracting with the standard algorithm - across zeros",
+    "Week 8: Review and end-of-unit assessment - place value and operations test"
+   ],
+   "assessments": {
+    "preCheck": "Six items reading 5-digit numbers, comparing and 3-digit adding.",
+    "midUnit": "A mid-unit check on place value and rounding.",
+    "endOfUnit": "An end-of-unit test on place value, rounding and multi-digit adding and subtracting; 80% to move on."
+   },
+   "lessons": [
+    "g4-math-q1-l1"
+   ]
   },
   {
    "id": "g4-ela-q1",
@@ -37,10 +57,32 @@
     "RL.4.2",
     "W.4.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can determine the theme of a story, poem or drama from details in the text.",
+    "I can summarize a text in my own words.",
+    "I can describe a character, setting or event in depth using details.",
+    "I can write a narrative with descriptive details, dialogue and a clear sequence."
+   ],
+   "weekPlan": [
+    "Week 1: Summary vs retell - what matters most",
+    "Week 2: Somebody-Wanted-But-So-Then - summary frame",
+    "Week 3: Theme - what lesson does the story teach?",
+    "Week 4: Theme with evidence - details that support it",
+    "Week 5: Describing in depth - character and setting",
+    "Week 6: Planning a narrative - a problem and a solution",
+    "Week 7: Drafting and revising - dialogue and descriptive details",
+    "Week 8: Review and end-of-unit assessment - read, summarize and write"
+   ],
+   "assessments": {
+    "preCheck": "A short story with a summary question and a narrative writing sample.",
+    "midUnit": "A mid-unit check writing a summary and naming a theme.",
+    "endOfUnit": "An end-of-unit reading test and a narrative scored on the shared rubric; 80% to move on."
+   },
+   "lessons": [
+    "g4-ela-q1-l1",
+    "seed-g4-english",
+    "theme"
+   ]
   },
   {
    "id": "g4-science-q1",
@@ -53,10 +95,31 @@
    "standards": [
     "4-PS3-1 to 4-PS3-4"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain that the faster an object moves, the more energy it has.",
+    "I can describe how energy moves from place to place by sound, light, heat and electric currents.",
+    "I can explain how energy changes when objects collide.",
+    "I can design a device that changes energy from one form to another."
+   ],
+   "weekPlan": [
+    "Week 1: What is energy? - forms of energy around us",
+    "Week 2: Speed and energy - rolling balls down ramps",
+    "Week 3: Energy transfer - sound, light and heat",
+    "Week 4: Electric circuits - energy moving through wires",
+    "Week 5: Collisions - what happens when objects crash",
+    "Week 6: Measuring collisions - data tables and patterns",
+    "Week 7: Engineering design - build an energy converter",
+    "Week 8: Review and end-of-unit assessment - energy stations and test"
+   ],
+   "assessments": {
+    "preCheck": "Five questions about forms of energy and simple circuits.",
+    "midUnit": "A mid-unit check explaining ramp-and-ball data.",
+    "endOfUnit": "An end-of-unit test and an energy device design; 80% to move on."
+   },
+   "lessons": [
+    "g4-science-q1-l1",
+    "seed-g4-science"
+   ]
   },
   {
    "id": "g4-history-q1",
@@ -70,10 +133,30 @@
     "D2.Geo.3-5",
     "D2.His.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe South Carolina's land, rivers and coast and how they shaped where people lived (South Carolina state history).",
+    "I can name American Indian nations of South Carolina, such as the Catawba, Cherokee, Cusabo and Yamasee.",
+    "I can explain how American Indian nations used natural resources.",
+    "I can describe what happened when Europeans arrived in the area."
+   ],
+   "weekPlan": [
+    "Week 1: South Carolina's land and rivers - regions review",
+    "Week 2: Archaeology - how we learn about early peoples",
+    "Week 3: Coastal nations - Cusabo, Edisto and Yamasee",
+    "Week 4: The Catawba of the Piedmont",
+    "Week 5: The Cherokee of the mountains",
+    "Week 6: Trade and change - deerskin trade with Europeans",
+    "Week 7: Conflict and loss - the Yamasee War of 1715",
+    "Week 8: Review and end-of-unit assessment - first peoples project"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on SC regions and what an archaeologist does.",
+    "midUnit": "A mid-unit check comparing two American Indian nations.",
+    "endOfUnit": "An end-of-unit test and a first-peoples comparison chart; 80% to move on."
+   },
+   "lessons": [
+    "g4-history-q1-l1"
+   ]
   },
   {
    "id": "g4-math-q2",
@@ -87,10 +170,31 @@
     "4.NBT.5–6",
     "4.OA.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can multiply a number up to four digits by a one-digit number.",
+    "I can multiply two two-digit numbers.",
+    "I can divide up to four-digit numbers by one-digit numbers, with remainders.",
+    "I can solve multi-step word problems and interpret remainders."
+   ],
+   "weekPlan": [
+    "Week 1: Multiplication as comparison - times as many",
+    "Week 2: Multiplying by tens, hundreds, thousands - patterns",
+    "Week 3: Area model for multiplication - break apart numbers",
+    "Week 4: Two-digit by two-digit multiplication",
+    "Week 5: Division with place value - partial quotients",
+    "Week 6: Remainders - what do they mean in a story?",
+    "Week 7: Multi-step word problems - equations with a letter for the unknown",
+    "Week 8: Review and end-of-unit assessment - multiplication and division test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on multiplication facts and simple division.",
+    "midUnit": "A mid-unit check on area model multiplication.",
+    "endOfUnit": "An end-of-unit test on multi-digit multiplication, division and word problems; 80% to move on."
+   },
+   "lessons": [
+    "g4-math-q2-l1",
+    "seed-g4-math"
+   ]
   },
   {
    "id": "g4-ela-q2",
@@ -104,10 +208,30 @@
     "RI.4.5–6",
     "W.4.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe text structures: chronology, comparison, cause and effect, problem and solution.",
+    "I can compare a firsthand and a secondhand account of the same event.",
+    "I can use text features to understand information.",
+    "I can write an informative piece with an introduction, grouped facts, linking words and a conclusion."
+   ],
+   "weekPlan": [
+    "Week 1: Text features review - captions, diagrams, glossaries",
+    "Week 2: Chronology and sequence structure",
+    "Week 3: Cause and effect structure",
+    "Week 4: Compare and contrast and problem and solution",
+    "Week 5: Firsthand accounts - diaries, letters, interviews",
+    "Week 6: Secondhand accounts - articles and encyclopedias",
+    "Week 7: Informative writing - plan, draft and revise",
+    "Week 8: Review and end-of-unit assessment - read two accounts and write"
+   ],
+   "assessments": {
+    "preCheck": "A short article with text structure and text feature questions.",
+    "midUnit": "A mid-unit check sorting paragraphs by structure.",
+    "endOfUnit": "An end-of-unit reading test and informative essay on the shared rubric; 80% to move on."
+   },
+   "lessons": [
+    "g4-ela-q2-l1"
+   ]
   },
   {
    "id": "g4-science-q2",
@@ -121,10 +245,30 @@
     "4-PS4-1",
     "4-PS4-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe waves using amplitude and wavelength.",
+    "I can explain that waves can make objects move.",
+    "I can explain how patterns can be used to send information.",
+    "I can compare different ways of sending messages, like Morse code and digital signals."
+   ],
+   "weekPlan": [
+    "Week 1: What is a wave? - water and rope waves",
+    "Week 2: Amplitude and wavelength - measure and draw waves",
+    "Week 3: Waves make things move - floating objects test",
+    "Week 4: Sound waves - vibrations we can hear",
+    "Week 5: Sending messages with patterns - drums and flashlights",
+    "Week 6: Codes - Morse code and binary",
+    "Week 7: Engineering challenge - design a code to send a message",
+    "Week 8: Review and end-of-unit assessment - waves and codes test"
+   ],
+   "assessments": {
+    "preCheck": "Five questions about waves, sound and what a code is.",
+    "midUnit": "A mid-unit check drawing and labeling a wave.",
+    "endOfUnit": "An end-of-unit test and a coded-message challenge; 80% to move on."
+   },
+   "lessons": [
+    "g4-science-q2-l1"
+   ]
   },
   {
    "id": "g4-history-q2",
@@ -135,10 +279,31 @@
    "weeks": "10-17",
    "title": "State history II: colony to statehood",
    "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain how Carolina grew from an English colony to a state (South Carolina state history).",
+    "I can describe the plantation economy of rice and indigo and the enslaved Africans whose labor and knowledge built it.",
+    "I can explain how Gullah Geechee culture formed in the Lowcountry.",
+    "I can describe South Carolina's role in the American Revolution and how it became the eighth state."
+   ],
+   "weekPlan": [
+    "Week 1: The Carolina colony - charter of 1663 and Charles Town 1670",
+    "Week 2: Life in the colony - farms, towns and trade",
+    "Week 3: Rice and indigo - the Lowcountry economy",
+    "Week 4: Enslaved Africans - knowledge, labor and resistance (Stono Rebellion, 1739)",
+    "Week 5: Gullah Geechee culture - language, food and stories",
+    "Week 6: The American Revolution in South Carolina - Fort Moultrie, Kings Mountain, Cowpens",
+    "Week 7: Statehood - ratifying the Constitution in 1788",
+    "Week 8: Review and end-of-unit assessment - colony-to-state timeline"
+   ],
+   "assessments": {
+    "preCheck": "Five timeline and vocabulary questions on colonies.",
+    "midUnit": "A mid-unit check on the colonial economy and Gullah culture.",
+    "endOfUnit": "An end-of-unit test and illustrated timeline; 80% to move on."
+   },
+   "lessons": [
+    "g4-history-q2-l1",
+    "campus-e_ss_2"
+   ]
   },
   {
    "id": "g4-math-q3",
@@ -152,10 +317,32 @@
     "4.NF.1–4",
     "4.NF.5–7"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can explain and create equivalent fractions.",
+    "I can compare fractions with different numerators and denominators.",
+    "I can add and subtract fractions with like denominators, including mixed numbers.",
+    "I can multiply a fraction by a whole number.",
+    "I can write tenths and hundredths as decimals and compare them."
+   ],
+   "weekPlan": [
+    "Week 1: Equivalent fractions - multiply top and bottom",
+    "Week 2: Comparing fractions - benchmarks and common denominators",
+    "Week 3: Adding and subtracting fractions with like denominators",
+    "Week 4: Mixed numbers - add and subtract",
+    "Week 5: Multiplying a fraction by a whole number",
+    "Week 6: Tenths and hundredths - fractions to decimals",
+    "Week 7: Comparing decimals - grids and number lines",
+    "Week 8: Review and end-of-unit assessment - fractions and decimals test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on shading fractions and comparing unit fractions.",
+    "midUnit": "A mid-unit check on equivalence and adding fractions.",
+    "endOfUnit": "An end-of-unit test on fraction equivalence, operations and decimals; 80% to move on."
+   },
+   "lessons": [
+    "g4-math-q3-l1",
+    "fractions"
+   ]
   },
   {
    "id": "g4-ela-q3",
@@ -169,10 +356,30 @@
     "W.4.1",
     "RL.4.9"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can write an opinion piece with reasons supported by facts and details.",
+    "I can use linking words like for instance and in addition.",
+    "I can compare how themes and patterns of events appear in stories from different cultures.",
+    "I can provide a conclusion related to my opinion."
+   ],
+   "weekPlan": [
+    "Week 1: Opinion vs fact review - strong opinion statements",
+    "Week 2: Reasons supported by facts and details",
+    "Week 3: Organizing opinion writing - introduction, reasons, conclusion",
+    "Week 4: Revising with linking words",
+    "Week 5: Folktales around the world - similar stories",
+    "Week 6: Comparing themes across cultures - Cinderella stories",
+    "Week 7: Trickster tales including Gullah Brer Rabbit stories",
+    "Week 8: Review and end-of-unit assessment - opinion essay and theme comparison"
+   ],
+   "assessments": {
+    "preCheck": "A fact-or-opinion sort and a short opinion writing sample.",
+    "midUnit": "A mid-unit check of an opinion plan with reasons and evidence.",
+    "endOfUnit": "An end-of-unit opinion essay on the shared rubric and a reading test comparing two tales; 80% to move on."
+   },
+   "lessons": [
+    "g4-ela-q3-l1"
+   ]
   },
   {
    "id": "g4-science-q3",
@@ -187,10 +394,30 @@
     "4-LS1-1",
     "4-LS1-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe internal and external structures that help plants and animals survive.",
+    "I can explain how animals use senses to take in information and respond.",
+    "I can explain that we see objects because light reflects off them into our eyes.",
+    "I can build a model to show how a body system works."
+   ],
+   "weekPlan": [
+    "Week 1: Structures and functions - plants and animals",
+    "Week 2: External structures - shells, claws, thorns, fins",
+    "Week 3: Internal structures - heart, lungs, stem and roots",
+    "Week 4: The senses - receiving information",
+    "Week 5: The brain and nerves - processing and responding",
+    "Week 6: How we see - light reflecting into the eye",
+    "Week 7: Modeling a structure - build a model hand or eye",
+    "Week 8: Review and end-of-unit assessment - structures and senses test"
+   ],
+   "assessments": {
+    "preCheck": "Match six body parts or plant parts to their jobs.",
+    "midUnit": "A mid-unit check drawing how light lets us see an object.",
+    "endOfUnit": "An end-of-unit test and a structure model presentation; 80% to move on."
+   },
+   "lessons": [
+    "g4-science-q3-l1"
+   ]
   },
   {
    "id": "g4-history-q3",
@@ -203,10 +430,31 @@
    "standards": [
     "D2.Civ.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the three branches of South Carolina's government (South Carolina state history and civics).",
+    "I can name the jobs of the governor, the General Assembly and the courts.",
+    "I can explain how a bill becomes a state law.",
+    "I can describe ways young citizens can take part in their state."
+   ],
+   "weekPlan": [
+    "Week 1: Why states have governments - the South Carolina Constitution",
+    "Week 2: Executive branch - the governor",
+    "Week 3: Legislative branch - the General Assembly",
+    "Week 4: Judicial branch - the courts",
+    "Week 5: How a bill becomes a law - class bill simulation",
+    "Week 6: Rights and responsibilities of citizens",
+    "Week 7: Taking part - letters, voting and service projects",
+    "Week 8: Review and end-of-unit assessment - state government test"
+   ],
+   "assessments": {
+    "preCheck": "Five questions matching leaders to jobs and local vs state government.",
+    "midUnit": "A mid-unit check on the three branches.",
+    "endOfUnit": "An end-of-unit test and a class bill proposal; 80% to move on."
+   },
+   "lessons": [
+    "g4-history-q3-l1",
+    "campus-e_ss_3"
+   ]
   },
   {
    "id": "g4-math-q4",
@@ -221,10 +469,30 @@
     "4.MD.5–7",
     "4.G.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can convert between measurement units, like feet to inches and hours to minutes.",
+    "I can solve word problems with measurement, including area and perimeter.",
+    "I can measure and draw angles with a protractor.",
+    "I can identify lines, rays, angles and parallel and perpendicular lines, and lines of symmetry."
+   ],
+   "weekPlan": [
+    "Week 1: Customary units - inches, feet, yards; ounces and pounds",
+    "Week 2: Metric units - centimeters, meters; grams and kilograms",
+    "Week 3: Time and money problems - conversion tables",
+    "Week 4: Area and perimeter formulas - solving for unknowns",
+    "Week 5: Points, lines, rays and angles",
+    "Week 6: Measuring and drawing angles - protractors",
+    "Week 7: Parallel and perpendicular lines; symmetry",
+    "Week 8: Review and end-of-unit assessment - measurement and geometry test"
+   ],
+   "assessments": {
+    "preCheck": "Six items on units of measure and naming shapes and angles.",
+    "midUnit": "A mid-unit check on conversions and area formulas.",
+    "endOfUnit": "An end-of-unit test on conversions, angles and lines; 80% to move on."
+   },
+   "lessons": [
+    "g4-math-q4-l1"
+   ]
   },
   {
    "id": "g4-ela-q4",
@@ -238,10 +506,30 @@
     "W.4.7–9",
     "RL.4.5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can conduct a short research project using several sources.",
+    "I can take notes, sort evidence and list my sources.",
+    "I can explain how poems, drama and prose are different, using terms like verse, stanza, cast and stage directions.",
+    "I can read poetry and drama aloud with expression."
+   ],
+   "weekPlan": [
+    "Week 1: Choosing a research topic - South Carolina animals or places",
+    "Week 2: Gathering information from print and digital sources",
+    "Week 3: Notes, categories and a list of sources",
+    "Week 4: Writing and presenting the research report",
+    "Week 5: Poetry: verse, stanza, rhythm and rhyme",
+    "Week 6: Figurative language in poems",
+    "Week 7: Drama: cast, dialogue, stage directions - perform a short play",
+    "Week 8: Review and end-of-unit assessment - report, poem and performance"
+   ],
+   "assessments": {
+    "preCheck": "Name the parts of a poem and a play and turn a sentence into notes.",
+    "midUnit": "A mid-unit research notes check with a source list.",
+    "endOfUnit": "A research report on the shared rubric and a reading test on poems and drama; 80% to move on."
+   },
+   "lessons": [
+    "g4-ela-q4-l1"
+   ]
   },
   {
    "id": "g4-science-q4",
@@ -258,10 +546,30 @@
     "4-ESS3-1",
     "4-ESS3-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can use rock layers and fossils to explain how a landscape changed over time.",
+    "I can explain weathering and erosion by water, ice, wind and plants.",
+    "I can read maps to find patterns of Earth's features, like mountains and earthquakes.",
+    "I can evaluate solutions that reduce the effects of natural hazards like floods and earthquakes."
+   ],
+   "weekPlan": [
+    "Week 1: Rocks and minerals - types of rocks",
+    "Week 2: Rock layers - reading Earth's history",
+    "Week 3: Weathering - breaking rocks down",
+    "Week 4: Erosion - water, wind and ice move sediment",
+    "Week 5: Maps of Earth's features - mountains, volcanoes and earthquakes",
+    "Week 6: Natural hazards - earthquakes, floods and volcanoes",
+    "Week 7: Engineering for hazards - design a flood barrier or quake-safe building",
+    "Week 8: Review and end-of-unit assessment - rocks and hazards test"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on rock types, weathering and natural hazards.",
+    "midUnit": "A mid-unit check explaining an erosion investigation.",
+    "endOfUnit": "An end-of-unit test and a hazard-solution design; 80% to move on."
+   },
+   "lessons": [
+    "g4-science-q4-l1"
+   ]
   },
   {
    "id": "g4-history-q4",
@@ -274,10 +582,30 @@
    "standards": [
     "D2.Eco.3-5"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe how South Carolina's economy changed from rice, indigo and cotton to manufacturing, tourism and trade (South Carolina state history).",
+    "I can explain how natural resources, ports and transportation shape the state's economy.",
+    "I can explain supply and demand with simple examples.",
+    "I can describe jobs in the Lowcountry today, like tourism, fishing and military bases."
+   ],
+   "weekPlan": [
+    "Week 1: Economy basics review - goods, services, resources",
+    "Week 2: Colonial cash crops - rice and indigo",
+    "Week 3: Cotton and textile mills of the Piedmont",
+    "Week 4: Railroads, rivers and the Port of Charleston",
+    "Week 5: Supply and demand - price and choices",
+    "Week 6: Today's economy - cars, planes, tourism and farms",
+    "Week 7: Lowcountry jobs - Parris Island, MCAS Beaufort, shrimping, tourism",
+    "Week 8: Review and end-of-unit assessment - economy then-and-now project"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on goods, services and resources.",
+    "midUnit": "A mid-unit check on how the economy changed over time.",
+    "endOfUnit": "An end-of-unit test and then-and-now poster; 80% to move on."
+   },
+   "lessons": [
+    "g4-history-q4-l1"
+   ]
   }
  ]
 }

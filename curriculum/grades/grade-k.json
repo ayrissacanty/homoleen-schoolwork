@@ -21,10 +21,31 @@
     "K.CC.1–5",
     "K.G.1–3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can count to 10 in order.",
+    "I can count objects and tell how many.",
+    "I can write numbers 0 to 10.",
+    "I can name circles, squares, triangles and rectangles."
+   ],
+   "weekPlan": [
+    "Week 1: Counting 1 to 5 - counting songs and finger counts",
+    "Week 2: Counting 6 to 10 - counting objects in a line",
+    "Week 3: One number for each object - touch-and-count bears",
+    "Week 4: The last number tells how many - counting jars",
+    "Week 5: Writing 0 to 5 - number tracing and sand writing",
+    "Week 6: Writing 6 to 10 - number hunts around the room",
+    "Week 7: Flat shapes - shape walk around the school",
+    "Week 8: Review and end-of-unit check - counting and shape stations"
+   ],
+   "assessments": {
+    "preCheck": "Count a set of up to 10 objects and name four shapes, one-on-one with the teacher.",
+    "midUnit": "Count and write a number for groups of up to 7 objects.",
+    "endOfUnit": "Count, write and name shapes with at least 80% correct to move on."
+   },
+   "lessons": [
+    "gk-math-q1-l1",
+    "seed-g0-math"
+   ]
   },
   {
    "id": "gk-ela-q1",
@@ -40,10 +61,32 @@
     "W.K.3",
     "SL.K.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can show how a book is held and read, front to back and top to bottom.",
+    "I can name letters and say their sounds.",
+    "I can tell what happened in a story read aloud.",
+    "I can draw and tell about something that happened to me."
+   ],
+   "weekPlan": [
+    "Week 1: How books work - front cover, title, reading left to right",
+    "Week 2: Letters A to F - names and sounds with picture cards",
+    "Week 3: Letters G to M - letter sorts",
+    "Week 4: Letters N to S - alphabet song and letter hunt",
+    "Week 5: Letters T to Z - matching uppercase and lowercase",
+    "Week 6: Story read-alouds - who, where and what happened",
+    "Week 7: Drawing and telling - sharing a picture story with a partner",
+    "Week 8: Review and end-of-unit check - letter and story check-in"
+   ],
+   "assessments": {
+    "preCheck": "Name as many uppercase and lowercase letters as possible and show the front of a book.",
+    "midUnit": "Name and give the sound for 13 letters.",
+    "endOfUnit": "Name letters and sounds and retell a read-aloud at 80% or better."
+   },
+   "lessons": [
+    "gk-ela-q1-l1",
+    "seed-g0-english",
+    "campus-k_read_1"
+   ]
   },
   {
    "id": "gk-science-q1",
@@ -58,10 +101,32 @@
     "K-PS3-1",
     "K-PS3-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can describe the weather each day.",
+    "I can find patterns in the weather over time.",
+    "I can tell that sunlight warms the Earth.",
+    "I can build something that blocks the sun's warmth."
+   ],
+   "weekPlan": [
+    "Week 1: What is weather - sunny, cloudy, rainy, windy, snowy",
+    "Week 2: Weather words and tools - thermometer and wind sock",
+    "Week 3: Daily weather chart - recording weather each day",
+    "Week 4: Weather patterns - counting sunny and rainy days",
+    "Week 5: Sunlight warms things - touching rocks in sun and shade",
+    "Week 6: Shade and warmth - sun and shade investigation",
+    "Week 7: Design a shade - build a shelter for an ice cube",
+    "Week 8: Review and end-of-unit check - weather and sun share"
+   ],
+   "assessments": {
+    "preCheck": "Name four kinds of weather and say how today's weather feels.",
+    "midUnit": "Read the class weather chart and say what weather happened most.",
+    "endOfUnit": "Describe weather, sunlight's warming and a shade design at 80% or better."
+   },
+   "lessons": [
+    "gk-science-q1-l1",
+    "seed-k2-science-05",
+    "s0b"
+   ]
   },
   {
    "id": "gk-history-q1",
@@ -74,10 +139,31 @@
    "standards": [
     "D2.Civ.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can follow our class rules and tell why they matter.",
+    "I can name jobs people have at school.",
+    "I can name my feelings and others' feelings.",
+    "I can take turns and help my classmates."
+   ],
+   "weekPlan": [
+    "Week 1: Welcome to our classroom - learning names and spaces",
+    "Week 2: Why we have rules - making class rules together",
+    "Week 3: Following rules - role-play good choices",
+    "Week 4: Roles at school - teacher, principal, nurse, helpers",
+    "Week 5: Classroom jobs - choosing class helper jobs",
+    "Week 6: Feelings - naming happy, sad, mad and scared",
+    "Week 7: Being a good friend - sharing, taking turns, kind words",
+    "Week 8: Review and end-of-unit check - classroom community circle"
+   ],
+   "assessments": {
+    "preCheck": "Name one class rule and one school helper.",
+    "midUnit": "Explain why a rule keeps us safe or fair.",
+    "endOfUnit": "Tell rules, roles and feelings and show good-friend choices at 80% or better."
+   },
+   "lessons": [
+    "gk-history-q1-l1",
+    "h0a"
+   ]
   },
   {
    "id": "gk-math-q2",
@@ -91,10 +177,31 @@
     "K.CC.6–7",
     "K.OA.1–2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell which group has more, fewer or the same.",
+    "I can count to 20.",
+    "I can compare two numbers up to 10.",
+    "I can add and subtract within 5 using objects or fingers."
+   ],
+   "weekPlan": [
+    "Week 1: Counting 11 to 20 - counting chains and number lines",
+    "Week 2: More, fewer, same - matching groups one to one",
+    "Week 3: Comparing numbers to 10 - which is greater game",
+    "Week 4: Putting together - adding with counters",
+    "Week 5: Joining stories - acting out addition within 5",
+    "Week 6: Taking apart - subtracting with counters",
+    "Week 7: Taking away stories - acting out subtraction within 5",
+    "Week 8: Review and end-of-unit check - comparing and adding games"
+   ],
+   "assessments": {
+    "preCheck": "Show which of two groups has more and count to 20 aloud.",
+    "midUnit": "Solve three addition stories within 5 with counters.",
+    "endOfUnit": "Compare numbers and add and subtract within 5 at 80% or better."
+   },
+   "lessons": [
+    "gk-math-q2-l1",
+    "m0a"
+   ]
   },
   {
    "id": "gk-ela-q2",
@@ -109,10 +216,33 @@
     "RI.K.1–4",
     "W.K.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can hear and make rhymes.",
+    "I can blend sounds to read short words like cat.",
+    "I can tell facts I learned from a nonfiction read-aloud.",
+    "I can draw and write what I like and why."
+   ],
+   "weekPlan": [
+    "Week 1: Rhyming words - rhyme time songs",
+    "Week 2: Making rhymes - silly rhyme game",
+    "Week 3: Blending two sounds - sound slides",
+    "Week 4: Blending CVC words - reading cat, map, sit",
+    "Week 5: Nonfiction read-alouds - finding facts",
+    "Week 6: Asking and answering questions about a text - question cards",
+    "Week 7: Opinion drawing and writing - my favorite animal and why",
+    "Week 8: Review and end-of-unit check - rhyme and blending check"
+   ],
+   "assessments": {
+    "preCheck": "Tell whether two words rhyme and blend three sounds into a word.",
+    "midUnit": "Read five CVC words and name one fact from a read-aloud.",
+    "endOfUnit": "Rhyme, blend CVC words and share an opinion with a reason at 80% or better."
+   },
+   "lessons": [
+    "gk-ela-q2-l1",
+    "campus-k_read_2",
+    "e0a",
+    "seed-k2-english-03"
+   ]
   },
   {
    "id": "gk-science-q2",
@@ -126,10 +256,30 @@
     "K-PS2-1",
     "K-PS2-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell that a push or a pull makes things move.",
+    "I can show that a harder push makes something go farther or faster.",
+    "I can make an object change direction with a push or pull.",
+    "I can test my ideas and share what I saw."
+   ],
+   "weekPlan": [
+    "Week 1: What makes things move - pushes and pulls",
+    "Week 2: Pushes and pulls all around - sorting picture cards",
+    "Week 3: Strong and gentle pushes - rolling balls",
+    "Week 4: Changing direction - bumping a ball off a block",
+    "Week 5: Ramps - how far does the car go",
+    "Week 6: Testing a fair test - one change at a time",
+    "Week 7: Design challenge - make a ball hit a target",
+    "Week 8: Review and end-of-unit check - push and pull show-and-tell"
+   ],
+   "assessments": {
+    "preCheck": "Sort pictures into pushes and pulls and tell how to make a ball move.",
+    "midUnit": "Explain what happened when a ball was pushed gently and hard.",
+    "endOfUnit": "Use pushes and pulls to move and steer an object at 80% or better."
+   },
+   "lessons": [
+    "gk-science-q2-l1"
+   ]
   },
   {
    "id": "gk-history-q2",
@@ -142,10 +292,31 @@
    "standards": [
     "D2.His.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell about my family.",
+    "I can compare families and see how they are alike and different.",
+    "I can share a family tradition.",
+    "I can tell how life long ago was different from today."
+   ],
+   "weekPlan": [
+    "Week 1: What is a family - families come in many shapes",
+    "Week 2: My family - drawing a family portrait",
+    "Week 3: Families are alike and different - class family book",
+    "Week 4: Traditions - holidays and special days",
+    "Week 5: Sharing traditions - family tradition show-and-tell",
+    "Week 6: Long ago and today - toys, clothes and homes",
+    "Week 7: Family stories - asking a grown-up about the past",
+    "Week 8: Review and end-of-unit check - family and traditions share"
+   ],
+   "assessments": {
+    "preCheck": "Draw and tell about who is in my family.",
+    "midUnit": "Share one family tradition and one way life long ago was different.",
+    "endOfUnit": "Describe families, traditions and long ago versus today at 80% or better."
+   },
+   "lessons": [
+    "gk-history-q2-l1",
+    "seed-g0-history"
+   ]
   },
   {
    "id": "gk-math-q3",
@@ -159,10 +330,30 @@
     "K.OA.3–5",
     "K.NBT.1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can add and subtract within 10.",
+    "I can break a number into two parts in different ways.",
+    "I can find the number that makes 10.",
+    "I can show teen numbers as ten and some more."
+   ],
+   "weekPlan": [
+    "Week 1: Adding within 10 - counters and ten frames",
+    "Week 2: Subtracting within 10 - acting out stories",
+    "Week 3: Breaking numbers apart - shaking beans game for 5",
+    "Week 4: Ways to make 6, 7 and 8 - number bonds",
+    "Week 5: Making 10 - ten-frame partners",
+    "Week 6: Teen numbers as ten and ones - bundles of straws",
+    "Week 7: Writing teen numbers - 11 to 19 with ten frames",
+    "Week 8: Review and end-of-unit check - math stations"
+   ],
+   "assessments": {
+    "preCheck": "Solve two story problems within 10 and fill a ten frame for a given number.",
+    "midUnit": "Show two ways to break apart 6 or 7.",
+    "endOfUnit": "Add, subtract and show teen numbers as ten and ones at 80% or better."
+   },
+   "lessons": [
+    "gk-math-q3-l1"
+   ]
   },
   {
    "id": "gk-ela-q3",
@@ -178,10 +369,31 @@
     "RL.K.9",
     "W.K.2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read simple decodable books.",
+    "I can read common sight words.",
+    "I can name the characters, setting and events in a story.",
+    "I can draw and write to tell facts about a topic."
+   ],
+   "weekPlan": [
+    "Week 1: Sight words I, a, the, see - word wall games",
+    "Week 2: Decodable books - reading CVC sentences",
+    "Week 3: Sight words and, is, can, we - sight word bingo",
+    "Week 4: Characters - who is in the story",
+    "Week 5: Setting - where and when the story happens",
+    "Week 6: Events - beginning, middle and end",
+    "Week 7: Informative writing - all about a topic I know",
+    "Week 8: Review and end-of-unit check - reading and story check"
+   ],
+   "assessments": {
+    "preCheck": "Read ten sight words and a short decodable sentence.",
+    "midUnit": "Name the characters and setting of a read-aloud.",
+    "endOfUnit": "Read sight words, retell story elements and write a fact at 80% or better."
+   },
+   "lessons": [
+    "gk-ela-q3-l1",
+    "campus-k_read_3"
+   ]
   },
   {
    "id": "gk-science-q3",
@@ -196,10 +408,32 @@
     "K-ESS2-2",
     "K-ESS3-1"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell what plants and animals need to live.",
+    "I can tell how living things change their surroundings.",
+    "I can tell the difference between living and nonliving things.",
+    "I can explain why animals live where they live."
+   ],
+   "weekPlan": [
+    "Week 1: Living and nonliving - sorting cards",
+    "Week 2: What animals need - food, water, air and shelter",
+    "Week 3: What plants need - light, water and air",
+    "Week 4: Plant growing test - seeds with and without water",
+    "Week 5: Where animals live - habitats",
+    "Week 6: Living things change their world - squirrels, beavers and people",
+    "Week 7: Patterns in where animals live - habitat match game",
+    "Week 8: Review and end-of-unit check - needs of living things share"
+   ],
+   "assessments": {
+    "preCheck": "Sort pictures into living and nonliving things.",
+    "midUnit": "Name what a plant and an animal need to live.",
+    "endOfUnit": "Explain needs of living things and how they change their surroundings at 80% or better."
+   },
+   "lessons": [
+    "gk-science-q3-l1",
+    "seed-k2-science-06",
+    "s0a"
+   ]
   },
   {
    "id": "gk-history-q3",
@@ -212,10 +446,32 @@
    "standards": [
     "D2.Geo.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell that a map is a drawing of a place from above.",
+    "I can find places on a map of my classroom and school.",
+    "I can use words like near, far, left and right.",
+    "I can make a simple map."
+   ],
+   "weekPlan": [
+    "Week 1: What is a map - bird's-eye view",
+    "Week 2: Map of our classroom - drawing from above",
+    "Week 3: Location words - near, far, left, right, above, below",
+    "Week 4: School map - finding the office, library and playground",
+    "Week 5: Map symbols - pictures that stand for places",
+    "Week 6: Neighborhood places - homes, stores, parks and school",
+    "Week 7: Making a map - my bedroom or our playground",
+    "Week 8: Review and end-of-unit check - map scavenger hunt"
+   ],
+   "assessments": {
+    "preCheck": "Point to two places on a classroom map and use one location word.",
+    "midUnit": "Find three school places on a map using its symbols.",
+    "endOfUnit": "Read and make a simple map using location words at 80% or better."
+   },
+   "lessons": [
+    "gk-history-q3-l1",
+    "seed-g0-geography",
+    "h0b"
+   ]
   },
   {
    "id": "gk-math-q4",
@@ -230,10 +486,32 @@
     "K.CC.1",
     "K.G.4–6"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can compare objects by length and weight.",
+    "I can sort objects into groups and count each group.",
+    "I can count to 100 by ones and tens.",
+    "I can name flat and solid shapes."
+   ],
+   "weekPlan": [
+    "Week 1: Longer and shorter - comparing pencils and ribbons",
+    "Week 2: Heavier and lighter - balance scale play",
+    "Week 3: Sorting by color, size and shape - sorting trays",
+    "Week 4: Counting groups after sorting - class graph",
+    "Week 5: Counting to 100 by tens - hundreds chart",
+    "Week 6: Counting to 100 by ones - counting hops",
+    "Week 7: Flat and solid shapes - cubes, cones, cylinders, spheres",
+    "Week 8: Review and end-of-unit check - measure and shape stations"
+   ],
+   "assessments": {
+    "preCheck": "Compare two objects by length and name three solid shapes.",
+    "midUnit": "Sort a set of objects and count each group.",
+    "endOfUnit": "Measure, sort, count to 100 and name shapes at 80% or better."
+   },
+   "lessons": [
+    "gk-math-q4-l1",
+    "m0b",
+    "seed-k2-math-01"
+   ]
   },
   {
    "id": "gk-ela-q4",
@@ -248,10 +526,30 @@
     "W.K.7",
     "W.K.3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can read with a purpose, like to learn or to enjoy.",
+    "I can help find facts with my class for a research project.",
+    "I can tell or write a story with a beginning, middle and end.",
+    "I can use a capital letter and a period in a sentence."
+   ],
+   "weekPlan": [
+    "Week 1: Why we read - reading to learn and to enjoy",
+    "Week 2: Reading fluently - echo reading familiar books",
+    "Week 3: Shared research - choosing a class question",
+    "Week 4: Shared research - finding facts in books and pictures",
+    "Week 5: Sharing what we learned - class fact book",
+    "Week 6: Narrative writing - planning a story in pictures",
+    "Week 7: Narrative writing - writing and sharing my story",
+    "Week 8: Review and end-of-unit check - reading and writing celebration"
+   ],
+   "assessments": {
+    "preCheck": "Read a short familiar book aloud and tell why we read it.",
+    "midUnit": "Add one fact to the class research book.",
+    "endOfUnit": "Read with purpose and write a three-part story at 80% or better on the rubric."
+   },
+   "lessons": [
+    "gk-ela-q4-l1"
+   ]
   },
   {
    "id": "gk-science-q4",
@@ -265,10 +563,30 @@
     "K-ESS3-2",
     "K-ESS3-3"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell ways people change the land, air and water.",
+    "I can share ideas to help protect the Earth.",
+    "I can name kinds of severe weather.",
+    "I can tell how we prepare to stay safe in severe weather."
+   ],
+   "weekPlan": [
+    "Week 1: People use the Earth - homes, roads and farms",
+    "Week 2: People can harm the Earth - litter and pollution",
+    "Week 3: Reduce, reuse, recycle - class sorting bins",
+    "Week 4: Helping our school - planning a clean-up",
+    "Week 5: Severe weather - storms, hurricanes, tornadoes and floods",
+    "Week 6: Weather forecasts - why we watch them",
+    "Week 7: Staying safe - emergency kits and safety plans",
+    "Week 8: Review and end-of-unit check - Earth helpers and storm safety share"
+   ],
+   "assessments": {
+    "preCheck": "Name one way people change the land and one kind of severe weather.",
+    "midUnit": "Explain one way to reduce trash and one storm safety rule.",
+    "endOfUnit": "Describe how people affect the Earth and how to prepare for severe weather at 80% or better."
+   },
+   "lessons": [
+    "gk-science-q4-l1"
+   ]
   },
   {
    "id": "gk-history-q4",
@@ -281,10 +599,30 @@
    "standards": [
     "D2.Eco.K-2"
    ],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": []
+   "objectives": [
+    "I can tell the difference between needs and wants.",
+    "I can name jobs people do in my community.",
+    "I can tell that people work to earn money to buy things.",
+    "I can make choices when I cannot have everything."
+   ],
+   "weekPlan": [
+    "Week 1: Needs - food, water, clothing and shelter",
+    "Week 2: Wants - things we like but do not need",
+    "Week 3: Sorting needs and wants - picture card sort",
+    "Week 4: Jobs in our community - community helper visits",
+    "Week 5: Goods and services - what workers make and do",
+    "Week 6: Earning and spending - why people work",
+    "Week 7: Making choices - when we cannot have it all",
+    "Week 8: Review and end-of-unit check - pretend class store"
+   ],
+   "assessments": {
+    "preCheck": "Sort pictures into needs and wants.",
+    "midUnit": "Name three community jobs and what each worker does.",
+    "endOfUnit": "Explain needs, wants, jobs and choices at 80% or better."
+   },
+   "lessons": [
+    "gk-history-q4-l1"
+   ]
   }
  ]
 }
