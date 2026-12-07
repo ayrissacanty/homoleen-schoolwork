@@ -55,7 +55,7 @@ export const Progress = {
     catch { return []; }
   },
   setStudied(subject: Subject, id: string, on: boolean) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "});
+    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
     const set = new Set<string>(all[subject] || []);
     if (on) set.add(id); else set.delete(id);
     all[subject] = [...set];
