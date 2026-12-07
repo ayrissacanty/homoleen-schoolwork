@@ -8,7 +8,37 @@
 // - NPC explainLesson helper for Gemini chat layer
 // - Minimal curriculum browser UI (home, subject shelf, lesson detail, read-aloud)
 
-export type Subject = "math" | "ela" | "science" | "history" | "careers" | "life";
+// ---------------- curriculum data (JSON, see curriculum/catalog.json) ----------------
+import importedLessons from "./curriculum/lessons/imported.json";
+import lessonsK from "./curriculum/lessons/grade-k.json";
+import lessons1 from "./curriculum/lessons/grade-1.json";
+import lessons2 from "./curriculum/lessons/grade-2.json";
+import lessons3 from "./curriculum/lessons/grade-3.json";
+import lessons4 from "./curriculum/lessons/grade-4.json";
+import lessons5 from "./curriculum/lessons/grade-5.json";
+import lessons6 from "./curriculum/lessons/grade-6.json";
+import lessons7 from "./curriculum/lessons/grade-7.json";
+import lessons8 from "./curriculum/lessons/grade-8.json";
+import lessons9 from "./curriculum/lessons/grade-9.json";
+import lessons10 from "./curriculum/lessons/grade-10.json";
+import lessons11 from "./curriculum/lessons/grade-11.json";
+import lessons12 from "./curriculum/lessons/grade-12.json";
+import planK from "./curriculum/grades/grade-k.json";
+import plan1 from "./curriculum/grades/grade-1.json";
+import plan2 from "./curriculum/grades/grade-2.json";
+import plan3 from "./curriculum/grades/grade-3.json";
+import plan4 from "./curriculum/grades/grade-4.json";
+import plan5 from "./curriculum/grades/grade-5.json";
+import plan6 from "./curriculum/grades/grade-6.json";
+import plan7 from "./curriculum/grades/grade-7.json";
+import plan8 from "./curriculum/grades/grade-8.json";
+import plan9 from "./curriculum/grades/grade-9.json";
+import plan10 from "./curriculum/grades/grade-10.json";
+import plan11 from "./curriculum/grades/grade-11.json";
+import plan12 from "./curriculum/grades/grade-12.json";
+
+export type Subject = "math" | "ela" | "science" | "history" | "careers" | "life" | "art" | "tech";
+export type Grade = "K" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12";
 
 export interface LabRef { id: string; cfg?: string; title: string; intro: string; }
 export interface ScriptStep {
@@ -23,10 +53,26 @@ export interface LessonDef {
   id: string; subject: Subject; title: string; blurb: string;
   intro: string; points: string[]; examples: string[]; wrap: string;
   homework: string; glossary: Record<string, string>; whys: string[];
-  pics: string[]; videos: string[]; lab: LabRef;
+  pics: string[]; videos: string[]; lab?: LabRef;
   script?: ScriptStep[]; bookRef?: string; elective?: string;
   grades?: string; pack?: string; band?: number; extra?: boolean;
+  /** Single grade this lesson is written for, and the unit (curriculum/grades/*.json) it belongs to. */
+  grade?: Grade; unit?: string; standards?: string[];
+  /** Multiple-choice check: c = choices, a = index of the right one. */
+  quiz?: QuizQuestion[];
+  /** Where the lesson came from (unify-academy seed, homoleen campus, homoleen-schoolwork, ...). */
+  source?: string; course?: string; topic?: string;
 }
+
+export interface QuizQuestion { q: string; c: string[]; a: number; }
+
+export interface UnitDef {
+  id: string; grade: Grade; subject: Subject; course: string; quarter: number; weeks: string;
+  title: string; standards: string[]; objectives: string[]; weekPlan: string[];
+  assessments: { preCheck?: string; midUnit?: string; endOfUnit?: string };
+  lessons: string[];
+}
+export interface GradePlan { grade: Grade; band: string; endOfYear: string; courses: Record<string, string>; units: UnitDef[]; }
 
 export interface BookSection { heading: string; body: string; }
 export interface BookChapter { id: string; title: string; sections: BookSection[]; }
@@ -82,7 +128,7 @@ export function lessonsForBand(lessons: LessonDef[], band?: number | null): Less
 export function todaysLesson(subject: Subject): LessonDef {
   const list = CURRICULUM[subject];
   const d = Math.floor(Date.now() / 864e5);
-  return list[d % list.length];
+  return list[d % Math.max(1, list.length)];
 }
 
 // ---------------- NPC helper: answer student questions from lesson data ----------------
@@ -227,3 +273,44 @@ const FULL: Record<string, LessonDef[]> = {
       "Oxygen is a leftover the plant releases.", "Leaves are green because chlorophyll reflects green light and absorbs the rest."],
   }],
 };
+
+// ---------------- the whole curriculum ----------------
+const asLessons = (x: unknown) => x as LessonDef[];
+const GRADE_LESSONS: LessonDef[] = [lessonsK, lessons1, lessons2, lessons3, lessons4, lessons5, lessons6,
+  lessons7, lessons8, lessons9, lessons10, lessons11, lessons12].flatMap(asLessons);
+
+/** Every lesson, newest first: the hand-taught lessons above, lessons written per unit, then imported lessons. Ids are unique. */
+export const ALL_LESSONS: LessonDef[] = (() => {
+  const seen = new Set<string>();
+  return [...Object.values(FULL).flat(), ...GRADE_LESSONS, ...asLessons(importedLessons)]
+    .filter((l) => (seen.has(l.id) ? false : (seen.add(l.id), true)));
+})();
+
+const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "careers", "life", "art", "tech"];
+export const CURRICULUM: Record<Subject, LessonDef[]> = Object.fromEntries(
+  SUBJECTS.map((s) => [s, ALL_LESSONS.filter((l) => l.subject === s)])) as Record<Subject, LessonDef[]>;
+
+export const GRADES: Grade[] = ["K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
+export const GRADE_PLANS: Record<Grade, GradePlan> = Object.fromEntries(
+  [planK, plan1, plan2, plan3, plan4, plan5, plan6, plan7, plan8, plan9, plan10, plan11, plan12]
+    .map((p, i) => [GRADES[i], p as unknown as GradePlan])) as Record<Grade, GradePlan>;
+
+const BY_ID = new Map(ALL_LESSONS.map((l) => [l.id, l]));
+export const lessonById = (id: string): LessonDef | undefined => BY_ID.get(id);
+
+/** The units of one grade, in quarter order, optionally for one subject. */
+export function unitsFor(grade: Grade, subject?: Subject): UnitDef[] {
+  return GRADE_PLANS[grade].units.filter((u) => !subject || u.subject === subject).sort((a, b) => a.quarter - b.quarter);
+}
+
+/** The lessons of one grade, in the order the year teaches them. */
+export function lessonsForGrade(grade: Grade, subject?: Subject): LessonDef[] {
+  return unitsFor(grade, subject).flatMap((u) => u.lessons.map((id) => BY_ID.get(id)).filter((l): l is LessonDef => !!l));
+}
+
+/** The unit a calendar week (1-36) falls in, or null in a review/benchmark week (9, 18, 27, 36). */
+export function unitForWeek(grade: Grade, subject: Subject, week: number): UnitDef | null {
+  if (week % 9 === 0) return null;
+  const q = Math.min(4, Math.floor((week - 1) / 9) + 1);
+  return unitsFor(grade, subject).find((u) => u.quarter === q) ?? null;
+}

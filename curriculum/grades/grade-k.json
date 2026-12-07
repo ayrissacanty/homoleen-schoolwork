@@ -1,0 +1,290 @@
+{
+ "grade": "K",
+ "band": "K-2",
+ "endOfYear": "counts to 100 by ones and tens, adds and subtracts within 5 fluently, reads CVC words and about 25 sight words, writes a sentence with a drawing.",
+ "courses": {
+  "math": "Math",
+  "ela": "ELA",
+  "science": "Science",
+  "history": "Social studies"
+ },
+ "units": [
+  {
+   "id": "gk-math-q1",
+   "grade": "K",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Counting to 10 and cardinality; naming shapes",
+   "standards": [
+    "K.CC.1–5",
+    "K.G.1–3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-ela-q1",
+   "grade": "K",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Concepts of print, letter names and sounds; story read-alouds; drawing and telling",
+   "standards": [
+    "RF.K.1–3",
+    "RL.K.1–3",
+    "W.K.3",
+    "SL.K.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-science-q1",
+   "grade": "K",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Weather and sunlight",
+   "standards": [
+    "K-ESS2-1",
+    "K-PS3-1",
+    "K-PS3-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-history-q1",
+   "grade": "K",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Me and my classroom: rules, roles, feelings",
+   "standards": [
+    "D2.Civ.K-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-math-q2",
+   "grade": "K",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Comparing numbers, counting to 20; adding and subtracting within 5",
+   "standards": [
+    "K.CC.6–7",
+    "K.OA.1–2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-ela-q2",
+   "grade": "K",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Rhyming, blending, CVC words; informational read-alouds; opinion by drawing and writing",
+   "standards": [
+    "RF.K.2–3",
+    "RI.K.1–4",
+    "W.K.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-science-q2",
+   "grade": "K",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Pushes and pulls",
+   "standards": [
+    "K-PS2-1",
+    "K-PS2-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-history-q2",
+   "grade": "K",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Families and traditions",
+   "standards": [
+    "D2.His.K-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-math-q3",
+   "grade": "K",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Adding and subtracting within 10, breaking numbers apart; teen numbers",
+   "standards": [
+    "K.OA.3–5",
+    "K.NBT.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-ela-q3",
+   "grade": "K",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Decodable books, sight words; story elements; informative writing",
+   "standards": [
+    "RF.K.3–4",
+    "RL.K.3",
+    "RL.K.9",
+    "W.K.2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-science-q3",
+   "grade": "K",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "What living things need",
+   "standards": [
+    "K-LS1-1",
+    "K-ESS2-2",
+    "K-ESS3-1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-history-q3",
+   "grade": "K",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Maps of my school and neighborhood",
+   "standards": [
+    "D2.Geo.K-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-math-q4",
+   "grade": "K",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Measuring and sorting; counting to 100; 2D and 3D shapes",
+   "standards": [
+    "K.MD.1–3",
+    "K.CC.1",
+    "K.G.4–6"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-ela-q4",
+   "grade": "K",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Reading with purpose; shared research; narrative",
+   "standards": [
+    "RF.K.4",
+    "W.K.7",
+    "W.K.3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-science-q4",
+   "grade": "K",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "People and the environment, severe weather",
+   "standards": [
+    "K-ESS3-2",
+    "K-ESS3-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "gk-history-q4",
+   "grade": "K",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Needs, wants and jobs",
+   "standards": [
+    "D2.Eco.K-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}

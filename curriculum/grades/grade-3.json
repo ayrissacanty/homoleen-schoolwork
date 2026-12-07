@@ -1,0 +1,285 @@
+{
+ "grade": "3",
+ "band": "3-5",
+ "endOfYear": "knows multiplication facts to 10 x 10, places fractions on a number line, reads at about 112 words a minute, writes a multi-paragraph piece.",
+ "courses": {
+  "math": "Math",
+  "ela": "ELA",
+  "science": "Science",
+  "history": "Social studies"
+ },
+ "units": [
+  {
+   "id": "g3-math-q1",
+   "grade": "3",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Meaning of multiplication and division; rounding, adding and subtracting within 1,000",
+   "standards": [
+    "3.OA.1–4",
+    "3.NBT.1–2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-ela-q1",
+   "grade": "3",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Character traits and motives; narrative",
+   "standards": [
+    "RL.3.1–3",
+    "W.3.3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-science-q1",
+   "grade": "3",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Forces, motion and magnets",
+   "standards": [
+    "3-PS2-1 to 3-PS2-4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-history-q1",
+   "grade": "3",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Local government and services",
+   "standards": [
+    "D2.Civ.3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-math-q2",
+   "grade": "3",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Multiplication facts and properties; area",
+   "standards": [
+    "3.OA.5–7",
+    "3.MD.5–7"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-ela-q2",
+   "grade": "3",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Main idea and text structure; informative writing",
+   "standards": [
+    "RI.3.2",
+    "RI.3.8",
+    "W.3.2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-science-q2",
+   "grade": "3",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Life cycles and traits",
+   "standards": [
+    "3-LS1-1",
+    "3-LS3-1",
+    "3-LS3-2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-history-q2",
+   "grade": "3",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Geography of our state",
+   "standards": [
+    "D2.Geo.3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-math-q3",
+   "grade": "3",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Fractions on a number line, equivalent fractions; two-step word problems",
+   "standards": [
+    "3.NF.1–3",
+    "3.OA.8–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-ela-q3",
+   "grade": "3",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Point of view, comparing texts; opinion",
+   "standards": [
+    "RL.3.6",
+    "RL.3.9",
+    "W.3.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-science-q3",
+   "grade": "3",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Environments, survival and fossils",
+   "standards": [
+    "3-LS2-1",
+    "3-LS4-1 to 3-LS4-4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-history-q3",
+   "grade": "3",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "First peoples and early settlement of our region",
+   "standards": [
+    "D2.His.3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-math-q4",
+   "grade": "3",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Time, measurement and data; perimeter and shapes",
+   "standards": [
+    "3.MD.1–4",
+    "3.MD.8",
+    "3.G.1–2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-ela-q4",
+   "grade": "3",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Research and presenting",
+   "standards": [
+    "W.3.7",
+    "SL.3.4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-science-q4",
+   "grade": "3",
+   "subject": "science",
+   "course": "Science",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Weather, climate and hazards",
+   "standards": [
+    "3-ESS2-1",
+    "3-ESS2-2",
+    "3-ESS3-1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g3-history-q4",
+   "grade": "3",
+   "subject": "history",
+   "course": "Social studies",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Our local economy and resources",
+   "standards": [
+    "D2.Eco.3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}

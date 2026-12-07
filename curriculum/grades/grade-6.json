@@ -1,0 +1,281 @@
+{
+ "grade": "6",
+ "band": "6-8",
+ "endOfYear": "reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.",
+ "courses": {
+  "math": "Math",
+  "ela": "ELA",
+  "science": "Science (Earth and space)",
+  "history": "Social studies (Ancient world)"
+ },
+ "units": [
+  {
+   "id": "g6-math-q1",
+   "grade": "6",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Ratios and rates",
+   "standards": [
+    "6.RP.1–3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-ela-q1",
+   "grade": "6",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Plot and character; narrative",
+   "standards": [
+    "RL.6.1–3",
+    "W.6.3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-science-q1",
+   "grade": "6",
+   "subject": "science",
+   "course": "Science (Earth and space)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Earth, sun, moon and gravity",
+   "standards": [
+    "MS-ESS1-1 to MS-ESS1-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-history-q1",
+   "grade": "6",
+   "subject": "history",
+   "course": "Social studies (Ancient world)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Geography skills and early humans",
+   "standards": [
+    "D2.Geo.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-math-q2",
+   "grade": "6",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Dividing fractions, decimals; negative numbers and the coordinate plane",
+   "standards": [
+    "6.NS.1–4",
+    "6.NS.5–8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-ela-q2",
+   "grade": "6",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Central idea and structure; informative writing",
+   "standards": [
+    "RI.6.2",
+    "RI.6.5",
+    "W.6.2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-science-q2",
+   "grade": "6",
+   "subject": "science",
+   "course": "Science (Earth and space)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Weather and climate",
+   "standards": [
+    "MS-ESS2-4 to MS-ESS2-6",
+    "MS-ESS3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-history-q2",
+   "grade": "6",
+   "subject": "history",
+   "course": "Social studies (Ancient world)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Mesopotamia, Egypt and Kush",
+   "standards": [
+    "D2.His.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-math-q3",
+   "grade": "6",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Expressions and equations",
+   "standards": [
+    "6.EE.1–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-ela-q3",
+   "grade": "6",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Claims and evidence",
+   "standards": [
+    "RI.6.8",
+    "W.6.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-science-q3",
+   "grade": "6",
+   "subject": "science",
+   "course": "Science (Earth and space)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Rocks, plate tectonics and Earth's history",
+   "standards": [
+    "MS-ESS1-4",
+    "MS-ESS2-1 to MS-ESS2-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-history-q3",
+   "grade": "6",
+   "subject": "history",
+   "course": "Social studies (Ancient world)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "India, China and Greece",
+   "standards": [
+    "D2.His.6-8",
+    "D2.Civ.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-math-q4",
+   "grade": "6",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Area, surface area and volume; statistics",
+   "standards": [
+    "6.G.1–4",
+    "6.SP.1–5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-ela-q4",
+   "grade": "6",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Research and multimedia; poetry and drama",
+   "standards": [
+    "W.6.7–8",
+    "SL.6.5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-science-q4",
+   "grade": "6",
+   "subject": "science",
+   "course": "Science (Earth and space)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Resources, human impact and engineering",
+   "standards": [
+    "MS-ESS3-1 to MS-ESS3-4",
+    "MS-ETS1-1 to MS-ETS1-4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g6-history-q4",
+   "grade": "6",
+   "subject": "history",
+   "course": "Social studies (Ancient world)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Rome and the spread of ideas",
+   "standards": [
+    "D2.His.6-8",
+    "D2.Eco.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}

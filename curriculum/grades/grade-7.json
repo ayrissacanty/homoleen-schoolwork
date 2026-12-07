@@ -1,0 +1,286 @@
+{
+ "grade": "7",
+ "band": "6-8",
+ "endOfYear": "solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.",
+ "courses": {
+  "math": "Math",
+  "ela": "ELA",
+  "science": "Science (Life science)",
+  "history": "Social studies (Medieval to early modern world)"
+ },
+ "units": [
+  {
+   "id": "g7-math-q1",
+   "grade": "7",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Operations with positive and negative numbers",
+   "standards": [
+    "7.NS.1–3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-ela-q1",
+   "grade": "7",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Theme and character development; narrative",
+   "standards": [
+    "RL.7.2–3",
+    "W.7.3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-science-q1",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (Life science)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Cells and body systems",
+   "standards": [
+    "MS-LS1-1 to MS-LS1-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-history-q1",
+   "grade": "7",
+   "subject": "history",
+   "course": "Social studies (Medieval to early modern world)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Fall of Rome, the Byzantine and Islamic worlds",
+   "standards": [
+    "D2.His.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-math-q2",
+   "grade": "7",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Expressions, equations and inequalities",
+   "standards": [
+    "7.EE.1–4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-ela-q2",
+   "grade": "7",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "How ideas and events interact; informative writing",
+   "standards": [
+    "RI.7.3",
+    "W.7.2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-science-q2",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (Life science)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Photosynthesis, food and energy flow",
+   "standards": [
+    "MS-LS1-6",
+    "MS-LS1-7",
+    "MS-LS2-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-history-q2",
+   "grade": "7",
+   "subject": "history",
+   "course": "Social studies (Medieval to early modern world)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Medieval Africa, Asia and Europe",
+   "standards": [
+    "D2.His.6-8",
+    "D2.Geo.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-math-q3",
+   "grade": "7",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Proportional relationships and percent",
+   "standards": [
+    "7.RP.1–3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-ela-q3",
+   "grade": "7",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Judging claims and arguments",
+   "standards": [
+    "RI.7.8",
+    "W.7.1"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-science-q3",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (Life science)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Ecosystems and interactions",
+   "standards": [
+    "MS-LS2-1",
+    "MS-LS2-2",
+    "MS-LS2-4",
+    "MS-LS2-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-history-q3",
+   "grade": "7",
+   "subject": "history",
+   "course": "Social studies (Medieval to early modern world)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Renaissance, Reformation and global exchange",
+   "standards": [
+    "D2.His.6-8",
+    "D2.Eco.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-math-q4",
+   "grade": "7",
+   "subject": "math",
+   "course": "Math",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Scale drawings, angles, circles; probability and sampling",
+   "standards": [
+    "7.G.1–6",
+    "7.SP.1–8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-ela-q4",
+   "grade": "7",
+   "subject": "ela",
+   "course": "ELA",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Research; fiction and history side by side",
+   "standards": [
+    "W.7.7",
+    "RL.7.9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-science-q4",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (Life science)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Growth, heredity and natural selection",
+   "standards": [
+    "MS-LS1-4",
+    "MS-LS1-5",
+    "MS-LS3-1",
+    "MS-LS3-2",
+    "MS-LS4-1 to MS-LS4-6"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g7-history-q4",
+   "grade": "7",
+   "subject": "history",
+   "course": "Social studies (Medieval to early modern world)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Exploration and early modern empires",
+   "standards": [
+    "D2.His.6-8",
+    "D2.Geo.6-8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}

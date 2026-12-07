@@ -1,0 +1,281 @@
+{
+ "grade": "11",
+ "band": "9-12",
+ "endOfYear": "",
+ "courses": {
+  "math": "Algebra II",
+  "ela": "English III (American literature)",
+  "science": "Physics",
+  "history": "US History"
+ },
+ "units": [
+  {
+   "id": "g11-math-q1",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Functions and transformations",
+   "standards": [
+    "F-BF.3",
+    "F-IF.4–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-ela-q1",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Founding voices and rhetoric",
+   "standards": [
+    "RI.11-12.6",
+    "RI.11-12.9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-science-q1",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Motion and forces",
+   "standards": [
+    "HS-PS2-1 to HS-PS2-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-history-q1",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Founding to Reconstruction, review and depth",
+   "standards": [
+    "D2.His.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-math-q2",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Quadratics and complex numbers",
+   "standards": [
+    "N-CN.1–9",
+    "A-REI.4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-ela-q2",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Romanticism to realism",
+   "standards": [
+    "RL.11-12.1–6"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-science-q2",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Energy",
+   "standards": [
+    "HS-PS3-1 to HS-PS3-4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-history-q2",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Industrial America through World War I",
+   "standards": [
+    "D2.His.9-12",
+    "D2.Eco.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-math-q3",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Polynomial, rational and radical functions",
+   "standards": [
+    "A-APR.2–7",
+    "A-REI.2",
+    "A-REI.11"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-ela-q3",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Modernism and the Harlem Renaissance",
+   "standards": [
+    "RL.11-12.7",
+    "RL.11-12.9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-science-q3",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Waves and electromagnetic radiation",
+   "standards": [
+    "HS-PS4-1 to HS-PS4-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-history-q3",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Depression, World War II and the Cold War",
+   "standards": [
+    "D2.His.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-math-q4",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Exponential and log functions, trigonometric functions, statistical inference",
+   "standards": [
+    "F-LE.4",
+    "F-TF.1–8",
+    "S-IC.1–6"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-ela-q4",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Contemporary voices and the research paper",
+   "standards": [
+    "W.11-12.7–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-science-q4",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Electricity, magnetism and fields",
+   "standards": [
+    "HS-PS2-4",
+    "HS-PS2-5",
+    "HS-PS3-5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g11-history-q4",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Civil rights to the present",
+   "standards": [
+    "D2.His.9-12",
+    "D2.Civ.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}

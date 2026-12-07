@@ -1,0 +1,274 @@
+{
+ "grade": "12",
+ "band": "9-12",
+ "endOfYear": "four years of each core subject, a senior research paper, a science capstone and a civics inquiry project.",
+ "courses": {
+  "math": "Precalculus",
+  "ela": "English IV (British and world literature, senior capstone)",
+  "science": "Earth and Space Science",
+  "history": "Government and Economics"
+ },
+ "units": [
+  {
+   "id": "g12-math-q1",
+   "grade": "12",
+   "subject": "math",
+   "course": "Precalculus",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Functions and modeling",
+   "standards": [
+    "F-IF",
+    "F-BF.4–5"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-ela-q1",
+   "grade": "12",
+   "subject": "ela",
+   "course": "English IV (British and world literature, senior capstone)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Early and medieval literature",
+   "standards": [
+    "RL.11-12.1–4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-science-q1",
+   "grade": "12",
+   "subject": "science",
+   "course": "Earth and Space Science",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "The universe and stars",
+   "standards": [
+    "HS-ESS1-1 to HS-ESS1-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-history-q1",
+   "grade": "12",
+   "subject": "history",
+   "course": "Government and Economics",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Foundations of American government",
+   "standards": [
+    "D2.Civ.1–8.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-math-q2",
+   "grade": "12",
+   "subject": "math",
+   "course": "Precalculus",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Trigonometry and identities",
+   "standards": [
+    "F-TF.3–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-ela-q2",
+   "grade": "12",
+   "subject": "ela",
+   "course": "English IV (British and world literature, senior capstone)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Renaissance and Enlightenment",
+   "standards": [
+    "RL.11-12.5",
+    "RI.11-12.8"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-science-q2",
+   "grade": "12",
+   "subject": "science",
+   "course": "Earth and Space Science",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Earth's history and plate tectonics",
+   "standards": [
+    "HS-ESS1-5",
+    "HS-ESS1-6",
+    "HS-ESS2-1 to HS-ESS2-3"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-history-q2",
+   "grade": "12",
+   "subject": "history",
+   "course": "Government and Economics",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Rights, law and civic action",
+   "standards": [
+    "D2.Civ.9–14.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-math-q3",
+   "grade": "12",
+   "subject": "math",
+   "course": "Precalculus",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Vectors, matrices and sequences",
+   "standards": [
+    "N-VM.1–12",
+    "F-BF.2"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-ela-q3",
+   "grade": "12",
+   "subject": "ela",
+   "course": "English IV (British and world literature, senior capstone)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Modern and world literature",
+   "standards": [
+    "RL.11-12.6–9"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-science-q3",
+   "grade": "12",
+   "subject": "science",
+   "course": "Earth and Space Science",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Climate, water and resources",
+   "standards": [
+    "HS-ESS2-4 to HS-ESS2-7",
+    "HS-ESS3-1 to HS-ESS3-6"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-history-q3",
+   "grade": "12",
+   "subject": "history",
+   "course": "Government and Economics",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Economics: markets and choices",
+   "standards": [
+    "D2.Eco.1–8.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-math-q4",
+   "grade": "12",
+   "subject": "math",
+   "course": "Precalculus",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Limits and an introduction to calculus",
+   "standards": [],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-ela-q4",
+   "grade": "12",
+   "subject": "ela",
+   "course": "English IV (British and world literature, senior capstone)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Senior research capstone and college or career writing",
+   "standards": [
+    "W.11-12.1–9",
+    "SL.11-12.4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-science-q4",
+   "grade": "12",
+   "subject": "science",
+   "course": "Earth and Space Science",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Science capstone investigation",
+   "standards": [
+    "HS-ETS1-1 to HS-ETS1-4"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  },
+  {
+   "id": "g12-history-q4",
+   "grade": "12",
+   "subject": "history",
+   "course": "Government and Economics",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Personal finance and the global economy",
+   "standards": [
+    "D2.Eco.9–15.9-12"
+   ],
+   "objectives": [],
+   "weekPlan": [],
+   "assessments": {},
+   "lessons": []
+  }
+ ]
+}
