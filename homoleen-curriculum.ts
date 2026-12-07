@@ -1,12 +1,13 @@
 // homoleen-curriculum.ts
-// Consolidated curriculum module: best of unify-academy-complete + alley + packs.
-// - Rich LessonDef (intro, points, examples, whys, glossary, homework, script, lab, bookRef)
-// - Full taught lessons with teacher scripts (moods, gestures, board writing, questions)
-// - Pack system: import JSON or Markdown, validate untrusted input, electives + replace
-// - Grade banding, progress tracking, today's lesson rotation
-// - Auto-generated textbook from lessons
-// - NPC explainLesson helper for Gemini chat layer
-// - Minimal curriculum browser UI (home, subject shelf, lesson detail, read-aloud)
+// Core curriculum module for Homoleen. The pieces:
+// - LessonDef: intro, points, examples, whys, glossary, homework, teacher script, quiz, lab, standards
+// - The K-12 curriculum: 13 grades x 4 core subjects x 4 quarterly units (curriculum/grades/*.json), every unit with
+//   objectives, an 8-week plan, assessments and lessons (curriculum/lessons/*.json); index in curriculum/catalog.json
+// - Family profiles: every save is namespaced homoleen:{profileId}:{what}
+// - Grade banding, progress tracking, today's lesson rotation, unit-for-week lookup
+// - NPC explainLesson helper for the chat layer
+// - Packs, textbooks: homoleen-packs.ts. Bell schedule and NPC class pull: homoleen-schedule.ts.
+//   Curriculum browser and lesson anchors: homoleen-browser.ts.
 
 // ---------------- curriculum data (JSON, see curriculum/catalog.json) ----------------
 import importedLessons from "./curriculum/lessons/imported.json";
@@ -93,28 +94,51 @@ export interface Pack {
   grades?: string; course?: string; book?: Omit<Book, "pack">; lessons: PackLesson[];
 }
 
-// ---------------- progress ----------------
-const PROGRESS_KEY = "homoleen.progress.v1";
-export const Progress = {
-  studiedIds(subject: Subject): string[] {
-    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}")[subject] || []; }
-    catch { return []; }
+// ---------------- family profiles and progress ----------------
+// Every save is namespaced by profile so family members never overwrite each other: homoleen:{profileId}:{what}.
+const PROFILE_KEY = "homoleen:profile";
+const LEGACY_PROGRESS_KEY = "homoleen.progress.v1";
+const store = () => (typeof localStorage === "undefined" ? null : localStorage);
+let profileId = (() => { try { return store()?.getItem(PROFILE_KEY) || "default"; } catch { return "default"; } })();
+
+export const Profiles = {
+  current: () => profileId,
+  /** Switch the active family member. Ids are kept to letters, digits, - and _. */
+  use(id: string) {
+    profileId = (id || "default").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40) || "default";
+    try { store()?.setItem(PROFILE_KEY, profileId); } catch { /* private mode */ }
   },
+};
+/** The storage key for one kind of save for the current profile, e.g. profileKey("progress") -> homoleen:{profileId}:progress. */
+export const profileKey = (what: string) => `homoleen:${profileId}:${what}`;
+
+function readProgress(): Record<string, any> {
+  try {
+    const own = store()?.getItem(profileKey("progress"));
+    if (own) return JSON.parse(own);
+    // first run after the update: the default profile keeps the progress saved before profiles existed
+    if (profileId === "default") return JSON.parse(store()?.getItem(LEGACY_PROGRESS_KEY) || "{}");
+  } catch { /* corrupt or unavailable storage */ }
+  return {};
+}
+function writeProgress(all: Record<string, any>) {
+  try { store()?.setItem(profileKey("progress"), JSON.stringify(all)); } catch { /* storage full or private mode */ }
+}
+
+export const Progress = {
+  studiedIds(subject: Subject): string[] { return readProgress()[subject] || []; },
   setStudied(subject: Subject, id: string, on: boolean) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
+    const all = readProgress();
     const set = new Set<string>(all[subject] || []);
     if (on) set.add(id); else set.delete(id);
     all[subject] = [...set];
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    writeProgress(all);
   },
-  level(subject: Subject): number | null {
-    try { const l = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}").levels || {}; return l[subject] ?? null; }
-    catch { return null; }
-  },
+  level(subject: Subject): number | null { return (readProgress().levels || {})[subject] ?? null; },
   setLevel(subject: Subject, grade: number) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
+    const all = readProgress();
     all.levels = { ...all.levels, [subject]: grade };
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    writeProgress(all);
   },
 };
 
