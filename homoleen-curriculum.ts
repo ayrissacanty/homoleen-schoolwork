@@ -51,7 +51,7 @@ export interface Pack {
 const PROGRESS_KEY = "homoleen.progress.v1";
 export const Progress = {
   studiedIds(subject: Subject): string[] {
-    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{})[subject] || []; }
+    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}")[subject] || []; }
     catch { return []; }
   },
   setStudied(subject: Subject, id: string, on: boolean) {
