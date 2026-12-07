@@ -70,7 +70,7 @@ export const Progress = {
     all.levels = { ...all.levels, [subject]: grade };
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
   },
-);
+};
 
 // ---------------- grade banding ----------------
 export function lessonsForBand(lessons: LessonDef[], band?: number | null): LessonDef[] {
