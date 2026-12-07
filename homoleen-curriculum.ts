@@ -66,7 +66,7 @@ export const Progress = {
     catch { return null; }
   },
   setLevel(subject: Subject, grade: number) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "});
+    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
     all.levels = { ...all.levels, [subject]: grade };
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
   },
