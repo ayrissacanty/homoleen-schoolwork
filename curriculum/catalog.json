@@ -14,6 +14,16 @@
   "note": "Week 1 is the diagnostic week; weeks 9, 18 and 27 are review, reteach and benchmark; week 36 is the end-of-year assessment."
  },
  "masteryBar": 0.8,
+ "lessonsPerUnit": {
+  "classDays": 40,
+  "lessons": 36,
+  "checkpointDays": [
+   "week 1 day 1: pre-check",
+   "week 4 day 5: mid-unit check",
+   "week 8 day 4: review",
+   "week 8 day 5: end-of-unit assessment"
+  ]
+ },
  "checkpoints": [
   "Pre-check on day 1 of a unit (5-8 questions)",
   "Exit tickets 2-3 times a week",
@@ -41,6 +51,12 @@
     "history": "Social studies"
    },
    "endOfYear": "counts to 100 by ones and tens, adds and subtracts within 5 fluently, reads CVC words and about 25 sight words, writes a sentence with a drawing.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/gk-math.json",
+    "ela": "curriculum/lessons/daily/gk-ela.json",
+    "science": "curriculum/lessons/daily/gk-science.json",
+    "history": "curriculum/lessons/daily/gk-history.json"
+   },
    "units": [
     {
      "id": "gk-math-q1",
@@ -286,6 +302,12 @@
     "history": "Social studies"
    },
    "endOfYear": "adds and subtracts within 10 fluently, understands tens and ones, reads grade 1 text at about 60 words a minute, writes three linked sentences.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g1-math.json",
+    "ela": "curriculum/lessons/daily/g1-ela.json",
+    "science": "curriculum/lessons/daily/g1-science.json",
+    "history": "curriculum/lessons/daily/g1-history.json"
+   },
    "units": [
     {
      "id": "g1-math-q1",
@@ -519,6 +541,12 @@
     "history": "Social studies"
    },
    "endOfYear": "adds and subtracts within 20 mentally and within 100 fluently, reads at about 100 words a minute, writes a paragraph with a topic sentence.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g2-math.json",
+    "ela": "curriculum/lessons/daily/g2-ela.json",
+    "science": "curriculum/lessons/daily/g2-science.json",
+    "history": "curriculum/lessons/daily/g2-history.json"
+   },
    "units": [
     {
      "id": "g2-math-q1",
@@ -745,6 +773,12 @@
     "history": "Social studies"
    },
    "endOfYear": "knows multiplication facts to 10 x 10, places fractions on a number line, reads at about 112 words a minute, writes a multi-paragraph piece.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g3-math.json",
+    "ela": "curriculum/lessons/daily/g3-ela.json",
+    "science": "curriculum/lessons/daily/g3-science.json",
+    "history": "curriculum/lessons/daily/g3-history.json"
+   },
    "units": [
     {
      "id": "g3-math-q1",
@@ -985,6 +1019,12 @@
     "history": "Social studies"
    },
    "endOfYear": "multiplies multi-digit numbers, works with equivalent fractions and tenths and hundredths, reads at about 133 words a minute, writes an opinion piece with evidence.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g4-math.json",
+    "ela": "curriculum/lessons/daily/g4-ela.json",
+    "science": "curriculum/lessons/daily/g4-science.json",
+    "history": "curriculum/lessons/daily/g4-history.json"
+   },
    "units": [
     {
      "id": "g4-math-q1",
@@ -1212,6 +1252,12 @@
     "history": "Social studies"
    },
    "endOfYear": "fluent with all four operations on fractions and decimals, reads at about 146 words a minute, writes an argument citing two sources.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g5-math.json",
+    "ela": "curriculum/lessons/daily/g5-ela.json",
+    "science": "curriculum/lessons/daily/g5-science.json",
+    "history": "curriculum/lessons/daily/g5-history.json"
+   },
    "units": [
     {
      "id": "g5-math-q1",
@@ -1451,6 +1497,12 @@
     "history": "Social studies (Ancient world)"
    },
    "endOfYear": "reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g6-math.json",
+    "ela": "curriculum/lessons/daily/g6-ela.json",
+    "science": "curriculum/lessons/daily/g6-science.json",
+    "history": "curriculum/lessons/daily/g6-history.json"
+   },
    "units": [
     {
      "id": "g6-math-q1",
@@ -1687,6 +1739,12 @@
     "history": "Social studies (Medieval to early modern world)"
    },
    "endOfYear": "solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g7-math.json",
+    "ela": "curriculum/lessons/daily/g7-ela.json",
+    "science": "curriculum/lessons/daily/g7-science.json",
+    "history": "curriculum/lessons/daily/g7-history.json"
+   },
    "units": [
     {
      "id": "g7-math-q1",
@@ -1924,6 +1982,12 @@
     "history": "Social studies (US History to 1877)"
    },
    "endOfYear": "writes and graphs linear functions, writes a research paper with citations, ready for Algebra I and Biology.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g8-math.json",
+    "ela": "curriculum/lessons/daily/g8-ela.json",
+    "science": "curriculum/lessons/daily/g8-science.json",
+    "history": "curriculum/lessons/daily/g8-history.json"
+   },
    "units": [
     {
      "id": "g8-math-q1",
@@ -2151,6 +2215,12 @@
     "history": "World Geography"
    },
    "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g9-math.json",
+    "ela": "curriculum/lessons/daily/g9-ela.json",
+    "science": "curriculum/lessons/daily/g9-science.json",
+    "history": "curriculum/lessons/daily/g9-history.json"
+   },
    "units": [
     {
      "id": "g9-math-q1",
@@ -2395,6 +2465,12 @@
     "history": "World History"
    },
    "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g10-math.json",
+    "ela": "curriculum/lessons/daily/g10-ela.json",
+    "science": "curriculum/lessons/daily/g10-science.json",
+    "history": "curriculum/lessons/daily/g10-history.json"
+   },
    "units": [
     {
      "id": "g10-math-q1",
@@ -2625,6 +2701,12 @@
     "history": "US History"
    },
    "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g11-math.json",
+    "ela": "curriculum/lessons/daily/g11-ela.json",
+    "science": "curriculum/lessons/daily/g11-science.json",
+    "history": "curriculum/lessons/daily/g11-history.json"
+   },
    "units": [
     {
      "id": "g11-math-q1",
@@ -2852,6 +2934,12 @@
     "history": "Government and Economics"
    },
    "endOfYear": "four years of each core subject, a senior research paper, a science capstone and a civics inquiry project.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g12-math.json",
+    "ela": "curriculum/lessons/daily/g12-ela.json",
+    "science": "curriculum/lessons/daily/g12-science.json",
+    "history": "curriculum/lessons/daily/g12-history.json"
+   },
    "units": [
     {
      "id": "g12-math-q1",

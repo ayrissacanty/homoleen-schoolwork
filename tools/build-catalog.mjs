@@ -11,6 +11,16 @@ const md = readFileSync(path.join(ROOT, "sources/docs/k12-scope-and-sequence.md"
 const GRADES = ["K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
 const SUBJECTS = ["math", "ela", "science", "history"];
 const SUBJECT_NAME = { math: "Math", ela: "English language arts", science: "Science", history: "Social studies" };
+// the 40 class days of a unit: 36 lessons and 4 checkpoints (see tools/DAILY_LESSONS.md)
+const CHECK = { "1-1": "pre-check", "4-5": "mid-unit check", "8-4": "review", "8-5": "end-of-unit assessment" };
+const unitDays = (unitId) => {
+  const days = [];
+  for (let w = 1; w <= 8; w++) for (let d = 1; d <= 5; d++) {
+    const kind = CHECK[`${w}-${d}`];
+    days.push(kind ? { week: w, day: d, kind } : { week: w, day: d, kind: "lesson", lesson: `${unitId}-w${w}d${d}` });
+  }
+  return days;
+};
 const band = (g) => (g === "K" || +g <= 2 ? "K-2" : +g <= 5 ? "3-5" : +g <= 8 ? "6-8" : "9-12");
 
 // split into "## Kindergarten" / "## Grade N" sections
@@ -34,6 +44,7 @@ const catalog = {
   standards: { math: "Common Core State Standards", ela: "Common Core State Standards", science: "Next Generation Science Standards (NGSS)", history: "C3 Framework for Social Studies" },
   year: { weeks: 36, quarters: 4, teachWeeksPerQuarter: 8, reviewWeek: 9, note: "Week 1 is the diagnostic week; weeks 9, 18 and 27 are review, reteach and benchmark; week 36 is the end-of-year assessment." },
   masteryBar: 0.8,
+  lessonsPerUnit: { classDays: 40, lessons: 36, checkpointDays: ["week 1 day 1: pre-check", "week 4 day 5: mid-unit check", "week 8 day 4: review", "week 8 day 5: end-of-unit assessment"] },
   checkpoints: ["Pre-check on day 1 of a unit (5-8 questions)", "Exit tickets 2-3 times a week", "Mid-unit check", "End-of-unit assessment at the 80% mastery bar", "Quarterly benchmark in weeks 9, 18 and 27; end-of-year assessment in week 36"],
   fluencyTargets: { "1": 60, "2": 100, "3": 112, "4": 133, "5": 146, "6": 146 },
   grades: [],
@@ -72,8 +83,10 @@ for (const g of GRADES) {
       units: units.map((u) => ({ ...u, objectives: [], weekPlan: [], assessments: {}, lessons: [] })) };
   }
   doc.endOfYear = endOfYear;
+  for (const u of doc.units) u.days = unitDays(u.id);
   writeFileSync(file, JSON.stringify(doc, null, 1) + "\n");
   catalog.grades.push({ grade: g, band: band(g), file: `curriculum/grades/grade-${g.toLowerCase()}.json`, courses: doc.courses, endOfYear,
+    dailyLessons: Object.fromEntries(SUBJECTS.map((s) => [s, `curriculum/lessons/daily/g${g.toLowerCase()}-${s}.json`])),
     units: doc.units.map((u) => ({ id: u.id, subject: u.subject, quarter: u.quarter, title: u.title, standards: u.standards, lessons: u.lessons })) });
 }
 

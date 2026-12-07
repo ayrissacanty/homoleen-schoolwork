@@ -44,6 +44,244 @@
    "lessons": [
     "g7-math-q1-l1",
     "seed-g6-math"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -83,6 +321,244 @@
     "g7-ela-q1-l1",
     "seed-g7-english",
     "campus-m_ela_1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -121,6 +597,244 @@
     "g7-science-q1-l1",
     "seed-g6-science",
     "campus-m_sci_2"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -157,6 +871,244 @@
    },
    "lessons": [
     "g7-history-q1-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -194,6 +1146,244 @@
    "lessons": [
     "g7-math-q2-l1",
     "seed-68-math-26"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -231,6 +1421,244 @@
    },
    "lessons": [
     "g7-ela-q2-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -270,6 +1698,244 @@
    "lessons": [
     "g7-science-q2-l1",
     "photosynthesis"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -309,6 +1975,244 @@
     "g7-history-q2-l1",
     "seed-g7-history",
     "silkroad"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -346,6 +2250,244 @@
    "lessons": [
     "g7-math-q3-l1",
     "m2a"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -384,6 +2526,244 @@
    "lessons": [
     "g7-ela-q3-l1",
     "seed-68-english-28"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -424,6 +2804,244 @@
    "lessons": [
     "g7-science-q3-l1",
     "seed-g7-science"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -461,6 +3079,244 @@
    },
    "lessons": [
     "g7-history-q3-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -500,6 +3356,244 @@
    "lessons": [
     "g7-math-q4-l1",
     "seed-g7-math"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-math-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -537,6 +3631,244 @@
    },
    "lessons": [
     "g7-ela-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-ela-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -578,6 +3910,244 @@
    "lessons": [
     "g7-science-q4-l1",
     "seed-g8-science"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   },
   {
@@ -615,6 +4185,244 @@
    },
    "lessons": [
     "g7-history-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-history-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
    ]
   }
  ]

@@ -39,9 +39,32 @@ for (const f of readdirSync(path.join(ROOT, "curriculum/lessons")).filter((f) =>
   }
 }
 
+// daily lessons (tools/DAILY_LESSONS.md)
+const daily = new Map();
+const dailyDir = path.join(ROOT, "curriculum/lessons/daily");
+for (const f of readdirSync(dailyDir).filter((f) => f.endsWith(".json")).sort()) {
+  let list;
+  try { list = read(`curriculum/lessons/daily/${f}`); } catch (e) { err(`daily/${f}: not valid JSON (${e.message.slice(0, 80)})`); continue; }
+  for (const l of list) {
+    const where = `daily/${f} ${l.id}`;
+    if (daily.has(l.id) || lessons.has(l.id)) err(`${where}: duplicate id`);
+    daily.set(l.id, l);
+    if (!SUBJECTS.has(l.subject)) err(`${where}: unknown subject ${l.subject}`);
+    for (const k of ["title", "intro", "homework", "wrap", "unit"]) if (!l[k] || typeof l[k] !== "string") err(`${where}: missing ${k}`);
+    if (!Array.isArray(l.points) || l.points.length < 3) err(`${where}: needs at least 3 teaching points`);
+    if (!Array.isArray(l.examples) || l.examples.length < 2) err(`${where}: needs at least 2 examples`);
+    if (!l.glossary || Object.keys(l.glossary).length < 1) err(`${where}: needs glossary words`);
+    if (!Array.isArray(l.script) || l.script.length < 5) err(`${where}: needs a script of at least 5 steps`);
+    if (!Array.isArray(l.quiz) || l.quiz.length < 2) err(`${where}: needs at least 2 exit-ticket questions`);
+    for (const q of l.quiz || []) if (!q.q || !Array.isArray(q.c) || !(q.a >= 0 && q.a < q.c.length)) err(`${where}: bad quiz question`);
+    for (const st of l.script || []) if (typeof st !== "object" || (!st.say && !st.board && !st.ask && !st.read)) err(`${where}: empty script step`);
+  }
+}
+
 // grades and units
 const GRADES = ["K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
 const used = new Set();
+const dailyMissing = {};
 let units = 0;
 for (const g of GRADES) {
   let doc;
@@ -54,6 +77,10 @@ for (const g of GRADES) {
     if (!Array.isArray(u.weekPlan) || u.weekPlan.length !== 8) err(`${where}: needs an 8-week plan (has ${u.weekPlan?.length || 0})`);
     for (const k of ["preCheck", "midUnit", "endOfUnit"]) if (!u.assessments?.[k]) err(`${where}: missing assessments.${k}`);
     if (!u.lessons?.length) err(`${where}: no lessons`);
+    if (!Array.isArray(u.days) || u.days.length !== 40) err(`${where}: needs a 40-day calendar (run tools/build-catalog.mjs)`);
+    const missingDaily = (u.days || []).filter((d) => d.kind === "lesson" && !daily.has(d.lesson)).length;
+    if (missingDaily) dailyMissing[`grade ${g} ${u.subject}`] = (dailyMissing[`grade ${g} ${u.subject}`] || 0) + missingDaily;
+    for (const d of u.days || []) if (d.kind === "lesson" && daily.has(d.lesson) && daily.get(d.lesson).unit !== u.id) err(`${where}: daily lesson ${d.lesson} names unit ${daily.get(d.lesson).unit}`);
     for (const id of u.lessons || []) {
       if (!lessons.has(id)) err(`${where}: lesson ${id} does not exist`);
       if (used.has(id)) err(`${where}: lesson ${id} is already placed in another unit`);
@@ -67,6 +94,13 @@ for (const l of unusedNew) err(`${l.file} ${l.id}: lesson is not listed in any u
 
 const imported = [...lessons.values()].filter((l) => !l.file.startsWith("grade-"));
 console.log(`${GRADES.length} grades, ${units} units, ${lessons.size} lessons (${lessons.size - imported.length} written for units, ${imported.length} imported, ${imported.filter((l) => used.has(l.id)).length} of them placed in units)`);
+const missingTotal = Object.values(dailyMissing).reduce((a, b) => a + b, 0);
+console.log(`daily lessons: ${daily.size} written, ${missingTotal} still to write (${units * 36} in all)`);
+if (missingTotal) {
+  const done = Object.keys(dailyMissing);
+  console.log("still missing daily lessons in: " + done.join(", "));
+  err(`${missingTotal} daily lessons still to write`);
+}
 if (errors.length) {
   console.error(`\n${errors.length} problem(s):`);
   for (const e of errors.slice(0, 60)) console.error(" - " + e);
