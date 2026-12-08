@@ -284,7 +284,270 @@
    "grades": "3-4",
    "closes": "Meaning of multiplication and division and facts to 10 x 10 (3.OA); multi-digit multiplication and division (4.NBT.5-6)",
    "handsBackTo": "Grade 4, Q2 or Grade 5, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m2-w1s1",
+    "gap-m2-w1s2",
+    "gap-m2-w1s3",
+    "gap-m2-w2s1",
+    "gap-m2-w2s2",
+    "gap-m2-w2s3",
+    "gap-m2-w3s1",
+    "gap-m2-w3s2",
+    "gap-m2-w3s3",
+    "gap-m2-w4s1",
+    "gap-m2-w4s2",
+    "gap-m2-w4s3",
+    "gap-m2-w5s1",
+    "gap-m2-w5s2",
+    "gap-m2-w5s3",
+    "gap-m2-w6s1",
+    "gap-m2-w6s2",
+    "gap-m2-w6s3",
+    "gap-m2-w7s1",
+    "gap-m2-w7s2",
+    "gap-m2-w7s3",
+    "gap-m2-w8s1",
+    "gap-m2-w8s2",
+    "gap-m2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Equal groups, arrays and the meaning of multiplication",
+    "Division as sharing and grouping; facts for 2, 5 and 10",
+    "Properties of multiplication and facts for 3, 4 and 6",
+    "Facts for 7, 8 and 9; fact families and unknowns",
+    "Word problems with multiplication and division, and remainders",
+    "Multiplying by tens and hundreds, and the area model",
+    "Multi-digit multiplication (up to 4 digits by 1, and 2 by 2)",
+    "Dividing up to 4 digits by 1 digit, with and without remainders"
+   ],
+   "preCheck": [
+    {
+     "q": "3 bags with 4 apples each. Which shows it?",
+     "c": [
+      "3 + 4",
+      "3 x 4",
+      "4 - 3"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w1s1"
+    },
+    {
+     "q": "15 pencils shared by 3 kids. How many each?",
+     "c": [
+      "5",
+      "12",
+      "18"
+     ],
+     "a": 0,
+     "lesson": "gap-m2-w2s1"
+    },
+    {
+     "q": "6 x 4 =",
+     "c": [
+      "10",
+      "24",
+      "28"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w3s3"
+    },
+    {
+     "q": "7 x 8 =",
+     "c": [
+      "54",
+      "56",
+      "64"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w4s1"
+    },
+    {
+     "q": "? x 6 = 42",
+     "c": [
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w4s3"
+    },
+    {
+     "q": "40 x 3 =",
+     "c": [
+      "12",
+      "120",
+      "1,200"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w6s1"
+    },
+    {
+     "q": "23 x 14 =",
+     "c": [
+      "322",
+      "92",
+      "312"
+     ],
+     "a": 0,
+     "lesson": "gap-m2-w7s3"
+    },
+    {
+     "q": "84 / 4 =",
+     "c": [
+      "21",
+      "24",
+      "20"
+     ],
+     "a": 0,
+     "lesson": "gap-m2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give items in order with counters and grid paper available. A learner starts at the first lesson whose item they missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "5 rows of 6 chairs. How many chairs?",
+      "c": [
+       "11",
+       "30",
+       "56"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is the same as 4 x 7?",
+      "c": [
+       "7 x 4",
+       "4 + 7",
+       "47"
+      ],
+      "a": 0
+     },
+     {
+      "q": "20 / 5 =",
+      "c": [
+       "4",
+       "5",
+       "15"
+      ],
+      "a": 0
+     },
+     {
+      "q": "9 x 6 =",
+      "c": [
+       "45",
+       "54",
+       "63"
+      ],
+      "a": 1
+     },
+     {
+      "q": "8 x 7 =",
+      "c": [
+       "54",
+       "56",
+       "63"
+      ],
+      "a": 1
+     },
+     {
+      "q": "63 / 9 =",
+      "c": [
+       "6",
+       "7",
+       "8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is true?",
+      "c": [
+       "0 x 8 = 8",
+       "1 x 8 = 8",
+       "8 / 8 = 0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "4 boxes hold 32 crayons in all, the same in each. How many in one box?",
+      "c": [
+       "8",
+       "28",
+       "128"
+      ],
+      "a": 0
+     },
+     {
+      "q": "29 students, 4 to a table. How many tables are needed?",
+      "c": [
+       "7",
+       "8",
+       "6"
+      ],
+      "a": 1
+     },
+     {
+      "q": "60 x 7 =",
+      "c": [
+       "42",
+       "420",
+       "4,200"
+      ],
+      "a": 1
+     },
+     {
+      "q": "300 x 4 =",
+      "c": [
+       "120",
+       "1,200",
+       "12,000"
+      ],
+      "a": 1
+     },
+     {
+      "q": "256 x 3 =",
+      "c": [
+       "768",
+       "658",
+       "748"
+      ],
+      "a": 0
+     },
+     {
+      "q": "34 x 25 =",
+      "c": [
+       "850",
+       "750",
+       "238"
+      ],
+      "a": 0
+     },
+     {
+      "q": "96 / 6 =",
+      "c": [
+       "15",
+       "16",
+       "17"
+      ],
+      "a": 1
+     },
+     {
+      "q": "1,435 / 7 =",
+      "c": [
+       "205",
+       "250",
+       "25"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m2.json"
   },
   {
    "id": "M3",
