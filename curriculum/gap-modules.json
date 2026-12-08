@@ -3725,7 +3725,260 @@
    "grades": "6-8",
    "closes": "Chronology; cause and effect; sourcing and corroborating a primary source; comparing two accounts (D2.His.6-8)",
    "handsBackTo": "Current grade social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss2-w1s1",
+    "gap-ss2-w1s2",
+    "gap-ss2-w1s3",
+    "gap-ss2-w2s1",
+    "gap-ss2-w2s2",
+    "gap-ss2-w2s3",
+    "gap-ss2-w3s1",
+    "gap-ss2-w3s2",
+    "gap-ss2-w3s3",
+    "gap-ss2-w4s1",
+    "gap-ss2-w4s2",
+    "gap-ss2-w4s3",
+    "gap-ss2-w5s1",
+    "gap-ss2-w5s2",
+    "gap-ss2-w5s3",
+    "gap-ss2-w6s1",
+    "gap-ss2-w6s2",
+    "gap-ss2-w6s3",
+    "gap-ss2-w7s1",
+    "gap-ss2-w7s2",
+    "gap-ss2-w7s3",
+    "gap-ss2-w8s1",
+    "gap-ss2-w8s2",
+    "gap-ss2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Chronology: timelines, periods and placing events in context",
+    "Cause and effect: multiple causes, short- and long-term effects",
+    "Continuity and change; turning points",
+    "Sourcing: who made a source, when and why",
+    "Close reading and contextualizing primary sources",
+    "Corroborating: comparing two or more accounts",
+    "Perspective and bias; reading images, maps and data as sources",
+    "Building a historical claim from evidence"
+   ],
+   "preCheck": [
+    {
+     "q": "Which came first?",
+     "c": [
+      "the American Revolution",
+      "the Civil War",
+      "World War I"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w1s1"
+    },
+    {
+     "q": "Historians say most big events have",
+     "c": [
+      "several causes",
+      "exactly one cause",
+      "no causes"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w2s1"
+    },
+    {
+     "q": "A turning point is",
+     "c": [
+      "any date",
+      "the end of a book",
+      "an event after which things changed significantly"
+     ],
+     "a": 2,
+     "lesson": "gap-ss2-w3s3"
+    },
+    {
+     "q": "Sourcing a document means asking",
+     "c": [
+      "who wrote it, when and why",
+      "how long it is",
+      "what font it uses"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w4s1"
+    },
+    {
+     "q": "Two accounts of a battle disagree. A historian should",
+     "c": [
+      "compare them with other evidence",
+      "pick the longer one",
+      "ignore both"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w6s1"
+    },
+    {
+     "q": "A newspaper owned by a political party may show",
+     "c": [
+      "only facts",
+      "bias",
+      "no point of view"
+     ],
+     "a": 1,
+     "lesson": "gap-ss2-w7s1"
+    },
+    {
+     "q": "A historical claim should be supported by",
+     "c": [
+      "evidence from sources",
+      "personal opinion only",
+      "a movie"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items, then one short document with three sourcing questions. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Periodization means",
+      "c": [
+       "making maps",
+       "dividing history into eras",
+       "reading quickly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "'Anachronism' means",
+      "c": [
+       "a turning point",
+       "something placed in the wrong time",
+       "a primary source"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A long-term cause",
+      "c": [
+       "has no effect",
+       "builds over years",
+       "happens the day before"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A short-term cause is often called a",
+      "c": [
+       "trigger",
+       "continuity",
+       "source"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Continuity means",
+      "c": [
+       "what changes quickly",
+       "a new war",
+       "what stays the same over time"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When sourcing, the date matters because",
+      "c": [
+       "it shows how close the author was to the event",
+       "older is always right",
+       "it shows the font"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A diary written during a war is",
+      "c": [
+       "a secondary source",
+       "a textbook",
+       "a primary source"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Contextualizing means",
+      "c": [
+       "copying a source",
+       "translating a source",
+       "placing a source in its time and place"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Close reading means",
+      "c": [
+       "skimming the title",
+       "reading only the last line",
+       "paying attention to word choice and claims"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Corroboration is",
+      "c": [
+       "trusting one source",
+       "summarizing",
+       "checking if sources agree"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If two eyewitnesses disagree, it may be because of",
+      "c": [
+       "both being fake always",
+       "no reason",
+       "different perspectives"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A political cartoon is meant to",
+      "c": [
+       "make a point",
+       "show exact facts",
+       "teach maths"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bias means",
+      "c": [
+       "a date",
+       "a one-sided view",
+       "a primary source"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A strong historical claim is",
+      "c": [
+       "an obvious fact",
+       "an opinion with no evidence",
+       "arguable and supported by sources"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Historians write 'the evidence suggests' because",
+      "c": [
+       "they're unsure of spelling",
+       "it sounds fancy",
+       "the past can be uncertain"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss2.json"
   },
   {
    "id": "SS3",

@@ -1,0 +1,2792 @@
+[
+ {
+  "id": "gap-ss2-w1s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "D2.His.1.6-8"
+  ],
+  "title": "Timelines with scale",
+  "blurb": "Order and spacing.",
+  "intro": "Columbus sailed in 1492, Jamestown in 1607, independence in 1776. Space them out on a line to scale.",
+  "points": [
+   "Events go in chronological order",
+   "Equal distances mean equal time",
+   "Gaps show how long between events",
+   "Parallel timelines compare places"
+  ],
+  "examples": [
+   "115 years between 1492 and 1607.",
+   "169 years between 1607 and 1776.",
+   "Parallel: events in Europe and the Americas side by side."
+  ],
+  "practice": "Build a scaled timeline of ten US events and a parallel world timeline.",
+  "wrap": "Order and spacing both carry meaning.",
+  "homework": "Make a scaled timeline of a decade in your family's life.",
+  "glossary": {
+   "chronology": "the order of events in time",
+   "scale": "consistent spacing for time",
+   "parallel timeline": "timelines side by side for comparison"
+  },
+  "whys": [
+   "Spacing shows how much time passed.",
+   "Comparing places reveals connections."
+  ],
+  "misconception": "If you said 1,089, subtract the earlier year from the later one.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Columbus sailed in 1492, Jamestown in 1607, independence in 1776. Space them out on a line to scale.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Timelines with scale",
+     "lines": [
+      "Events go in chronological order",
+      "Equal distances mean equal time",
+      "Gaps show how long between events",
+      "Parallel timelines compare places"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 115 years between 1492 and 1607.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many years between 1776 and 1865?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 89 years.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 1,089, subtract the earlier year from the later one.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Order and spacing both carry meaning.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which came latest?",
+    "c": [
+     "1776",
+     "1969",
+     "1865"
+    ],
+    "a": 1
+   },
+   {
+    "q": "On a scaled timeline, equal spaces mean",
+    "c": [
+     "equal importance",
+     "nothing",
+     "equal time"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Years between 1607 and 1620",
+    "c": [
+     "13",
+     "23",
+     "3"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w1s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "D2.His.1.6-8"
+  ],
+  "title": "Periods and eras",
+  "blurb": "Naming chunks of time.",
+  "intro": "Why do historians name periods like 'the colonial era' or 'Reconstruction'?",
+  "points": [
+   "Periodization groups years with shared features",
+   "Periods have turning points at their edges",
+   "Different historians may draw lines differently",
+   "Labels help but simplify"
+  ],
+  "examples": [
+   "Colonial era: about 1607 to 1776.",
+   "Reconstruction: 1865 to 1877.",
+   "The Industrial Revolution started at different times in different places."
+  ],
+  "practice": "Match events to eras and debate one boundary.",
+  "wrap": "Eras group years with shared features.",
+  "homework": "Give your own life three eras and name them.",
+  "glossary": {
+   "era": "a period with shared features",
+   "periodization": "dividing history into periods",
+   "boundary": "where one period ends"
+  },
+  "whys": [
+   "Eras organize textbooks and courses.",
+   "Debating boundaries builds thinking."
+  ],
+  "misconception": "If you said colonial, the colonies became states in 1776.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why do historians name periods like 'the colonial era' or 'Reconstruction'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Periods and eras",
+     "lines": [
+      "Periodization groups years with shared features",
+      "Periods have turning points at their edges",
+      "Different historians may draw lines differently",
+      "Labels help but simplify"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Colonial era: about 1607 to 1776.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is 1863 in the colonial era or the Civil War era?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The Civil War era.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said colonial, the colonies became states in 1776.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Eras group years with shared features.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Reconstruction followed",
+    "c": [
+     "World War II",
+     "the Civil War",
+     "the Revolution"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Periods are separated by",
+    "c": [
+     "alphabet",
+     "turning points",
+     "random dates"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Era labels",
+    "c": [
+     "are always exact",
+     "never change",
+     "simplify history"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w1s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "D2.His.1.6-8",
+   "D2.His.2.6-8"
+  ],
+  "title": "Context and anachronism",
+  "blurb": "Things in their time.",
+  "intro": "A painting shows George Washington checking his phone. What's wrong?",
+  "points": [
+   "Context: what was happening at the time",
+   "Anachronism: something placed in the wrong time",
+   "Judge past people by what they could know then, while still evaluating",
+   "Ask: what did people know, have and believe then?"
+  ],
+  "examples": [
+   "No phones in 1776.",
+   "A 1900 letter mentioning the internet would be fake.",
+   "Travel took weeks before railroads."
+  ],
+  "practice": "Spot anachronisms in five passages and explain the context.",
+  "wrap": "Ask what was possible then.",
+  "homework": "Write a short scene from 1850 with no anachronisms.",
+  "glossary": {
+   "context": "the circumstances of a time and place",
+   "anachronism": "something out of its time",
+   "presentism": "judging the past only by today's standards"
+  },
+  "whys": [
+   "Context prevents misreading the past.",
+   "Anachronisms can expose fake sources."
+  ],
+  "misconception": "If you saw no problem, check when the technology existed.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A painting shows George Washington checking his phone. What's wrong?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Context and anachronism",
+     "lines": [
+      "Context: what was happening at the time",
+      "Anachronism: something placed in the wrong time",
+      "Judge past people by what they could know then, while still evaluating",
+      "Ask: what did people know, have and believe then?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. No phones in 1776.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A source dated 1820 describes a train trip across the whole US. Problem?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The transcontinental railroad wasn't finished until 1869.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you saw no problem, check when the technology existed.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ask what was possible then.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An anachronism is",
+    "c": [
+     "a map",
+     "something in the wrong time",
+     "a primary source"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Context means",
+    "c": [
+     "the circumstances of the time",
+     "the title",
+     "the font"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A letter from 1700 using email is",
+    "c": [
+     "an anachronism",
+     "accurate",
+     "a secondary source"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w2s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "D2.His.14.6-8"
+  ],
+  "title": "Multiple causes",
+  "blurb": "Big events have many roots.",
+  "intro": "Why did the American Revolution happen? Is 'taxes' the whole answer?",
+  "points": [
+   "Big events usually have several causes",
+   "Causes can be political, economic, social or ideas",
+   "Some causes matter more than others",
+   "Historians weigh causes with evidence"
+  ],
+  "examples": [
+   "Revolution: taxes, lack of representation, Enlightenment ideas, distance from Britain.",
+   "Economic: trade restrictions.",
+   "Ideas: natural rights."
+  ],
+  "practice": "Cause web: sort causes of one event into categories and rank them.",
+  "wrap": "Many causes, some weightier.",
+  "homework": "List three causes for a change in your school or town.",
+  "glossary": {
+   "cause": "something that makes something happen",
+   "economic": "about money and trade",
+   "political": "about government and power"
+  },
+  "whys": [
+   "Single-cause answers are usually wrong.",
+   "Weighing causes is a core history skill."
+  ],
+  "misconception": "If you named two taxes, both are economic; find a political or idea cause too.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why did the American Revolution happen? Is 'taxes' the whole answer?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiple causes",
+     "lines": [
+      "Big events usually have several causes",
+      "Causes can be political, economic, social or ideas",
+      "Some causes matter more than others",
+      "Historians weigh causes with evidence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Revolution: taxes, lack of representation, Enlightenment ideas, distance from Britain.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name two different kinds of causes for the Revolution.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Economic (taxes) and ideas (natural rights).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named two taxes, both are economic; find a political or idea cause too.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Many causes, some weightier.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'No taxation without representation' is mainly",
+    "c": [
+     "political",
+     "geographic",
+     "religious"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Historians usually find",
+    "c": [
+     "one cause",
+     "no causes",
+     "several causes"
+    ],
+    "a": 2
+   },
+   {
+    "q": "To rank causes, historians use",
+    "c": [
+     "evidence",
+     "guesses",
+     "the alphabet"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w2s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "D2.His.14.6-8"
+  ],
+  "title": "Long-term and short-term causes",
+  "blurb": "Fuel and spark.",
+  "intro": "A forest is dry for months. Then lightning strikes. What caused the fire?",
+  "points": [
+   "Long-term causes build tension over years",
+   "Short-term causes or triggers spark the event",
+   "Both are needed",
+   "Ask: why then?"
+  ],
+  "examples": [
+   "Civil War long-term: slavery, sectional conflict.",
+   "Short-term trigger: Lincoln's election and secession.",
+   "WWI trigger: an assassination; long-term: alliances and militarism."
+  ],
+  "practice": "Sort causes of three events into long- and short-term.",
+  "wrap": "Dry forest plus spark.",
+  "homework": "Explain the long- and short-term causes of something in your life.",
+  "glossary": {
+   "long-term cause": "a cause building over time",
+   "trigger": "an immediate spark",
+   "tension": "rising conflict"
+  },
+  "whys": [
+   "It answers 'why then and not earlier?'",
+   "Common on history tests."
+  ],
+  "misconception": "If you said long-term, it happened right before the war began.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A forest is dry for months. Then lightning strikes. What caused the fire?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Long-term and short-term causes",
+     "lines": [
+      "Long-term causes build tension over years",
+      "Short-term causes or triggers spark the event",
+      "Both are needed",
+      "Ask: why then?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Civil War long-term: slavery, sectional conflict.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. The assassination of Archduke Franz Ferdinand is a ___ cause of WWI.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Short-term (trigger).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said long-term, it happened right before the war began.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Dry forest plus spark.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A trigger is",
+    "c": [
+     "an effect",
+     "a short-term cause",
+     "a long-term cause"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Decades of growing conflict is",
+    "c": [
+     "long-term",
+     "short-term",
+     "an effect"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Both causes together explain",
+    "c": [
+     "why an event happened when it did",
+     "nothing",
+     "only dates"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w2s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "D2.His.14.6-8",
+   "D2.His.15.6-8"
+  ],
+  "title": "Effects and consequences",
+  "blurb": "What happened next, and for whom.",
+  "intro": "The cotton gin made cleaning cotton faster. Was that all good?",
+  "points": [
+   "Effects can be immediate or long-term",
+   "Intended and unintended consequences",
+   "Effects differ for different groups",
+   "One effect can become a new cause"
+  ],
+  "examples": [
+   "Cotton gin: more cotton, but slavery expanded.",
+   "Railroads: faster trade; Native lands taken.",
+   "Effect becomes cause: industrial growth leads to labour unions."
+  ],
+  "practice": "Build effect chains and mark who benefited and who was harmed.",
+  "wrap": "Ask: what happened next, and for whom?",
+  "homework": "Write one unintended consequence of a modern invention.",
+  "glossary": {
+   "consequence": "a result",
+   "unintended": "not planned",
+   "chain": "a series of linked causes and effects"
+  },
+  "whys": [
+   "History rarely has simple good or bad outcomes.",
+   "Perspective matters for effects."
+  ],
+  "misconception": "If you said 'more cotton', that was intended; look for the unplanned effect.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The cotton gin made cleaning cotton faster. Was that all good?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Effects and consequences",
+     "lines": [
+      "Effects can be immediate or long-term",
+      "Intended and unintended consequences",
+      "Effects differ for different groups",
+      "One effect can become a new cause"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Cotton gin: more cotton, but slavery expanded.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name an unintended consequence of the cotton gin.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Slavery expanded because cotton became more profitable.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'more cotton', that was intended; look for the unplanned effect.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ask: what happened next, and for whom?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An unintended consequence is",
+    "c": [
+     "not planned",
+     "always good",
+     "the cause"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Effects can be different for",
+    "c": [
+     "different groups",
+     "nobody",
+     "only leaders"
+    ],
+    "a": 0
+   },
+   {
+    "q": "An effect can become",
+    "c": [
+     "a new cause",
+     "a date",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w3s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "D2.His.2.6-8"
+  ],
+  "title": "Change and continuity",
+  "blurb": "What changed and what stayed.",
+  "intro": "Compare daily life in 1800 and 1900. What changed? What stayed?",
+  "points": [
+   "Change: what became different",
+   "Continuity: what stayed the same",
+   "Both happen at once",
+   "Ask how much and how fast"
+  ],
+  "examples": [
+   "1800 to 1900: railroads, factories, cities grew.",
+   "Continuity: most people still farmed until about 1920.",
+   "Fast vs slow change."
+  ],
+  "practice": "Fill a change-continuity chart for two time periods.",
+  "wrap": "Look for both.",
+  "homework": "Ask an older relative what's changed and what's stayed the same since they were young.",
+  "glossary": {
+   "change": "something that became different",
+   "continuity": "something that stayed the same",
+   "rate of change": "how fast things change"
+  },
+  "whys": [
+   "History isn't only about change.",
+   "Continuity explains lasting patterns."
+  ],
+  "misconception": "If you named railroads, that's a change.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Compare daily life in 1800 and 1900. What changed? What stayed?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Change and continuity",
+     "lines": [
+      "Change: what became different",
+      "Continuity: what stayed the same",
+      "Both happen at once",
+      "Ask how much and how fast"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1800 to 1900: railroads, factories, cities grew.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name a continuity in American life from 1800 to 1900.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: farming remained a common occupation.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named railroads, that's a change.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look for both.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Continuity means",
+    "c": [
+     "changing",
+     "ending",
+     "staying the same"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Rapid growth of cities is",
+    "c": [
+     "a change",
+     "a continuity"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Historians study",
+    "c": [
+     "only change",
+     "only dates",
+     "both change and continuity"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w3s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "D2.His.3.6-8"
+  ],
+  "title": "Significance",
+  "blurb": "Why does this event matter?",
+  "intro": "Thousands of things happened in 1776. Why remember the Declaration?",
+  "points": [
+   "Significance: how much an event mattered",
+   "Ask: how many people were affected, how deeply, for how long?",
+   "Does it help explain other events?",
+   "Significance can be debated"
+  ],
+  "examples": [
+   "Declaration: inspired later movements worldwide.",
+   "A local flood: deep but brief effects.",
+   "The printing press: long-lasting effects."
+  ],
+  "practice": "Rank five events by significance and defend the ranking.",
+  "wrap": "Depth, breadth, duration, connections.",
+  "homework": "Pick a family event and explain its significance.",
+  "glossary": {
+   "significance": "importance in history",
+   "breadth": "how many were affected",
+   "duration": "how long effects lasted"
+  },
+  "whys": [
+   "Historians choose what to study by significance.",
+   "It sharpens argument."
+  ],
+  "misconception": "If you said 'it's old', explain its effects on people and time.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Thousands of things happened in 1776. Why remember the Declaration?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Significance",
+     "lines": [
+      "Significance: how much an event mattered",
+      "Ask: how many people were affected, how deeply, for how long?",
+      "Does it help explain other events?",
+      "Significance can be debated"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Declaration: inspired later movements worldwide.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why might the invention of the printing press be highly significant?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It spread ideas widely for centuries.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'it's old', explain its effects on people and time.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Depth, breadth, duration, connections.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Significance considers",
+    "c": [
+     "the date only",
+     "the colour",
+     "how many and how long"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Can historians disagree on significance?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 0
+   },
+   {
+    "q": "An event with lasting effects is",
+    "c": [
+     "less significant",
+     "not history",
+     "more significant"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w3s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "D2.His.2.6-8",
+   "D2.His.3.6-8"
+  ],
+  "title": "Turning points",
+  "blurb": "Before and after.",
+  "intro": "Was the Battle of Saratoga a turning point? Let's test it.",
+  "points": [
+   "A turning point marks major change",
+   "Compare before and after",
+   "Ask: would history be different without it?",
+   "Defend with evidence"
+  ],
+  "examples": [
+   "Saratoga: France joined the American side.",
+   "Emancipation Proclamation: war aims changed.",
+   "Moon landing: space race shifted."
+  ],
+  "practice": "Debate whether three events are turning points.",
+  "wrap": "Before and after must differ.",
+  "homework": "Identify a turning point in your own life.",
+  "glossary": {
+   "turning point": "an event after which things changed significantly",
+   "alliance": "an agreement to help each other",
+   "test": "check with evidence"
+  },
+  "whys": [
+   "Turning points structure history narratives.",
+   "Testing them builds argument skills."
+  ],
+  "misconception": "If you said it ended the war, the war continued; the alliance was the change.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Was the Battle of Saratoga a turning point? Let's test it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Turning points",
+     "lines": [
+      "A turning point marks major change",
+      "Compare before and after",
+      "Ask: would history be different without it?",
+      "Defend with evidence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Saratoga: France joined the American side.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why is Saratoga called a turning point?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: After it, France openly allied with the Americans.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it ended the war, the war continued; the alliance was the change.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Before and after must differ.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A turning point shows",
+    "c": [
+     "only a date",
+     "major change after",
+     "no change"
+    ],
+    "a": 1
+   },
+   {
+    "q": "To test a turning point, compare",
+    "c": [
+     "before and after",
+     "two maps",
+     "two names"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Turning points need",
+    "c": [
+     "opinion only",
+     "nothing",
+     "evidence"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w4s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "D2.His.10.6-8",
+   "D2.His.11.6-8"
+  ],
+  "title": "Sourcing",
+  "blurb": "Who, when, why.",
+  "intro": "Before reading a word of the document, read the source line.",
+  "points": [
+   "Who made it? What was their position?",
+   "When was it made? How close to events?",
+   "Why was it made? For whom?",
+   "Predict what it will say and how reliable it might be"
+  ],
+  "examples": [
+   "Letter by a soldier to his mother, 1863.",
+   "Speech by a politician running for office.",
+   "Memoir written 40 years later."
+  ],
+  "practice": "Source five documents before reading them.",
+  "wrap": "Read the source line first.",
+  "homework": "Source a news article: who, when, why.",
+  "glossary": {
+   "sourcing": "considering a document's author, date and purpose",
+   "purpose": "why something was made",
+   "audience": "who it was made for"
+  },
+  "whys": [
+   "Sourcing is the first move of every historian.",
+   "It helps judge reliability."
+  ],
+  "misconception": "If you said it's fully reliable because the author was there, consider the time gap.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Before reading a word of the document, read the source line.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sourcing",
+     "lines": [
+      "Who made it? What was their position?",
+      "When was it made? How close to events?",
+      "Why was it made? For whom?",
+      "Predict what it will say and how reliable it might be"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Letter by a soldier to his mother, 1863.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A memoir written 50 years after a battle. One reliability concern?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Memories may fade or change over time.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it's fully reliable because the author was there, consider the time gap.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read the source line first.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First step in sourcing",
+    "c": [
+     "read the author and date",
+     "read the last line",
+     "count words"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A campaign speech's purpose is often to",
+    "c": [
+     "persuade",
+     "teach maths",
+     "entertain only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A source written closer to the event is often",
+    "c": [
+     "a textbook",
+     "more direct",
+     "always false"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w4s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "D2.His.10.6-8"
+  ],
+  "title": "Primary and secondary sources in depth",
+  "blurb": "Different strengths.",
+  "intro": "Is a textbook less useful than a letter from 1863?",
+  "points": [
+   "Primary: created at the time by participants or witnesses",
+   "Secondary: later analysis using primaries",
+   "Primaries give voices; secondaries give context",
+   "Both can be biased"
+  ],
+  "examples": [
+   "Primary: Frederick Douglass's speech.",
+   "Secondary: a historian's book on abolition.",
+   "A photo can be primary but staged."
+  ],
+  "practice": "Classify sources and list a strength and weakness for each.",
+  "wrap": "Both have uses and limits.",
+  "homework": "Find one primary and one secondary source on the same event.",
+  "glossary": {
+   "primary source": "created at the time",
+   "secondary source": "created later to explain",
+   "historian": "a person who studies the past"
+  },
+  "whys": [
+   "Choosing sources is a research skill.",
+   "It prepares for DBQs."
+  ],
+  "misconception": "If you said primary, it was made long after the war.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is a textbook less useful than a letter from 1863?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Primary and secondary sources in depth",
+     "lines": [
+      "Primary: created at the time by participants or witnesses",
+      "Secondary: later analysis using primaries",
+      "Primaries give voices; secondaries give context",
+      "Both can be biased"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Primary: Frederick Douglass's speech.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A 2015 documentary about the Civil War is",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Secondary.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said primary, it was made long after the war.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Both have uses and limits.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A soldier's letter is",
+    "c": [
+     "primary",
+     "secondary"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Secondary sources give",
+    "c": [
+     "analysis and context",
+     "only raw voices",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Primary sources can be",
+    "c": [
+     "never biased",
+     "always secondary",
+     "biased"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w4s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "D2.His.12.6-8"
+  ],
+  "title": "Asking questions of sources",
+  "blurb": "Interrogate the document.",
+  "intro": "What questions should we ask before we trust this source?",
+  "points": [
+   "What does it say? What does it leave out?",
+   "What did the author want the audience to think?",
+   "What can it tell us, and what can't it?",
+   "What else would we need to know?"
+  ],
+  "examples": [
+   "A plantation owner's diary: tells us his view, not enslaved people's.",
+   "A government report: official view.",
+   "A protest poster: what protesters wanted."
+  ],
+  "practice": "Write five questions for each of two sources.",
+  "wrap": "Question everything; then use it wisely.",
+  "homework": "Write three questions about a family photo.",
+  "glossary": {
+   "silence": "what a source leaves out",
+   "reliability": "how trustworthy",
+   "interrogate": "question closely"
+  },
+  "whys": [
+   "Sources answer some questions, not all.",
+   "Good questions lead to better research."
+  ],
+  "misconception": "If you said nothing, consider whose voices are missing.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What questions should we ask before we trust this source?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Asking questions of sources",
+     "lines": [
+      "What does it say? What does it leave out?",
+      "What did the author want the audience to think?",
+      "What can it tell us, and what can't it?",
+      "What else would we need to know?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A plantation owner's diary: tells us his view, not enslaved people's.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What can't a factory owner's report on worker conditions tell us?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: How the workers themselves experienced conditions.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said nothing, consider whose voices are missing.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Question everything; then use it wisely.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A source's 'silences' are",
+    "c": [
+     "its loud parts",
+     "its date",
+     "what it leaves out"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Every source can tell us",
+    "c": [
+     "everything",
+     "nothing",
+     "something, but not everything"
+    ],
+    "a": 2
+   },
+   {
+    "q": "To fill gaps, use",
+    "c": [
+     "nothing",
+     "other sources",
+     "guesses"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w5s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "D2.His.11.6-8"
+  ],
+  "title": "Close reading",
+  "blurb": "Every word counts.",
+  "intro": "Why did the author call them 'rebels' instead of 'patriots'?",
+  "points": [
+   "Read slowly and more than once",
+   "Notice word choice and tone",
+   "Identify claims and evidence",
+   "Note what is emphasized or minimized"
+  ],
+  "examples": [
+   "'Massacre' vs 'incident' for the Boston event.",
+   "Exclamation points show emotion.",
+   "Repeated words show emphasis."
+  ],
+  "practice": "Annotate two short documents for word choice and claims.",
+  "wrap": "Words reveal views.",
+  "homework": "Find loaded words in a news headline.",
+  "glossary": {
+   "close reading": "careful reading for meaning and choices",
+   "tone": "the author's attitude",
+   "loaded word": "a word with strong feelings"
+  },
+  "whys": [
+   "Word choice reveals perspective.",
+   "Close reading is tested in history and English."
+  ],
+  "misconception": "If you said neutral, 'massacre' is a strong, emotional word.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why did the author call them 'rebels' instead of 'patriots'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Close reading",
+     "lines": [
+      "Read slowly and more than once",
+      "Notice word choice and tone",
+      "Identify claims and evidence",
+      "Note what is emphasized or minimized"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Massacre' vs 'incident' for the Boston event.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Calling the 1770 event 'the Boston Massacre' suggests the author felt",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The killings were cruel and unjust.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said neutral, 'massacre' is a strong, emotional word.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Words reveal views.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Close reading focuses on",
+    "c": [
+     "page count",
+     "the cover",
+     "word choice"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'Freedom fighters' vs 'rebels' shows",
+    "c": [
+     "nothing",
+     "perspective",
+     "a date"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Tone is",
+    "c": [
+     "the title",
+     "the source",
+     "the author's attitude"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w5s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "D2.His.4.6-8"
+  ],
+  "title": "Contextualizing",
+  "blurb": "Place the source in its world.",
+  "intro": "This 1850 speech makes more sense once we know what was happening that year.",
+  "points": [
+   "What was happening when and where it was made?",
+   "What did people believe then?",
+   "How does context change the meaning?",
+   "Use background knowledge plus the source"
+  ],
+  "examples": [
+   "1850: Fugitive Slave Act makes a speech's anger clear.",
+   "1930s photos: the Great Depression.",
+   "A 1942 poster: World War II."
+  ],
+  "practice": "Write a context paragraph for three sources.",
+  "wrap": "Know the world around the source.",
+  "homework": "Research what was happening the year one of your grandparents was born.",
+  "glossary": {
+   "contextualize": "place in its time and place",
+   "background knowledge": "what you know before reading",
+   "circumstance": "a condition at a time"
+  },
+  "whys": [
+   "Context explains why people said what they did.",
+   "It prevents misreading."
+  ],
+  "misconception": "If you said it doesn't matter, the photo's meaning depends on the economic crisis.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This 1850 speech makes more sense once we know what was happening that year.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Contextualizing",
+     "lines": [
+      "What was happening when and where it was made?",
+      "What did people believe then?",
+      "How does context change the meaning?",
+      "Use background knowledge plus the source"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1850: Fugitive Slave Act makes a speech's anger clear.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why does knowing about the Great Depression help read a 1933 photo of a bread line?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It explains why so many people needed food.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it doesn't matter, the photo's meaning depends on the economic crisis.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know the world around the source.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Contextualizing asks",
+    "c": [
+     "who owns it now",
+     "what was happening then",
+     "how long the source is"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Context can change",
+    "c": [
+     "nothing",
+     "a source's meaning",
+     "the date"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A WWII poster's context is",
+    "c": [
+     "the Revolution",
+     "today",
+     "the war"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w5s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "D2.His.6.6-8"
+  ],
+  "title": "Reading historical images",
+  "blurb": "Photos, paintings and cartoons.",
+  "intro": "Is a photograph always the truth?",
+  "points": [
+   "Observe: list people, objects and actions",
+   "Source: who made it, when, why",
+   "Photos can be staged or cropped",
+   "Cartoons use symbols and exaggeration to make a point"
+  ],
+  "examples": [
+   "Staged Civil War battlefield photos.",
+   "'Join, or Die' snake cartoon: unity.",
+   "Paintings like Washington crossing the Delaware are dramatized."
+  ],
+  "practice": "Analyze a photo, a painting and a cartoon with an image guide.",
+  "wrap": "Observe, source, question.",
+  "homework": "Analyze a modern political cartoon.",
+  "glossary": {
+   "political cartoon": "a drawing making a political point",
+   "symbol": "an image standing for an idea",
+   "staged": "arranged on purpose"
+  },
+  "whys": [
+   "Images persuade powerfully.",
+   "Visual literacy matters online."
+  ],
+  "misconception": "If you said a real snake problem, look for the symbol.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is a photograph always the truth?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading historical images",
+     "lines": [
+      "Observe: list people, objects and actions",
+      "Source: who made it, when, why",
+      "Photos can be staged or cropped",
+      "Cartoons use symbols and exaggeration to make a point"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Staged Civil War battlefield photos.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What does the cut snake in 'Join, or Die' stand for?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The colonies needing to unite.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a real snake problem, look for the symbol.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Observe, source, question.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Political cartoons use",
+    "c": [
+     "exact facts only",
+     "no images",
+     "symbols and exaggeration"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Photos can be",
+    "c": [
+     "never changed",
+     "always complete",
+     "staged"
+    ],
+    "a": 2
+   },
+   {
+    "q": "First step with an image",
+    "c": [
+     "guess the ending",
+     "skip it",
+     "observe details"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w6s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "D2.His.17.6-8"
+  ],
+  "title": "Corroborating sources",
+  "blurb": "Do they agree?",
+  "intro": "Two accounts of the Battle of Lexington disagree about who fired first. Now what?",
+  "points": [
+   "Compare what each source says",
+   "Note agreements and disagreements",
+   "Consider each source's perspective and reliability",
+   "Look for a third source"
+  ],
+  "examples": [
+   "British and colonial accounts of Lexington differ.",
+   "Both agree shots were fired and men died.",
+   "Points of agreement are more likely true."
+  ],
+  "practice": "Corroborate three accounts of one event in a chart.",
+  "wrap": "Agreement strengthens claims.",
+  "homework": "Compare two news stories about the same event.",
+  "glossary": {
+   "corroborate": "check if sources agree",
+   "account": "a description of events",
+   "reliability": "trustworthiness"
+  },
+  "whys": [
+   "One source is never enough.",
+   "Corroboration is how history is verified."
+  ],
+  "misconception": "If you said neither can be trusted, agreement on the main event is strong evidence.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two accounts of the Battle of Lexington disagree about who fired first. Now what?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Corroborating sources",
+     "lines": [
+      "Compare what each source says",
+      "Note agreements and disagreements",
+      "Consider each source's perspective and reliability",
+      "Look for a third source"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. British and colonial accounts of Lexington differ.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Two sources disagree on a detail but agree on the main event. What can you conclude?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The main event likely happened; the detail is uncertain.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said neither can be trusted, agreement on the main event is strong evidence.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Agreement strengthens claims.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Corroboration means",
+    "c": [
+     "trusting one source",
+     "copying",
+     "comparing sources"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Points where sources agree are",
+    "c": [
+     "irrelevant",
+     "more likely true",
+     "less likely true"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If two sources disagree, find",
+    "c": [
+     "the shorter one",
+     "another source",
+     "nothing"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w6s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "D2.His.4.6-8",
+   "D2.His.5.6-8"
+  ],
+  "title": "Comparing perspectives",
+  "blurb": "Same event, different views.",
+  "intro": "How might a Cherokee family and a Georgia settler describe the 1830s differently?",
+  "points": [
+   "People experience events differently",
+   "Perspective comes from role, culture and interests",
+   "Include voices often left out",
+   "Fuller history uses many perspectives"
+  ],
+  "examples": [
+   "Trail of Tears: Cherokee accounts vs government reports.",
+   "Factory owners vs workers on industrialization.",
+   "Women's letters from the frontier."
+  ],
+  "practice": "Compare two perspectives on one event in a T-chart.",
+  "wrap": "Whose story is this?",
+  "homework": "Retell an event from two family members' perspectives.",
+  "glossary": {
+   "perspective": "a point of view",
+   "marginalized": "left out or pushed aside",
+   "voice": "a person's account"
+  },
+  "whys": [
+   "Many voices give a fuller picture.",
+   "Empathy and analysis together."
+  ],
+  "misconception": "If you said one is lying, perspectives can differ without lies; consider their positions.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How might a Cherokee family and a Georgia settler describe the 1830s differently?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Comparing perspectives",
+     "lines": [
+      "People experience events differently",
+      "Perspective comes from role, culture and interests",
+      "Include voices often left out",
+      "Fuller history uses many perspectives"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Trail of Tears: Cherokee accounts vs government reports.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why would a government report on removal differ from a Cherokee letter?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: They had different roles, interests and experiences.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said one is lying, perspectives can differ without lies; consider their positions.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Whose story is this?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Perspective comes from",
+    "c": [
+     "the date only",
+     "role and experience",
+     "font size"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Fuller history includes",
+    "c": [
+     "many voices",
+     "one voice",
+     "no voices"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Accounts of the same event can",
+    "c": [
+     "be identical always",
+     "differ",
+     "never differ"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w6s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "D2.His.17.6-8"
+  ],
+  "title": "Weighing conflicting evidence",
+  "blurb": "Which account is more trustworthy?",
+  "intro": "Two sources disagree. How do we decide which to lean on?",
+  "points": [
+   "Consider closeness to the event",
+   "Consider purpose and audience",
+   "Consider corroboration by others",
+   "Explain your reasoning, not just your choice"
+  ],
+  "examples": [
+   "An eyewitness letter vs a later rumour.",
+   "A private diary vs a public speech.",
+   "A source confirmed by three others."
+  ],
+  "practice": "Rank conflicting sources and justify the ranking.",
+  "wrap": "Weigh, don't just pick.",
+  "homework": "Explain which of two conflicting sources you'd trust more and why.",
+  "glossary": {
+   "weigh": "judge relative value",
+   "eyewitness": "someone who saw an event",
+   "rumour": "an unconfirmed story"
+  },
+  "whys": [
+   "History requires judgment.",
+   "It builds research skills."
+  ],
+  "misconception": "If you said speeches are always more honest, consider who the speaker wanted to convince.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two sources disagree. How do we decide which to lean on?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weighing conflicting evidence",
+     "lines": [
+      "Consider closeness to the event",
+      "Consider purpose and audience",
+      "Consider corroboration by others",
+      "Explain your reasoning, not just your choice"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. An eyewitness letter vs a later rumour.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why might a private diary be more candid than a public speech?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The writer didn't expect an audience to judge them.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said speeches are always more honest, consider who the speaker wanted to convince.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Weigh, don't just pick.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A source closer to the event is often",
+    "c": [
+     "always wrong",
+     "secondary",
+     "more direct"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Sources confirmed by others are",
+    "c": [
+     "stronger",
+     "weaker",
+     "useless"
+    ],
+    "a": 0
+   },
+   {
+    "q": "When weighing sources, explain your",
+    "c": [
+     "reasoning",
+     "favourite colour",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w7s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "D2.His.6.6-8"
+  ],
+  "title": "Recognizing bias",
+  "blurb": "One-sided and why.",
+  "intro": "This 1898 newspaper headline screams for war. Why?",
+  "points": [
+   "Bias is a one-sided view",
+   "Clues: loaded words, missing sides, exaggeration",
+   "Biased sources still tell us about their authors",
+   "Everyone has a perspective; bias is a matter of degree"
+  ],
+  "examples": [
+   "Yellow journalism before the Spanish-American War.",
+   "Propaganda posters in wartime.",
+   "A company's history of its own founder."
+  ],
+  "practice": "Rate bias in five sources and list clues.",
+  "wrap": "Biased sources are still evidence about their makers.",
+  "homework": "Find biased language in an ad or opinion piece.",
+  "glossary": {
+   "bias": "a one-sided view",
+   "propaganda": "information spread to persuade, often misleading",
+   "yellow journalism": "sensational news to sell papers"
+  },
+  "whys": [
+   "Bias detection protects readers.",
+   "It's used in every history class."
+  ],
+  "misconception": "If you said yes, biased sources reveal views and motives.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This 1898 newspaper headline screams for war. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Recognizing bias",
+     "lines": [
+      "Bias is a one-sided view",
+      "Clues: loaded words, missing sides, exaggeration",
+      "Biased sources still tell us about their authors",
+      "Everyone has a perspective; bias is a matter of degree"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Yellow journalism before the Spanish-American War.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is a biased source useless to historians?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No; it shows what its author or group believed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, biased sources reveal views and motives.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Biased sources are still evidence about their makers.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A clue of bias is",
+    "c": [
+     "a date",
+     "page numbers",
+     "loaded words"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Propaganda aims to",
+    "c": [
+     "inform neutrally",
+     "entertain only",
+     "persuade"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Biased sources can show",
+    "c": [
+     "only facts",
+     "what their authors believed",
+     "nothing"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w7s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "D2.Geo.2.6-8",
+   "D2.His.12.6-8"
+  ],
+  "title": "Maps as historical sources",
+  "blurb": "Maps tell stories too.",
+  "intro": "Two maps of the same land in 1750 show different borders. Why?",
+  "points": [
+   "Maps show what mapmakers knew and claimed",
+   "Look at the date, maker and purpose",
+   "Borders on maps can be claims, not reality",
+   "Compare maps over time to see change"
+  ],
+  "examples": [
+   "French and British maps claim the same Ohio Valley.",
+   "1850 vs 1860 maps show territories becoming states.",
+   "Native lands missing from colonial maps."
+  ],
+  "practice": "Compare historical maps and explain differences.",
+  "wrap": "Who drew it, and what were they claiming?",
+  "homework": "Find an old map of your area and compare with today.",
+  "glossary": {
+   "cartographer": "a mapmaker",
+   "territory": "land claimed or governed",
+   "claim": "an assertion of ownership"
+  },
+  "whys": [
+   "Maps reveal power and knowledge.",
+   "Geography and history connect."
+  ],
+  "misconception": "If you said it was settled by Britain, maps can show claims, not reality.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two maps of the same land in 1750 show different borders. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Maps as historical sources",
+     "lines": [
+      "Maps show what mapmakers knew and claimed",
+      "Look at the date, maker and purpose",
+      "Borders on maps can be claims, not reality",
+      "Compare maps over time to see change"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. French and British maps claim the same Ohio Valley.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why might a 1750 British map show the Ohio Valley as British?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Britain was claiming it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it was settled by Britain, maps can show claims, not reality.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Who drew it, and what were they claiming?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Historical maps show",
+    "c": [
+     "what mapmakers knew and claimed",
+     "perfect reality",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Comparing maps over time shows",
+    "c": [
+     "change",
+     "nothing",
+     "only colour"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A cartographer is",
+    "c": [
+     "a teacher",
+     "a mapmaker",
+     "a soldier"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w7s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "D2.His.12.6-8",
+   "6.SP.4"
+  ],
+  "title": "Data as historical sources",
+  "blurb": "Numbers tell stories.",
+  "intro": "Census data from 1790 to 1860. What happened to the population of cities?",
+  "points": [
+   "Census and data tables are primary sources",
+   "Look for trends and changes",
+   "Ask who collected the data and how",
+   "Data can leave people out"
+  ],
+  "examples": [
+   "Urban population grew rapidly 1820-1860.",
+   "Early censuses counted enslaved people as three-fifths.",
+   "Immigration numbers rose in the 1840s."
+  ],
+  "practice": "Analyze a census table and graph a trend.",
+  "wrap": "Numbers need sourcing too.",
+  "homework": "Find your town's population in two different years.",
+  "glossary": {
+   "census": "an official count of people",
+   "trend": "a general direction in data",
+   "statistic": "a number from data"
+  },
+  "whys": [
+   "Data reveals large-scale change.",
+   "It links history to math."
+  ],
+  "misconception": "If you said it doubled, divide 250,000 by 50,000.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Census data from 1790 to 1860. What happened to the population of cities?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Data as historical sources",
+     "lines": [
+      "Census and data tables are primary sources",
+      "Look for trends and changes",
+      "Ask who collected the data and how",
+      "Data can leave people out"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Urban population grew rapidly 1820-1860.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. City population: 1820, 50,000; 1860, 250,000. Change?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It grew five times (an increase of 200,000).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it doubled, divide 250,000 by 50,000.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Numbers need sourcing too.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A census is",
+    "c": [
+     "a speech",
+     "an official count of people",
+     "a map"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Data sources should be",
+    "c": [
+     "sourced like documents",
+     "trusted blindly",
+     "ignored"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A rising line on a population graph shows",
+    "c": [
+     "no change",
+     "growth",
+     "decline"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w8s1",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "D2.His.16.6-8"
+  ],
+  "title": "Historical claims",
+  "blurb": "Arguable, supported, qualified.",
+  "intro": "'The Civil War happened' isn't a claim. 'Slavery was the central cause of the Civil War' is.",
+  "points": [
+   "A historical claim is arguable",
+   "It's supported by evidence from sources",
+   "It may be qualified: mostly, primarily",
+   "It answers a historical question"
+  ],
+  "examples": [
+   "Claim: The cotton gin increased slavery's spread.",
+   "Qualified: Economic factors were the primary cause.",
+   "Not a claim: The war began in 1861."
+  ],
+  "practice": "Write claims for three historical questions.",
+  "wrap": "Arguable, specific and supportable.",
+  "homework": "Write a claim answering 'Why did people move west?'",
+  "glossary": {
+   "historical claim": "an arguable statement about the past",
+   "qualify": "limit a claim with words like 'mostly'",
+   "historical question": "an open question about the past"
+  },
+  "whys": [
+   "Claims organize historical writing.",
+   "It connects to E5 and SS4."
+  ],
+  "misconception": "If you kept the fact, make it arguable.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'The Civil War happened' isn't a claim. 'Slavery was the central cause of the Civil War' is.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Historical claims",
+     "lines": [
+      "A historical claim is arguable",
+      "It's supported by evidence from sources",
+      "It may be qualified: mostly, primarily",
+      "It answers a historical question"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim: The cotton gin increased slavery's spread.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Turn into a claim: 'Railroads were built in the 1800s.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Railroads did more than any other invention to unite the US economy in the 1800s.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept the fact, make it arguable.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Arguable, specific and supportable.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a historical claim?",
+    "c": [
+     "Canals hold water.",
+     "The Erie Canal was the main reason New York City grew.",
+     "The Erie Canal opened in 1825."
+    ],
+    "a": 1
+   },
+   {
+    "q": "Qualifying words include",
+    "c": [
+     "the, a",
+     "mostly, primarily",
+     "always, never"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Claims are supported by",
+    "c": [
+     "feelings",
+     "nothing",
+     "evidence from sources"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w8s2",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "D2.His.16.6-8",
+   "D4.1.6-8"
+  ],
+  "title": "Writing a historical argument",
+  "blurb": "Claim, evidence, analysis.",
+  "intro": "Let's build a paragraph like a historian.",
+  "points": [
+   "State the claim",
+   "Introduce and cite evidence from sources",
+   "Analyze: explain how evidence supports the claim",
+   "Address another view if possible"
+  ],
+  "examples": [
+   "Claim, then a quote from a 1860 speech, then analysis.",
+   "Cite: (Douglass, 1852).",
+   "Counter: some historians stress economic causes."
+  ],
+  "practice": "Write a DBQ-style paragraph from three documents.",
+  "wrap": "Claim, evidence, analysis.",
+  "homework": "Write one historical argument paragraph at home.",
+  "glossary": {
+   "DBQ": "document-based question",
+   "analysis": "explaining how evidence supports a claim",
+   "cite": "name the source"
+  },
+  "whys": [
+   "DBQs appear in middle and high school.",
+   "It ties together the module."
+  ],
+  "misconception": "If you added another quote, explain the first before moving on.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's build a paragraph like a historian.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Writing a historical argument",
+     "lines": [
+      "State the claim",
+      "Introduce and cite evidence from sources",
+      "Analyze: explain how evidence supports the claim",
+      "Address another view if possible"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim, then a quote from a 1860 speech, then analysis.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. After quoting a document, what comes next?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Analysis explaining how it supports the claim.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you added another quote, explain the first before moving on.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, evidence, analysis.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A DBQ uses",
+    "c": [
+     "documents",
+     "only memory",
+     "maps only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Analysis explains",
+    "c": [
+     "the author's age",
+     "how evidence supports the claim",
+     "the date"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A strong paragraph starts with",
+    "c": [
+     "a quote",
+     "a question only",
+     "a claim"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss2-w8s3",
+  "subject": "history",
+  "grades": "6-8",
+  "band": 2,
+  "module": "SS2",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "D4.2.6-8",
+   "D4.3.6-8"
+  ],
+  "title": "Presenting and handing back",
+  "blurb": "Share your history.",
+  "intro": "Present your historical argument to the group, with sources.",
+  "points": [
+   "Open with the question and claim",
+   "Show two or three key sources",
+   "Explain your reasoning and limits",
+   "Take questions"
+  ],
+  "examples": [
+   "Slide with a primary source image.",
+   "Explaining a conflicting source.",
+   "Stating what evidence is missing."
+  ],
+  "practice": "Short presentations with peer feedback on sourcing and reasoning.",
+  "wrap": "Question, claim, sources, reasoning.",
+  "homework": "Present your argument to someone at home.",
+  "glossary": {
+   "presentation": "sharing with an audience",
+   "limitation": "what evidence can't show",
+   "feedback": "responses that help improve"
+  },
+  "whys": [
+   "Sharing history is part of civic life.",
+   "This hands you back ready for grade-level social studies."
+  ],
+  "misconception": "If you said it weakens your argument, acknowledging limits builds trust.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Present your historical argument to the group, with sources.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Presenting and handing back",
+     "lines": [
+      "Open with the question and claim",
+      "Show two or three key sources",
+      "Explain your reasoning and limits",
+      "Take questions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Slide with a primary source image.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why mention what your evidence can't show?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It shows honest, careful reasoning.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it weakens your argument, acknowledging limits builds trust.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Question, claim, sources, reasoning.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A presentation should open with",
+    "c": [
+     "a random fact",
+     "the question and claim",
+     "the Works Cited"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Acknowledging limits shows",
+    "c": [
+     "weakness only",
+     "nothing",
+     "honesty"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Answer questions with",
+    "c": [
+     "evidence",
+     "guesses",
+     "silence"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]
