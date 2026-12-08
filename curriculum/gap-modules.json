@@ -1891,7 +1891,250 @@
    "grades": "2-8",
    "closes": "Complete sentences; a paragraph with a topic sentence; organizing a multi-paragraph piece (W.2.2 to W.5.2, L.2-5 conventions)",
    "handsBackTo": "Current grade ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e4-w1s1",
+    "gap-e4-w1s2",
+    "gap-e4-w1s3",
+    "gap-e4-w2s1",
+    "gap-e4-w2s2",
+    "gap-e4-w2s3",
+    "gap-e4-w3s1",
+    "gap-e4-w3s2",
+    "gap-e4-w3s3",
+    "gap-e4-w4s1",
+    "gap-e4-w4s2",
+    "gap-e4-w4s3",
+    "gap-e4-w5s1",
+    "gap-e4-w5s2",
+    "gap-e4-w5s3",
+    "gap-e4-w6s1",
+    "gap-e4-w6s2",
+    "gap-e4-w6s3",
+    "gap-e4-w7s1",
+    "gap-e4-w7s2",
+    "gap-e4-w7s3",
+    "gap-e4-w8s1",
+    "gap-e4-w8s2",
+    "gap-e4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Complete sentences: subjects, predicates and fixing fragments",
+    "Run-ons, compound sentences and sentence variety",
+    "Capitals, end marks, commas and apostrophes",
+    "The paragraph: topic sentence, supporting details and closing",
+    "Transitions and elaborating with examples and explanation",
+    "Planning: purpose, audience and organizers",
+    "Writing a multi-paragraph informative piece",
+    "Revising, editing and publishing"
+   ],
+   "olderReaders": "Grades 6 to 8 use the same sequence with grade-level topics and expect longer paragraphs (5 to 8 sentences) and a three- to five-paragraph final piece with a clear introduction and conclusion.",
+   "preCheck": [
+    {
+     "q": "Which is a complete sentence?",
+     "c": [
+      "The dog at the door.",
+      "The dog barked at the mail carrier.",
+      "Barked at the mail carrier."
+     ],
+     "a": 1,
+     "lesson": "gap-e4-w1s1"
+    },
+    {
+     "q": "Which is a run-on?",
+     "c": [
+      "I like soccer, and I play every day.",
+      "I like soccer. I play every day.",
+      "I like soccer I play every day."
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w2s1"
+    },
+    {
+     "q": "Which is punctuated correctly?",
+     "c": [
+      "we visited ohio texas and maine",
+      "We visited, Ohio Texas and Maine.",
+      "We visited Ohio, Texas, and Maine."
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w3s1"
+    },
+    {
+     "q": "Which is the best topic sentence for a paragraph about why dogs make good pets?",
+     "c": [
+      "Dogs make loyal and fun pets.",
+      "My dog is named Max.",
+      "Some dogs are brown."
+     ],
+     "a": 0,
+     "lesson": "gap-e4-w4s1"
+    },
+    {
+     "q": "Which word is a transition?",
+     "c": [
+      "Purple",
+      "Jump",
+      "However"
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w5s1"
+    },
+    {
+     "q": "Learner writes three paragraphs on one topic, each with its own main point. Did they?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e4-w6s3"
+    }
+   ],
+   "preCheckRule": "Give the five choice items, then a 10-minute writing sample on 'a place I know well'. Answer the last item from the sample. A learner starts at the first lesson whose item was missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A sentence needs",
+      "c": [
+       "a comma",
+       "at least ten words",
+       "a subject and a predicate"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'Running down the hall.' is",
+      "c": [
+       "a fragment",
+       "a complete sentence",
+       "a run-on"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fix: 'It was late we went home.'",
+      "c": [
+       "It was late we, went home.",
+       "It was late we went, home.",
+       "It was late, so we went home."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a compound sentence?",
+      "c": [
+       "I studied hard.",
+       "Studying hard.",
+       "I studied, but the test was hard."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which needs a capital letter?",
+      "c": [
+       "words after commas",
+       "the names of people and places",
+       "every noun"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The possessive of 'the dog' is",
+      "c": [
+       "the dogs",
+       "the dogs's",
+       "the dog's"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which shows the correct comma use?",
+      "c": [
+       "After lunch we, went outside.",
+       "After lunch, we went outside.",
+       "After, lunch we went outside."
+      ],
+      "a": 1
+     },
+     {
+      "q": "A topic sentence",
+      "c": [
+       "lists every detail",
+       "tells the main idea of the paragraph",
+       "ends the paragraph"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Supporting details should",
+      "c": [
+       "explain or prove the topic sentence",
+       "start a new topic",
+       "repeat the topic sentence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which transition shows a contrast?",
+      "c": [
+       "On the other hand",
+       "First",
+       "For example"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Elaboration means",
+      "c": [
+       "making sentences shorter",
+       "removing details",
+       "adding examples and explanation"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Before writing, a planner should decide",
+      "c": [
+       "purpose and audience",
+       "the font",
+       "the page count only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An introduction paragraph should",
+      "c": [
+       "hook the reader and state the topic",
+       "list every fact",
+       "say 'the end'"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Revising is mostly about",
+      "c": [
+       "ideas and organization",
+       "spelling only",
+       "handwriting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Editing is mostly about",
+      "c": [
+       "adding a title",
+       "spelling, punctuation and grammar",
+       "changing the topic"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e4.json"
   },
   {
    "id": "E5",
