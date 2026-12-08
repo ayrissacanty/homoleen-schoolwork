@@ -3463,7 +3463,260 @@
    "grades": "3-5",
    "closes": "Reading maps and globes; timelines and sequence; how local and state government work (D2.Geo.3-5, D2.His.3-5, D2.Civ.3-5)",
    "handsBackTo": "Grade 4 or 5 social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss1-w1s1",
+    "gap-ss1-w1s2",
+    "gap-ss1-w1s3",
+    "gap-ss1-w2s1",
+    "gap-ss1-w2s2",
+    "gap-ss1-w2s3",
+    "gap-ss1-w3s1",
+    "gap-ss1-w3s2",
+    "gap-ss1-w3s3",
+    "gap-ss1-w4s1",
+    "gap-ss1-w4s2",
+    "gap-ss1-w4s3",
+    "gap-ss1-w5s1",
+    "gap-ss1-w5s2",
+    "gap-ss1-w5s3",
+    "gap-ss1-w6s1",
+    "gap-ss1-w6s2",
+    "gap-ss1-w6s3",
+    "gap-ss1-w7s1",
+    "gap-ss1-w7s2",
+    "gap-ss1-w7s3",
+    "gap-ss1-w8s1",
+    "gap-ss1-w8s2",
+    "gap-ss1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Map basics: title, key, compass rose and scale",
+    "Globes, continents, oceans and the grid (latitude and longitude)",
+    "Physical and political maps; regions and landforms",
+    "Timelines, chronology and decades and centuries",
+    "Past and present: change over time in a community",
+    "Communities and citizenship: rules, laws and responsibilities",
+    "Local government: mayor, council and services",
+    "State government and putting it all together"
+   ],
+   "preCheck": [
+    {
+     "q": "The part of a map that explains symbols is the",
+     "c": [
+      "title",
+      "scale",
+      "key (legend)"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w1s2"
+    },
+    {
+     "q": "On a compass rose, the opposite of east is",
+     "c": [
+      "west",
+      "north",
+      "south"
+     ],
+     "a": 0,
+     "lesson": "gap-ss1-w1s1"
+    },
+    {
+     "q": "Which is a continent?",
+     "c": [
+      "Mississippi",
+      "Africa",
+      "Pacific"
+     ],
+     "a": 1,
+     "lesson": "gap-ss1-w2s1"
+    },
+    {
+     "q": "A map showing mountains and rivers is a",
+     "c": [
+      "road map",
+      "physical map",
+      "political map"
+     ],
+     "a": 1,
+     "lesson": "gap-ss1-w3s1"
+    },
+    {
+     "q": "On a timeline, 1990 comes",
+     "c": [
+      "after 2010",
+      "at the same time as 2010",
+      "before 2010"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w4s1"
+    },
+    {
+     "q": "The leader of a city government is usually the",
+     "c": [
+      "governor",
+      "president",
+      "mayor"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w7s1"
+    },
+    {
+     "q": "The leader of a state government is the",
+     "c": [
+      "mayor",
+      "principal",
+      "governor"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the items with a simple state map printed. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A map scale helps you find",
+      "c": [
+       "the colour key",
+       "real distance",
+       "the title"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The intermediate direction between north and east is",
+      "c": [
+       "northeast",
+       "southwest",
+       "northwest"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The largest ocean is the",
+      "c": [
+       "Indian",
+       "Pacific",
+       "Atlantic"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The equator is at latitude",
+      "c": [
+       "180 degrees",
+       "0 degrees",
+       "90 degrees"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lines of longitude run",
+      "c": [
+       "east and west",
+       "in circles around the equator",
+       "north and south"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A political map mainly shows",
+      "c": [
+       "borders, states and cities",
+       "mountains",
+       "rainfall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A region is",
+      "c": [
+       "a kind of map key",
+       "an area with shared features",
+       "a single city"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A century is",
+      "c": [
+       "100 years",
+       "10 years",
+       "1,000 years"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The 1800s are the",
+      "c": [
+       "19th century",
+       "18th century",
+       "20th century"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A primary source from the past could be",
+      "c": [
+       "an old photograph",
+       "a modern textbook",
+       "an encyclopedia article"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A responsibility of citizens is",
+      "c": [
+       "obeying laws",
+       "owning a car",
+       "living downtown"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Taxes help pay for",
+      "c": [
+       "roads and schools",
+       "private toys",
+       "nothing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "City councils",
+      "c": [
+       "make local laws",
+       "run the country's army",
+       "write the state constitution"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The three branches of state government are",
+      "c": [
+       "legislative, executive and judicial",
+       "mayor, council and police",
+       "federal, state and local"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A state's capital is",
+      "c": [
+       "where its government meets",
+       "its biggest city always",
+       "its oldest town always"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss1.json"
   },
   {
    "id": "SS2",
