@@ -2929,7 +2929,270 @@
    "grades": "8-10",
    "closes": "Cells and body systems (MS-LS1); energy flow (MS-LS2); heredity and selection (MS-LS3, MS-LS4); reading a diagram or model",
    "handsBackTo": "Biology, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s3-w1s1",
+    "gap-s3-w1s2",
+    "gap-s3-w1s3",
+    "gap-s3-w2s1",
+    "gap-s3-w2s2",
+    "gap-s3-w2s3",
+    "gap-s3-w3s1",
+    "gap-s3-w3s2",
+    "gap-s3-w3s3",
+    "gap-s3-w4s1",
+    "gap-s3-w4s2",
+    "gap-s3-w4s3",
+    "gap-s3-w5s1",
+    "gap-s3-w5s2",
+    "gap-s3-w5s3",
+    "gap-s3-w6s1",
+    "gap-s3-w6s2",
+    "gap-s3-w6s3",
+    "gap-s3-w7s1",
+    "gap-s3-w7s2",
+    "gap-s3-w7s3",
+    "gap-s3-w8s1",
+    "gap-s3-w8s2",
+    "gap-s3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Characteristics of life and levels of organization",
+    "Cell structure, prokaryotes and eukaryotes, and the cell membrane",
+    "Cell energy: photosynthesis, cellular respiration and the role of ATP",
+    "Cell division: mitosis and meiosis",
+    "Body systems and homeostasis",
+    "Ecosystems: energy flow, cycles and population dynamics",
+    "Heredity: DNA, genes, Punnett squares and protein synthesis basics",
+    "Evolution: evidence, natural selection and reading cladograms and models"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is NOT a characteristic of all living things?",
+     "c": [
+      "uses energy",
+      "can move from place to place",
+      "made of cells"
+     ],
+     "a": 1,
+     "lesson": "gap-s3-w1s1"
+    },
+    {
+     "q": "Prokaryotic cells lack",
+     "c": [
+      "a nucleus",
+      "a cell membrane",
+      "DNA"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w2s1"
+    },
+    {
+     "q": "Water moving across a membrane from high to low water concentration is",
+     "c": [
+      "photosynthesis",
+      "mitosis",
+      "osmosis"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w2s3"
+    },
+    {
+     "q": "The main energy molecule cells use is",
+     "c": [
+      "ATP",
+      "DNA",
+      "water"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w3s3"
+    },
+    {
+     "q": "Mitosis produces",
+     "c": [
+      "two identical cells",
+      "four sex cells",
+      "one larger cell"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w4s1"
+    },
+    {
+     "q": "Sweating to cool down is an example of",
+     "c": [
+      "mutation",
+      "photosynthesis",
+      "homeostasis"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w5s3"
+    },
+    {
+     "q": "DNA's sequence of bases codes for",
+     "c": [
+      "sugars only",
+      "water",
+      "proteins"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w7s3"
+    },
+    {
+     "q": "On a cladogram, species on nearby branches",
+     "c": [
+      "share a more recent common ancestor",
+      "are unrelated",
+      "are the same species"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w8s3"
+    }
+   ],
+   "preCheckRule": "Give all eight items with the cladogram printed. A learner starts at the first week whose item they missed and may skip later weeks they answered right; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Correct order, smallest to largest",
+      "c": [
+       "organ, cell, tissue, organism",
+       "tissue, cell, organ, system",
+       "cell, tissue, organ, organ system, organism"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The organelle that makes proteins is the",
+      "c": [
+       "ribosome",
+       "vacuole",
+       "cell wall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The cell membrane is described as",
+      "c": [
+       "selectively permeable",
+       "completely solid",
+       "fully open to everything"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A cell placed in very salty water will",
+      "c": [
+       "stay the same",
+       "lose water and shrink",
+       "gain water and burst"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Products of photosynthesis are",
+      "c": [
+       "ATP and DNA",
+       "glucose and oxygen",
+       "carbon dioxide and water"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cellular respiration mainly happens in the",
+      "c": [
+       "chloroplasts",
+       "nucleus",
+       "mitochondria"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Meiosis produces cells with",
+      "c": [
+       "double the chromosomes",
+       "the same chromosomes",
+       "half the chromosomes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A human body cell has 46 chromosomes. A human sperm cell has",
+      "c": [
+       "46",
+       "92",
+       "23"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Insulin lowering blood sugar after a meal is an example of",
+      "c": [
+       "negative feedback",
+       "positive feedback",
+       "mutation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A population's carrying capacity is",
+      "c": [
+       "the number of species",
+       "the largest population the environment can support",
+       "its birth rate"
+      ],
+      "a": 1
+     },
+     {
+      "q": "DNA base pairs are",
+      "c": [
+       "A with G, C with T",
+       "A with T, C with G",
+       "A with C, T with G"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Aa x Aa. Chance of aa?",
+      "c": [
+       "25%",
+       "50%",
+       "75%"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Transcription makes",
+      "c": [
+       "mRNA from DNA",
+       "protein from mRNA",
+       "DNA from protein"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Similar bones in a human arm and a bat wing are",
+      "c": [
+       "homologous structures",
+       "vestigial structures",
+       "unrelated"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Natural selection requires",
+      "c": [
+       "all individuals to be identical",
+       "no reproduction",
+       "variation in a population"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s3.json"
   },
   {
    "id": "S4",

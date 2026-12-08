@@ -1,0 +1,2792 @@
+[
+ {
+  "id": "gap-s3-w1s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "MS-LS1-1",
+   "HS-LS1-2"
+  ],
+  "title": "What makes something alive",
+  "blurb": "The characteristics of life.",
+  "intro": "Is fire alive? It grows, uses oxygen and makes more fire.",
+  "points": [
+   "Living things are made of cells",
+   "They use energy and grow",
+   "They respond to their environment and maintain stable conditions",
+   "They reproduce and pass on DNA; populations evolve"
+  ],
+  "examples": [
+   "A seed is alive: it has cells and DNA and can grow.",
+   "Fire is not: no cells, no DNA.",
+   "Viruses are borderline: no cells, reproduce only inside hosts."
+  ],
+  "practice": "Sort twelve items as living, non-living or once living, with reasons.",
+  "wrap": "Cells, energy, response, reproduction.",
+  "homework": "Pick something at home and argue whether it's alive.",
+  "glossary": {
+   "organism": "a living thing",
+   "homeostasis": "keeping internal conditions stable",
+   "stimulus": "something that causes a response"
+  },
+  "whys": [
+   "Biology is the study of life, so start with its definition.",
+   "Edge cases sharpen thinking."
+  ],
+  "misconception": "If you said simply yes, consider that viruses need a host cell to reproduce.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is fire alive? It grows, uses oxygen and makes more fire.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What makes something alive",
+     "lines": [
+      "Living things are made of cells",
+      "They use energy and grow",
+      "They respond to their environment and maintain stable conditions",
+      "They reproduce and pass on DNA; populations evolve"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A seed is alive: it has cells and DNA and can grow.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is a virus alive? Give one reason each way.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Alive-like: has genetic material; not alive: no cells, can't reproduce alone.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said simply yes, consider that viruses need a host cell to reproduce.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Cells, energy, response, reproduction.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "All living things",
+    "c": [
+     "make their own food",
+     "are made of cells",
+     "can fly"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A dog panting to cool off shows",
+    "c": [
+     "photosynthesis",
+     "a chemical change",
+     "homeostasis"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Fire is not alive because it lacks",
+    "c": [
+     "motion",
+     "cells and DNA",
+     "heat"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w1s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "HS-LS1-2"
+  ],
+  "title": "Levels of organization",
+  "blurb": "From atoms to the biosphere.",
+  "intro": "Zoom out from a single cell to the whole planet.",
+  "points": [
+   "Cell, tissue, organ, organ system, organism",
+   "Organism, population, community, ecosystem, biosphere",
+   "Each level has new properties",
+   "Biology studies every level"
+  ],
+  "examples": [
+   "Muscle cell, muscle tissue, heart, circulatory system, you.",
+   "All deer in a forest: a population.",
+   "All species in the forest: a community."
+  ],
+  "practice": "Arrange picture cards on a levels ladder.",
+  "wrap": "Each level is built from the one below.",
+  "homework": "Describe your neighborhood at the population, community and ecosystem levels.",
+  "glossary": {
+   "population": "one species in one area",
+   "community": "all species in an area",
+   "ecosystem": "a community plus non-living parts"
+  },
+  "whys": [
+   "Biology questions happen at every level.",
+   "It organizes the whole course."
+  ],
+  "misconception": "If you said community, that would include every species in the lake.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Zoom out from a single cell to the whole planet.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Levels of organization",
+     "lines": [
+      "Cell, tissue, organ, organ system, organism",
+      "Organism, population, community, ecosystem, biosphere",
+      "Each level has new properties",
+      "Biology studies every level"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Muscle cell, muscle tissue, heart, circulatory system, you.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. All the bass in one lake form a",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Population.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said community, that would include every species in the lake.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each level is built from the one below.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Smallest level listed",
+    "c": [
+     "tissue",
+     "cell",
+     "organ"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A community plus water, soil and air is",
+    "c": [
+     "an ecosystem",
+     "a population",
+     "an organ"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The heart is",
+    "c": [
+     "an organ",
+     "a tissue",
+     "a system"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w1s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "HS-LS1-1",
+   "SEP 2"
+  ],
+  "title": "Reading biology diagrams and models",
+  "blurb": "Labels, arrows and scale.",
+  "intro": "Biology textbooks are full of diagrams. Let's learn to read them like a map.",
+  "points": [
+   "Read the title and key first",
+   "Labels name parts; arrows show movement or change",
+   "Check the scale or magnification",
+   "Models simplify reality and have limits"
+  ],
+  "examples": [
+   "Arrows in a food web show energy flow.",
+   "A cell diagram at 1000x.",
+   "A model membrane leaves out real proteins."
+  ],
+  "practice": "Interpret four diagrams and state one limit of each model.",
+  "wrap": "Key, labels, arrows, scale.",
+  "homework": "Find a diagram in a science text and explain it to someone.",
+  "glossary": {
+   "model": "a simplified representation",
+   "key": "explanation of symbols",
+   "magnification": "how much bigger an image is"
+  },
+  "whys": [
+   "Biology tests use many diagrams.",
+   "Knowing model limits prevents misconceptions."
+  ],
+  "misconception": "If you said 'what eats what' backwards, arrows point toward the eater.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Biology textbooks are full of diagrams. Let's learn to read them like a map.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading biology diagrams and models",
+     "lines": [
+      "Read the title and key first",
+      "Labels name parts; arrows show movement or change",
+      "Check the scale or magnification",
+      "Models simplify reality and have limits"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Arrows in a food web show energy flow.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What do arrows in a food web show?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The direction energy flows.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'what eats what' backwards, arrows point toward the eater.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Key, labels, arrows, scale.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First read on a diagram",
+    "c": [
+     "the smallest label",
+     "the page number",
+     "title and key"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Models are",
+    "c": [
+     "simplified",
+     "exact copies",
+     "always wrong"
+    ],
+    "a": 0
+   },
+   {
+    "q": "400x magnification means",
+    "c": [
+     "400 times larger",
+     "400 times smaller",
+     "400 cells"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w2s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "HS-LS1-2",
+   "MS-LS1-2"
+  ],
+  "title": "Prokaryotes and eukaryotes",
+  "blurb": "Simple and complex cells.",
+  "intro": "A bacterium and your skin cell are both cells. How are they different?",
+  "points": [
+   "Prokaryotes: no nucleus, no membrane-bound organelles (bacteria)",
+   "Eukaryotes: nucleus and organelles (plants, animals, fungi, protists)",
+   "Both have membrane, cytoplasm, ribosomes, DNA",
+   "Eukaryotic cells are usually much larger"
+  ],
+  "examples": [
+   "E. coli: prokaryote.",
+   "Yeast: eukaryote.",
+   "Both make proteins at ribosomes."
+  ],
+  "practice": "Compare images and fill a Venn diagram.",
+  "wrap": "No nucleus: prokaryote.",
+  "homework": "Research one helpful bacterium.",
+  "glossary": {
+   "prokaryote": "a cell without a nucleus",
+   "eukaryote": "a cell with a nucleus",
+   "cytoplasm": "the fluid inside a cell"
+  },
+  "whys": [
+   "Classification starts here.",
+   "It explains antibiotics and infections."
+  ],
+  "misconception": "If you said prokaryote, those cells have no nucleus.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A bacterium and your skin cell are both cells. How are they different?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Prokaryotes and eukaryotes",
+     "lines": [
+      "Prokaryotes: no nucleus, no membrane-bound organelles (bacteria)",
+      "Eukaryotes: nucleus and organelles (plants, animals, fungi, protists)",
+      "Both have membrane, cytoplasm, ribosomes, DNA",
+      "Eukaryotic cells are usually much larger"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. E. coli: prokaryote.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A cell has a nucleus and mitochondria. Prokaryote or eukaryote?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Eukaryote.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said prokaryote, those cells have no nucleus.",
+    "mood": "thinking"
+   },
+   {
+    "say": "No nucleus: prokaryote.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bacteria are",
+    "c": [
+     "prokaryotes",
+     "eukaryotes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Both cell types have",
+    "c": [
+     "chloroplasts",
+     "ribosomes",
+     "a nucleus"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Your cells are",
+    "c": [
+     "eukaryotic",
+     "prokaryotic"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w2s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "HS-LS1-2"
+  ],
+  "title": "Organelles and their jobs",
+  "blurb": "The cell's factory.",
+  "intro": "If a cell were a factory, what would each part do?",
+  "points": [
+   "Nucleus: holds DNA, controls the cell",
+   "Ribosomes: make proteins",
+   "Endoplasmic reticulum and Golgi: process and ship proteins",
+   "Mitochondria: release energy; chloroplasts: capture light (plants)"
+  ],
+  "examples": [
+   "Ribosome: assembly line.",
+   "Golgi: shipping department.",
+   "Lysosome: recycling centre."
+  ],
+  "practice": "Build a factory analogy chart for ten organelles.",
+  "wrap": "Each part has a job.",
+  "homework": "Create your own analogy (school, city or kitchen) for five organelles.",
+  "glossary": {
+   "ribosome": "makes proteins",
+   "Golgi apparatus": "packages and ships proteins",
+   "lysosome": "breaks down waste"
+  },
+  "whys": [
+   "Cell structure explains cell function.",
+   "Biology builds on these names."
+  ],
+  "misconception": "If you said ribosome, ribosomes make proteins; the Golgi ships them.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a cell were a factory, what would each part do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Organelles and their jobs",
+     "lines": [
+      "Nucleus: holds DNA, controls the cell",
+      "Ribosomes: make proteins",
+      "Endoplasmic reticulum and Golgi: process and ship proteins",
+      "Mitochondria: release energy; chloroplasts: capture light (plants)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ribosome: assembly line.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which organelle packages proteins for export?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Golgi apparatus.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said ribosome, ribosomes make proteins; the Golgi ships them.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each part has a job.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Proteins are made at",
+    "c": [
+     "ribosomes",
+     "vacuoles",
+     "cell walls"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The control centre is the",
+    "c": [
+     "membrane",
+     "nucleus",
+     "lysosome"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Breaks down waste",
+    "c": [
+     "nucleus",
+     "lysosome",
+     "chloroplast"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w2s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "HS-LS1-3"
+  ],
+  "title": "The cell membrane and transport",
+  "blurb": "Diffusion, osmosis and active transport.",
+  "intro": "Why does a raisin swell in water?",
+  "points": [
+   "The membrane is selectively permeable",
+   "Diffusion: particles move from high to low concentration",
+   "Osmosis: diffusion of water across a membrane",
+   "Active transport uses energy to move against the gradient"
+  ],
+  "examples": [
+   "Food colouring spreading in water: diffusion.",
+   "Raisin in water swells: osmosis.",
+   "Cells pumping sodium out: active transport."
+  ],
+  "practice": "Egg-in-vinegar and potato-in-salt-water labs; explain with osmosis.",
+  "wrap": "High to low is free; low to high costs energy.",
+  "homework": "Put a carrot in salty and plain water overnight and compare.",
+  "glossary": {
+   "diffusion": "movement from high to low concentration",
+   "osmosis": "water diffusion across a membrane",
+   "active transport": "movement using energy"
+  },
+  "whys": [
+   "Transport keeps cells alive.",
+   "It explains dehydration and IV fluids."
+  ],
+  "misconception": "If you said in, water moves toward the saltier side, which is outside.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why does a raisin swell in water?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The cell membrane and transport",
+     "lines": [
+      "The membrane is selectively permeable",
+      "Diffusion: particles move from high to low concentration",
+      "Osmosis: diffusion of water across a membrane",
+      "Active transport uses energy to move against the gradient"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Food colouring spreading in water: diffusion.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A cell in very salty water. Where does water move?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Out of the cell, so it shrinks.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said in, water moves toward the saltier side, which is outside.",
+    "mood": "thinking"
+   },
+   {
+    "say": "High to low is free; low to high costs energy.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Osmosis is the movement of",
+    "c": [
+     "proteins",
+     "water",
+     "salt"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Active transport requires",
+    "c": [
+     "energy",
+     "no energy",
+     "light"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Selectively permeable means",
+    "c": [
+     "lets nothing through",
+     "lets some things through",
+     "lets everything through"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w3s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "HS-LS1-5"
+  ],
+  "title": "Photosynthesis",
+  "blurb": "Light energy to chemical energy.",
+  "intro": "A tree's mass mostly comes from the air. How?",
+  "points": [
+   "Takes place in chloroplasts",
+   "6CO2 + 6H2O + light gives C6H12O6 + 6O2",
+   "Light energy is stored in sugar's chemical bonds",
+   "Carbon in sugar comes from CO2 in air"
+  ],
+  "examples": [
+   "Leaves in light release oxygen bubbles.",
+   "A tree's wood is built from carbon dioxide.",
+   "No light, no glucose."
+  ],
+  "practice": "Elodea bubble lab at different light levels; graph results.",
+  "wrap": "Light in, sugar and oxygen out.",
+  "homework": "Explain to someone where a tree's mass comes from.",
+  "glossary": {
+   "chloroplast": "organelle where photosynthesis happens",
+   "chlorophyll": "green pigment that absorbs light",
+   "glucose": "C6H12O6, a sugar"
+  },
+  "whys": [
+   "All food energy starts here.",
+   "It's tested in every biology course."
+  ],
+  "misconception": "If you said soil, soil provides minerals; the carbon comes from CO2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A tree's mass mostly comes from the air. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Photosynthesis",
+     "lines": [
+      "Takes place in chloroplasts",
+      "6CO2 + 6H2O + light gives C6H12O6 + 6O2",
+      "Light energy is stored in sugar's chemical bonds",
+      "Carbon in sugar comes from CO2 in air"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Leaves in light release oxygen bubbles.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Where does most of a plant's mass come from?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Carbon dioxide from the air.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said soil, soil provides minerals; the carbon comes from CO2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Light in, sugar and oxygen out.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Photosynthesis happens in",
+    "c": [
+     "the nucleus",
+     "chloroplasts",
+     "mitochondria"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A product of photosynthesis is",
+    "c": [
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The energy source is",
+    "c": [
+     "soil",
+     "heat from the ground",
+     "light"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w3s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "HS-LS1-7"
+  ],
+  "title": "Cellular respiration",
+  "blurb": "Releasing energy from food.",
+  "intro": "You eat a sandwich. How does it become energy for your muscles?",
+  "points": [
+   "Takes place mainly in mitochondria",
+   "C6H12O6 + 6O2 gives 6CO2 + 6H2O + energy (ATP)",
+   "Aerobic needs oxygen; anaerobic doesn't but makes less ATP",
+   "Plants and animals both do respiration"
+  ],
+  "examples": [
+   "Breathing faster when exercising supplies oxygen.",
+   "Muscle burn: lactic acid from anaerobic respiration.",
+   "Yeast fermentation makes bread rise."
+  ],
+  "practice": "Bromothymol blue lab: show CO2 release from breath and yeast.",
+  "wrap": "Sugar plus oxygen gives energy.",
+  "homework": "Explain why you breathe harder when running.",
+  "glossary": {
+   "cellular respiration": "releasing energy from sugar",
+   "ATP": "the cell's energy molecule",
+   "fermentation": "anaerobic energy release"
+  },
+  "whys": [
+   "It powers every living cell.",
+   "It mirrors photosynthesis."
+  ],
+  "misconception": "If you said no, plants need energy too; they make sugar and then use it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You eat a sandwich. How does it become energy for your muscles?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Cellular respiration",
+     "lines": [
+      "Takes place mainly in mitochondria",
+      "C6H12O6 + 6O2 gives 6CO2 + 6H2O + energy (ATP)",
+      "Aerobic needs oxygen; anaerobic doesn't but makes less ATP",
+      "Plants and animals both do respiration"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Breathing faster when exercising supplies oxygen.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Do plants do cellular respiration?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no, plants need energy too; they make sugar and then use it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Sugar plus oxygen gives energy.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Cellular respiration happens in",
+    "c": [
+     "chloroplasts",
+     "ribosomes",
+     "mitochondria"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Aerobic respiration needs",
+    "c": [
+     "oxygen",
+     "light",
+     "carbon dioxide only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Bread rising involves",
+    "c": [
+     "osmosis",
+     "fermentation",
+     "photosynthesis"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w3s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "HS-LS1-7",
+   "HS-LS2-5"
+  ],
+  "title": "ATP and the carbon cycle link",
+  "blurb": "Energy currency and cycling carbon.",
+  "intro": "Photosynthesis and respiration are partners. How?",
+  "points": [
+   "ATP stores energy in a usable form",
+   "Photosynthesis takes in CO2; respiration releases it",
+   "Carbon cycles between organisms and air",
+   "Energy flows one way; matter cycles"
+  ],
+  "examples": [
+   "ATP to ADP releases energy for muscle movement.",
+   "Carbon: air to leaf to deer to air.",
+   "Fossil fuels are stored ancient carbon."
+  ],
+  "practice": "Diagram both processes as a cycle; trace a carbon atom.",
+  "wrap": "Matter cycles, energy flows.",
+  "homework": "Write a story of one carbon atom's journey.",
+  "glossary": {
+   "ATP": "adenosine triphosphate, energy carrier",
+   "ADP": "ATP after it releases energy",
+   "carbon cycle": "movement of carbon through Earth's systems"
+  },
+  "whys": [
+   "It ties cells to ecosystems and climate.",
+   "A key exam idea."
+  ],
+  "misconception": "If you said photosynthesis, that removes CO2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Photosynthesis and respiration are partners. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "ATP and the carbon cycle link",
+     "lines": [
+      "ATP stores energy in a usable form",
+      "Photosynthesis takes in CO2; respiration releases it",
+      "Carbon cycles between organisms and air",
+      "Energy flows one way; matter cycles"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. ATP to ADP releases energy for muscle movement.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which process returns CO2 to the air?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Cellular respiration (and combustion).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said photosynthesis, that removes CO2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Matter cycles, energy flows.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "ATP is",
+    "c": [
+     "DNA",
+     "the cell's energy currency",
+     "a sugar"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Photosynthesis takes in",
+    "c": [
+     "carbon dioxide",
+     "oxygen",
+     "ATP"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In ecosystems, energy",
+    "c": [
+     "flows one way",
+     "cycles forever",
+     "is created"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w4s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "HS-LS1-4"
+  ],
+  "title": "The cell cycle and mitosis",
+  "blurb": "One cell becomes two.",
+  "intro": "You grew from one cell to trillions. How?",
+  "points": [
+   "Interphase: cell grows and copies DNA",
+   "Mitosis: prophase, metaphase, anaphase, telophase",
+   "Cytokinesis splits the cell",
+   "Result: two identical cells"
+  ],
+  "examples": [
+   "Skin cells divide to heal a cut.",
+   "Metaphase: chromosomes line up in the middle.",
+   "Anaphase: copies pulled apart."
+  ],
+  "practice": "Identify mitosis phases in onion root tip images.",
+  "wrap": "Copy, line up, pull apart, split.",
+  "homework": "Make a flip-book of mitosis.",
+  "glossary": {
+   "mitosis": "division producing two identical nuclei",
+   "chromosome": "a packaged strand of DNA",
+   "interphase": "growth and DNA copying stage"
+  },
+  "whys": [
+   "Growth and repair depend on it.",
+   "Cancer is uncontrolled division."
+  ],
+  "misconception": "If you said anaphase, that's when they're pulled apart.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You grew from one cell to trillions. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The cell cycle and mitosis",
+     "lines": [
+      "Interphase: cell grows and copies DNA",
+      "Mitosis: prophase, metaphase, anaphase, telophase",
+      "Cytokinesis splits the cell",
+      "Result: two identical cells"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Skin cells divide to heal a cut.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. In which phase do chromosomes line up in the middle?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Metaphase.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said anaphase, that's when they're pulled apart.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Copy, line up, pull apart, split.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mitosis produces",
+    "c": [
+     "two identical cells",
+     "four sex cells",
+     "one cell"
+    ],
+    "a": 0
+   },
+   {
+    "q": "DNA is copied during",
+    "c": [
+     "telophase",
+     "interphase",
+     "anaphase"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Uncontrolled cell division can cause",
+    "c": [
+     "photosynthesis",
+     "osmosis",
+     "cancer"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w4s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "HS-LS3-2"
+  ],
+  "title": "Meiosis",
+  "blurb": "Making sex cells.",
+  "intro": "If eggs and sperm had 46 chromosomes, a baby would have 92. What prevents that?",
+  "points": [
+   "Meiosis makes gametes (egg and sperm)",
+   "Two divisions produce four cells",
+   "Each has half the chromosomes (23 in humans)",
+   "Crossing over shuffles genes for variation"
+  ],
+  "examples": [
+   "46 in body cells, 23 in gametes.",
+   "Fertilization restores 46.",
+   "Crossing over: chromosome pairs swap pieces."
+  ],
+  "practice": "Model meiosis with pipe-cleaner chromosomes.",
+  "wrap": "Half the chromosomes, lots of variety.",
+  "homework": "Explain why siblings look different.",
+  "glossary": {
+   "meiosis": "division producing sex cells",
+   "gamete": "a sex cell",
+   "crossing over": "exchange of DNA between paired chromosomes"
+  },
+  "whys": [
+   "It explains inheritance and variation.",
+   "It links to genetics."
+  ],
+  "misconception": "If you said 78, gametes have half.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If eggs and sperm had 46 chromosomes, a baby would have 92. What prevents that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Meiosis",
+     "lines": [
+      "Meiosis makes gametes (egg and sperm)",
+      "Two divisions produce four cells",
+      "Each has half the chromosomes (23 in humans)",
+      "Crossing over shuffles genes for variation"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 46 in body cells, 23 in gametes.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A dog body cell has 78 chromosomes. A dog egg cell has",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 39.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 78, gametes have half.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Half the chromosomes, lots of variety.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Meiosis produces",
+    "c": [
+     "two cells",
+     "one cell",
+     "four cells"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Gametes have",
+    "c": [
+     "the same number",
+     "half the chromosomes",
+     "double"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Crossing over increases",
+    "c": [
+     "variation",
+     "chromosome number",
+     "cell size"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w4s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "HS-LS1-4",
+   "HS-LS3-2"
+  ],
+  "title": "Comparing mitosis and meiosis",
+  "blurb": "Growth versus reproduction.",
+  "intro": "Two kinds of division, two very different jobs.",
+  "points": [
+   "Mitosis: body cells, 2 identical, same number",
+   "Meiosis: sex cells, 4 different, half number",
+   "Mitosis for growth and repair; meiosis for reproduction",
+   "Both start with copying DNA"
+  ],
+  "examples": [
+   "Healing a scrape: mitosis.",
+   "Making pollen: meiosis.",
+   "Both have prophase, metaphase, anaphase, telophase stages."
+  ],
+  "practice": "Complete a comparison chart and sort ten scenarios.",
+  "wrap": "Mitosis: copies. Meiosis: mixes and halves.",
+  "homework": "Make a one-page comparison poster.",
+  "glossary": {
+   "diploid": "two sets of chromosomes",
+   "haploid": "one set of chromosomes",
+   "fertilization": "egg and sperm joining"
+  },
+  "whys": [
+   "Mixing them up is a common exam error.",
+   "Clear comparison makes both stick."
+  ],
+  "misconception": "If you said mitosis, mitosis makes identical copies.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two kinds of division, two very different jobs.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Comparing mitosis and meiosis",
+     "lines": [
+      "Mitosis: body cells, 2 identical, same number",
+      "Meiosis: sex cells, 4 different, half number",
+      "Mitosis for growth and repair; meiosis for reproduction",
+      "Both start with copying DNA"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Healing a scrape: mitosis.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which produces genetically different cells?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Meiosis.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said mitosis, mitosis makes identical copies.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Mitosis: copies. Meiosis: mixes and halves.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Repairing skin uses",
+    "c": [
+     "mitosis",
+     "meiosis"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Haploid cells come from",
+    "c": [
+     "meiosis",
+     "mitosis"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Mitosis makes how many cells?",
+    "c": [
+     "2",
+     "4",
+     "1"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w5s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "HS-LS1-2"
+  ],
+  "title": "Organ systems working together",
+  "blurb": "Teamwork inside the body.",
+  "intro": "When you eat lunch, how many systems get involved?",
+  "points": [
+   "Digestive breaks food into nutrients",
+   "Circulatory carries nutrients and oxygen",
+   "Respiratory exchanges gases",
+   "Nervous and endocrine coordinate everything"
+  ],
+  "examples": [
+   "Lunch: digestive absorbs glucose, circulatory delivers it.",
+   "Exercise: respiratory and circulatory speed up.",
+   "Fear: nervous and endocrine release adrenaline."
+  ],
+  "practice": "Trace a nutrient from mouth to muscle cell across systems.",
+  "wrap": "Systems depend on each other.",
+  "homework": "Write how three systems help you play a sport.",
+  "glossary": {
+   "endocrine system": "glands that release hormones",
+   "nervous system": "brain, spinal cord and nerves",
+   "hormone": "a chemical messenger"
+  },
+  "whys": [
+   "Health problems often involve several systems.",
+   "It's core to biology and health."
+  ],
+  "misconception": "If you said digestive, it absorbs the glucose; blood carries it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When you eat lunch, how many systems get involved?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Organ systems working together",
+     "lines": [
+      "Digestive breaks food into nutrients",
+      "Circulatory carries nutrients and oxygen",
+      "Respiratory exchanges gases",
+      "Nervous and endocrine coordinate everything"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Lunch: digestive absorbs glucose, circulatory delivers it.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which system delivers glucose to muscle cells?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Circulatory.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said digestive, it absorbs the glucose; blood carries it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Systems depend on each other.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chemical messengers are made by the",
+    "c": [
+     "skeletal system",
+     "digestive system",
+     "endocrine system"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Gas exchange happens in the",
+    "c": [
+     "bones",
+     "lungs",
+     "stomach"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The brain is part of the",
+    "c": [
+     "nervous system",
+     "circulatory system",
+     "respiratory system"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w5s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "HS-LS1-2"
+  ],
+  "title": "Defense and the immune system",
+  "blurb": "Keeping invaders out.",
+  "intro": "You catch a cold, and a week later you're fine. What happened?",
+  "points": [
+   "Barriers: skin and mucus",
+   "White blood cells attack invaders",
+   "Antibodies mark specific germs",
+   "Vaccines train the immune system without the disease"
+  ],
+  "examples": [
+   "A cut lets bacteria in; inflammation responds.",
+   "Memory cells remember chickenpox.",
+   "Vaccines expose the body to a harmless piece."
+  ],
+  "practice": "Model an immune response as a comic strip.",
+  "wrap": "Barriers first, then targeted attack.",
+  "homework": "Explain how handwashing helps the immune system.",
+  "glossary": {
+   "pathogen": "a disease-causing organism",
+   "antibody": "a protein that tags invaders",
+   "vaccine": "a substance that trains immunity"
+  },
+  "whys": [
+   "It explains illness and recovery.",
+   "It informs health decisions."
+  ],
+  "misconception": "If you said the virus disappears, it's the memory of the immune system that protects you.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You catch a cold, and a week later you're fine. What happened?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Defense and the immune system",
+     "lines": [
+      "Barriers: skin and mucus",
+      "White blood cells attack invaders",
+      "Antibodies mark specific germs",
+      "Vaccines train the immune system without the disease"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A cut lets bacteria in; inflammation responds.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why do you rarely get chickenpox twice?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Memory cells recognize it and respond quickly.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the virus disappears, it's the memory of the immune system that protects you.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Barriers first, then targeted attack.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First line of defense",
+    "c": [
+     "antibodies",
+     "vaccines",
+     "skin"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Antibodies",
+    "c": [
+     "make food",
+     "carry oxygen",
+     "mark specific invaders"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Vaccines work by",
+    "c": [
+     "killing all bacteria",
+     "replacing blood",
+     "training the immune system"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w5s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "HS-LS1-3"
+  ],
+  "title": "Homeostasis and feedback",
+  "blurb": "Keeping balance.",
+  "intro": "Your body stays near 37 degrees C whether it's hot or cold outside. How?",
+  "points": [
+   "Homeostasis keeps internal conditions stable",
+   "Negative feedback reverses a change",
+   "Positive feedback amplifies a change (rare)",
+   "Examples: temperature, blood sugar, water balance"
+  ],
+  "examples": [
+   "Too hot: sweat; too cold: shiver.",
+   "High blood sugar: insulin lowers it.",
+   "Positive feedback: blood clotting speeds up."
+  ],
+  "practice": "Graph a feedback loop and analyze a blood sugar chart.",
+  "wrap": "Detect, respond, return to normal.",
+  "homework": "Record how your body responds to cold or heat.",
+  "glossary": {
+   "homeostasis": "maintaining stable internal conditions",
+   "negative feedback": "a response that reverses a change",
+   "set point": "the target value"
+  },
+  "whys": [
+   "Diseases like diabetes are homeostasis failures.",
+   "Feedback loops appear across science."
+  ],
+  "misconception": "If you said positive, shivering reverses the drop in temperature.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Your body stays near 37 degrees C whether it's hot or cold outside. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Homeostasis and feedback",
+     "lines": [
+      "Homeostasis keeps internal conditions stable",
+      "Negative feedback reverses a change",
+      "Positive feedback amplifies a change (rare)",
+      "Examples: temperature, blood sugar, water balance"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Too hot: sweat; too cold: shiver.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Shivering when cold is which feedback?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Negative feedback.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said positive, shivering reverses the drop in temperature.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Detect, respond, return to normal.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Insulin after a meal",
+    "c": [
+     "has no effect",
+     "lowers blood sugar",
+     "raises blood sugar"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Sweating is",
+    "c": [
+     "negative feedback",
+     "positive feedback",
+     "mutation"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Homeostasis keeps conditions",
+    "c": [
+     "at zero",
+     "stable",
+     "changing wildly"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w6s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "HS-LS2-4"
+  ],
+  "title": "Energy in ecosystems",
+  "blurb": "Trophic levels and the 10% rule.",
+  "intro": "Why are top predators rare?",
+  "points": [
+   "Producers capture energy; consumers pass it on",
+   "About 10% moves to each next level",
+   "Biomass decreases up the pyramid",
+   "Decomposers recycle matter, not energy"
+  ],
+  "examples": [
+   "Grass 10,000 kcal to mice 1,000 to snakes 100 to hawks 10.",
+   "Eating plants directly uses energy more efficiently.",
+   "Fewer hawks than mice."
+  ],
+  "practice": "Calculate energy and biomass pyramids from data.",
+  "wrap": "Energy shrinks at each level.",
+  "homework": "Explain why a large predator needs a large territory.",
+  "glossary": {
+   "trophic level": "a feeding step",
+   "biomass": "total mass of organisms",
+   "kilocalorie": "a unit of energy"
+  },
+  "whys": [
+   "It explains food webs and fisheries.",
+   "It uses proportional reasoning."
+  ],
+  "misconception": "If you said 200, you stopped at secondary consumers. Divide by 10 three times.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why are top predators rare?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Energy in ecosystems",
+     "lines": [
+      "Producers capture energy; consumers pass it on",
+      "About 10% moves to each next level",
+      "Biomass decreases up the pyramid",
+      "Decomposers recycle matter, not energy"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Grass 10,000 kcal to mice 1,000 to snakes 100 to hawks 10.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Producers have 20,000 kcal. Tertiary consumers get about",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 20 kcal.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 200, you stopped at secondary consumers. Divide by 10 three times.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Energy shrinks at each level.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Energy moving up a level is about",
+    "c": [
+     "100%",
+     "10%",
+     "50%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Biomass is largest at the",
+    "c": [
+     "same everywhere",
+     "producer level",
+     "top predator level"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Decomposers recycle",
+    "c": [
+     "matter",
+     "sunlight",
+     "energy back to the sun"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w6s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "HS-LS2-5"
+  ],
+  "title": "Biogeochemical cycles",
+  "blurb": "Carbon, nitrogen and water.",
+  "intro": "Your body contains nitrogen. Where did it come from?",
+  "points": [
+   "Carbon cycle: photosynthesis, respiration, combustion, decomposition",
+   "Nitrogen cycle: bacteria fix nitrogen into usable forms",
+   "Water cycle: evaporation, condensation, precipitation",
+   "Humans change cycles: fossil fuels, fertilizers"
+  ],
+  "examples": [
+   "Nitrogen-fixing bacteria on bean roots.",
+   "Fertilizer runoff causes algae blooms.",
+   "Burning fuel adds CO2."
+  ],
+  "practice": "Draw the nitrogen cycle and add a human impact.",
+  "wrap": "Matter cycles, and we change the cycles.",
+  "homework": "Find out what fertilizer contains and why.",
+  "glossary": {
+   "nitrogen fixation": "turning air nitrogen into usable forms",
+   "runoff": "water flowing over land",
+   "eutrophication": "excess nutrients causing algae growth"
+  },
+  "whys": [
+   "Cycles connect biology and Earth science.",
+   "Human impacts are real-world issues."
+  ],
+  "misconception": "If you said plants, plants can't use nitrogen gas directly.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Your body contains nitrogen. Where did it come from?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Biogeochemical cycles",
+     "lines": [
+      "Carbon cycle: photosynthesis, respiration, combustion, decomposition",
+      "Nitrogen cycle: bacteria fix nitrogen into usable forms",
+      "Water cycle: evaporation, condensation, precipitation",
+      "Humans change cycles: fossil fuels, fertilizers"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Nitrogen-fixing bacteria on bean roots.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What organisms make nitrogen usable for plants?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Bacteria.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said plants, plants can't use nitrogen gas directly.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Matter cycles, and we change the cycles.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nitrogen-fixing bacteria live on",
+    "c": [
+     "leaves only",
+     "rocks",
+     "legume roots"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Fertilizer runoff can cause",
+    "c": [
+     "more oxygen in lakes",
+     "nothing",
+     "algae blooms"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Combustion adds",
+    "c": [
+     "water only",
+     "carbon dioxide",
+     "nitrogen gas only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w6s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "HS-LS2-1",
+   "HS-LS2-2"
+  ],
+  "title": "Population dynamics",
+  "blurb": "Growth, limits and carrying capacity.",
+  "intro": "Rabbits on an island with no predators. What happens over time?",
+  "points": [
+   "Exponential growth: fast increase with unlimited resources",
+   "Logistic growth: levels off at carrying capacity",
+   "Limiting factors: food, space, predators, disease",
+   "Predator and prey populations rise and fall together"
+  ],
+  "examples": [
+   "J-curve: bacteria in fresh broth.",
+   "S-curve: deer in a forest.",
+   "Lynx and hare cycles."
+  ],
+  "practice": "Graph and interpret population data sets.",
+  "wrap": "Growth meets limits.",
+  "homework": "Find a population graph online and describe it.",
+  "glossary": {
+   "carrying capacity": "the maximum population an environment supports",
+   "exponential growth": "growth by a constant factor",
+   "limiting factor": "something that slows growth"
+  },
+  "whys": [
+   "It explains wildlife management.",
+   "Graph reading is tested heavily."
+  ],
+  "misconception": "If you said birth rate, the level-off point is the carrying capacity.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Rabbits on an island with no predators. What happens over time?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Population dynamics",
+     "lines": [
+      "Exponential growth: fast increase with unlimited resources",
+      "Logistic growth: levels off at carrying capacity",
+      "Limiting factors: food, space, predators, disease",
+      "Predator and prey populations rise and fall together"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. J-curve: bacteria in fresh broth.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. An S-shaped growth curve levels off at the",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Carrying capacity.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said birth rate, the level-off point is the carrying capacity.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Growth meets limits.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A J-shaped curve shows",
+    "c": [
+     "stability",
+     "exponential growth",
+     "decline"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a limiting factor?",
+    "c": [
+     "food supply",
+     "the population's name",
+     "colour"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If prey increase, predators usually",
+    "c": [
+     "increase later",
+     "decrease",
+     "stay the same"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w7s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "HS-LS1-1",
+   "HS-LS3-1"
+  ],
+  "title": "DNA structure",
+  "blurb": "The double helix.",
+  "intro": "Every cell carries about two meters of DNA. What is it?",
+  "points": [
+   "DNA is a double helix of nucleotides",
+   "Bases: A, T, C, G",
+   "A pairs with T; C pairs with G",
+   "The order of bases is the genetic code"
+  ],
+  "examples": [
+   "Strand ATCG pairs with TAGC.",
+   "Sugar-phosphate backbone, bases inside.",
+   "Genes are sections of DNA."
+  ],
+  "practice": "Build a paper DNA model and write complementary strands.",
+  "wrap": "A with T, C with G.",
+  "homework": "Write the complementary strand for AATGCC.",
+  "glossary": {
+   "DNA": "deoxyribonucleic acid, the genetic material",
+   "nucleotide": "a DNA building block",
+   "base pair": "two matching bases"
+  },
+  "whys": [
+   "DNA explains heredity and biotechnology.",
+   "Base pairing is the key rule."
+  ],
+  "misconception": "If you wrote GATTACA again, swap each base for its partner.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every cell carries about two meters of DNA. What is it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "DNA structure",
+     "lines": [
+      "DNA is a double helix of nucleotides",
+      "Bases: A, T, C, G",
+      "A pairs with T; C pairs with G",
+      "The order of bases is the genetic code"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Strand ATCG pairs with TAGC.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Complement of GATTACA?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: CTAATGT.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote GATTACA again, swap each base for its partner.",
+    "mood": "thinking"
+   },
+   {
+    "say": "A with T, C with G.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A pairs with",
+    "c": [
+     "T",
+     "C",
+     "G"
+    ],
+    "a": 0
+   },
+   {
+    "q": "DNA's shape is a",
+    "c": [
+     "double helix",
+     "single circle",
+     "cube"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A gene is",
+    "c": [
+     "a whole cell",
+     "a protein",
+     "a section of DNA"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w7s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "HS-LS3-1",
+   "HS-LS3-3"
+  ],
+  "title": "Genetics problems",
+  "blurb": "Punnett squares and probability.",
+  "intro": "Two brown-eyed parents have a blue-eyed child. How?",
+  "points": [
+   "Genotype: allele combination (BB, Bb, bb)",
+   "Phenotype: the trait shown",
+   "Homozygous: two same alleles; heterozygous: different",
+   "Punnett squares give probabilities, not certainties"
+  ],
+  "examples": [
+   "Bb x Bb: 1 BB, 2 Bb, 1 bb; 75% brown, 25% blue.",
+   "Two brown-eyed carriers can have a blue-eyed child.",
+   "Incomplete dominance: red x white gives pink."
+  ],
+  "practice": "Solve eight Punnett square problems including one with incomplete dominance.",
+  "wrap": "Genotype is the code; phenotype is what shows.",
+  "homework": "Solve a cross for a trait in a pet or plant.",
+  "glossary": {
+   "genotype": "allele combination",
+   "phenotype": "observable trait",
+   "heterozygous": "having two different alleles"
+  },
+  "whys": [
+   "Genetics problems are core biology.",
+   "Probability links to math."
+  ],
+  "misconception": "If you said 25%, the tt parent can only give t; half the boxes are tt.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two brown-eyed parents have a blue-eyed child. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Genetics problems",
+     "lines": [
+      "Genotype: allele combination (BB, Bb, bb)",
+      "Phenotype: the trait shown",
+      "Homozygous: two same alleles; heterozygous: different",
+      "Punnett squares give probabilities, not certainties"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Bb x Bb: 1 BB, 2 Bb, 1 bb; 75% brown, 25% blue.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Tt x tt. Percent tt?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 50%.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 25%, the tt parent can only give t; half the boxes are tt.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Genotype is the code; phenotype is what shows.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bb is",
+    "c": [
+     "homozygous recessive",
+     "heterozygous",
+     "homozygous dominant"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The trait you can see is the",
+    "c": [
+     "genotype",
+     "allele",
+     "phenotype"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Red x white giving pink shows",
+    "c": [
+     "mutation",
+     "incomplete dominance",
+     "complete dominance"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w7s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "HS-LS1-1"
+  ],
+  "title": "From DNA to protein",
+  "blurb": "Transcription and translation.",
+  "intro": "DNA stays in the nucleus. Proteins are made outside. How does the message get out?",
+  "points": [
+   "Transcription: DNA is copied into mRNA in the nucleus",
+   "In RNA, U replaces T",
+   "Translation: ribosomes read mRNA codons",
+   "Each codon codes for an amino acid; amino acids form proteins"
+  ],
+  "examples": [
+   "DNA TAC becomes mRNA AUG (start codon).",
+   "Codon: three bases.",
+   "A changed base can change the protein (mutation)."
+  ],
+  "practice": "Transcribe and translate short sequences with a codon chart.",
+  "wrap": "DNA to RNA to protein.",
+  "homework": "Explain the process with a recipe analogy.",
+  "glossary": {
+   "transcription": "copying DNA into mRNA",
+   "translation": "building a protein from mRNA",
+   "codon": "three bases coding an amino acid"
+  },
+  "whys": [
+   "It explains how genes work.",
+   "It's the central idea of molecular biology."
+  ],
+  "misconception": "If you wrote TGC, RNA uses U instead of T.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "DNA stays in the nucleus. Proteins are made outside. How does the message get out?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From DNA to protein",
+     "lines": [
+      "Transcription: DNA is copied into mRNA in the nucleus",
+      "In RNA, U replaces T",
+      "Translation: ribosomes read mRNA codons",
+      "Each codon codes for an amino acid; amino acids form proteins"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. DNA TAC becomes mRNA AUG (start codon).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Transcribe DNA strand ACG into mRNA.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: UGC.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote TGC, RNA uses U instead of T.",
+    "mood": "thinking"
+   },
+   {
+    "say": "DNA to RNA to protein.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Transcription happens in the",
+    "c": [
+     "ribosome",
+     "membrane",
+     "nucleus"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A codon is",
+    "c": [
+     "three bases",
+     "one base",
+     "a whole gene"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Proteins are made of",
+    "c": [
+     "sugars",
+     "amino acids",
+     "nucleotides"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w8s1",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "HS-LS4-1"
+  ],
+  "title": "Evidence for evolution",
+  "blurb": "Fossils, anatomy, DNA.",
+  "intro": "How do we know whales evolved from land mammals?",
+  "points": [
+   "Fossils show changes over time",
+   "Homologous structures show common ancestry",
+   "Vestigial structures are leftovers",
+   "DNA similarities confirm relationships"
+  ],
+  "examples": [
+   "Whale fossils with legs.",
+   "Human arm, bat wing, whale flipper: same bones.",
+   "Whales have tiny hip bones."
+  ],
+  "practice": "Analyze evidence stations and write a CER on whale evolution.",
+  "wrap": "Many lines of evidence agree.",
+  "homework": "Research one vestigial structure in humans.",
+  "glossary": {
+   "homologous structure": "similar structure from a common ancestor",
+   "vestigial structure": "a reduced structure with little function",
+   "fossil record": "preserved remains over time"
+  },
+  "whys": [
+   "Evolution unifies biology.",
+   "Weighing evidence is a core skill."
+  ],
+  "misconception": "If you said analogous, analogous structures have similar function but different origins.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do we know whales evolved from land mammals?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Evidence for evolution",
+     "lines": [
+      "Fossils show changes over time",
+      "Homologous structures show common ancestry",
+      "Vestigial structures are leftovers",
+      "DNA similarities confirm relationships"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Whale fossils with legs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Bat wing and human arm share bones. These are",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Homologous structures.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said analogous, analogous structures have similar function but different origins.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Many lines of evidence agree.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Whale hip bones are",
+    "c": [
+     "new structures",
+     "vestigial",
+     "homologous to fins"
+    ],
+    "a": 1
+   },
+   {
+    "q": "DNA similarity shows",
+    "c": [
+     "diet only",
+     "relatedness",
+     "size"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Fossils show",
+    "c": [
+     "nothing",
+     "only modern life",
+     "change over time"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w8s2",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "HS-LS4-2",
+   "HS-LS4-4"
+  ],
+  "title": "Natural selection in depth",
+  "blurb": "Variation, inheritance, selection, time.",
+  "intro": "Bacteria become resistant to antibiotics. Walk through how.",
+  "points": [
+   "Variation exists in populations",
+   "Some variations are heritable",
+   "More offspring than can survive",
+   "Individuals with helpful traits reproduce more; populations change"
+  ],
+  "examples": [
+   "A few resistant bacteria survive treatment and multiply.",
+   "Finch beak sizes changed during droughts.",
+   "Individuals don't evolve; populations do."
+  ],
+  "practice": "Simulate selection with beaks and seeds; graph the population change.",
+  "wrap": "VIST: variation, inheritance, selection, time.",
+  "homework": "Explain why finishing antibiotics matters.",
+  "glossary": {
+   "fitness": "ability to survive and reproduce",
+   "adaptation": "a heritable trait that improves fitness",
+   "selective pressure": "a factor that affects survival"
+  },
+  "whys": [
+   "It explains medicine, farming and conservation.",
+   "It's tested in every biology exam."
+  ],
+  "misconception": "If you said yes, mutations happen randomly; selection favours the useful ones.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Bacteria become resistant to antibiotics. Walk through how.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Natural selection in depth",
+     "lines": [
+      "Variation exists in populations",
+      "Some variations are heritable",
+      "More offspring than can survive",
+      "Individuals with helpful traits reproduce more; populations change"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A few resistant bacteria survive treatment and multiply.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Do individual bacteria become resistant because they need to?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No; resistant ones already existed and survived.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, mutations happen randomly; selection favours the useful ones.",
+    "mood": "thinking"
+   },
+   {
+    "say": "VIST: variation, inheritance, selection, time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Natural selection needs",
+    "c": [
+     "variation",
+     "identical individuals",
+     "no reproduction"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who evolves?",
+    "c": [
+     "populations",
+     "individuals",
+     "rocks"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A drought favouring large beaks is a",
+    "c": [
+     "mutation",
+     "vestigial trait",
+     "selective pressure"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s3-w8s3",
+  "subject": "science",
+  "grades": "8-10",
+  "band": 3,
+  "module": "S3",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "HS-LS4-1",
+   "SEP 2"
+  ],
+  "title": "Reading cladograms and handing back",
+  "blurb": "Family trees of species.",
+  "intro": "Which is more closely related to a bird: a crocodile or a lizard?",
+  "points": [
+   "Cladograms show evolutionary relationships",
+   "Nodes are common ancestors",
+   "Species sharing a more recent node are more closely related",
+   "Traits are added along the branches"
+  ],
+  "examples": [
+   "Birds and crocodiles share a more recent ancestor than either does with lizards.",
+   "Trait 'feathers' marks the bird branch.",
+   "Read from the root outward."
+  ],
+  "practice": "Interpret three cladograms and build one from a trait table.",
+  "wrap": "Closest shared node, closest relatives.",
+  "homework": "Draw a cladogram for five animals using two traits.",
+  "glossary": {
+   "cladogram": "a diagram of evolutionary relationships",
+   "node": "a branch point showing a common ancestor",
+   "derived trait": "a new trait shared by a group"
+  },
+  "whys": [
+   "Cladograms appear in every biology unit on evolution.",
+   "This hands you back ready for Biology Q1."
+  ],
+  "misconception": "If you said a living species, nodes are branch points, not tips.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Which is more closely related to a bird: a crocodile or a lizard?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading cladograms and handing back",
+     "lines": [
+      "Cladograms show evolutionary relationships",
+      "Nodes are common ancestors",
+      "Species sharing a more recent node are more closely related",
+      "Traits are added along the branches"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Birds and crocodiles share a more recent ancestor than either does with lizards.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. On a cladogram, what does a node represent?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A common ancestor.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a living species, nodes are branch points, not tips.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Closest shared node, closest relatives.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Species sharing a more recent node are",
+    "c": [
+     "the same species",
+     "more closely related",
+     "less related"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Tips of a cladogram are",
+    "c": [
+     "traits",
+     "species or groups",
+     "ancestors"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Traits shown on branches are",
+    "c": [
+     "random",
+     "ages",
+     "shared derived traits"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]
