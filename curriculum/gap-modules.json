@@ -2405,7 +2405,250 @@
    "grades": "3-8",
    "closes": "Asking testable questions; planning a fair test; recording data in tables and graphs; claim, evidence and reasoning (NGSS science and engineering practices 1, 3, 4, 7)",
    "handsBackTo": "Current grade science",
-   "lessons": []
+   "lessons": [
+    "gap-s1-w1s1",
+    "gap-s1-w1s2",
+    "gap-s1-w1s3",
+    "gap-s1-w2s1",
+    "gap-s1-w2s2",
+    "gap-s1-w2s3",
+    "gap-s1-w3s1",
+    "gap-s1-w3s2",
+    "gap-s1-w3s3",
+    "gap-s1-w4s1",
+    "gap-s1-w4s2",
+    "gap-s1-w4s3",
+    "gap-s1-w5s1",
+    "gap-s1-w5s2",
+    "gap-s1-w5s3",
+    "gap-s1-w6s1",
+    "gap-s1-w6s2",
+    "gap-s1-w6s3",
+    "gap-s1-w7s1",
+    "gap-s1-w7s2",
+    "gap-s1-w7s3",
+    "gap-s1-w8s1",
+    "gap-s1-w8s2",
+    "gap-s1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Observing, inferring and asking questions",
+    "Testable questions and hypotheses",
+    "Variables and planning a fair test",
+    "Measuring: tools, units and repeated trials",
+    "Recording data in tables",
+    "Graphing data: bar graphs and line graphs",
+    "Analyzing results and drawing conclusions",
+    "Claim, evidence and reasoning; sharing and revising explanations"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is an observation?",
+     "c": [
+      "The leaf is green and has jagged edges.",
+      "The plant is sad.",
+      "The plant must be old."
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w1s1"
+    },
+    {
+     "q": "Which question can be tested with an experiment?",
+     "c": [
+      "Does salt water freeze faster than fresh water?",
+      "Why is the sky pretty?",
+      "Which colour is nicest?"
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w2s1"
+    },
+    {
+     "q": "Testing whether fertilizer helps plants grow, the plants should all get",
+     "c": [
+      "different water and light",
+      "no water",
+      "the same water and light"
+     ],
+     "a": 2,
+     "lesson": "gap-s1-w3s2"
+    },
+    {
+     "q": "Which unit measures volume of a liquid?",
+     "c": [
+      "milliliters",
+      "grams",
+      "centimeters"
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w4s1"
+    },
+    {
+     "q": "Showing plant height each day over two weeks, the best graph is",
+     "c": [
+      "no graph",
+      "a line graph",
+      "a pie chart"
+     ],
+     "a": 1,
+     "lesson": "gap-s1-w6s2"
+    },
+    {
+     "q": "A conclusion should be based on",
+     "c": [
+      "a guess",
+      "the data",
+      "what you hoped"
+     ],
+     "a": 1,
+     "lesson": "gap-s1-w7s2"
+    }
+   ],
+   "preCheckRule": "Give the six items, then watch the learner set up a simple ramp-and-toy-car test. A learner starts at the first lesson whose item they missed; all right and a fair setup skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "An inference is",
+      "c": [
+       "an explanation based on observations",
+       "something seen directly",
+       "a measurement"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A hypothesis is",
+      "c": [
+       "a final answer",
+       "a list of materials",
+       "a testable prediction with a reason"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The variable you change on purpose is the",
+      "c": [
+       "independent variable",
+       "dependent variable",
+       "controlled variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The variable you measure is the",
+      "c": [
+       "constant",
+       "dependent variable",
+       "independent variable"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Controlled variables are",
+      "c": [
+       "changed every trial",
+       "ignored",
+       "kept the same"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Why repeat trials?",
+      "c": [
+       "to make results more reliable",
+       "to waste time",
+       "to change the variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which tool measures mass?",
+      "c": [
+       "a ruler",
+       "a balance",
+       "a thermometer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a data table, the independent variable usually goes in",
+      "c": [
+       "the title",
+       "a footnote",
+       "the left column"
+      ],
+      "a": 2
+     },
+     {
+      "q": "On a line graph, the independent variable goes on the",
+      "c": [
+       "title",
+       "x-axis",
+       "y-axis"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Trials: 10, 12, 11 seconds. The mean is",
+      "c": [
+       "12 seconds",
+       "11 seconds",
+       "33 seconds"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A trend in data is",
+      "c": [
+       "the title",
+       "a general pattern",
+       "one odd result"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If results don't support the hypothesis, a scientist",
+      "c": [
+       "changes the data",
+       "hides it",
+       "reports it and may test again"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In CER, the reasoning",
+      "c": [
+       "explains why the evidence supports the claim",
+       "lists the materials",
+       "states the question"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a source of error?",
+      "c": [
+       "starting the timer late",
+       "using the same cups",
+       "measuring carefully"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Scientists share results so others can",
+      "c": [
+       "ignore them",
+       "check and repeat them",
+       "copy homework"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s1.json"
   },
   {
    "id": "S2",
