@@ -1,0 +1,2805 @@
+[
+ {
+  "id": "gap-e1-w1s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "RF.K.2a",
+   "RF.K.2b"
+  ],
+  "title": "Clapping syllables and hearing rhymes",
+  "blurb": "Words have beats, and rhyming words end the same.",
+  "intro": "Clap with me: pan-cake. How many claps did you hear?",
+  "points": [
+   "A syllable is one beat in a word",
+   "Clap or tap each beat",
+   "Rhyming words have the same ending sound",
+   "We listen first; no letters yet"
+  ],
+  "examples": [
+   "pan-cake has 2 beats; but-ter-fly has 3.",
+   "cat, hat and sat rhyme: they all end in -at.",
+   "dog and log rhyme; dog and dig do not."
+  ],
+  "practice": "Partner game: one says a word, the other claps the beats and says a rhyming word.",
+  "wrap": "Words have beats, and rhymes share an ending sound.",
+  "homework": "Clap the beats in three family names. Say a word that rhymes with 'bed'.",
+  "glossary": {
+   "syllable": "one beat in a word",
+   "rhyme": "same ending sound",
+   "beat": "one clap of a word"
+  },
+  "whys": [
+   "Hearing parts of words comes before reading them.",
+   "Rhymes help us spot word families like -at and -in."
+  ],
+  "misconception": "If you clapped 2, say it slowly with your hand under your chin: each time your chin drops is a beat.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Clap with me: pan-cake. How many claps did you hear?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Clapping syllables and hearing rhymes",
+     "lines": [
+      "A syllable is one beat in a word",
+      "Clap or tap each beat",
+      "Rhyming words have the same ending sound",
+      "We listen first; no letters yet"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. pan-cake has 2 beats; but-ter-fly has 3.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many beats in 'elephant'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 3: el-e-phant.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you clapped 2, say it slowly with your hand under your chin: each time your chin drops is a beat.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Words have beats, and rhymes share an ending sound.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many syllables in 'rainbow'?",
+    "c": [
+     "3",
+     "1",
+     "2"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which word rhymes with 'bug'?",
+    "c": [
+     "rug",
+     "bag",
+     "big"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Do 'sun' and 'fun' rhyme?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w1s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "RF.K.2c",
+   "RF.K.2d"
+  ],
+  "title": "First sounds and word families",
+  "blurb": "Split a word into its first sound and the rest.",
+  "intro": "Say 'map' without the /m/. What's left?",
+  "points": [
+   "The onset is the first sound",
+   "The rime is the vowel and what follows",
+   "Swap the onset to make new words",
+   "Listen for the very first sound in a word"
+  ],
+  "examples": [
+   "m + ap = map; c + ap = cap; t + ap = tap.",
+   "The first sound in 'fish' is /f/.",
+   "Change /s/ in 'sit' to /b/: bit."
+  ],
+  "practice": "Sound swap relay: change the first sound to make as many real words as you can.",
+  "wrap": "First sound plus the rest makes the word.",
+  "homework": "Find three things at home that start with the same sound.",
+  "glossary": {
+   "onset": "the first sound",
+   "rime": "the vowel and the sounds after it",
+   "sound swap": "trade one sound for another"
+  },
+  "whys": [
+   "Word families let us read many words from one pattern.",
+   "Hearing the first sound is the first step to spelling."
+  ],
+  "misconception": "If you said 'hot', you changed the last sound. Change only the very first sound.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'map' without the /m/. What's left?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "First sounds and word families",
+     "lines": [
+      "The onset is the first sound",
+      "The rime is the vowel and what follows",
+      "Swap the onset to make new words",
+      "Listen for the very first sound in a word"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. m + ap = map; c + ap = cap; t + ap = tap.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Change the /h/ in 'hop' to /t/. New word?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: top.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'hot', you changed the last sound. Change only the very first sound.",
+    "mood": "thinking"
+   },
+   {
+    "say": "First sound plus the rest makes the word.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First sound in 'moon'?",
+    "c": [
+     "/n/",
+     "/oo/",
+     "/m/"
+    ],
+    "a": 2
+   },
+   {
+    "q": "c + an makes",
+    "c": [
+     "cap",
+     "nac",
+     "can"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Change /p/ in 'pig' to /w/.",
+    "c": [
+     "big",
+     "wig",
+     "pit"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w1s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "RF.1.2b",
+   "RF.1.2c",
+   "RF.1.2d"
+  ],
+  "title": "Blending and segmenting sounds",
+  "blurb": "Push sounds together, pull them apart.",
+  "intro": "I'll say sounds slowly: /d/ /o/ /g/. Can you push them together?",
+  "points": [
+   "Blending: say the sounds smoothly into a word",
+   "Segmenting: break a word into each sound",
+   "Use one finger or one box for each sound",
+   "The middle sound is often a vowel"
+  ],
+  "examples": [
+   "/s/ /a/ /t/ = sat.",
+   "ship = /sh/ /i/ /p/: three sounds, though four letters.",
+   "The middle sound in 'run' is /u/."
+  ],
+  "practice": "Sound boxes: push a counter into a box for each sound in ten spoken words.",
+  "wrap": "Blend sounds into words; segment words into sounds.",
+  "homework": "Say each sound in 'jump' and count them on your fingers.",
+  "glossary": {
+   "blend": "push sounds together",
+   "segment": "break a word into sounds",
+   "sound box": "one box for each sound"
+  },
+  "whys": [
+   "Blending is how we read new words.",
+   "Segmenting is how we spell them."
+  ],
+  "misconception": "If you said 3, stretch it like a rubber band: /f/ /a/ /s/ /t/. The /s/ and /t/ are separate sounds.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I'll say sounds slowly: /d/ /o/ /g/. Can you push them together?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Blending and segmenting sounds",
+     "lines": [
+      "Blending: say the sounds smoothly into a word",
+      "Segmenting: break a word into each sound",
+      "Use one finger or one box for each sound",
+      "The middle sound is often a vowel"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. /s/ /a/ /t/ = sat.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Segment 'fast'. How many sounds?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 4: /f/ /a/ /s/ /t/.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 3, stretch it like a rubber band: /f/ /a/ /s/ /t/. The /s/ and /t/ are separate sounds.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Blend sounds into words; segment words into sounds.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Blend /m/ /o/ /p/.",
+    "c": [
+     "map",
+     "top",
+     "mop"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many sounds in 'cat'?",
+    "c": [
+     "3",
+     "4",
+     "2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Middle sound in 'bed'?",
+    "c": [
+     "/e/",
+     "/d/",
+     "/b/"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w2s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "RF.K.3a"
+  ],
+  "title": "Consonant sounds",
+  "blurb": "Each consonant letter stands for a sound.",
+  "intro": "What sound starts 'ball'? Which letter makes it?",
+  "points": [
+   "Most consonants make one main sound",
+   "Say the sound short and clean: /b/, not 'buh'",
+   "c and g have a hard sound in cat and go",
+   "Match each letter to a key word"
+  ],
+  "examples": [
+   "b /b/ ball, m /m/ moon, s /s/ sun.",
+   "t /t/ top, f /f/ fan, p /p/ pen.",
+   "c /k/ cat, g /g/ go."
+  ],
+  "practice": "Letter-sound flash cards: say the sound and a key word for 20 consonants.",
+  "wrap": "Each consonant has a clean, short sound.",
+  "homework": "Find one object at home for each of the letters m, s, t and p.",
+  "glossary": {
+   "consonant": "a letter that is not a vowel",
+   "key word": "a word that reminds you of a sound",
+   "letter sound": "the sound a letter stands for"
+  },
+  "whys": [
+   "Letter sounds are the building blocks of reading.",
+   "Clean sounds blend more easily."
+  ],
+  "misconception": "If you said 'eff', that's the letter's name. Say the sound only: /fffff/.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What sound starts 'ball'? Which letter makes it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Consonant sounds",
+     "lines": [
+      "Most consonants make one main sound",
+      "Say the sound short and clean: /b/, not 'buh'",
+      "c and g have a hard sound in cat and go",
+      "Match each letter to a key word"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. b /b/ ball, m /m/ moon, s /s/ sun.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What sound does the letter f make?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: /f/, as in fan.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'eff', that's the letter's name. Say the sound only: /fffff/.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each consonant has a clean, short sound.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sound of m?",
+    "c": [
+     "/n/ as in nut",
+     "'em'",
+     "/m/ as in moon"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which letter starts 'dog'?",
+    "c": [
+     "g",
+     "b",
+     "d"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The c in 'cat' sounds like",
+    "c": [
+     "/k/",
+     "/s/",
+     "/ch/"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w2s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "RF.K.3b",
+   "RF.1.2a"
+  ],
+  "title": "Short vowels a, i, o",
+  "blurb": "The short vowel sounds in apple, itch and octopus.",
+  "intro": "Every word needs a vowel. Let's meet three of them.",
+  "points": [
+   "Vowels are a, e, i, o and u",
+   "Short a as in apple",
+   "Short i as in itch",
+   "Short o as in octopus"
+  ],
+  "examples": [
+   "a: cat, map, bag.",
+   "i: pig, sit, fin.",
+   "o: hot, dog, top."
+  ],
+  "practice": "Vowel sort: put picture cards under apple, itch or octopus.",
+  "wrap": "Short a, i and o each have a key word to remember.",
+  "homework": "Say three words with short a and three with short o.",
+  "glossary": {
+   "vowel": "a, e, i, o or u",
+   "short vowel": "the quick vowel sound",
+   "key word": "a word that holds the sound"
+  },
+  "whys": [
+   "Every syllable has a vowel sound.",
+   "Short vowels are the most common in early words."
+  ],
+  "misconception": "If you said short e, put your hand under your chin: short i barely moves your mouth, short e opens it more.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every word needs a vowel. Let's meet three of them.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Short vowels a, i, o",
+     "lines": [
+      "Vowels are a, e, i, o and u",
+      "Short a as in apple",
+      "Short i as in itch",
+      "Short o as in octopus"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. a: cat, map, bag.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What vowel sound is in 'lip'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: short i, as in itch.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said short e, put your hand under your chin: short i barely moves your mouth, short e opens it more.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Short a, i and o each have a key word to remember.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vowel sound in 'hat'?",
+    "c": [
+     "short a",
+     "short o",
+     "short i"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which word has short o?",
+    "c": [
+     "pat",
+     "pot",
+     "pit"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which word has short i?",
+    "c": [
+     "fun",
+     "fan",
+     "fin"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w2s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "RF.K.3b",
+   "RF.1.2a"
+  ],
+  "title": "Short vowels e and u",
+  "blurb": "Short e as in egg, short u as in up.",
+  "intro": "Egg and up: listen to the very first sound in each.",
+  "points": [
+   "Short e as in egg",
+   "Short u as in up",
+   "Short e and short i sound close; watch your mouth",
+   "Now we know all five short vowels"
+  ],
+  "examples": [
+   "e: bed, pen, net.",
+   "u: cup, sun, bug.",
+   "pen and pin differ only in the vowel."
+  ],
+  "practice": "Five-vowel sort with all five key words. Then read pairs: bat-bet-bit-but.",
+  "wrap": "Five short vowels: apple, egg, itch, octopus, up.",
+  "homework": "Say the five key words for a grown-up and give one more word for each.",
+  "glossary": {
+   "short e": "the vowel in 'egg'",
+   "short u": "the vowel in 'up'",
+   "vowel pair": "two words that differ only by vowel"
+  },
+  "whys": [
+   "Knowing all five short vowels unlocks most early words.",
+   "Telling e and i apart prevents many misreadings."
+  ],
+  "misconception": "If you picked big, say it slowly: b-i-g. The middle sound is short i, not short u.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Egg and up: listen to the very first sound in each.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Short vowels e and u",
+     "lines": [
+      "Short e as in egg",
+      "Short u as in up",
+      "Short e and short i sound close; watch your mouth",
+      "Now we know all five short vowels"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. e: bed, pen, net.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which word has short u: bag, bug or big?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: bug.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked big, say it slowly: b-i-g. The middle sound is short i, not short u.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Five short vowels: apple, egg, itch, octopus, up.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Vowel sound in 'ten'?",
+    "c": [
+     "short e",
+     "short i",
+     "short a"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which word has short u?",
+    "c": [
+     "hat",
+     "hit",
+     "hut"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many short vowels are there?",
+    "c": [
+     "3",
+     "5",
+     "26"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w3s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "RF.K.2d",
+   "RF.1.3b"
+  ],
+  "title": "Reading CVC words",
+  "blurb": "Consonant, vowel, consonant: sound it out, then say it fast.",
+  "intro": "We know letter sounds and short vowels. Let's put them together.",
+  "points": [
+   "CVC means consonant, vowel, consonant",
+   "Touch each letter and say its sound",
+   "Slide the sounds together",
+   "Say the word fast and check it makes sense"
+  ],
+  "examples": [
+   "s-a-t: /s/ /a/ /t/ = sat.",
+   "m-u-d: /m/ /u/ /d/ = mud.",
+   "w-e-b: /w/ /e/ /b/ = web."
+  ],
+  "practice": "Word chain: change one letter at a time (cat, cot, cog, dog, dig) and read each word.",
+  "wrap": "Touch, sound, slide, say.",
+  "homework": "Read ten CVC word cards to a grown-up.",
+  "glossary": {
+   "CVC word": "consonant, vowel, consonant",
+   "slide": "blend sounds smoothly",
+   "decode": "turn letters into a word"
+  },
+  "whys": [
+   "CVC words are the first words most readers decode.",
+   "The same sound-slide works for longer words later."
+  ],
+  "misconception": "If you said 'fix', look at the middle letter again: o says /o/ as in octopus.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "We know letter sounds and short vowels. Let's put them together.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading CVC words",
+     "lines": [
+      "CVC means consonant, vowel, consonant",
+      "Touch each letter and say its sound",
+      "Slide the sounds together",
+      "Say the word fast and check it makes sense"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. s-a-t: /s/ /a/ /t/ = sat.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: f-o-x.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: fox.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'fix', look at the middle letter again: o says /o/ as in octopus.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Touch, sound, slide, say.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: h-u-g",
+    "c": [
+     "hog",
+     "hag",
+     "hug"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Read: b-e-d",
+    "c": [
+     "bad",
+     "bed",
+     "bud"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a CVC word?",
+    "c": [
+     "ship",
+     "stop",
+     "sit"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w3s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "RF.K.3c",
+   "RF.1.3g"
+  ],
+  "title": "High-frequency words",
+  "blurb": "Some common words we learn by heart.",
+  "intro": "The word 'the' shows up in almost every sentence. Let's learn it so it's instant.",
+  "points": [
+   "Some common words don't follow the sound rules",
+   "Spot the tricky part of the word",
+   "Say it, spell it, write it, say it again",
+   "Practice until you read it in one second"
+  ],
+  "examples": [
+   "the: the e doesn't make a short e sound.",
+   "said: ai sounds like short e here.",
+   "was: the a sounds like /u/."
+  ],
+  "practice": "Heart-word routine: mark the tricky part of the, said, was, of, to, you.",
+  "wrap": "Know the tricky part, then practice until it's instant.",
+  "homework": "Find 'the' and 'was' in a book or cereal box and read them out loud.",
+  "glossary": {
+   "high-frequency word": "a word we see very often",
+   "heart word": "a word with a tricky part to learn by heart",
+   "tricky part": "the letters that break the rules"
+  },
+  "whys": [
+   "About half of the words in most texts are high-frequency words.",
+   "Instant words leave brain power for new words."
+  ],
+  "misconception": "If you read 'sayed', that's the trick: ai in 'said' sounds like short e.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The word 'the' shows up in almost every sentence. Let's learn it so it's instant.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "High-frequency words",
+     "lines": [
+      "Some common words don't follow the sound rules",
+      "Spot the tricky part of the word",
+      "Say it, spell it, write it, say it again",
+      "Practice until you read it in one second"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. the: the e doesn't make a short e sound.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: said.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: said, rhymes with 'red'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'sayed', that's the trick: ai in 'said' sounds like short e.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know the tricky part, then practice until it's instant.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a heart word?",
+    "c": [
+     "of",
+     "cat",
+     "sun"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In 'was', the a sounds like",
+    "c": [
+     "/a/ as in apple",
+     "long a",
+     "/u/ as in up"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The best way to learn a heart word is to",
+    "c": [
+     "skip it",
+     "mark the tricky part and practice",
+     "guess it"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w3s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "RF.1.4",
+   "RF.1.3b"
+  ],
+  "title": "Reading our first sentences",
+  "blurb": "Put CVC and heart words into sentences.",
+  "intro": "Now we read whole sentences, like real readers.",
+  "points": [
+   "Point to each word as you read",
+   "Sound out new words; read heart words by sight",
+   "Stop at the period",
+   "Reread the sentence smoothly"
+  ],
+  "examples": [
+   "The cat sat on a mat.",
+   "A big dog had a red bed.",
+   "Was the bug in the cup?"
+  ],
+  "practice": "Read a short decodable story to a partner, then reread it smoothly.",
+  "wrap": "Point, read, and reread smoothly.",
+  "homework": "Read the class story to a grown-up two times.",
+  "glossary": {
+   "sentence": "a complete thought that ends with a period",
+   "decodable text": "text made of words you can sound out",
+   "reread": "read again to sound smooth"
+  },
+  "whys": [
+   "Reading sentences is where sounding out turns into meaning.",
+   "Rereading builds fluency."
+  ],
+  "misconception": "If you read 'The pig is on the mud', point to each word: i-n says 'in'.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Now we read whole sentences, like real readers.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading our first sentences",
+     "lines": [
+      "Point to each word as you read",
+      "Sound out new words; read heart words by sight",
+      "Stop at the period",
+      "Reread the sentence smoothly"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The cat sat on a mat.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: The pig is in the mud.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The pig is in the mud.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'The pig is on the mud', point to each word: i-n says 'in'.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Point, read, and reread smoothly.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: 'Sam has a hat.' Who has a hat?",
+    "c": [
+     "the dog",
+     "Sam",
+     "a cat"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What do you do at a period?",
+    "c": [
+     "Ask a question",
+     "Stop briefly",
+     "Keep going"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read: 'The sun is hot.' What is hot?",
+    "c": [
+     "the bed",
+     "the sun",
+     "the cup"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w4s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "RF.1.3a"
+  ],
+  "title": "Digraphs sh, ch, th, wh, ck",
+  "blurb": "Two letters, one sound.",
+  "intro": "Say 'ship'. How many sounds did you hear at the start?",
+  "points": [
+   "A digraph is two letters that make one sound",
+   "sh as in ship, ch as in chip",
+   "th as in thin or this, wh as in when",
+   "ck comes at the end after a short vowel: duck"
+  ],
+  "examples": [
+   "sh-i-p: 3 sounds, 4 letters.",
+   "ch-o-p = chop; th-i-n = thin.",
+   "d-u-ck = duck; wh-e-n = when."
+  ],
+  "practice": "Digraph hunt: underline digraphs in a short passage and read each word.",
+  "wrap": "Two letters, one sound.",
+  "homework": "Find three things at home with sh or ch in their names.",
+  "glossary": {
+   "digraph": "two letters, one sound",
+   "ck": "the /k/ sound at the end of a short-vowel word",
+   "th": "the sound in 'thin' or 'this'"
+  },
+  "whys": [
+   "Digraphs are everywhere: the, that, this, she, check.",
+   "Reading them as one sound makes words click."
+  ],
+  "misconception": "If you said 's-h-op', the s and h aren't separate here. Together they make one sound: /sh/.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'ship'. How many sounds did you hear at the start?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Digraphs sh, ch, th, wh, ck",
+     "lines": [
+      "A digraph is two letters that make one sound",
+      "sh as in ship, ch as in chip",
+      "th as in thin or this, wh as in when",
+      "ck comes at the end after a short vowel: duck"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. sh-i-p: 3 sounds, 4 letters.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: shop.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: shop: /sh/ /o/ /p/.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 's-h-op', the s and h aren't separate here. Together they make one sound: /sh/.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Two letters, one sound.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many sounds in 'chin'?",
+    "c": [
+     "5",
+     "3",
+     "4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which word has a digraph?",
+    "c": [
+     "top",
+     "that",
+     "tap"
+    ],
+    "a": 1
+   },
+   {
+    "q": "ck usually comes",
+    "c": [
+     "after a long vowel",
+     "at the end after a short vowel",
+     "at the start"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w4s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "RF.1.3b",
+   "RF.1.2b"
+  ],
+  "title": "Beginning blends",
+  "blurb": "Two consonants, two sounds, said quickly.",
+  "intro": "Say 'frog'. Can you hear both /f/ and /r/ at the start?",
+  "points": [
+   "A blend is two or three consonants where you hear each sound",
+   "Common starts: bl, cl, fl, gr, tr, st, sp, sn",
+   "Say each sound, then slide them together",
+   "Blends are different from digraphs: you hear both sounds"
+  ],
+  "examples": [
+   "f-r-o-g = frog.",
+   "s-t-o-p = stop.",
+   "c-l-a-p = clap."
+  ],
+  "practice": "Blend builder: add bl, cr, sl or st to -ip, -ap and -op and read each real word.",
+  "wrap": "Hear every sound in a blend.",
+  "homework": "Read: flag, trip, snap, grin, plum.",
+  "glossary": {
+   "blend": "consonants where you hear each sound",
+   "cluster": "another name for a blend",
+   "start blend": "a blend at the beginning of a word"
+  },
+  "whys": [
+   "Many common words start with blends.",
+   "Hearing both sounds stops misreads like 'fog' for 'frog'."
+  ],
+  "misconception": "If you read 'sip', look again: there's an l right after the s. Slide /s/ /l/ together.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'frog'. Can you hear both /f/ and /r/ at the start?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Beginning blends",
+     "lines": [
+      "A blend is two or three consonants where you hear each sound",
+      "Common starts: bl, cl, fl, gr, tr, st, sp, sn",
+      "Say each sound, then slide them together",
+      "Blends are different from digraphs: you hear both sounds"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. f-r-o-g = frog.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: slip.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: slip.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'sip', look again: there's an l right after the s. Slide /s/ /l/ together.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Hear every sound in a blend.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: drum",
+    "c": [
+     "rum",
+     "drum",
+     "dum"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which starts with a blend?",
+    "c": [
+     "shin",
+     "pin",
+     "spin"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many sounds in 'flat'?",
+    "c": [
+     "5",
+     "3",
+     "4"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w4s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "RF.1.3b"
+  ],
+  "title": "Ending blends",
+  "blurb": "Blends at the end: -st, -mp, -nd, -nk, -lt.",
+  "intro": "Say 'jump'. What two sounds do you hear at the end?",
+  "points": [
+   "Ending blends: -st, -mp, -nd, -lt, -sk, -ft",
+   "Say every sound to the end of the word",
+   "-nk and -ng make a nasal sound: think, ring",
+   "Some words have blends at both ends: stamp"
+  ],
+  "examples": [
+   "j-u-m-p = jump.",
+   "h-a-n-d = hand.",
+   "s-t-a-m-p = stamp: 5 sounds."
+  ],
+  "practice": "Read a word list with ending blends, then sort by ending.",
+  "wrap": "Say every sound all the way to the end.",
+  "homework": "Read: last, belt, sink, gift, pond.",
+  "glossary": {
+   "ending blend": "a blend at the end of a word",
+   "nasal": "a sound that comes through the nose",
+   "word ending": "the last sounds in a word"
+  },
+  "whys": [
+   "Dropping the last sound changes the word: band becomes ban.",
+   "Careful endings make spelling easier too."
+  ],
+  "misconception": "If you read 'crip', run your finger all the way to the end: there's an s before the p.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'jump'. What two sounds do you hear at the end?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ending blends",
+     "lines": [
+      "Ending blends: -st, -mp, -nd, -lt, -sk, -ft",
+      "Say every sound to the end of the word",
+      "-nk and -ng make a nasal sound: think, ring",
+      "Some words have blends at both ends: stamp"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. j-u-m-p = jump.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: crisp.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: crisp: /k/ /r/ /i/ /s/ /p/.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'crip', run your finger all the way to the end: there's an s before the p.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Say every sound all the way to the end.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: tent",
+    "c": [
+     "tent",
+     "ten",
+     "tet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which word ends with a blend?",
+    "c": [
+     "mill",
+     "miss",
+     "milk"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many sounds in 'stamp'?",
+    "c": [
+     "6",
+     "4",
+     "5"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w5s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "RF.1.3c",
+   "RF.2.3a"
+  ],
+  "title": "Silent e makes the vowel long",
+  "blurb": "cap becomes cape; kit becomes kite.",
+  "intro": "Watch what one silent letter does: cap... cape.",
+  "points": [
+   "A vowel, a consonant, then e at the end",
+   "The e is silent",
+   "It makes the first vowel say its name",
+   "a_e, i_e, o_e, u_e, and sometimes e_e"
+  ],
+  "examples": [
+   "cap to cape; kit to kite.",
+   "hop to hope; cub to cube.",
+   "made, bike, rope, mule."
+  ],
+  "practice": "Magic e cards: slide an e onto short-vowel words and read both.",
+  "wrap": "Silent e makes the vowel say its name.",
+  "homework": "Read: tap, tape, pin, pine, not, note.",
+  "glossary": {
+   "silent e": "an e you don't say",
+   "long vowel": "a vowel that says its name",
+   "vowel name": "a, e, i, o, u said like the letter"
+  },
+  "whys": [
+   "Silent e appears in many common words.",
+   "It changes the meaning: hop and hope are different words."
+  ],
+  "misconception": "If you read 'pin', check the end: there's a silent e, so the i says its name.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Watch what one silent letter does: cap... cape.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Silent e makes the vowel long",
+     "lines": [
+      "A vowel, a consonant, then e at the end",
+      "The e is silent",
+      "It makes the first vowel say its name",
+      "a_e, i_e, o_e, u_e, and sometimes e_e"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. cap to cape; kit to kite.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: pine.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: pine, with a long i.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'pin', check the end: there's a silent e, so the i says its name.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Silent e makes the vowel say its name.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: robe",
+    "c": [
+     "rub",
+     "rob",
+     "robe with a long o"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Add e to 'tub'. New word?",
+    "c": [
+     "tube with short u",
+     "tube",
+     "tab"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In 'hike', the i is",
+    "c": [
+     "long",
+     "short"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w5s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "RF.1.3c",
+   "RF.2.3b"
+  ],
+  "title": "Vowel teams ai, ay, ee, ea",
+  "blurb": "When two vowels go walking, often the first says its name.",
+  "intro": "Rain and play both have a long a. Let's see how they're spelled.",
+  "points": [
+   "A vowel team is two letters that spell one vowel sound",
+   "ai in the middle (rain), ay at the end (play)",
+   "ee and ea usually spell long e (feet, read)",
+   "ea sometimes says short e (head): try both"
+  ],
+  "examples": [
+   "r-ai-n = rain; d-ay = day.",
+   "f-ee-t = feet; s-ea-t = seat.",
+   "br-ea-d = bread: the other ea sound."
+  ],
+  "practice": "Sort words by vowel team, then read a short passage with them.",
+  "wrap": "Two letters, one vowel sound.",
+  "homework": "Read: wait, stay, green, beach, head.",
+  "glossary": {
+   "vowel team": "two letters, one vowel sound",
+   "long a": "the a in 'rain'",
+   "long e": "the e in 'feet'"
+  },
+  "whys": [
+   "Vowel teams are the most common long-vowel spellings.",
+   "Knowing two choices for ea helps you self-correct."
+  ],
+  "misconception": "If you read 'tran', look at the vowel team: ai says long a.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Rain and play both have a long a. Let's see how they're spelled.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Vowel teams ai, ay, ee, ea",
+     "lines": [
+      "A vowel team is two letters that spell one vowel sound",
+      "ai in the middle (rain), ay at the end (play)",
+      "ee and ea usually spell long e (feet, read)",
+      "ea sometimes says short e (head): try both"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. r-ai-n = rain; d-ay = day.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: train.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: train, with a long a.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'tran', look at the vowel team: ai says long a.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Two letters, one vowel sound.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: sheep",
+    "c": [
+     "ship",
+     "sheep with a long e",
+     "shep"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which spells long a at the end of a word?",
+    "c": [
+     "ea",
+     "ay",
+     "ai"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In 'bread', ea says",
+    "c": [
+     "long e",
+     "long a",
+     "short e"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w5s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "RF.2.3b"
+  ],
+  "title": "Vowel teams oa, ow, igh, ie",
+  "blurb": "More long vowel spellings for o and i.",
+  "intro": "Boat, snow, night, pie: what long vowels do you hear?",
+  "points": [
+   "oa and ow can spell long o: boat, snow",
+   "igh spells long i: night",
+   "ie can spell long i: pie",
+   "ow can also say /ow/ as in cow: try both"
+  ],
+  "examples": [
+   "b-oa-t = boat; sn-ow = snow.",
+   "n-igh-t = night; l-igh-t = light.",
+   "p-ie = pie; t-ie = tie."
+  ],
+  "practice": "Read a word list, then write each word under long o or long i.",
+  "wrap": "Learn the team; try the other sound if a word doesn't make sense.",
+  "homework": "Read: road, grow, bright, lie, coat.",
+  "glossary": {
+   "igh": "three letters that spell long i",
+   "oa": "long o in the middle of a word",
+   "flexible": "try the other sound if it doesn't fit"
+  },
+  "whys": [
+   "These teams show up in common words like light and know.",
+   "Being flexible helps with tricky spellings."
+  ],
+  "misconception": "If you tried to say the g and h, they're silent here. igh together says long i.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Boat, snow, night, pie: what long vowels do you hear?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Vowel teams oa, ow, igh, ie",
+     "lines": [
+      "oa and ow can spell long o: boat, snow",
+      "igh spells long i: night",
+      "ie can spell long i: pie",
+      "ow can also say /ow/ as in cow: try both"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. b-oa-t = boat; sn-ow = snow.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: sight.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: sight, with a long i.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you tried to say the g and h, they're silent here. igh together says long i.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Learn the team; try the other sound if a word doesn't make sense.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: soap",
+    "c": [
+     "soap with a long o",
+     "sop",
+     "soup"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which letters spell long i in 'high'?",
+    "c": [
+     "gh",
+     "igh",
+     "hi"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'ow' in 'cow' sounds like",
+    "c": [
+     "long o",
+     "short o",
+     "/ow/ as in ouch"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w6s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "RF.2.3b"
+  ],
+  "title": "Bossy r: ar, or, er, ir, ur",
+  "blurb": "When r follows a vowel, it changes the sound.",
+  "intro": "Car, fork, her, bird, turn: the r is bossing the vowel around.",
+  "points": [
+   "ar as in car",
+   "or as in fork",
+   "er, ir and ur all say /er/: her, bird, turn",
+   "Read the vowel and r together as one chunk"
+  ],
+  "examples": [
+   "f-ar-m = farm; st-ar = star.",
+   "c-or-n = corn.",
+   "h-er, b-ir-d, t-ur-n all have /er/."
+  ],
+  "practice": "Bossy-r sort: ar, or or /er/. Read each word in a sentence.",
+  "wrap": "Read the vowel and r as one chunk.",
+  "homework": "Read: park, short, fern, shirt, burn.",
+  "glossary": {
+   "r-controlled vowel": "a vowel changed by the r after it",
+   "chunk": "letters read together",
+   "bossy r": "the r that changes the vowel"
+  },
+  "whys": [
+   "Bossy-r words are very common.",
+   "Reading the chunk stops misreads like 'cat' for 'cart'."
+  ],
+  "misconception": "If you read 'spot', check after the o: there's an r. Read 'or' together.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Car, fork, her, bird, turn: the r is bossing the vowel around.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Bossy r: ar, or, er, ir, ur",
+     "lines": [
+      "ar as in car",
+      "or as in fork",
+      "er, ir and ur all say /er/: her, bird, turn",
+      "Read the vowel and r together as one chunk"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. f-ar-m = farm; st-ar = star.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: sport.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: sport.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'spot', check after the o: there's an r. Read 'or' together.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read the vowel and r as one chunk.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: dark",
+    "c": [
+     "dirk",
+     "dark",
+     "dack"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which spellings make the same sound?",
+    "c": [
+     "er, ir, ur",
+     "ar, or, ur",
+     "ar, er, or"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Read: storm",
+    "c": [
+     "storm",
+     "stem",
+     "stom"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w6s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "RF.2.3b"
+  ],
+  "title": "Sliding vowels: oi, oy, ou, ow",
+  "blurb": "Diphthongs glide from one sound to another.",
+  "intro": "Say 'boy' slowly. Can you feel your mouth slide?",
+  "points": [
+   "oi in the middle (coin), oy at the end (boy)",
+   "ou in the middle (out), ow at the end or before n, l (cow, town)",
+   "Your mouth moves during the sound",
+   "ow can also be long o: try both"
+  ],
+  "examples": [
+   "c-oi-n = coin; t-oy = toy.",
+   "c-l-ou-d = cloud; c-ow = cow.",
+   "d-ow-n = down."
+  ],
+  "practice": "Read a short passage and highlight oi, oy, ou and ow words.",
+  "wrap": "Feel the slide, and pick the spelling by position.",
+  "homework": "Read: point, enjoy, shout, crown.",
+  "glossary": {
+   "diphthong": "a vowel sound that slides",
+   "position": "where letters sit in a word",
+   "glide": "move smoothly from one sound to another"
+  },
+  "whys": [
+   "Words like out, about and now are everywhere.",
+   "Position rules help with spelling."
+  ],
+  "misconception": "If you read 'nose', look for the team: oi says /oi/ as in coin.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'boy' slowly. Can you feel your mouth slide?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sliding vowels: oi, oy, ou, ow",
+     "lines": [
+      "oi in the middle (coin), oy at the end (boy)",
+      "ou in the middle (out), ow at the end or before n, l (cow, town)",
+      "Your mouth moves during the sound",
+      "ow can also be long o: try both"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. c-oi-n = coin; t-oy = toy.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: noise.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: noise.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'nose', look for the team: oi says /oi/ as in coin.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Feel the slide, and pick the spelling by position.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read: house",
+    "c": [
+     "house",
+     "hose",
+     "hus"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which spelling usually comes at the end of a word?",
+    "c": [
+     "oy",
+     "oi"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Read: brown",
+    "c": [
+     "brown",
+     "brawn",
+     "bran"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w6s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "RF.1.3f",
+   "RF.2.3d"
+  ],
+  "title": "Endings -s, -es, -ed, -ing",
+  "blurb": "Find the base word, then add the ending.",
+  "intro": "Jump, jumps, jumped, jumping: same word, different endings.",
+  "points": [
+   "Cover the ending and read the base word first",
+   "-s and -es mean more than one, or 'he does it'",
+   "-ed can sound like /t/, /d/ or /ed/",
+   "-ing means it's happening"
+  ],
+  "examples": [
+   "jumped = jump + /t/; played = play + /d/; landed = land + /ed/.",
+   "boxes = box + es.",
+   "running = run + n + ing: double the last letter after a short vowel."
+  ],
+  "practice": "Ending sort: sort -ed words by sound, then read a passage with endings.",
+  "wrap": "Base word first, then the ending.",
+  "homework": "Read: wishes, helped, needed, hopping.",
+  "glossary": {
+   "base word": "the word without endings",
+   "ending": "letters added to the end",
+   "suffix": "a word part added to the end"
+  },
+  "whys": [
+   "Endings change meaning and time: walk, walked.",
+   "Spotting the base word makes long words short."
+  ],
+  "misconception": "If you said /t/, listen: after a t or d sound, -ed adds a whole syllable: want-ed.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Jump, jumps, jumped, jumping: same word, different endings.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Endings -s, -es, -ed, -ing",
+     "lines": [
+      "Cover the ending and read the base word first",
+      "-s and -es mean more than one, or 'he does it'",
+      "-ed can sound like /t/, /d/ or /ed/",
+      "-ing means it's happening"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. jumped = jump + /t/; played = play + /d/; landed = land + /ed/.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: wanted. How does -ed sound?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: wanted, -ed sounds like /ed/.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said /t/, listen: after a t or d sound, -ed adds a whole syllable: want-ed.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Base word first, then the ending.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In 'kicked', -ed sounds like",
+    "c": [
+     "/t/",
+     "/d/",
+     "/ed/"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Base word of 'sitting'?",
+    "c": [
+     "sitting",
+     "sit",
+     "sitt"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read: dishes",
+    "c": [
+     "dishs",
+     "dish",
+     "dishes"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w7s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "RF.1.3d",
+   "RF.1.3e",
+   "RF.2.3c"
+  ],
+  "title": "Two-syllable words",
+  "blurb": "Split between the consonants, read each part.",
+  "intro": "Rabbit looks long, but it's just two small words: rab-bit.",
+  "points": [
+   "Every syllable has one vowel sound",
+   "Two consonants between vowels: split between them (rab-bit)",
+   "Closed syllables end in a consonant and have a short vowel",
+   "Read each part, then blend them"
+  ],
+  "examples": [
+   "nap-kin = napkin.",
+   "sun-set = sunset.",
+   "muf-fin = muffin."
+  ],
+  "practice": "Split ten two-syllable words with a pencil line, read each part, then the word.",
+  "wrap": "Find the vowels, split, read the parts.",
+  "homework": "Read: basket, picnic, tablet, insect.",
+  "glossary": {
+   "closed syllable": "ends in a consonant, short vowel",
+   "split": "divide a word into syllables",
+   "vowel sound": "the heart of every syllable"
+  },
+  "whys": [
+   "Most long words are built from short syllables.",
+   "Splitting turns a hard word into two easy ones."
+  ],
+  "misconception": "If you got stuck, find the two vowels first, then split between the b and l: prob-lem.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Rabbit looks long, but it's just two small words: rab-bit.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Two-syllable words",
+     "lines": [
+      "Every syllable has one vowel sound",
+      "Two consonants between vowels: split between them (rab-bit)",
+      "Closed syllables end in a consonant and have a short vowel",
+      "Read each part, then blend them"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. nap-kin = napkin.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: problem.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: prob-lem: problem.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got stuck, find the two vowels first, then split between the b and l: prob-lem.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Find the vowels, split, read the parts.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Split 'kitten'",
+    "c": [
+     "ki-tten",
+     "kitt-en",
+     "kit-ten"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many vowel sounds in 'sunset'?",
+    "c": [
+     "2",
+     "3",
+     "1"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Read: contest",
+    "c": [
+     "cont-est",
+     "con-test",
+     "co-ntest"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w7s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "RF.2.3d",
+   "RF.3.3a"
+  ],
+  "title": "Prefixes un-, re-, dis-, pre-",
+  "blurb": "A prefix at the start changes the meaning.",
+  "intro": "Happy and unhappy: what did 'un' do?",
+  "points": [
+   "A prefix is a word part at the start",
+   "un- means not",
+   "re- means again; pre- means before",
+   "dis- means not or the opposite"
+  ],
+  "examples": [
+   "unlock = not locked, or opposite of lock.",
+   "redo = do again; preheat = heat before.",
+   "dislike = not like."
+  ],
+  "practice": "Prefix builder: add prefixes to base words, read them and say the meaning.",
+  "wrap": "Read the prefix, read the base, put the meaning together.",
+  "homework": "Read and explain: unsafe, rewrite, disagree, preview.",
+  "glossary": {
+   "prefix": "a word part at the start",
+   "un-": "not",
+   "re-": "again"
+  },
+  "whys": [
+   "Prefixes help you read and understand new words.",
+   "One prefix unlocks hundreds of words."
+  ],
+  "misconception": "If you said 'not fill', that's un-. Re- means again.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Happy and unhappy: what did 'un' do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Prefixes un-, re-, dis-, pre-",
+     "lines": [
+      "A prefix is a word part at the start",
+      "un- means not",
+      "re- means again; pre- means before",
+      "dis- means not or the opposite"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. unlock = not locked, or opposite of lock.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read and explain: refill.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: refill: fill again.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'not fill', that's un-. Re- means again.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read the prefix, read the base, put the meaning together.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'unkind' means",
+    "c": [
+     "kind again",
+     "very kind",
+     "not kind"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'reread' means",
+    "c": [
+     "not read",
+     "read before",
+     "read again"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which prefix means before?",
+    "c": [
+     "un-",
+     "pre-",
+     "dis-"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w7s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "RF.2.3d",
+   "RF.3.3a",
+   "RF.3.3b"
+  ],
+  "title": "Suffixes -ful, -less, -ly, -er, -able",
+  "blurb": "A suffix at the end changes the meaning or the job of a word.",
+  "intro": "Help, helpful, helpless: same base, different meaning.",
+  "points": [
+   "A suffix is a word part at the end",
+   "-ful means full of; -less means without",
+   "-ly often means in that way: slowly",
+   "-er can mean a person who (teacher); -able means can be (readable)"
+  ],
+  "examples": [
+   "hopeful = full of hope; hopeless = without hope.",
+   "quickly = in a quick way.",
+   "painter = a person who paints; washable = can be washed."
+  ],
+  "practice": "Suffix sort, then use four suffix words in your own sentences.",
+  "wrap": "Base word plus suffix gives the new meaning.",
+  "homework": "Read and explain: careful, fearless, softly, singer.",
+  "glossary": {
+   "suffix": "a word part at the end",
+   "-ful": "full of",
+   "-less": "without"
+  },
+  "whys": [
+   "Suffixes change word meaning and use.",
+   "Spotting them shrinks long words."
+  ],
+  "misconception": "If you said 'without thanks', that's -less. -ful means full of.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Help, helpful, helpless: same base, different meaning.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Suffixes -ful, -less, -ly, -er, -able",
+     "lines": [
+      "A suffix is a word part at the end",
+      "-ful means full of; -less means without",
+      "-ly often means in that way: slowly",
+      "-er can mean a person who (teacher); -able means can be (readable)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. hopeful = full of hope; hopeless = without hope.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read and explain: thankful.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: thankful: full of thanks.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'without thanks', that's -less. -ful means full of.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Base word plus suffix gives the new meaning.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'painless' means",
+    "c": [
+     "full of pain",
+     "pain again",
+     "without pain"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A 'farmer' is",
+    "c": [
+     "a farm",
+     "farming again",
+     "a person who farms"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'loudly' tells",
+    "c": [
+     "when it happened",
+     "how something was done",
+     "who did it"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w8s1",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "RF.3.3c"
+  ],
+  "title": "Reading long words",
+  "blurb": "Prefix, base, suffix; then split what's left.",
+  "intro": "Uncomfortable looks scary. Let's take it apart.",
+  "points": [
+   "Circle prefixes and suffixes first",
+   "Find the vowels in what is left",
+   "Split into syllables and read each part",
+   "Put it back together and check it's a real word"
+  ],
+  "examples": [
+   "un-com-fort-able = uncomfortable.",
+   "re-fresh-ment = refreshment.",
+   "in-vent-or = inventor."
+  ],
+  "practice": "Read a list of 3- and 4-syllable words using the steps; time yourself on the second try.",
+  "wrap": "Peel off the parts, read the pieces, put it back.",
+  "homework": "Read: disagreement, playfully, rebuilding, transportation.",
+  "glossary": {
+   "multisyllable": "having many syllables",
+   "word part": "a prefix, base or suffix",
+   "check": "ask if it's a real word that fits"
+  },
+  "whys": [
+   "Grade-level texts are full of long words.",
+   "A step plan beats guessing."
+  ],
+  "misconception": "If you guessed 'unbelieve', you dropped the suffix. Run your finger to the end: -able.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Uncomfortable looks scary. Let's take it apart.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading long words",
+     "lines": [
+      "Circle prefixes and suffixes first",
+      "Find the vowels in what is left",
+      "Split into syllables and read each part",
+      "Put it back together and check it's a real word"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. un-com-fort-able = uncomfortable.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: unbelievable.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: un-be-liev-able: unbelievable.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you guessed 'unbelieve', you dropped the suffix. Run your finger to the end: -able.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Peel off the parts, read the pieces, put it back.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First step with a long word?",
+    "c": [
+     "Guess from the first letter",
+     "Skip it",
+     "Circle the prefix and suffix"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Split 'reporter'",
+    "c": [
+     "re-port-er",
+     "rep-or-ter",
+     "repo-rter"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Read: helplessly",
+    "c": [
+     "help-less-ly",
+     "help-ly",
+     "helps"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w8s2",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "RF.2.3e",
+   "RF.2.3f",
+   "RF.3.3d"
+  ],
+  "title": "Irregular words",
+  "blurb": "Learn the tricky part, read the rest by sound.",
+  "intro": "Why is 'friend' not 'fryend'?",
+  "points": [
+   "Irregular words have a part that breaks the usual pattern",
+   "Most of the word still follows the rules",
+   "Mark the tricky part and learn it by heart",
+   "Common ones: friend, people, because, could, would, should"
+  ],
+  "examples": [
+   "friend: the ie says short e.",
+   "could, would, should: the oul says /oo/ as in book, and the l is silent.",
+   "because: the au says /u/."
+  ],
+  "practice": "Heart-word practice with eight new words, then find them in a passage.",
+  "wrap": "Most of the word is regular; learn the tricky part.",
+  "homework": "Write and read: friend, people, because, would.",
+  "glossary": {
+   "irregular word": "a word that breaks the usual pattern",
+   "silent letter": "a letter you don't say",
+   "heart word": "learned by heart"
+  },
+  "whys": [
+   "The most common words are often irregular.",
+   "Knowing them by sight keeps reading smooth."
+  ],
+  "misconception": "If you said 'pee-o-ple', the eo is the tricky part. It says long e: peo-ple.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why is 'friend' not 'fryend'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Irregular words",
+     "lines": [
+      "Irregular words have a part that breaks the usual pattern",
+      "Most of the word still follows the rules",
+      "Mark the tricky part and learn it by heart",
+      "Common ones: friend, people, because, could, would, should"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. friend: the ie says short e.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: people.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: people.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'pee-o-ple', the eo is the tricky part. It says long e: peo-ple.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Most of the word is regular; learn the tricky part.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The tricky part of 'said' is",
+    "c": [
+     "ai",
+     "s",
+     "d"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which letter is silent in 'could'?",
+    "c": [
+     "d",
+     "l",
+     "c"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read: friend",
+    "c": [
+     "friend",
+     "fried",
+     "fiend"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e1-w8s3",
+  "subject": "ela",
+  "grades": "K-3, and any older non-decoder",
+  "band": 0,
+  "module": "E1",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "RF.2.4",
+   "RF.3.4c",
+   "RF.3.4a"
+  ],
+  "title": "Reading with accuracy and fixing mistakes",
+  "blurb": "Read, check that it makes sense, and fix it if it doesn't.",
+  "intro": "Good readers make mistakes too. The trick is catching them.",
+  "points": [
+   "Read the passage once carefully",
+   "Ask: does that make sense? Does it look right?",
+   "Go back and reread when it doesn't",
+   "Read it again to sound smooth, like talking"
+  ],
+  "examples": [
+   "You read 'The horse ran in the feld.' Feld isn't a word; look again: field.",
+   "You read 'She went home' for 'She went to her home.' Point word by word.",
+   "Second reading: smoother, with expression."
+  ],
+  "practice": "Partner reading: read, partner marks misses, fix them, reread for smoothness.",
+  "wrap": "Check, fix, reread.",
+  "homework": "Read a page to a grown-up twice. Did it sound smoother the second time?",
+  "glossary": {
+   "accuracy": "reading words correctly",
+   "self-correct": "fix your own mistake",
+   "fluency": "reading smoothly with expression"
+  },
+  "whys": [
+   "Self-correcting is what strong readers do.",
+   "Accuracy and fluency hand you back to grade-level reading."
+  ],
+  "misconception": "If you'd keep going, remember: if it doesn't make sense, go back. A quick fix keeps the story clear.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Good readers make mistakes too. The trick is catching them.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading with accuracy and fixing mistakes",
+     "lines": [
+      "Read the passage once carefully",
+      "Ask: does that make sense? Does it look right?",
+      "Go back and reread when it doesn't",
+      "Read it again to sound smooth, like talking"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. You read 'The horse ran in the feld.' Feld isn't a word; look again: field.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. You read 'The boy rode his bike to the shop' as 'The boy rode his bake to the shop.' What do you do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Stop, see that 'bake' doesn't make sense, look at the i_e and fix it: bike.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd keep going, remember: if it doesn't make sense, go back. A quick fix keeps the story clear.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Check, fix, reread.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A word you read doesn't make sense. You should",
+    "c": [
+     "close the book",
+     "go back and look again",
+     "keep going"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why reread a passage?",
+    "c": [
+     "To skip words",
+     "To read more smoothly",
+     "To read slower each time"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Reading smoothly with expression is called",
+    "c": [
+     "rhyming",
+     "fluency",
+     "spelling"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

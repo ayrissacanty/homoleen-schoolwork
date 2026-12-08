@@ -89,12 +89,43 @@ for (const g of GRADES) {
   }
 }
 
+// gap modules (curriculum/gap-modules.json): every listed lesson exists, belongs to the module and is in session order
+const gapDoc = read("curriculum/gap-modules.json");
+let gapWritten = 0;
+for (const m of gapDoc.modules) {
+  if (!m.lessons?.length) continue;
+  gapWritten++;
+  const where = `gap module ${m.id}`;
+  if (m.lessons.length !== m.weeks * m.sessionsPerWeek) err(`${where}: ${m.lessons.length} lessons for ${m.weeks} weeks x ${m.sessionsPerWeek} sessions`);
+  if (!Array.isArray(m.weekPlan) || m.weekPlan.length !== m.weeks) err(`${where}: needs a week plan with ${m.weeks} lines`);
+  if (!m.preCheck?.length || m.preCheck.length < 5) err(`${where}: needs a pre-check of 5 to 8 items`);
+  if (!m.checkpoint?.items?.length) err(`${where}: missing checkpoint`);
+  for (const q of [...(m.preCheck || []), ...(m.checkpoint?.items || [])]) if (!q.q || !Array.isArray(q.c) || !(q.a >= 0 && q.a < q.c.length)) err(`${where}: bad check item ${JSON.stringify(q).slice(0, 80)}`);
+  for (const q of m.preCheck || []) if (!m.lessons.includes(q.lesson)) err(`${where}: pre-check item points to ${q.lesson}, not in the module`);
+  m.lessons.forEach((id, i) => {
+    const l = lessons.get(id);
+    if (!l) return err(`${where}: lesson ${id} does not exist`);
+    if (l.module !== m.id) err(`${where}: lesson ${id} names module ${l.module}`);
+    if (used.has(id)) err(`${where}: lesson ${id} is also placed in a grade unit`);
+    const want = `gap-${m.id.toLowerCase()}-w${Math.floor(i / m.sessionsPerWeek) + 1}s${(i % m.sessionsPerWeek) + 1}`;
+    if (id !== want) err(`${where}: lesson ${i + 1} is ${id}, expected ${want}`);
+    if (!l.examples?.length || l.examples.length < 2) err(`${where} ${id}: needs at least 2 examples`);
+    if (!Array.isArray(l.script) || l.script.length < 5) err(`${where} ${id}: needs a script of at least 5 steps`);
+    if (!l.script?.some((s) => s.board) || !l.script?.some((s) => s.ask)) err(`${where} ${id}: script needs a board step and an ask step`);
+    if (!Array.isArray(l.quiz) || l.quiz.length < 2) err(`${where} ${id}: needs at least 2 exit-ticket questions`);
+    for (const q of l.quiz || []) if (!q.q || !Array.isArray(q.c) || !(q.a >= 0 && q.a < q.c.length)) err(`${where} ${id}: bad quiz question`);
+  });
+}
+for (const l of lessons.values()) if (l.file.startsWith("gap-") && !gapDoc.modules.some((m) => m.lessons?.includes(l.id))) err(`${l.file} ${l.id}: lesson is not listed in its gap module`);
+
 const unusedNew = [...lessons.values()].filter((l) => l.file.startsWith("grade-") && !used.has(l.id));
 for (const l of unusedNew) err(`${l.file} ${l.id}: lesson is not listed in any unit`);
 
-const imported = [...lessons.values()].filter((l) => !l.file.startsWith("grade-"));
-console.log(`${GRADES.length} grades, ${units} units, ${lessons.size} lessons (${lessons.size - imported.length} written for units, ${imported.length} imported, ${imported.filter((l) => used.has(l.id)).length} of them placed in units)`);
+const imported = [...lessons.values()].filter((l) => !l.file.startsWith("grade-") && !l.file.startsWith("gap-"));
+const gapLessons = [...lessons.values()].filter((l) => l.file.startsWith("gap-")).length;
+console.log(`${GRADES.length} grades, ${units} units, ${lessons.size} lessons (${lessons.size - imported.length - gapLessons} written for units, ${gapLessons} for gap modules, ${imported.length} imported, ${imported.filter((l) => used.has(l.id)).length} of them placed in units)`);
 const missingTotal = Object.values(dailyMissing).reduce((a, b) => a + b, 0);
+console.log(`gap modules: ${gapWritten} of ${gapDoc.modules.length} have lessons`);
 console.log(`daily lessons: ${daily.size} written, ${missingTotal} still to write (${units * 36} in all)`);
 if (missingTotal) {
   const done = Object.keys(dailyMissing);
