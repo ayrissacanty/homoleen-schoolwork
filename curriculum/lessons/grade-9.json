@@ -1,0 +1,2277 @@
+[
+ {
+  "id": "g9-math-q1-l1",
+  "subject": "math",
+  "title": "Solving multi-step equations",
+  "blurb": "Undo operations in reverse order to find the unknown.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-math-q1",
+  "standards": [
+   "A-SSE.1",
+   "A-CED.1–4",
+   "A-REI.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra I",
+  "intro": "Good morning, algebra crew. An equation is a promise that two sides are equal, and today we learn to keep that promise while we unwrap the unknown. By the end you will solve equations with several steps and check every answer.",
+  "points": [
+   "An equation says two expressions have the same value",
+   "Whatever you do to one side, you must do to the other side",
+   "Simplify each side first: distribute, then combine like terms",
+   "Collect the variable on one side, then undo addition or subtraction before multiplication or division",
+   "Check by substituting your answer into the original equation"
+  ],
+  "examples": [
+   "3x + 5 = 20: subtract 5 to get 3x = 15, divide by 3 to get x = 5. Check: 3(5) + 5 = 20.",
+   "2(x - 4) = 10: distribute to get 2x - 8 = 10, add 8 to get 2x = 18, so x = 9.",
+   "5x - 7 = 2x + 8: subtract 2x to get 3x - 7 = 8, add 7 to get 3x = 15, so x = 5."
+  ],
+  "wrap": "Simplify, collect the variable, undo the operations in reverse order, and always check by substituting.",
+  "homework": "Solve these and check each one: 4x + 3 = 27, 3(x + 2) = 21, and 7x - 4 = 3x + 12. Then write a word problem that the equation 2x + 10 = 30 could model.",
+  "glossary": {
+   "equation": "A statement that two expressions are equal.",
+   "variable": "A letter that stands for an unknown number.",
+   "coefficient": "The number multiplying a variable, like the 3 in 3x.",
+   "constant": "A term with no variable, like the 5 in 3x + 5.",
+   "like terms": "Terms with the same variable raised to the same power.",
+   "inverse operation": "The operation that undoes another, like subtraction undoes addition."
+  },
+  "whys": [
+   "We do the same thing to both sides so the equation stays balanced and true.",
+   "We undo addition and subtraction first because they were the last things done to the variable.",
+   "Checking catches small slips, like a sign error, before they cost points."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Picture a balance scale with a mystery bag on one side. How could we find what is in the bag without opening it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly: take the same amount off both sides until the bag is alone. That is all solving an equation is.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The rules of balance",
+     "lines": [
+      "Same move on both sides",
+      "Simplify each side first",
+      "Undo + and - before x and /",
+      "Check your answer"
+     ]
+    }
+   },
+   {
+    "say": "Let's solve 3x plus 5 equals 20. Subtract 5 from both sides, and we get 3x equals 15. Divide by 3, and x equals 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Variables on both sides",
+     "lines": [
+      "5x - 7 = 2x + 8",
+      "3x - 7 = 8  (subtract 2x)",
+      "3x = 15  (add 7)",
+      "x = 5  (divide by 3)"
+     ]
+    }
+   },
+   {
+    "say": "Notice I moved the smaller x term so the coefficient stays positive. That keeps the signs friendly.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Your turn. Solve 2 times the quantity x minus 4 equals 10. What is x?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "x equals 9. Distribute first to get 2x minus 8 equals 10, then add 8 and divide by 2.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Last step, every time: put 9 back in. 2 times 5 is 10. It checks.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the first step to solve 4x + 6 = 30?",
+    "c": [
+     "Divide both sides by 4",
+     "Subtract 6 from both sides",
+     "Add 6 to both sides",
+     "Multiply both sides by 4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Solve 3(x + 2) = 21.",
+    "c": [
+     "x = 5",
+     "x = 7",
+     "x = 9",
+     "x = 6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Solve 6x - 4 = 2x + 12.",
+    "c": [
+     "x = 2",
+     "x = 3",
+     "x = 4",
+     "x = 8"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which value checks in 5x - 3 = 22?",
+    "c": [
+     "x = 4",
+     "x = 5",
+     "x = 6",
+     "x = 3"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-ela-q1-l1",
+  "subject": "ela",
+  "title": "Complex characters and the choices that drive a story",
+  "blurb": "How a character's wants and choices shape plot and theme.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-ela-q1",
+  "standards": [
+   "RL.9-10.1–3",
+   "W.9-10.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English I",
+  "intro": "Welcome, readers. Stories happen because characters want things and make choices to get them. Today we study complex characters, the ones with mixed motives, and use quotations to prove how they change.",
+  "points": [
+   "A complex character has more than one motive, and the motives can conflict",
+   "Characters reveal themselves through what they say, do and think, and how others react",
+   "A character's choices create the plot's conflicts and turning points",
+   "How a character changes by the end often points to the theme",
+   "Strong analysis quotes the text, then explains what the quote shows"
+  ],
+  "examples": [
+   "A student wants to win a contest but also wants to stay loyal to a friend who is competing; that conflict makes her complex.",
+   "In a story where a boy lies to protect his brother, the lie causes the main conflict and its discovery is the turning point.",
+   "Claim: The narrator grows braver. Evidence: at the start she 'hid behind the counter' but at the end she 'stepped into the street.' Explanation: her actions show the change."
+  ],
+  "wrap": "Ask what the character wants, what they choose, and how they change; then prove each answer with a quotation and an explanation.",
+  "homework": "Choose a character from a story or film you know. Write one paragraph that names two motives that pull against each other, quotes or describes one choice the character makes, and explains how that choice changes the story.",
+  "glossary": {
+   "complex character": "A character with several, sometimes conflicting, motives.",
+   "motive": "The reason a character acts.",
+   "characterization": "How an author reveals what a character is like.",
+   "conflict": "The struggle that drives a story.",
+   "turning point": "The moment the main conflict changes direction.",
+   "textual evidence": "Quotations or details from the text that support a claim."
+  },
+  "whys": [
+   "Complex characters feel real, so readers care what happens to them.",
+   "Choices matter because they cause the events of the plot.",
+   "Evidence turns an opinion about a character into an argument others can check."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of someone you know who wants two things at once, like sleeping in and getting to practice early. Real people are complicated, and so are good characters.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How we learn about a character",
+     "lines": [
+      "Speech: what they say",
+      "Thoughts: what they think",
+      "Effect: how others react",
+      "Actions: what they do"
+     ]
+    }
+   },
+   {
+    "say": "That spells STEAL if you add looks. Authors steal our attention with these five clues.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "say": "A complex character has motives that pull against each other. That tension is what makes us keep reading.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Claim, evidence, explanation",
+     "lines": [
+      "Claim: the narrator grows braver",
+      "Evidence: 'stepped into the street'",
+      "Explanation: her action shows new courage"
+     ]
+    }
+   },
+   {
+    "say": "Which part of that paragraph proves the claim, and which part tells us why it matters?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The quotation proves it; the explanation connects it to the claim. Never leave a quote alone.",
+    "mood": "joy"
+   },
+   {
+    "say": "Now, how does a character's choice create a turning point? Think of a story where one decision changed everything.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes. A single choice can flip the conflict. Track those choices and you will find the theme waiting at the end.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes a character complex?",
+    "c": [
+     "They appear in every scene",
+     "They have motives that can conflict",
+     "They are the narrator",
+     "They never change"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is the best evidence that a character is jealous?",
+    "c": [
+     "She is fifteen years old",
+     "She 'tore up her sister's invitation without reading it'",
+     "The story is set in winter",
+     "She has a brother"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What should always follow a quotation in an analysis paragraph?",
+    "c": [
+     "Another quotation",
+     "A summary of the whole plot",
+     "An explanation of what it shows",
+     "The page number only"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g9-science-q1-l1",
+  "subject": "science",
+  "title": "From DNA to protein",
+  "blurb": "How the code in DNA becomes the proteins that run a cell.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-science-q1",
+  "standards": [
+   "HS-LS1-1 to HS-LS1-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Biology",
+  "intro": "Welcome, biologists. Every cell in your body carries the same instruction book, yet a muscle cell and a skin cell do very different jobs. Today we find out how cells read DNA to build proteins.",
+  "points": [
+   "DNA is a double helix made of nucleotides with the bases A, T, C and G",
+   "A gene is a stretch of DNA that codes for a protein",
+   "Transcription copies a gene into messenger RNA (mRNA) in the nucleus; RNA uses U in place of T",
+   "Translation happens at ribosomes, where each three-base codon calls for one amino acid",
+   "The order of amino acids decides how a protein folds, and its shape decides its job"
+  ],
+  "examples": [
+   "DNA template TAC GGA becomes mRNA AUG CCU, which codes for the amino acids methionine and proline.",
+   "Hemoglobin is a protein that carries oxygen; one changed amino acid causes sickle cell disease.",
+   "Enzymes like amylase in saliva are proteins whose shape lets them break starch into sugar."
+  ],
+  "wrap": "DNA is transcribed into mRNA, mRNA is translated at the ribosome, and the amino acid chain folds into a protein whose shape sets its job.",
+  "homework": "Write the mRNA for the DNA template strand TAC CAT GGC ATT, then use a codon chart to list the amino acids. Explain in two sentences what would happen if the second codon were changed.",
+  "glossary": {
+   "dna": "Deoxyribonucleic acid, the molecule that stores genetic instructions.",
+   "gene": "A section of DNA that codes for a protein.",
+   "mrna": "Messenger RNA, a copy of a gene that carries the code to a ribosome.",
+   "transcription": "Copying a gene from DNA into mRNA.",
+   "translation": "Building a protein from the mRNA code at a ribosome.",
+   "codon": "A group of three mRNA bases that codes for one amino acid.",
+   "ribosome": "The cell structure where proteins are made.",
+   "amino acid": "A building block of proteins."
+  },
+  "whys": [
+   "Copying DNA into mRNA keeps the original safe inside the nucleus.",
+   "Three bases per codon give 64 combinations, enough to code for 20 amino acids.",
+   "A protein's shape matters because shape lets it grab the molecules it works on."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Your skin cells and your muscle cells have the same DNA. So why are they so different? Hold that question.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The central dogma",
+     "lines": [
+      "DNA -> mRNA -> protein",
+      "Transcription: in the nucleus",
+      "Translation: at the ribosome"
+     ]
+    }
+   },
+   {
+    "say": "DNA stays safely in the nucleus. The cell makes a working copy called messenger RNA and sends it out.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Base pairing",
+     "lines": [
+      "DNA to DNA: A-T, C-G",
+      "DNA to RNA: A-U, T-A, C-G, G-C",
+      "Template TAC becomes mRNA AUG"
+     ]
+    }
+   },
+   {
+    "say": "If the DNA template reads T A C, what does the mRNA read?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A U G. And AUG is the start codon, the signal that says begin building here.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "At the ribosome, each codon calls for one amino acid. The chain grows, then folds into a shape that does a job.",
+    "mood": "smile"
+   },
+   {
+    "say": "So back to our question: why are skin and muscle cells different?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They switch on different genes, so they build different proteins. Same book, different chapters.",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where does transcription happen in a human cell?",
+    "c": [
+     "Ribosome",
+     "Nucleus",
+     "Cell membrane",
+     "Mitochondrion"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the mRNA for the DNA template strand TAC?",
+    "c": [
+     "ATG",
+     "AUG",
+     "UAC",
+     "TUG"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does a codon code for?",
+    "c": [
+     "One protein",
+     "One gene",
+     "One amino acid",
+     "One chromosome"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why does a protein's amino acid order matter?",
+    "c": [
+     "It sets the protein's shape and job",
+     "It decides the cell's size",
+     "It turns DNA into RNA",
+     "It has no effect"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g9-history-q1-l1",
+  "subject": "history",
+  "title": "Reading the planet: latitude, longitude and map projections",
+  "blurb": "Locate any place on Earth and see how maps bend the truth.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-history-q1",
+  "standards": [
+   "D2.Geo.1–3.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World Geography",
+  "intro": "Welcome, geographers. Every map is a flat picture of a round Earth, and every one of them makes trade-offs. Today we learn to find any place with coordinates and to spot how a map can mislead.",
+  "points": [
+   "Latitude lines run east to west and measure degrees north or south of the equator, from 0 to 90",
+   "Longitude lines run north to south and measure degrees east or west of the prime meridian, from 0 to 180",
+   "A coordinate gives latitude first, then longitude, like 32 degrees north, 81 degrees west",
+   "Every flat map projection distorts size, shape, distance or direction",
+   "The Mercator projection keeps directions true for navigation but makes places near the poles look far too large"
+  ],
+  "examples": [
+   "Beaufort, South Carolina is near 32.4 degrees north, 80.7 degrees west.",
+   "On a Mercator map Greenland looks about as big as Africa, but Africa is roughly 14 times larger.",
+   "An equal-area projection shows true sizes but bends the shapes of continents near the edges."
+  ],
+  "wrap": "Latitude first, then longitude, finds any place, and every flat map trades away some accuracy to show a round world.",
+  "homework": "Find the coordinates of three places that matter to you, to the nearest degree. Then compare how big Greenland and Africa look on two different online map projections and write two sentences about why they differ.",
+  "glossary": {
+   "latitude": "Distance north or south of the equator, measured in degrees.",
+   "longitude": "Distance east or west of the prime meridian, measured in degrees.",
+   "equator": "The 0 degree line of latitude around the middle of the Earth.",
+   "prime meridian": "The 0 degree line of longitude, which passes through Greenwich, England.",
+   "projection": "A way of showing the round Earth on a flat map.",
+   "gis": "Geographic information systems: computer maps built from layers of data."
+  },
+  "whys": [
+   "Coordinates give everyone the same exact address, which matters for shipping, rescue and GPS.",
+   "No flat map can be perfect because you cannot flatten a sphere without stretching it.",
+   "Knowing a map's distortion helps you avoid wrong ideas about the size and importance of places."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Try to flatten an orange peel onto the desk without tearing or stretching it. Impossible, right? Mapmakers have the same problem.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Lines on the globe",
+     "lines": [
+      "Latitude: north or south of the equator, 0 to 90",
+      "Longitude: east or west of the prime meridian, 0 to 180",
+      "Write latitude first"
+     ]
+    }
+   },
+   {
+    "say": "A trick: latitude lines are like the rungs of a ladder. You climb up and down them, north and south.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "say": "Beaufort sits at about 32 north and 81 west. If I said 32 south, 81 west, would we still be in South Carolina?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No, we would be in the Pacific Ocean off Chile. One letter changes the whole planet.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Projections trade accuracy",
+     "lines": [
+      "Mercator: true directions, huge poles",
+      "Equal-area: true sizes, bent shapes",
+      "Every flat map distorts something"
+     ]
+    }
+   },
+   {
+    "say": "On a Mercator map Greenland looks as big as Africa. In reality Africa is about fourteen times larger.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Why would sailors still love the Mercator map?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because a straight line on it is a constant compass heading. Pick the map that fits the job.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which coordinate is written first?",
+    "c": [
+     "Longitude",
+     "Latitude",
+     "Either one",
+     "Elevation"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the latitude of the equator?",
+    "c": [
+     "0 degrees",
+     "90 degrees",
+     "180 degrees",
+     "45 degrees"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What does the Mercator projection distort most?",
+    "c": [
+     "Directions",
+     "The size of places near the poles",
+     "The shape of coastlines near the equator",
+     "Nothing"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Lines of longitude measure distance from which line?",
+    "c": [
+     "The equator",
+     "The Tropic of Cancer",
+     "The prime meridian",
+     "The Arctic Circle"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g9-math-q2-l1",
+  "subject": "math",
+  "title": "Systems of equations: where two lines meet",
+  "blurb": "Solve two equations at once by graphing, substitution and elimination.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-math-q2",
+  "standards": [
+   "F-IF.1–9",
+   "F-BF.1",
+   "A-REI.5–6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra I",
+  "intro": "Welcome back, mathematicians. Two cell phone plans, two prices, one question: when do they cost the same? Today we solve systems of linear equations, and the answer is where two lines cross.",
+  "points": [
+   "A system of equations is two or more equations that share the same variables",
+   "The solution is the ordered pair that makes both equations true; on a graph it is the intersection point",
+   "Substitution: solve one equation for a variable, then substitute into the other",
+   "Elimination: add or subtract the equations to cancel a variable, scaling first if needed",
+   "Parallel lines give no solution; the same line gives infinitely many solutions"
+  ],
+  "examples": [
+   "Plan A costs 20 + 5x dollars and Plan B costs 35 + 2x. Setting 20 + 5x = 35 + 2x gives x = 5, so both cost 45 dollars after 5 gigabytes.",
+   "Substitution: y = 2x and x + y = 12 gives x + 2x = 12, so x = 4 and y = 8.",
+   "Elimination: x + y = 10 and x - y = 4. Adding gives 2x = 14, so x = 7 and y = 3."
+  ],
+  "wrap": "The solution to a system makes every equation true; find it by graphing, substitution or elimination, and check it in both equations.",
+  "homework": "Solve by substitution: y = 3x - 2 and 2x + y = 13. Solve by elimination: 3x + 2y = 16 and x - 2y = 0. Check both answers in both equations, then write one sentence about which method you preferred and why.",
+  "glossary": {
+   "system of equations": "Two or more equations solved together.",
+   "solution": "Values that make every equation in the system true.",
+   "intersection": "The point where two graphs cross.",
+   "substitution": "Replacing a variable with an equal expression.",
+   "elimination": "Adding or subtracting equations to cancel a variable.",
+   "ordered pair": "A pair of numbers (x, y) that names a point."
+  },
+  "whys": [
+   "The intersection is the solution because it is the only point on both lines.",
+   "Elimination works because adding equal amounts to both sides keeps the equations true.",
+   "Checking in both equations matters because a point can fit one line and miss the other."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two gyms. One charges 30 dollars to join and 10 a month. The other charges no fee and 15 a month. Which is cheaper?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It depends on how many months! That 'it depends' is exactly what a system of equations answers.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The gym problem",
+     "lines": [
+      "Gym A: y = 30 + 10x",
+      "Gym B: y = 15x",
+      "Same cost when 30 + 10x = 15x",
+      "x = 6 months, y = 90 dollars"
+     ]
+    }
+   },
+   {
+    "say": "After six months both cost 90 dollars. Before that Gym B is cheaper; after that Gym A wins.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three ways to solve",
+     "lines": [
+      "Graph: find where the lines cross",
+      "Substitution: plug one into the other",
+      "Elimination: add to cancel a variable"
+     ]
+    }
+   },
+   {
+    "say": "Try elimination: x plus y equals 10 and x minus y equals 4. What happens when we add them?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The y's cancel! 2x equals 14, so x is 7, and y is 3. Check: 7 plus 3 is 10, and 7 minus 3 is 4.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "And if two lines are parallel, they never meet. That system has no solution at all.",
+    "mood": "thinking"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the solution to y = 2x and x + y = 9?",
+    "c": [
+     "(3, 6)",
+     "(2, 4)",
+     "(4, 5)",
+     "(6, 3)"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Adding x + y = 8 and x - y = 2 gives which equation?",
+    "c": [
+     "2y = 10",
+     "2x = 10",
+     "2x = 6",
+     "x = 6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A system whose lines are parallel has how many solutions?",
+    "c": [
+     "One",
+     "Two",
+     "None",
+     "Infinitely many"
+    ],
+    "a": 2
+   },
+   {
+    "q": "On a graph, the solution of a system is where?",
+    "c": [
+     "The y-intercept of the first line",
+     "The point where the lines intersect",
+     "The origin",
+     "The steepest point"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-ela-q2-l1",
+  "subject": "ela",
+  "title": "Building and judging an argument",
+  "blurb": "Claims, reasons, evidence and counterclaims in nonfiction.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-ela-q2",
+  "standards": [
+   "RI.9-10.1–8",
+   "W.9-10.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English I",
+  "intro": "Welcome, thinkers. Every ad, editorial and speech is trying to convince you of something. Today we take arguments apart to see whether they hold up, and then we build one of our own.",
+  "points": [
+   "A claim is the position the writer wants you to accept",
+   "Reasons explain why the claim is true; evidence proves each reason",
+   "Good evidence is relevant (it fits the reason) and sufficient (there is enough of it)",
+   "A counterclaim is the strongest opposing view; a rebuttal answers it",
+   "Watch for flawed reasoning such as overgeneralizing or attacking a person instead of the idea"
+  ],
+  "examples": [
+   "Claim: The school day should start later. Reason: teens need more sleep. Evidence: the American Academy of Pediatrics recommends that middle and high schools start at 8:30 a.m. or later.",
+   "Weak evidence: 'My cousin hates mornings, so all teens do.' One example is not sufficient.",
+   "Counterclaim and rebuttal: 'Some say later starts disrupt sports. However, schools that shifted schedules adjusted practice times.'"
+  ],
+  "wrap": "An argument is only as strong as its evidence; test each reason, answer the other side, and cite your sources.",
+  "homework": "Find an editorial or opinion video. Write its claim, list two reasons, and judge one piece of evidence as relevant and sufficient or not, explaining why in three sentences.",
+  "glossary": {
+   "claim": "The main position an argument asks you to accept.",
+   "reason": "A statement that explains why a claim is true.",
+   "evidence": "Facts, data, examples or expert statements that support a reason.",
+   "counterclaim": "An opposing position.",
+   "rebuttal": "A response that answers a counterclaim.",
+   "fallacy": "An error in reasoning that weakens an argument."
+  },
+  "whys": [
+   "We test arguments so we do not get fooled by confident but weak claims.",
+   "Answering the counterclaim makes your argument more convincing to readers who disagree.",
+   "Citing sources lets readers check your evidence for themselves."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Quick vote: should phones be allowed at lunch? Hold your answer. By the end, you will defend it like a lawyer.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The parts of an argument",
+     "lines": [
+      "Claim: what I believe",
+      "Reasons: why",
+      "Evidence: proof",
+      "Counterclaim and rebuttal"
+     ]
+    }
+   },
+   {
+    "say": "Every strong argument has these parts. Miss one, and a sharp reader will notice.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Here is evidence: 'My cousin hates mornings, so all teens do.' Is that enough to prove the claim?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No. One cousin is not sufficient, and it overgeneralizes. That is a fallacy.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Test the evidence",
+     "lines": [
+      "Relevant? Does it fit the reason?",
+      "Sufficient? Is there enough?",
+      "Credible? Who says so?"
+     ]
+    }
+   },
+   {
+    "say": "Now build a rebuttal. Someone says later school starts would ruin sports. How would you answer?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good: practices can shift. You named the worry and answered it with evidence. That wins readers.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a counterclaim?",
+    "c": [
+     "The writer's main point",
+     "An opposing position",
+     "A piece of data",
+     "A conclusion"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which evidence is sufficient for 'Most teens sleep less than they need'?",
+    "c": [
+     "One friend said so",
+     "A national survey of thousands of teens",
+     "A cartoon about tired students",
+     "The writer's opinion"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Attacking the person instead of their idea is an example of what?",
+    "c": [
+     "A rebuttal",
+     "A fallacy",
+     "A citation",
+     "A claim"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-science-q2-l1",
+  "subject": "science",
+  "title": "Cellular respiration: getting energy out of food",
+  "blurb": "How cells turn glucose and oxygen into usable ATP.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-science-q2",
+  "standards": [
+   "HS-LS1-5 to HS-LS1-7",
+   "HS-LS2-3 to HS-LS2-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Biology",
+  "intro": "Welcome, scientists. Plants store sunlight as sugar, but sugar alone cannot power a cell. Today we see how cells, including yours, break glucose down to make ATP, the energy currency of life.",
+  "points": [
+   "Cellular respiration releases the energy stored in glucose and stores it in ATP",
+   "The equation: glucose + oxygen -> carbon dioxide + water + energy (C6H12O6 + 6O2 -> 6CO2 + 6H2O)",
+   "It happens in three stages: glycolysis in the cytoplasm, then the Krebs cycle and electron transport chain in the mitochondria",
+   "Aerobic respiration makes about 30 to 38 ATP per glucose; fermentation without oxygen makes only 2",
+   "Respiration and photosynthesis are partners: each one's products are the other's reactants"
+  ],
+  "examples": [
+   "When you sprint, your muscles run short of oxygen and switch to lactic acid fermentation.",
+   "Yeast in bread dough ferments sugar and releases carbon dioxide, which makes the dough rise.",
+   "The carbon dioxide you breathe out was carbon in the food you ate."
+  ],
+  "wrap": "Cells break glucose apart with oxygen to make ATP, releasing carbon dioxide and water, the very ingredients plants use for photosynthesis.",
+  "homework": "Make a two-column chart comparing photosynthesis and cellular respiration: where each happens, reactants, products and energy change. Then explain in two sentences why a sealed jar with a plant and a snail can stay in balance.",
+  "glossary": {
+   "cellular respiration": "The process that releases energy from glucose to make ATP.",
+   "atp": "Adenosine triphosphate, the molecule cells use for energy.",
+   "mitochondrion": "The organelle where most ATP is made.",
+   "glycolysis": "The first stage of respiration, which splits glucose in the cytoplasm.",
+   "fermentation": "Making ATP without oxygen, with lactic acid or alcohol as a product.",
+   "aerobic": "Using oxygen."
+  },
+  "whys": [
+   "Cells use ATP because it delivers energy in small, usable amounts, unlike one big glucose molecule.",
+   "Oxygen matters because it accepts electrons at the end of the chain, letting the cell make far more ATP.",
+   "The two processes form a cycle, which is why carbon and oxygen keep moving through living things."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You ate breakfast hours ago. Right now your body is still running on it. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The respiration equation",
+     "lines": [
+      "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP",
+      "glucose + oxygen -> carbon dioxide + water + energy"
+     ]
+    }
+   },
+   {
+    "say": "Look closely. This is photosynthesis running backwards. The products of one are the reactants of the other.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three stages",
+     "lines": [
+      "Glycolysis: cytoplasm, 2 ATP",
+      "Krebs cycle: mitochondria",
+      "Electron transport chain: most of the ATP"
+     ]
+    }
+   },
+   {
+    "say": "Without oxygen, the cell can still do glycolysis. How much ATP does it get then?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Just 2 per glucose, compared with around 30 or more with oxygen. That is why you breathe hard when you run.",
+    "mood": "joy"
+   },
+   {
+    "say": "Where does the carbon in the carbon dioxide you exhale come from?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "From your food! You literally breathe out part of your breakfast.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where does most ATP production happen?",
+    "c": [
+     "Nucleus",
+     "Mitochondria",
+     "Ribosome",
+     "Cell wall"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What are the products of cellular respiration?",
+    "c": [
+     "Glucose and oxygen",
+     "Carbon dioxide, water and energy",
+     "Sunlight and sugar",
+     "Protein and fat"
+    ],
+    "a": 1
+   },
+   {
+    "q": "About how much ATP does fermentation make per glucose?",
+    "c": [
+     "2",
+     "10",
+     "36",
+     "100"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How are photosynthesis and respiration related?",
+    "c": [
+     "They are the same process",
+     "Each uses the products of the other",
+     "Only plants do both",
+     "Neither involves carbon"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-history-q2-l1",
+  "subject": "history",
+  "title": "Population pyramids: reading a country's future",
+  "blurb": "Age and sex structure, and what it predicts.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-history-q2",
+  "standards": [
+   "D2.Geo.7–8.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World Geography",
+  "intro": "Welcome, geographers. A single graph can tell you whether a country will need more schools or more nursing homes in twenty years. Today we learn to read population pyramids.",
+  "points": [
+   "A population pyramid shows how many males and females are in each age group",
+   "A wide base means a high birth rate and a young, fast-growing population",
+   "Straight sides mean slow growth; a narrow base means low birth rates and an aging population",
+   "Pyramids help governments plan for schools, jobs, health care and pensions",
+   "Birth rates, death rates and migration all change a pyramid's shape"
+  ],
+  "examples": [
+   "Niger's pyramid has a very wide base because the average woman there has about six children.",
+   "Japan's pyramid is narrow at the bottom and wide in the middle and top, so it faces a shrinking workforce.",
+   "A bulge of young adult men can show migration for work, as in some Gulf states."
+  ],
+  "wrap": "The shape of a pyramid shows a country's births, deaths and migration, and it predicts what the country will need next.",
+  "homework": "Look up the current population pyramids for two countries on different continents. Describe each shape in one sentence and predict one challenge each country will face in 20 years.",
+  "glossary": {
+   "population pyramid": "A graph showing a population by age group and sex.",
+   "birth rate": "Births per 1,000 people in a year.",
+   "death rate": "Deaths per 1,000 people in a year.",
+   "dependency ratio": "The number of children and older adults compared with working-age people.",
+   "aging population": "A population with a growing share of older people.",
+   "demographic transition": "The shift from high to low birth and death rates as a country develops."
+  },
+  "whys": [
+   "Planning for schools or pensions depends on knowing how many people will be each age.",
+   "Birth rates fall as health care and education improve, which changes the pyramid's shape.",
+   "Migration can reshape a pyramid quickly because migrants are often young adults."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine you run a country. Do you build more elementary schools or more retirement homes? One graph can tell you.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading a pyramid",
+     "lines": [
+      "Bars: age groups, youngest at the bottom",
+      "Left side: males, right side: females",
+      "Width: how many people"
+     ]
+    }
+   },
+   {
+    "say": "A wide base means lots of children, so lots of births. A narrow base means fewer births.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three shapes",
+     "lines": [
+      "Wide base: fast growth (Niger)",
+      "Straight sides: slow growth (United States)",
+      "Narrow base: aging (Japan)"
+     ]
+    }
+   },
+   {
+    "say": "Japan's base is narrow and its top is wide. What problem will Japan face?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Fewer workers supporting more retirees. That is why Japan is investing in robots and caregivers.",
+    "mood": "joy"
+   },
+   {
+    "say": "If a country's pyramid has an extra bulge of men aged 20 to 40, what might explain it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Migration for work. People move, and the pyramid records it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A wide base on a population pyramid usually means what?",
+    "c": [
+     "An aging population",
+     "A high birth rate",
+     "High emigration",
+     "Low death rate among the old"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which country's pyramid is most likely to have a narrow base?",
+    "c": [
+     "Niger",
+     "Japan",
+     "Afghanistan",
+     "Uganda"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What can a bulge of young adult men suggest?",
+    "c": [
+     "A baby boom",
+     "Labor migration",
+     "A famine",
+     "A falling death rate"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-math-q3-l1",
+  "subject": "math",
+  "title": "Linear or exponential? Growth that adds versus growth that multiplies",
+  "blurb": "Tell adding patterns from multiplying patterns and model each.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-math-q3",
+  "standards": [
+   "N-RN.1–2",
+   "F-LE.1–5",
+   "A-APR.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra I",
+  "intro": "Good morning, mathematicians. Would you rather have a million dollars today or a penny that doubles every day for a month? Today we find out why multiplying beats adding in the long run.",
+  "points": [
+   "Linear functions change by adding the same amount each step: y = mx + b",
+   "Exponential functions change by multiplying by the same factor each step: y = a times b to the x",
+   "In y = a times b to the x, a is the starting amount and b is the growth or decay factor",
+   "If b is greater than 1 the function grows; if b is between 0 and 1 it decays",
+   "An exponential function eventually outgrows any linear function"
+  ],
+  "examples": [
+   "A penny doubling daily: 0.01 times 2 to the 29th is about 5.4 million dollars on day 30.",
+   "A phone worth 800 dollars that loses 20% a year is worth 800 times 0.8 to the x; after 2 years that is 512 dollars.",
+   "Saving 50 dollars a week is linear: y = 50x. After 10 weeks you have 500 dollars."
+  ],
+  "wrap": "Adding the same amount makes a line; multiplying by the same factor makes an exponential curve, and multiplying always wins in the end.",
+  "homework": "Make a table for y = 100 + 20x and y = 5 times 2 to the x for x = 0 to 8. Find the first x where the exponential is larger, and explain why it keeps winning.",
+  "glossary": {
+   "linear function": "A function that changes by a constant amount.",
+   "exponential function": "A function that changes by a constant factor.",
+   "growth factor": "The number b greater than 1 that a quantity is multiplied by each step.",
+   "decay factor": "A number b between 0 and 1 that shrinks a quantity each step.",
+   "initial value": "The starting amount, a, when x is 0.",
+   "percent rate": "Growth or decay written as a percent; 20% decay means a factor of 0.8."
+  },
+  "whys": [
+   "Multiplying by the same factor means each step adds more than the one before, so growth speeds up.",
+   "Decay factors are less than 1 because each step keeps only part of the amount.",
+   "Telling the two apart lets you choose the right model for money, populations or medicine."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A million dollars now, or a penny that doubles every day for 30 days? Choose!",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The penny gives you about 5.4 million dollars on day 30. Doubling is powerful.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Two kinds of change",
+     "lines": [
+      "Linear: add the same amount, y = mx + b",
+      "Exponential: multiply by the same factor, y = a(b)^x"
+     ]
+    }
+   },
+   {
+    "say": "To tell them apart in a table, check the differences. Same difference? Linear. Same ratio? Exponential.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Growth and decay",
+     "lines": [
+      "b > 1: growth (2 = doubling)",
+      "0 < b < 1: decay (0.8 = lose 20%)",
+      "a = starting amount"
+     ]
+    }
+   },
+   {
+    "say": "A phone worth 800 dollars loses 20 percent a year. What is the decay factor?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "0.8, because it keeps 80 percent. After 2 years: 800 times 0.8 times 0.8 is 512 dollars.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember: given enough time, multiplying always beats adding.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which table is exponential? A: 3, 6, 9, 12. B: 3, 6, 12, 24.",
+    "c": [
+     "A",
+     "B",
+     "Both",
+     "Neither"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the decay factor for losing 15% each year?",
+    "c": [
+     "0.15",
+     "1.15",
+     "0.85",
+     "15"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In y = 200(1.05)^x, what does 200 represent?",
+    "c": [
+     "The growth rate",
+     "The starting amount",
+     "The number of years",
+     "The final amount"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Simplify x^3 times x^4.",
+    "c": [
+     "x^7",
+     "x^12",
+     "2x^7",
+     "x^1"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g9-ela-q3-l1",
+  "subject": "ela",
+  "title": "Soliloquies and dramatic irony in Shakespeare",
+  "blurb": "What characters say alone, and what the audience knows that they do not.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-ela-q3",
+  "standards": [
+   "RL.9-10.5",
+   "RL.9-10.9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English I",
+  "intro": "Welcome to the Globe, players. In Shakespeare, the most honest moments happen when a character is alone on stage talking to themselves, and to us. Today we study soliloquies and dramatic irony.",
+  "points": [
+   "A soliloquy is a speech a character gives alone, revealing private thoughts",
+   "An aside is a short remark to the audience that other characters cannot hear",
+   "Dramatic irony is when the audience knows something a character does not",
+   "Dramatic irony builds tension because we watch characters walk toward danger",
+   "Shakespeare often writes in iambic pentameter: ten syllables per line in an unstressed-stressed rhythm"
+  ],
+  "examples": [
+   "In Macbeth, Macbeth's 'Is this a dagger which I see before me' soliloquy shows his guilt and fear before the murder.",
+   "In Romeo and Juliet, the audience knows Juliet is only drugged, but Romeo believes she is dead.",
+   "Iambic pentameter: 'But SOFT, what LIGHT through YONder WINdow BREAKS' has five stressed beats."
+  ],
+  "wrap": "Soliloquies let us inside a character's head, and dramatic irony makes us hold our breath because we know what they do not.",
+  "homework": "Choose a soliloquy from the play we are reading. Paraphrase it in modern English in five to eight sentences, then explain what it reveals that the other characters do not know.",
+  "glossary": {
+   "soliloquy": "A speech a character gives alone on stage, revealing thoughts.",
+   "aside": "A brief remark to the audience that other characters do not hear.",
+   "dramatic irony": "When the audience knows something a character does not.",
+   "iambic pentameter": "A line of ten syllables in five unstressed-stressed pairs.",
+   "tragic flaw": "A character trait that leads to the hero's downfall.",
+   "blank verse": "Unrhymed iambic pentameter."
+  },
+  "whys": [
+   "Soliloquies exist because a stage play cannot show thoughts any other way.",
+   "Dramatic irony creates suspense, so the audience feels the danger before the characters do.",
+   "The steady rhythm of iambic pentameter makes long speeches easier for actors to remember and for audiences to follow."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Have you ever talked to yourself when nobody was around, to sort out a hard choice? Shakespeare's characters do that on stage.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Speaking alone",
+     "lines": [
+      "Soliloquy: a long speech alone, true thoughts",
+      "Aside: a quick comment only the audience hears"
+     ]
+    }
+   },
+   {
+    "say": "Because no one else hears it, a soliloquy is the most honest moment a character has.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Listen: 'Is this a dagger which I see before me?' What is Macbeth feeling right now?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Guilt, fear and temptation, all at once. And only we hear it.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Dramatic irony",
+     "lines": [
+      "We know: Juliet is only asleep",
+      "Romeo thinks: she is dead",
+      "Result: unbearable tension"
+     ]
+    }
+   },
+   {
+    "say": "Why do you think Shakespeare lets us know the truth while Romeo does not?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "So we feel the tragedy coming and cannot stop it. That ache is the point.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A speech a character gives alone on stage is called a what?",
+    "c": [
+     "Aside",
+     "Soliloquy",
+     "Sonnet",
+     "Prologue"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is dramatic irony?",
+    "c": [
+     "A joke in the script",
+     "When the audience knows something a character does not",
+     "A rhyming couplet",
+     "When two characters argue"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many syllables are in a line of iambic pentameter?",
+    "c": [
+     "Eight",
+     "Ten",
+     "Twelve",
+     "Fourteen"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-science-q3-l1",
+  "subject": "science",
+  "title": "Carrying capacity: why populations stop growing",
+  "blurb": "Limiting factors and the shape of population growth.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-science-q3",
+  "standards": [
+   "HS-LS2-1",
+   "HS-LS2-2",
+   "HS-LS2-6 to HS-LS2-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Biology",
+  "intro": "Welcome, ecologists. If a pair of rabbits had unlimited food and space, their offspring would soon cover the land. They never do. Today we learn what holds populations in check.",
+  "points": [
+   "Carrying capacity is the largest population an environment can support over time",
+   "Limiting factors include food, water, space, disease and predators",
+   "With unlimited resources a population grows exponentially, in a J-shaped curve",
+   "With limits, growth slows and levels off at carrying capacity, in an S-shaped logistic curve",
+   "Density-dependent factors hit harder as a population gets crowded; density-independent ones, like storms, do not depend on crowding"
+  ],
+  "examples": [
+   "Deer on an island with no predators grew past carrying capacity, ate the plants, and then crashed.",
+   "In a salt marsh, oyster populations are limited by space on reefs, water quality and predators like oyster drills.",
+   "A hurricane is density-independent: it harms a population whether it is crowded or not."
+  ],
+  "wrap": "Populations grow until limiting factors stop them; the environment's carrying capacity is the ceiling.",
+  "homework": "Graph this data for a yeast population (hours, cells in thousands): 0, 1; 2, 4; 4, 15; 6, 40; 8, 62; 10, 70; 12, 72. Label the carrying capacity and name two limiting factors that could explain it.",
+  "glossary": {
+   "carrying capacity": "The largest population an environment can support over time.",
+   "limiting factor": "Anything that keeps a population from growing larger.",
+   "exponential growth": "Growth that speeds up because the population multiplies.",
+   "logistic growth": "Growth that slows and levels off at carrying capacity.",
+   "density-dependent": "A factor whose effect grows as a population gets crowded.",
+   "density-independent": "A factor whose effect does not depend on crowding."
+  },
+  "whys": [
+   "Resources are finite, so every population eventually runs into limits.",
+   "Crowding spreads disease and raises competition, which is why some factors depend on density.",
+   "Knowing carrying capacity helps people manage fisheries and wildlife without collapses."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Start with two rabbits. Each pair has six babies a season. How many rabbits after a few years?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Millions, on paper. In real life, that never happens. Something stops them.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Limiting factors",
+     "lines": [
+      "Food and water",
+      "Space and shelter",
+      "Predators",
+      "Disease",
+      "Weather and disasters"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Two curves",
+     "lines": [
+      "J-curve: unlimited, exponential",
+      "S-curve: limited, logistic",
+      "Flat top = carrying capacity"
+     ]
+    }
+   },
+   {
+    "say": "The S-curve flattens at carrying capacity. Births and deaths balance out.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "A crowded population gets a disease that spreads fast. Is that density-dependent or density-independent?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Density-dependent, because crowding makes it worse. A hurricane would be density-independent.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Think of our local marshes. What might limit the oysters there?",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is carrying capacity?",
+    "c": [
+     "The fastest a population can grow",
+     "The largest population an environment can support over time",
+     "The number of predators",
+     "The birth rate"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which growth curve levels off?",
+    "c": [
+     "J-shaped exponential",
+     "S-shaped logistic",
+     "A straight line",
+     "None"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a density-independent factor?",
+    "c": [
+     "Disease",
+     "Competition for food",
+     "A hurricane",
+     "Predation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What happens when a population overshoots carrying capacity?",
+    "c": [
+     "It keeps growing forever",
+     "It often crashes",
+     "Carrying capacity doubles",
+     "Nothing changes"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-history-q3-l1",
+  "subject": "history",
+  "title": "Culture on the move: diffusion and world regions",
+  "blurb": "How culture spreads and how geographers group places.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-history-q3",
+  "standards": [
+   "D2.Geo.4–6.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World Geography",
+  "intro": "Welcome, geographers. Pizza, hip-hop and the number zero all started in one place and spread around the world. Today we study how culture moves and how we divide the world into regions.",
+  "points": [
+   "Culture is the shared way of life of a group: language, religion, food, customs, arts and values",
+   "Cultural diffusion is the spread of culture from one place to another",
+   "Diffusion can happen through migration, trade, conquest and media",
+   "A region is an area that shares a feature: formal regions share a trait, functional regions share a center and connections, perceptual regions exist in people's minds",
+   "Cultural landscapes show culture in the built world, like sweetgrass baskets and shrimp boats in the Lowcountry"
+  ],
+  "examples": [
+   "The numbers we write came from India, spread through the Arab world, and reached Europe as 'Arabic numerals.'",
+   "A metro area served by one newspaper and one airport is a functional region.",
+   "'The South' is a perceptual region; people disagree about exactly where it begins and ends."
+  ],
+  "wrap": "Culture spreads through people, trade and media, and regions help us group places by what they share.",
+  "homework": "Pick three things in your home, like a food, a song and a word. Trace where each one came from and how it might have reached you. Write one sentence for each.",
+  "glossary": {
+   "culture": "The shared way of life of a group of people.",
+   "cultural diffusion": "The spread of culture from one place to another.",
+   "region": "An area that shares common features.",
+   "formal region": "A region defined by a shared trait, like language or climate.",
+   "functional region": "A region organized around a central place and its connections.",
+   "perceptual region": "A region defined by people's feelings and beliefs."
+  },
+  "whys": [
+   "Cultures change over time because people meet, trade and borrow ideas.",
+   "Regions make a huge, complex world easier to study and compare.",
+   "Seeing diffusion helps us understand that most cultures are blends of many others."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at your lunch. Where did each food first come from? Chances are, many different continents.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Parts of culture",
+     "lines": [
+      "Language",
+      "Religion",
+      "Food and customs",
+      "Arts and music",
+      "Values"
+     ]
+    }
+   },
+   {
+    "say": "Culture travels. When it spreads from one place to another, we call it cultural diffusion.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Our numbers came from India, through the Arab world, to Europe. What carried them that far?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Trade and scholars. Merchants carried goods, and ideas rode along.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three kinds of regions",
+     "lines": [
+      "Formal: shared trait (Spanish-speaking countries)",
+      "Functional: a center and its links (a city's bus system)",
+      "Perceptual: in people's minds (the South)"
+     ]
+    }
+   },
+   {
+    "say": "Is the Lowcountry a formal, functional or perceptual region?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great debate! It has formal traits like marshes and Gullah culture, but its edges are partly perceptual.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is cultural diffusion?",
+    "c": [
+     "The loss of a culture",
+     "The spread of culture from one place to another",
+     "A type of region",
+     "A census"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A city's subway network and the area it serves is which kind of region?",
+    "c": [
+     "Formal",
+     "Functional",
+     "Perceptual",
+     "Physical"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is an example of a perceptual region?",
+    "c": [
+     "Countries where French is official",
+     "The Midwest",
+     "A school district",
+     "The Sahara Desert"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-math-q4-l1",
+  "subject": "math",
+  "title": "Solving quadratics with the quadratic formula",
+  "blurb": "One formula that solves every quadratic, and what the discriminant tells you.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-math-q4",
+  "standards": [
+   "A-SSE.3",
+   "A-REI.4",
+   "F-IF.8",
+   "S-ID.1–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Algebra I",
+  "intro": "Welcome back, mathematicians. Factoring is fast, but some quadratics refuse to factor nicely. Today we learn the quadratic formula, which works on every quadratic equation.",
+  "points": [
+   "A quadratic equation can be written as ax squared + bx + c = 0, with a not equal to 0",
+   "The quadratic formula: x = (-b plus or minus the square root of (b squared - 4ac)) all over 2a",
+   "The discriminant, b squared - 4ac, tells how many real solutions there are",
+   "Positive discriminant: two real solutions; zero: one; negative: no real solutions",
+   "The solutions are the x-intercepts of the graph of y = ax squared + bx + c"
+  ],
+  "examples": [
+   "x squared - 5x + 6 = 0: a = 1, b = -5, c = 6. The discriminant is 25 - 24 = 1, so x = (5 plus or minus 1) / 2, giving x = 3 or x = 2.",
+   "2x squared + 4x - 6 = 0: discriminant 16 + 48 = 64, so x = (-4 plus or minus 8) / 4, giving x = 1 or x = -3.",
+   "x squared + 2x + 5 = 0: discriminant 4 - 20 = -16, which is negative, so the parabola never crosses the x-axis."
+  ],
+  "wrap": "Put the equation in standard form, find a, b and c, check the discriminant, then use the formula carefully with the signs.",
+  "homework": "Solve with the quadratic formula: x squared + 6x + 8 = 0, 3x squared - 2x - 1 = 0, and x squared - 4x + 7 = 0. For each, state the discriminant and the number of real solutions.",
+  "glossary": {
+   "quadratic equation": "An equation that can be written as ax^2 + bx + c = 0.",
+   "quadratic formula": "x = (-b +/- sqrt(b^2 - 4ac)) / 2a.",
+   "discriminant": "b^2 - 4ac, which tells how many real solutions there are.",
+   "root": "A solution of an equation; also called a zero.",
+   "standard form": "ax^2 + bx + c = 0.",
+   "parabola": "The U-shaped graph of a quadratic function."
+  },
+  "whys": [
+   "The formula works for every quadratic because it comes from completing the square on the general equation.",
+   "A negative discriminant means there is no real square root, so the graph misses the x-axis.",
+   "The plus or minus gives two answers because a parabola can cross the x-axis twice."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who can factor x squared plus 3x minus 7? Take a moment.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not with whole numbers. When factoring fails, we have a formula that never does.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The quadratic formula",
+     "lines": [
+      "ax^2 + bx + c = 0",
+      "x = (-b +/- sqrt(b^2 - 4ac)) / 2a"
+     ]
+    }
+   },
+   {
+    "say": "Let's try x squared minus 5x plus 6 equals 0. a is 1, b is negative 5, c is 6.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Step by step",
+     "lines": [
+      "b^2 - 4ac = 25 - 24 = 1",
+      "x = (5 +/- 1) / 2",
+      "x = 3 or x = 2"
+     ]
+    }
+   },
+   {
+    "say": "The discriminant was 1, which is positive. So how many solutions did we expect?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Two! And if the discriminant were negative, there would be no real solutions at all.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Watch the signs: negative b when b is negative 5 is positive 5.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the discriminant of x^2 + 4x + 4 = 0?",
+    "c": [
+     "0",
+     "8",
+     "16",
+     "32"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If the discriminant is negative, how many real solutions are there?",
+    "c": [
+     "Two",
+     "One",
+     "None",
+     "Infinitely many"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Solve x^2 - 7x + 10 = 0.",
+    "c": [
+     "x = 2 or 5",
+     "x = -2 or -5",
+     "x = 1 or 10",
+     "x = 7 or 10"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In 3x^2 - x + 2 = 0, what is b?",
+    "c": [
+     "3",
+     "-1",
+     "1",
+     "2"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-ela-q4-l1",
+  "subject": "ela",
+  "title": "Finding and judging sources",
+  "blurb": "Build a research question and test whether a source can be trusted.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-ela-q4",
+  "standards": [
+   "W.9-10.7–9",
+   "RL.9-10.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English I",
+  "intro": "Welcome, researchers. The internet gives you a million answers in a second, and many of them are wrong. Today we learn to ask a strong research question and check whether a source deserves your trust.",
+  "points": [
+   "A good research question is focused, open-ended and answerable with evidence",
+   "Credible sources have a known author or organization with expertise, a recent date and cited evidence",
+   "Lateral reading means leaving the site to see what other sources say about it",
+   "Primary sources are firsthand accounts; secondary sources interpret them",
+   "Paraphrasing still requires a citation; only common knowledge does not"
+  ],
+  "examples": [
+   "Too broad: 'What about climate change?' Focused: 'How is sea level rise affecting coastal South Carolina towns?'",
+   "A government site such as NOAA, with dates and data, is more credible than an anonymous blog post.",
+   "To check an unfamiliar website, search its name plus 'funding' or 'about' to see who runs it."
+  ],
+  "wrap": "Start with a focused question, test every source for author, date, evidence and purpose, and cite whatever you borrow.",
+  "homework": "Write a focused research question for a topic you care about. Find two sources, one credible and one questionable, and explain in a short paragraph which you trust and why, using the author, date, evidence and purpose test.",
+  "glossary": {
+   "research question": "A focused, open question that research can answer.",
+   "credible": "Trustworthy because of expertise, evidence and accuracy.",
+   "lateral reading": "Checking a source by reading what other sites say about it.",
+   "primary source": "A firsthand account or original record.",
+   "secondary source": "A source that interprets or analyzes primary sources.",
+   "plagiarism": "Using someone else's words or ideas without credit."
+  },
+  "whys": [
+   "A focused question keeps research from turning into a pile of unrelated facts.",
+   "Checking credibility protects your argument from false information.",
+   "Citing sources gives credit and lets readers verify your evidence."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Search 'Is chocolate healthy?' and you will find sites that say yes, no and maybe. Who do you believe?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That is the problem with research today: too many answers, not all of them true.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "A strong research question",
+     "lines": [
+      "Focused, not huge",
+      "Open-ended, not yes or no",
+      "Answerable with evidence"
+     ]
+    }
+   },
+   {
+    "say": "'What about climate change?' is too broad. How could we narrow it to our coast?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "'How is sea level rise affecting coastal South Carolina towns?' Now we can research that.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Test a source",
+     "lines": [
+      "Author: who wrote it, are they expert?",
+      "Date: is it current?",
+      "Evidence: does it cite data?",
+      "Purpose: inform, sell or persuade?"
+     ]
+    }
+   },
+   {
+    "say": "And when you are unsure, read laterally: leave the page and see what others say about it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Remember, if you borrow an idea, even in your own words, you cite it.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is the most focused research question?",
+    "c": [
+     "What about sharks?",
+     "How do shark populations affect coral reef health in Florida?",
+     "Are sharks scary?",
+     "Sharks: good or bad?"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is lateral reading?",
+    "c": [
+     "Reading a page slowly",
+     "Checking what other sources say about a site",
+     "Reading only the headline",
+     "Skimming the conclusion"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which needs a citation?",
+    "c": [
+     "A paraphrase of an expert's idea",
+     "The fact that the sun rises in the east",
+     "Your own opinion",
+     "The date of the Fourth of July"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g9-science-q4-l1",
+  "subject": "science",
+  "title": "Natural selection: how populations change",
+  "blurb": "Variation, inheritance and survival explain adaptation.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-science-q4",
+  "standards": [
+   "HS-LS3-1 to HS-LS3-3",
+   "HS-LS4-1 to HS-LS4-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Biology",
+  "intro": "Welcome, biologists. Bacteria that once died from penicillin now shrug it off. Nobody designed that change. Today we learn how natural selection reshapes populations over generations.",
+  "points": [
+   "Individuals in a population vary, and much of that variation is inherited",
+   "More offspring are born than can survive, so they compete for limited resources",
+   "Individuals with traits better suited to the environment survive and reproduce more",
+   "Over generations, helpful traits become more common in the population: that is adaptation",
+   "Natural selection acts on individuals, but it is populations that evolve"
+  ],
+  "examples": [
+   "Peppered moths: when soot darkened trees in industrial England, dark moths were hidden from birds and became more common.",
+   "Antibiotic resistance: a few bacteria survive a drug, reproduce, and the resistant strain spreads.",
+   "Galapagos finches: after a drought left only hard seeds, finches with deeper beaks survived and the next generation had deeper beaks on average."
+  ],
+  "wrap": "Variation, inheritance, overproduction and differential survival together make helpful traits more common over generations.",
+  "homework": "Explain antibiotic resistance as natural selection using four steps: variation, overproduction, selection and inheritance. Then write one thing people can do to slow it.",
+  "glossary": {
+   "natural selection": "The process by which individuals with helpful traits survive and reproduce more.",
+   "adaptation": "An inherited trait that helps an organism survive in its environment.",
+   "variation": "Differences among individuals in a population.",
+   "fitness": "How well an organism survives and reproduces in its environment.",
+   "evolution": "Change in the inherited traits of a population over generations.",
+   "mutation": "A change in DNA that can create new variation."
+  },
+  "whys": [
+   "Variation is needed because selection can only choose among differences that already exist.",
+   "Overproduction matters because competition decides who survives to reproduce.",
+   "Individuals do not evolve during their lives; the population's mix of traits shifts over generations."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Doctors are worried about bacteria that no medicine can kill. How did those bacteria get so tough?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not by trying harder. By natural selection. Let's see how.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Natural selection in 4 steps",
+     "lines": [
+      "1. Variation: individuals differ",
+      "2. Overproduction: more born than survive",
+      "3. Selection: the best-suited survive",
+      "4. Inheritance: they pass on their traits"
+     ]
+    }
+   },
+   {
+    "say": "Think of moths on soot-covered trees. Light moths stand out to birds. Dark moths blend in.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "After many generations, which moths are more common?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The dark ones, because more of them survived to reproduce. The population adapted.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Common mix-up",
+     "lines": [
+      "Wrong: a moth turns dark to hide",
+      "Right: dark moths survive and leave more offspring",
+      "Populations evolve, individuals do not"
+     ]
+    }
+   },
+   {
+    "say": "Selection only chooses among traits that already exist. It cannot invent what it needs on demand.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What must exist in a population for natural selection to work?",
+    "c": [
+     "Identical individuals",
+     "Inherited variation",
+     "No competition",
+     "Unlimited food"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who evolves through natural selection?",
+    "c": [
+     "Individuals during their lives",
+     "Populations over generations",
+     "Only bacteria",
+     "Only animals"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why did dark peppered moths become more common in sooty forests?",
+    "c": [
+     "Moths chose to turn dark",
+     "Dark moths were better hidden from predators and survived to reproduce",
+     "Soot dyed them",
+     "Light moths migrated away"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is an adaptation?",
+    "c": [
+     "A scar from an injury",
+     "A cactus storing water in its stem",
+     "A dog learning a trick",
+     "A sunburn"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g9-history-q4-l1",
+  "subject": "history",
+  "title": "Follow the T-shirt: trade and globalization",
+  "blurb": "How one shirt connects farms, factories and stores around the world.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-history-q4",
+  "standards": [
+   "D2.Geo.9–12.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World Geography",
+  "intro": "Welcome, geographers. Check the tag on your shirt. The cotton, the sewing and the store may each be on a different continent. Today we follow a T-shirt to understand globalization.",
+  "points": [
+   "Globalization is the growing connection of the world's economies, cultures and people",
+   "Supply chains link the places where raw materials are grown, goods are made and products are sold",
+   "Comparative advantage means places specialize in what they can produce at a lower cost",
+   "Globalization lowers prices and creates jobs, but it can also move jobs away and harm workers or the environment",
+   "Ports, like the Port of Charleston, are hubs that connect local economies to global trade"
+  ],
+  "examples": [
+   "A shirt might use cotton grown in Texas, spun and sewn in Bangladesh, and sold in a store in Beaufort.",
+   "Bangladesh specializes in sewing clothing because labor costs are lower there, which is comparative advantage.",
+   "When textile factories closed in the Carolinas in the 1990s and 2000s, many jobs moved overseas."
+  ],
+  "wrap": "Globalization ties places together through supply chains; it brings cheaper goods and new jobs, but it also brings trade-offs that people feel differently.",
+  "homework": "Check the labels on five items at home. Map or list where each was made, then write a paragraph about one benefit and one cost of getting those goods from far away.",
+  "glossary": {
+   "globalization": "The growing connection of economies and cultures around the world.",
+   "supply chain": "The steps and places involved in making and delivering a product.",
+   "comparative advantage": "The ability to produce something at a lower cost than others.",
+   "export": "A good sold to another country.",
+   "import": "A good bought from another country.",
+   "outsourcing": "Moving work to another company or country."
+  },
+  "whys": [
+   "Specialization makes goods cheaper because each place does what it does most efficiently.",
+   "Globalization creates both winners and losers, so its effects are debated.",
+   "Ports matter to local economies because most global trade travels by ship."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Everyone check the tag on your shirt or hoodie. Where was it made? Call out the countries.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Look at that map we just made in the air! One classroom, a dozen countries.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "A T-shirt's journey",
+     "lines": [
+      "Cotton: grown in Texas",
+      "Thread and sewing: Bangladesh",
+      "Shipping: through a port like Charleston",
+      "Sale: a store near you"
+     ]
+    }
+   },
+   {
+    "say": "Each step happens where it is cheapest or easiest. That is comparative advantage.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Trade-offs",
+     "lines": [
+      "Benefits: lower prices, new jobs, new markets",
+      "Costs: lost local jobs, low wages, pollution"
+     ]
+    }
+   },
+   {
+    "say": "Carolina once had many textile mills. Many closed when sewing moved overseas. Who won and who lost?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Shoppers paid less, and workers abroad gained jobs, but many local workers lost theirs. Both are true.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Good geographers see the whole chain, not just the price tag.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a supply chain?",
+    "c": [
+     "A store's checkout line",
+     "The steps and places involved in making and delivering a product",
+     "A type of tax",
+     "A trade ban"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Comparative advantage means a place specializes in what?",
+    "c": [
+     "Everything it can make",
+     "What it can produce at a lower cost",
+     "Only farm products",
+     "Only luxury goods"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a cost of globalization for some communities?",
+    "c": [
+     "Cheaper goods",
+     "Factories moving jobs overseas",
+     "More product choices",
+     "New export markets"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

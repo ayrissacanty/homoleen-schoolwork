@@ -1,0 +1,2170 @@
+[
+ {
+  "id": "g12-math-q1-l1",
+  "subject": "math",
+  "title": "Inverse functions and modeling",
+  "blurb": "Undoing a function, and choosing the right model for real data.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-math-q1",
+  "standards": [
+   "F-IF",
+   "F-BF.4–5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Precalculus",
+  "intro": "Good morning, mathematicians! A function turns an input into an output; an inverse runs the machine backward. Today we learn to build inverses and to pick the right kind of function for real-world data.",
+  "points": [
+   "An inverse function undoes the original: if f(a) = b, then f⁻¹(b) = a",
+   "To find an inverse, swap x and y and solve for y",
+   "The graph of an inverse is the reflection of the original over the line y = x",
+   "A function has an inverse function only if it is one-to-one; it passes the horizontal line test",
+   "Exponential and logarithmic functions are inverses: ln(e^x) = x and e^(ln x) = x for x > 0"
+  ],
+  "examples": [
+   "f(x) = 2x + 3: swap to x = 2y + 3, so f⁻¹(x) = (x - 3)/2. Check: f(f⁻¹(7)) = 2(2) + 3 = 7.",
+   "f(x) = x^3 has inverse f⁻¹(x) = ∛x, so f⁻¹(8) = 2.",
+   "f(x) = x^2 fails the horizontal line test, but on x ≥ 0 its inverse is √x."
+  ],
+  "wrap": "Inverses swap inputs and outputs, mirror the graph over y = x, and exist only for one-to-one functions.",
+  "homework": "Find the inverse of f(x) = (x + 4)/5 and verify it by showing f(f⁻¹(x)) = x. Then sketch both graphs and the line y = x.",
+  "glossary": {
+   "inverse function": "A function that undoes another: f⁻¹(f(x)) = x.",
+   "one-to-one": "A function where every output comes from exactly one input.",
+   "composition": "Putting one function inside another, f(g(x)).",
+   "horizontal line test": "A graph has an inverse function if no horizontal line hits it more than once.",
+   "model": "A function that describes a real situation."
+  },
+  "whys": [
+   "Inverses convert between units, like Celsius to Fahrenheit and back.",
+   "Logarithms exist because exponential functions need an inverse.",
+   "Choosing the right model is the first step in predicting anything with data."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a machine doubles a number and adds three, and it gives you eleven, what went in?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Four! You ran the machine backward. That's an inverse.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding an inverse",
+     "lines": [
+      "1. Write y = f(x)",
+      "2. Swap x and y",
+      "3. Solve for y",
+      "f(x) = 2x + 3 → f⁻¹(x) = (x - 3)/2"
+     ]
+    }
+   },
+   {
+    "say": "Check it with composition. f of f inverse of x should give back x, every time.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Inverse facts",
+     "lines": [
+      "Graph reflects over y = x",
+      "Needs one-to-one (horizontal line test)",
+      "e^x and ln x are inverses"
+     ]
+    }
+   },
+   {
+    "say": "Does y equals x squared have an inverse function on all real numbers?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No. Two inputs give the same output, like two and negative two. Restrict it to x at least zero, and the inverse is square root of x.",
+    "mood": "smile"
+   },
+   {
+    "say": "Later this unit, you'll fit models to real data and defend your choice.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the inverse of f(x) = x - 7?",
+    "c": [
+     "f⁻¹(x) = x + 7",
+     "f⁻¹(x) = 7 - x",
+     "f⁻¹(x) = x/7",
+     "f⁻¹(x) = -x - 7"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The graph of an inverse function is a reflection over:",
+    "c": [
+     "The x-axis",
+     "The y-axis",
+     "The line y = x",
+     "The origin"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is ln(e^5)?",
+    "c": [
+     "e",
+     "5",
+     "1",
+     "5e"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-ela-q1-l1",
+  "subject": "ela",
+  "title": "Beowulf and the epic hero",
+  "blurb": "Old English epic, oral tradition and the hero's code.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-ela-q1",
+  "standards": [
+   "RL.11-12.1–4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English IV (British and world literature, senior capstone)",
+  "intro": "Long before books, people gathered in mead halls to hear stories of monsters and heroes. Today we open the oldest long poem in English, Beowulf, and ask what made a hero in that world.",
+  "points": [
+   "Beowulf is an Old English epic poem, passed down orally and written down between about 700 and 1000 CE",
+   "An epic hero has great strength and courage, follows a code of honor, and faces superhuman enemies",
+   "Kennings are compound metaphors, such as 'whale-road' for the sea",
+   "Beowulf fights three monsters: Grendel, Grendel's mother, and a dragon",
+   "Chaucer's The Canterbury Tales (late 1300s) later used a frame story of pilgrims to show every level of medieval society"
+  ],
+  "examples": [
+   "The poet calls the sea the 'whale-road,' a kenning that turns a place into a picture.",
+   "Beowulf boasts before battle, which in his culture was a promise, not just bragging.",
+   "In the General Prologue, Chaucer describes each pilgrim's clothes and habits to make fun of their faults."
+  ],
+  "wrap": "Beowulf shows the values of a warrior culture through an epic hero, and later medieval writers like Chaucer turned to everyday people and satire.",
+  "homework": "Invent three kennings of your own for everyday things, such as a phone or a school bus, and explain each one in a sentence.",
+  "glossary": {
+   "epic": "A long narrative poem about a hero's great deeds.",
+   "kenning": "A compound metaphor, like 'whale-road' for sea.",
+   "oral tradition": "Stories passed down by speaking rather than writing.",
+   "alliteration": "Repeated beginning consonant sounds.",
+   "frame story": "A story that contains other stories, like the pilgrims' tales."
+  },
+  "whys": [
+   "Modern superhero stories still follow the epic hero pattern.",
+   "Old English is the root of the words we use every day.",
+   "Comparing heroes across time shows how a culture's values change."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Name a modern hero from a movie or a book. What makes them a hero?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Strength, courage, protecting others. Beowulf had all of those over a thousand years ago.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The epic hero",
+     "lines": [
+      "Great strength and courage",
+      "A code of honor",
+      "Fights superhuman enemies",
+      "Beowulf: Grendel, his mother, the dragon"
+     ]
+    }
+   },
+   {
+    "say": "The poem was spoken aloud before it was written. Listen for the beat and the repeated sounds.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Kennings",
+     "lines": [
+      "whale-road = sea",
+      "bone-house = body",
+      "sky-candle = sun"
+     ]
+    }
+   },
+   {
+    "say": "What might a 'battle-sweat' be?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Blood! Kennings make the reader see the thing in a new way.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Next, we'll meet Chaucer's pilgrims, ordinary people instead of heroes.",
+    "mood": "smile"
+   },
+   {
+    "say": "Now let's read the hero's arrival at Heorot together.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A kenning is:",
+    "c": [
+     "A type of rhyme",
+     "A compound metaphor like 'whale-road'",
+     "A hero's weapon",
+     "A chapter of a poem"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who wrote The Canterbury Tales?",
+    "c": [
+     "William Shakespeare",
+     "Geoffrey Chaucer",
+     "John Milton",
+     "The Beowulf poet"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which monster does Beowulf fight first?",
+    "c": [
+     "The dragon",
+     "Grendel's mother",
+     "Grendel",
+     "A sea serpent"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g12-science-q1-l1",
+  "subject": "science",
+  "title": "The life of stars and the birth of the universe",
+  "blurb": "Fusion, stellar life cycles and the evidence for the Big Bang.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-science-q1",
+  "standards": [
+   "HS-ESS1-1 to HS-ESS1-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Earth and Space Science",
+  "intro": "Every atom of calcium in your bones and iron in your blood was made inside a star. Today we learn how stars shine, how they die, and how we know the universe had a beginning.",
+  "points": [
+   "The Sun shines by nuclear fusion, joining hydrogen nuclei into helium and releasing energy (E = mc^2)",
+   "A star's mass decides its life: small stars become white dwarfs, very massive stars explode as supernovae",
+   "The universe began about 13.8 billion years ago in the Big Bang",
+   "Evidence for the Big Bang includes galaxies' redshift, the cosmic microwave background, and the amounts of hydrogen and helium",
+   "Elements heavier than helium were made in stars and spread by stellar winds and supernovae"
+  ],
+  "examples": [
+   "Distant galaxies' light is shifted toward red, which shows they are moving away from us as space expands.",
+   "The cosmic microwave background, discovered in 1965, is the cooled leftover glow of the early universe.",
+   "Our Sun, a medium-mass star, will become a red giant and then a white dwarf in about 5 billion years."
+  ],
+  "wrap": "Stars are fusion engines whose mass sets their fate, and the elements they make, plus the light we observe, tell the story of a universe that began 13.8 billion years ago.",
+  "homework": "Draw the life cycle of a Sun-like star and of a massive star side by side, labeling where heavy elements are made.",
+  "glossary": {
+   "nuclear fusion": "Joining light nuclei into heavier ones, releasing energy.",
+   "supernova": "The explosion of a massive star at the end of its life.",
+   "redshift": "The stretching of light toward red as a source moves away.",
+   "cosmic microwave background": "Faint radiation left over from the early universe.",
+   "white dwarf": "The hot, dense core left after a Sun-like star dies.",
+   "nucleosynthesis": "The making of new atomic nuclei, in stars or in the early universe."
+  },
+  "whys": [
+   "Understanding fusion is the goal of future clean energy research.",
+   "Our bodies are made of elements forged in stars, which ties astronomy to chemistry and life.",
+   "The Big Bang evidence shows how science builds a conclusion from several independent clues."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here's a strange fact: the iron in your blood was made inside a star. How could that be?",
+    "mood": "surprised",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Stars are element factories. Let's see how.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How stars shine",
+     "lines": [
+      "Fusion: hydrogen → helium",
+      "Mass becomes energy: E = mc^2",
+      "Mass decides the star's fate"
+     ]
+    }
+   },
+   {
+    "say": "Small stars end as white dwarfs. Massive stars explode as supernovae and scatter heavy elements into space.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Evidence for the Big Bang",
+     "lines": [
+      "Redshift: galaxies moving apart",
+      "Cosmic microwave background (1965)",
+      "Amounts of hydrogen and helium",
+      "Age: about 13.8 billion years"
+     ]
+    }
+   },
+   {
+    "say": "If every galaxy is moving away from every other one, what was the universe like long ago?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Much smaller, hotter and denser. That's the Big Bang.",
+    "mood": "joy"
+   },
+   {
+    "say": "This unit we'll analyze real star spectra and build the evidence ourselves.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Sun produces energy mainly by:",
+    "c": [
+     "Burning coal-like fuel",
+     "Nuclear fusion of hydrogen into helium",
+     "Nuclear fission of uranium",
+     "Chemical reactions with oxygen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is evidence for the Big Bang?",
+    "c": [
+     "The cosmic microwave background",
+     "The Moon's phases",
+     "Earth's seasons",
+     "Ocean tides"
+    ],
+    "a": 0
+   },
+   {
+    "q": "About how old is the universe?",
+    "c": [
+     "4.6 billion years",
+     "13.8 billion years",
+     "1 billion years",
+     "100 million years"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-history-q1-l1",
+  "subject": "history",
+  "title": "Foundations of American government",
+  "blurb": "The principles behind the Constitution and why it replaced the Articles.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-history-q1",
+  "standards": [
+   "D2.Civ.1–8.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Government and Economics",
+  "intro": "Good morning, citizens. In 1787, fifty-five delegates met in Philadelphia to fix a government that wasn't working. Today we learn the principles they built into the Constitution, the rules you live under every day.",
+  "points": [
+   "Popular sovereignty means the people are the source of the government's power",
+   "The Articles of Confederation failed because the national government could not tax, raise an army or regulate trade",
+   "Separation of powers splits government into legislative, executive and judicial branches",
+   "Checks and balances let each branch limit the others, such as the president's veto and judicial review",
+   "Federalism divides power between the national government and the states"
+  ],
+  "examples": [
+   "Under the Articles, Congress could ask states for money but could not make them pay.",
+   "Congress passes a law, the president can veto it, and Congress can override the veto with a two-thirds vote in both houses.",
+   "In Federalist No. 51, James Madison wrote that 'ambition must be made to counteract ambition.'"
+  ],
+  "wrap": "The Constitution spreads power among the people, three branches and the states so that no single group can rule unchecked.",
+  "homework": "Find one example in this week's news of a check or balance in action. Explain which branches were involved and what power was used.",
+  "glossary": {
+   "popular sovereignty": "The idea that government's power comes from the people.",
+   "separation of powers": "Dividing government into three branches.",
+   "checks and balances": "Ways each branch can limit the others.",
+   "federalism": "Sharing power between national and state governments.",
+   "veto": "The president's power to reject a bill.",
+   "judicial review": "The courts' power to strike down laws that break the Constitution."
+  },
+  "whys": [
+   "These principles decide who can make, enforce and judge the laws you live under.",
+   "Knowing your government's limits helps you protect your own rights.",
+   "Debates today, from elections to court cases, are about these same principles."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If one person made the laws, enforced them and judged them, would you feel safe?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Neither did the founders. So they split power apart on purpose.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Principles of the Constitution",
+     "lines": [
+      "Popular sovereignty",
+      "Limited government",
+      "Separation of powers",
+      "Checks and balances",
+      "Federalism"
+     ]
+    }
+   },
+   {
+    "say": "Under the Articles of Confederation, Congress couldn't even collect taxes. The country nearly fell apart.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Checks and balances",
+     "lines": [
+      "President vetoes a bill",
+      "Congress overrides with two thirds",
+      "Courts strike down unconstitutional laws",
+      "Senate confirms judges"
+     ]
+    }
+   },
+   {
+    "say": "Madison said ambition must counteract ambition. What do you think he meant?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Let each branch's ambition keep the others in check. Power stops power.",
+    "mood": "joy"
+   },
+   {
+    "say": "This unit you'll read the Federalist Papers and argue like a delegate.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which principle means the people are the source of government power?",
+    "c": [
+     "Federalism",
+     "Popular sovereignty",
+     "Judicial review",
+     "Veto"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A major weakness of the Articles of Confederation was that Congress could not:",
+    "c": [
+     "Declare war",
+     "Collect taxes",
+     "Meet",
+     "Make treaties"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What vote does Congress need to override a presidential veto?",
+    "c": [
+     "A simple majority",
+     "Two thirds of both houses",
+     "Three fourths of the states",
+     "Unanimous"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-math-q2-l1",
+  "subject": "math",
+  "title": "Trigonometric identities",
+  "blurb": "The Pythagorean identity and the sum formulas.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-math-q2",
+  "standards": [
+   "F-TF.3–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Precalculus",
+  "intro": "Welcome back! Identities are equations that are true for every angle, and they are the tools engineers use to simplify waves, sound and motion. Today we prove the most famous one and use it.",
+  "points": [
+   "A full circle is 360° or 2π radians, so 180° = π radians",
+   "The Pythagorean identity: sin^2 θ + cos^2 θ = 1, from the unit circle and x^2 + y^2 = 1",
+   "tan θ = sin θ / cos θ wherever cos θ ≠ 0",
+   "Sum formula: sin(a + b) = sin a cos b + cos a sin b; cos(a + b) = cos a cos b - sin a sin b",
+   "Use identities to find exact values and to simplify expressions before solving"
+  ],
+  "examples": [
+   "sin(π/6) = 1/2 and cos(π/3) = 1/2.",
+   "If sin θ = 3/5 and θ is in quadrant I, then cos θ = √(1 - 9/25) = 4/5.",
+   "sin 75° = sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4 ≈ 0.966."
+  ],
+  "wrap": "The unit circle gives the Pythagorean identity, and sum formulas let us build new exact values from the ones we know.",
+  "homework": "Find the exact value of cos 15° using cos(45° - 30°) = cos 45° cos 30° + sin 45° sin 30°. Check with a calculator.",
+  "glossary": {
+   "identity": "An equation that is true for every allowed value of the variable.",
+   "radian": "The angle that cuts off an arc equal to the radius; 2π radians = 360°.",
+   "unit circle": "A circle of radius 1 centered at the origin.",
+   "exact value": "A value written with radicals and fractions instead of a rounded decimal.",
+   "period": "The length of one full cycle of a repeating function."
+  },
+  "whys": [
+   "Identities simplify the math behind sound, light and radio signals.",
+   "Exact values avoid the rounding errors that pile up in long calculations.",
+   "Calculus uses these identities constantly."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "On the unit circle, a point is at x equals cosine, y equals sine. What do we know about x squared plus y squared?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It equals one, because the radius is one. That gives us the Pythagorean identity.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Core identities",
+     "lines": [
+      "sin^2 θ + cos^2 θ = 1",
+      "tan θ = sin θ / cos θ",
+      "180° = π radians"
+     ]
+    }
+   },
+   {
+    "say": "If sine of theta is three fifths in quadrant one, what's cosine?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Four fifths. One minus nine twenty-fifths is sixteen twenty-fifths. Take the square root.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sum formula",
+     "lines": [
+      "sin(a + b) = sin a cos b + cos a sin b",
+      "sin 75° = sin(45° + 30°)",
+      "= (√6 + √2)/4 ≈ 0.966"
+     ]
+    }
+   },
+   {
+    "say": "We never memorized sine of seventy-five degrees. We built it from forty-five and thirty.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Today, you'll build exact values for three new angles on your own.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "180° equals how many radians?",
+    "c": [
+     "π/2",
+     "π",
+     "2π",
+     "360"
+    ],
+    "a": 1
+   },
+   {
+    "q": "sin^2 θ + cos^2 θ = ?",
+    "c": [
+     "0",
+     "1",
+     "tan θ",
+     "2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is cos 0?",
+    "c": [
+     "0",
+     "1",
+     "-1",
+     "1/2"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-ela-q2-l1",
+  "subject": "ela",
+  "title": "Shakespeare's sonnets and the age of reason",
+  "blurb": "Sonnet form, Macbeth's structure, and Enlightenment satire.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-ela-q2",
+  "standards": [
+   "RL.11-12.5",
+   "RI.11-12.8"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English IV (British and world literature, senior capstone)",
+  "intro": "Today we travel from Shakespeare's London to the Enlightenment. One age gave us the sonnet and Macbeth; the next asked people to use reason to question kings and customs.",
+  "points": [
+   "A Shakespearean sonnet has 14 lines: three quatrains and a final couplet, rhymed ABAB CDCD EFEF GG",
+   "Iambic pentameter has ten syllables per line in five da-DUM beats",
+   "The volta is the turn in a sonnet's argument, often at the final couplet",
+   "Enlightenment thinkers like John Locke argued that people have natural rights to life, liberty and property",
+   "Jonathan Swift's 'A Modest Proposal' (1729) uses shocking satire to attack the treatment of the poor in Ireland"
+  ],
+  "examples": [
+   "'Shall I compare thee to a summer's day?' has ten syllables in five beats: iambic pentameter.",
+   "In Sonnet 18, the couplet turns: the beloved will live forever 'in eternal lines' of the poem.",
+   "Swift 'proposes' that poor families sell their children as food, so readers will see how cruel the real policies are."
+  ],
+  "wrap": "Renaissance poets shaped feeling into strict forms, and Enlightenment writers used reason and satire to push society to change.",
+  "homework": "Write a sonnet of your own in 14 lines on any topic. Mark the rhyme scheme and the volta.",
+  "glossary": {
+   "sonnet": "A 14-line poem with a set rhyme scheme.",
+   "iambic pentameter": "A line of ten syllables in five unstressed-stressed beats.",
+   "volta": "The turn in a sonnet's argument.",
+   "satire": "Writing that uses humor or exaggeration to criticize.",
+   "enlightenment": "An 18th-century movement that valued reason and individual rights.",
+   "couplet": "Two rhyming lines together."
+  },
+  "whys": [
+   "Shakespeare's language shows up in everyday English expressions.",
+   "Locke's ideas shaped the Declaration of Independence.",
+   "Recognizing satire keeps readers from taking a writer's mockery literally."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Clap with me: da-DUM, da-DUM, da-DUM, da-DUM, da-DUM. That's the heartbeat of Shakespeare.",
+    "mood": "smile",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Shakespearean sonnet",
+     "lines": [
+      "14 lines",
+      "Rhyme: ABAB CDCD EFEF GG",
+      "Iambic pentameter",
+      "Volta: the turn"
+     ]
+    }
+   },
+   {
+    "say": "'Shall I compare thee to a summer's day?' Count the syllables with me.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Ten. Five beats. Iambic pentameter.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The Age of Reason",
+     "lines": [
+      "Locke: life, liberty, property",
+      "Swift: satire, 'A Modest Proposal' (1729)",
+      "Wollstonecraft: rights of women (1792)"
+     ]
+    }
+   },
+   {
+    "say": "Swift suggested the poor should sell their babies as food. Was he serious?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! He exaggerated to show how heartless the real policies were. That's satire.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Today you'll analyze a sonnet's structure, then read Swift and decide how satire makes its argument.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many syllables does a line of iambic pentameter usually have?",
+    "c": [
+     "8",
+     "10",
+     "12",
+     "14"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'A Modest Proposal' is an example of:",
+    "c": [
+     "Satire",
+     "A sonnet",
+     "An epic",
+     "A tragedy"
+    ],
+    "a": 0
+   },
+   {
+    "q": "John Locke argued people have natural rights to:",
+    "c": [
+     "Life, liberty and property",
+     "Land, money and power",
+     "Food, water and shelter",
+     "Speech, press and religion"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-science-q2-l1",
+  "subject": "science",
+  "title": "Earth's history and plate tectonics",
+  "blurb": "How we date the Earth and why continents move.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-science-q2",
+  "standards": [
+   "HS-ESS1-5",
+   "HS-ESS1-6",
+   "HS-ESS2-1 to HS-ESS2-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Earth and Space Science",
+  "intro": "The ground under your feet is moving right now, about as fast as your fingernails grow. Today we learn how we know Earth's age and how slow-moving plates build mountains, oceans and earthquakes.",
+  "points": [
+   "Radiometric dating of meteorites and the oldest rocks shows Earth is about 4.6 billion years old",
+   "Earth's lithosphere is broken into plates that move a few centimeters a year on the flowing mantle",
+   "Ocean crust is youngest at mid-ocean ridges and older farther away, evidence of seafloor spreading",
+   "Plates spread apart at divergent boundaries, collide at convergent boundaries, and slide past at transform boundaries",
+   "Heat from Earth's interior drives mantle convection, which moves the plates"
+  ],
+  "examples": [
+   "The Mid-Atlantic Ridge is a divergent boundary where new seafloor forms as North America and Europe move apart.",
+   "The Himalayas rose where the Indian Plate collides with the Eurasian Plate, a convergent boundary.",
+   "California's San Andreas Fault is a transform boundary where plates slide past each other, causing earthquakes."
+  ],
+  "wrap": "Radioactive clocks date Earth to about 4.6 billion years, and heat-driven plates slowly reshape its surface at three kinds of boundaries.",
+  "homework": "Find one recent earthquake or volcano on a world map. Identify the plates involved and the type of boundary, and explain your evidence.",
+  "glossary": {
+   "plate tectonics": "The theory that Earth's outer layer is made of moving plates.",
+   "radiometric dating": "Finding an age from the decay of radioactive elements.",
+   "half-life": "The time for half of a radioactive sample to decay.",
+   "convection": "Circulation caused by heated material rising and cooler material sinking.",
+   "mid-ocean ridge": "An underwater mountain range where new seafloor forms."
+  },
+  "whys": [
+   "Knowing plate boundaries helps cities prepare for earthquakes and eruptions.",
+   "Radiometric dating lets us read the timeline of life on Earth.",
+   "Plate tectonics explains where mountains, minerals and oil are found."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at a world map. Do South America and Africa look like puzzle pieces to you?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They do, because they were once joined. The plates have been moving for millions of years.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How old is Earth?",
+     "lines": [
+      "Radiometric dating",
+      "Meteorites and oldest rocks",
+      "About 4.6 billion years"
+     ]
+    }
+   },
+   {
+    "say": "Radioactive atoms decay at a steady rate, like a clock. Count what's left and you can tell the time.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Plate boundaries",
+     "lines": [
+      "Divergent: spread apart (Mid-Atlantic Ridge)",
+      "Convergent: collide (Himalayas)",
+      "Transform: slide past (San Andreas)"
+     ]
+    }
+   },
+   {
+    "say": "If seafloor is youngest at a ridge and older farther away, what is the ridge doing?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Making new seafloor and pushing it outward. That's seafloor spreading.",
+    "mood": "joy"
+   },
+   {
+    "say": "This unit you'll date samples in a half-life lab and map a real plate boundary.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "About how old is Earth?",
+    "c": [
+     "6,000 years",
+     "4.6 billion years",
+     "13.8 billion years",
+     "100 million years"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The Himalayas formed at what type of boundary?",
+    "c": [
+     "Divergent",
+     "Convergent",
+     "Transform",
+     "Hot spot"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where is ocean crust youngest?",
+    "c": [
+     "At deep ocean trenches",
+     "At mid-ocean ridges",
+     "Near the poles",
+     "Under continents"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-history-q2-l1",
+  "subject": "history",
+  "title": "Rights, law and civic action",
+  "blurb": "Your constitutional rights, the cases that defined them, and how to act.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-history-q2",
+  "standards": [
+   "D2.Civ.9–14.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Government and Economics",
+  "intro": "You have rights you may never have read. Today we read them, see how real students and citizens fought in court to define them, and learn how you can use the system to make change.",
+  "points": [
+   "The First Amendment protects five freedoms: religion, speech, press, assembly and petition",
+   "Due process in the 5th and 14th Amendments means government must follow fair procedures before taking life, liberty or property",
+   "The 14th Amendment's equal protection clause requires states to treat people equally under the law",
+   "Supreme Court cases define rights: Tinker v. Des Moines (1969), Gideon v. Wainwright (1963), Miranda v. Arizona (1966)",
+   "Citizens act by voting (at 18 since the 26th Amendment in 1971), contacting officials, petitioning and organizing"
+  ],
+  "examples": [
+   "In Tinker v. Des Moines, the Court ruled students could wear black armbands to protest the Vietnam War and wrote that students do not shed their constitutional rights at the schoolhouse gate.",
+   "Gideon v. Wainwright guarantees a lawyer to anyone accused of a serious crime who cannot afford one.",
+   "Police read the 'Miranda warning' because of Miranda v. Arizona: you have the right to remain silent."
+  ],
+  "wrap": "Your rights come from the Constitution, courts define them case by case, and citizens use them by speaking, voting and organizing.",
+  "homework": "Choose one landmark case from this lesson. Summarize the facts, the decision and why it matters to teenagers today.",
+  "glossary": {
+   "bill of rights": "The first ten amendments to the Constitution.",
+   "due process": "Fair legal procedures the government must follow.",
+   "equal protection": "The 14th Amendment's promise that laws apply equally to everyone.",
+   "precedent": "An earlier court decision used to decide later cases.",
+   "petition": "A formal request to government, often signed by many people."
+  },
+  "whys": [
+   "Knowing your rights helps you use them and notice when they're violated.",
+   "Many landmark cases were brought by ordinary people, including students.",
+   "Civic action is how laws change between elections."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Can your school stop you from wearing a T-shirt with a political message? What do you think?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In 1969, the Supreme Court said students keep their rights at the schoolhouse gate, as long as they don't disrupt learning.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "First Amendment freedoms",
+     "lines": [
+      "Religion",
+      "Speech",
+      "Press",
+      "Assembly",
+      "Petition"
+     ]
+    }
+   },
+   {
+    "say": "Rights mean little without fair procedures. That's due process.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Landmark cases",
+     "lines": [
+      "Gideon (1963): right to a lawyer",
+      "Miranda (1966): right to remain silent",
+      "Tinker (1969): student speech"
+     ]
+    }
+   },
+   {
+    "say": "If you can't afford a lawyer and you're charged with a serious crime, what happens?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The court provides one, because of Gideon. One man's handwritten appeal changed the law.",
+    "mood": "joy"
+   },
+   {
+    "say": "This unit ends with a civic action project. You'll pick an issue and use these tools.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is NOT one of the First Amendment freedoms?",
+    "c": [
+     "Speech",
+     "Press",
+     "Bear arms",
+     "Petition"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Gideon v. Wainwright (1963) guaranteed:",
+    "c": [
+     "A lawyer for defendants who can't afford one",
+     "The right to vote at 18",
+     "Students' free speech",
+     "Freedom of religion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The 26th Amendment set the voting age at:",
+    "c": [
+     "16",
+     "18",
+     "21",
+     "25"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-math-q3-l1",
+  "subject": "math",
+  "title": "Vectors, matrices and sequences",
+  "blurb": "Quantities with direction, grids of numbers, and patterns that grow.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-math-q3",
+  "standards": [
+   "N-VM.1–12",
+   "F-BF.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Precalculus",
+  "intro": "Pilots, game designers and bankers all use today's tools. Vectors describe motion with a direction, matrices organize and transform data, and sequences describe patterns that grow step by step.",
+  "points": [
+   "A vector has magnitude and direction; ⟨a, b⟩ has magnitude √(a^2 + b^2)",
+   "Add vectors component by component, and scale them by multiplying each component",
+   "Matrices of the same size add entry by entry; to multiply, combine rows of the first with columns of the second",
+   "An arithmetic sequence adds the same difference d: a_n = a_1 + (n - 1)d",
+   "A geometric sequence multiplies by the same ratio r: a_n = a_1 · r^(n - 1)"
+  ],
+  "examples": [
+   "⟨3, 4⟩ has magnitude √(9 + 16) = 5.",
+   "[[1, 2], [3, 4]] times the column [2, 1] gives [1·2 + 2·1, 3·2 + 4·1] = [4, 10].",
+   "3, 6, 12, 24, ... has a_n = 3 · 2^(n - 1), so a_6 = 3 · 32 = 96."
+  ],
+  "wrap": "Vectors combine direction and size, matrices multiply rows by columns, and sequences grow by adding or by multiplying.",
+  "homework": "A plane flies with velocity ⟨300, 0⟩ km/h while wind blows ⟨0, 40⟩ km/h. Find the resulting velocity vector and its speed.",
+  "glossary": {
+   "vector": "A quantity with both size and direction.",
+   "magnitude": "The length or size of a vector.",
+   "matrix": "A rectangular grid of numbers.",
+   "arithmetic sequence": "A list that changes by adding the same number each time.",
+   "geometric sequence": "A list that changes by multiplying by the same number each time.",
+   "scalar": "A single number that multiplies a vector or matrix."
+  },
+  "whys": [
+   "Video games use vectors and matrices to move and rotate every object on screen.",
+   "Navigation and physics depend on adding vectors.",
+   "Loans and savings plans are geometric sequences in disguise."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You walk three blocks east and four blocks north. How far are you from where you started, as the crow flies?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Five blocks. That's the magnitude of the vector three, four.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Vectors",
+     "lines": [
+      "⟨a, b⟩, magnitude √(a^2 + b^2)",
+      "Add: ⟨1, 2⟩ + ⟨3, -1⟩ = ⟨4, 1⟩",
+      "Scale: 2⟨3, 4⟩ = ⟨6, 8⟩"
+     ]
+    }
+   },
+   {
+    "say": "Matrices are grids. To multiply, go across a row and down a column, multiply pairs, and add.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sequences",
+     "lines": [
+      "Arithmetic: a_n = a_1 + (n - 1)d",
+      "Geometric: a_n = a_1 · r^(n - 1)",
+      "3, 6, 12, ... → a_6 = 96"
+     ]
+    }
+   },
+   {
+    "say": "What's the tenth term of five, eight, eleven, and so on?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Thirty-two. Five plus nine threes.",
+    "mood": "joy"
+   },
+   {
+    "say": "This unit we'll use all three to solve navigation, graphics and money problems.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "⟨2, 3⟩ + ⟨1, -1⟩ = ?",
+    "c": [
+     "⟨3, 2⟩",
+     "⟨2, -3⟩",
+     "⟨1, 4⟩",
+     "⟨3, 4⟩"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is the 10th term of 5, 8, 11, ...?",
+    "c": [
+     "29",
+     "32",
+     "35",
+     "30"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the magnitude of ⟨6, 8⟩?",
+    "c": [
+     "14",
+     "10",
+     "48",
+     "2"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-ela-q3-l1",
+  "subject": "ela",
+  "title": "Modern and world literature: power, change and point of view",
+  "blurb": "Kafka, Orwell and Achebe on power, identity and change.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-ela-q3",
+  "standards": [
+   "RL.11-12.6–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English IV (British and world literature, senior capstone)",
+  "intro": "The twentieth century brought world wars, empires falling and governments that watched everything. Today we meet three writers from three countries who answered that century with unforgettable stories.",
+  "points": [
+   "Franz Kafka's 'The Metamorphosis' (1915) begins with Gregor Samsa waking up as a giant insect, an absurd image of alienation",
+   "George Orwell's 1984 (1949) imagines a totalitarian state where Big Brother controls even language",
+   "Chinua Achebe's Things Fall Apart (1958) shows Igbo society in Nigeria and the damage colonialism brought",
+   "Point of view controls what readers know and whom they sympathize with",
+   "Comparing translations or adaptations shows how word choices change meaning"
+  ],
+  "examples": [
+   "Gregor's family cares more about losing his income than about his transformation, which reveals Kafka's theme.",
+   "In 1984, 'Newspeak' shrinks the language so that rebellious thoughts become impossible to express.",
+   "Achebe tells the story from inside Igbo culture, answering European novels that described Africa only from the outside."
+  ],
+  "wrap": "Modern writers used strange images, dark futures and new points of view to show how power and change shape people's lives.",
+  "homework": "Pick one of the three works. Write a paragraph on how its point of view shapes what the reader feels, with one quotation.",
+  "glossary": {
+   "alienation": "Feeling cut off from other people or from oneself.",
+   "totalitarian": "A government that controls nearly every part of life.",
+   "dystopia": "An imagined society that is bad or frightening.",
+   "colonialism": "One country ruling another people and their land.",
+   "point of view": "The perspective from which a story is told.",
+   "irony": "A gap between what is expected and what happens."
+  },
+  "whys": [
+   "These books shaped how the world talks about surveillance, empire and identity.",
+   "Reading writers from other countries widens whose stories you know.",
+   "Analyzing point of view helps you notice whose voice is missing in any story."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine waking up one morning as a giant bug. What's the first thing your family would worry about?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In Kafka's story, the family worries about money. That tells us a lot.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three modern voices",
+     "lines": [
+      "Kafka, 'The Metamorphosis' (1915)",
+      "Orwell, 1984 (1949)",
+      "Achebe, Things Fall Apart (1958)"
+     ]
+    }
+   },
+   {
+    "say": "Orwell imagined a government that watches everyone and controls the words people may use.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "If a language has no word for freedom, can people still think about it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That's exactly Orwell's question. Language and power are tied together.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Point of view",
+     "lines": [
+      "Who tells the story?",
+      "What do they know?",
+      "Whose side do we feel?"
+     ]
+    }
+   },
+   {
+    "say": "Achebe told an African story from the inside, because so many books had told it only from the outside.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Today, you'll compare how two of these writers use point of view.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who wrote Things Fall Apart?",
+    "c": [
+     "George Orwell",
+     "Chinua Achebe",
+     "Franz Kafka",
+     "Albert Camus"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In which work does Gregor Samsa wake up as an insect?",
+    "c": [
+     "1984",
+     "The Metamorphosis",
+     "Things Fall Apart",
+     "Animal Farm"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Big Brother is watching you' comes from:",
+    "c": [
+     "1984",
+     "Brave New World",
+     "The Metamorphosis",
+     "Macbeth"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-science-q3-l1",
+  "subject": "science",
+  "title": "Climate, water and resources",
+  "blurb": "The greenhouse effect, climate evidence and human impact.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-science-q3",
+  "standards": [
+   "HS-ESS2-4 to HS-ESS2-7",
+   "HS-ESS3-1 to HS-ESS3-6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Earth and Space Science",
+  "intro": "From Lowcountry marshes to Arctic ice, Earth's climate connects every place on the planet. Today we look at how the greenhouse effect works, what the evidence shows, and how people can reduce their impact.",
+  "points": [
+   "Greenhouse gases like carbon dioxide and methane absorb heat radiated from Earth's surface and warm the planet",
+   "Atmospheric CO2 has risen from about 280 parts per million before industrialization to over 420 ppm today, mostly from burning fossil fuels",
+   "Ice cores, temperature records and sea level measurements show the climate is warming",
+   "Feedbacks change the rate of warming; melting ice exposes darker water that absorbs more heat",
+   "Solutions are judged by cost, effectiveness and impacts, such as switching to renewable energy and protecting wetlands"
+  ],
+  "examples": [
+   "Air bubbles trapped in Antarctic ice cores record CO2 levels going back hundreds of thousands of years.",
+   "Sea ice reflects most sunlight, but open ocean absorbs most of it, so melting speeds up warming.",
+   "Coastal marshes store carbon and soften storm surges, so protecting them helps both climate and coastal towns."
+  ],
+  "wrap": "Greenhouse gases trap heat, the evidence shows rising CO2 and temperatures, and smart solutions are weighed by their costs and benefits.",
+  "homework": "Look up your area's average temperature or sea level change over the last 50 years. Make a simple graph and write two sentences about the trend.",
+  "glossary": {
+   "greenhouse effect": "Warming caused when gases in the air absorb and re-release heat.",
+   "fossil fuel": "Coal, oil or natural gas formed from ancient living things.",
+   "feedback": "A process that speeds up or slows down a change.",
+   "albedo": "How much sunlight a surface reflects.",
+   "renewable resource": "A resource that is naturally replaced, like sunlight or wind.",
+   "sustainability": "Meeting today's needs without harming the future's."
+  },
+  "whys": [
+   "Coastal communities need to plan for rising seas and stronger storms.",
+   "Energy and resource choices affect jobs, health and the environment.",
+   "Reading climate data helps you separate evidence from opinion."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "On a sunny day, why does the inside of a closed car get so hot?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Heat gets in and can't easily get out. Earth's atmosphere does something similar with greenhouse gases.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The greenhouse effect",
+     "lines": [
+      "Sunlight warms the surface",
+      "Surface gives off heat",
+      "CO2 and methane absorb it",
+      "Planet warms"
+     ]
+    }
+   },
+   {
+    "say": "Before factories, carbon dioxide was about two hundred eighty parts per million. Today it's over four hundred twenty.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Climate evidence",
+     "lines": [
+      "Ice cores record past CO2",
+      "Rising average temperatures",
+      "Rising sea level",
+      "Shrinking Arctic sea ice"
+     ]
+    }
+   },
+   {
+    "say": "When white sea ice melts and becomes dark ocean, does Earth absorb more or less sunlight?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "More. That's a feedback that speeds up warming.",
+    "mood": "surprised"
+   },
+   {
+    "say": "This unit, you'll judge real solutions by their costs and benefits, starting with our own coast.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which gas is a major greenhouse gas?",
+    "c": [
+     "Oxygen",
+     "Nitrogen",
+     "Carbon dioxide",
+     "Argon"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Melting sea ice speeds up warming because open ocean:",
+    "c": [
+     "Reflects more sunlight",
+     "Absorbs more sunlight",
+     "Makes more oxygen",
+     "Cools the air"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Most of the rise in CO2 since the 1800s comes from:",
+    "c": [
+     "Volcanoes",
+     "Burning fossil fuels",
+     "Ocean waves",
+     "Plants breathing"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-history-q3-l1",
+  "subject": "history",
+  "title": "Markets and choices: supply and demand",
+  "blurb": "Scarcity, opportunity cost and how prices are set.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-history-q3",
+  "standards": [
+   "D2.Eco.1–8.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Government and Economics",
+  "intro": "Why do concert tickets cost more on the weekend and strawberries less in summer? Today we learn the ideas economists use to explain almost every price you pay.",
+  "points": [
+   "Scarcity means wants are unlimited but resources are limited, so we must choose",
+   "Opportunity cost is the value of the next best thing you give up when you make a choice",
+   "The law of demand: as price rises, the quantity people want to buy falls",
+   "The law of supply: as price rises, the quantity sellers want to sell rises",
+   "Equilibrium is the price where quantity supplied equals quantity demanded; shortages and surpluses push prices toward it"
+  ],
+  "examples": [
+   "If you work a shift instead of going to the beach, the beach day is your opportunity cost.",
+   "When a hurricane is forecast, demand for bottled water jumps and stores run short at the old price.",
+   "A bumper strawberry crop increases supply, so strawberry prices fall."
+  ],
+  "wrap": "Scarcity forces choices with opportunity costs, and the meeting of supply and demand sets prices in a market.",
+  "homework": "Pick a product you buy. Describe one event that would shift its demand and one that would shift its supply, and predict what happens to the price each time.",
+  "glossary": {
+   "scarcity": "Having limited resources to meet unlimited wants.",
+   "opportunity cost": "The value of the next best choice given up.",
+   "demand": "How much of something people want to buy at each price.",
+   "supply": "How much of something sellers want to sell at each price.",
+   "equilibrium": "The price where supply and demand are equal.",
+   "incentive": "Something that motivates a choice, like a reward or a cost."
+  },
+  "whys": [
+   "Every purchase, job and budget choice involves these ideas.",
+   "Supply and demand explain why prices change in the news.",
+   "Thinking about opportunity cost leads to better decisions with your time and money."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have one free Saturday. Work a shift, study, or go to the beach. What do you pick?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Whatever you chose, the next best option you gave up is your opportunity cost.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Key ideas",
+     "lines": [
+      "Scarcity: limited resources",
+      "Choice: we must pick",
+      "Opportunity cost: the next best thing given up"
+     ]
+    }
+   },
+   {
+    "say": "Now prices. Buyers want low prices; sellers want high ones. Where do they meet?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Supply and demand",
+     "lines": [
+      "Price ↑ → quantity demanded ↓",
+      "Price ↑ → quantity supplied ↑",
+      "Equilibrium: they meet",
+      "Shortage pushes price up; surplus pushes it down"
+     ]
+    }
+   },
+   {
+    "say": "A storm is coming and everyone wants water. What happens to demand and to the price?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Demand rises, there's a shortage, and the price goes up.",
+    "mood": "joy"
+   },
+   {
+    "say": "Today we'll run a classroom market and watch equilibrium happen live.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Opportunity cost is:",
+    "c": [
+     "The price on a tag",
+     "The value of the next best choice given up",
+     "A tax",
+     "Money saved"
+    ],
+    "a": 1
+   },
+   {
+    "q": "According to the law of demand, when the price rises, the quantity demanded:",
+    "c": [
+     "Rises",
+     "Falls",
+     "Stays the same",
+     "Doubles"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A big harvest increases the supply of corn. The price of corn will most likely:",
+    "c": [
+     "Rise",
+     "Fall",
+     "Stay the same",
+     "Become zero"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-math-q4-l1",
+  "subject": "math",
+  "title": "Limits and the derivative",
+  "blurb": "The two big ideas that start calculus.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-math-q4",
+  "standards": [],
+  "source": "homoleen-schoolwork",
+  "course": "Precalculus",
+  "intro": "Welcome to the door of calculus. Your speedometer shows your speed at one instant, but speed is distance over time, and an instant has no time. Today we see how limits solve that puzzle.",
+  "points": [
+   "A limit is the value a function approaches as x gets close to a number",
+   "A limit can exist even where the function is undefined, as with a hole in a graph",
+   "Find many limits algebraically by factoring and canceling",
+   "The derivative is the instantaneous rate of change: f'(x) = lim as h→0 of [f(x + h) - f(x)] / h",
+   "Power rule: the derivative of x^n is n·x^(n - 1)"
+  ],
+  "examples": [
+   "lim as x→2 of (x^2 - 4)/(x - 2) = lim (x + 2) = 4, even though the expression is undefined at x = 2.",
+   "If position is s(t) = t^2, the average velocity from t = 1 to t = 3 is (9 - 1)/(3 - 1) = 4.",
+   "For f(x) = x^2, f'(x) = 2x, so the slope of the tangent line at x = 3 is 6."
+  ],
+  "wrap": "Limits describe what a function approaches, and the derivative uses a limit to find the exact rate of change at a single instant.",
+  "homework": "Use the limit definition to find the derivative of f(x) = 3x^2. Then check your answer with the power rule.",
+  "glossary": {
+   "limit": "The value a function approaches as the input approaches a number.",
+   "derivative": "The instantaneous rate of change of a function.",
+   "tangent line": "A line that touches a curve at one point and matches its slope there.",
+   "secant line": "A line through two points on a curve.",
+   "continuous": "A function with no breaks, holes or jumps."
+  },
+  "whys": [
+   "Derivatives give speed, acceleration and the best answer in optimization problems.",
+   "Limits make it possible to talk about an instant in time precisely.",
+   "Calculus is required for most college science, engineering and economics courses."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Your car's speedometer says forty miles per hour. Forty miles in how long?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It's speed at an instant, with no time passing. Calculus explains how that's possible.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Limits",
+     "lines": [
+      "lim x→2 (x^2 - 4)/(x - 2)",
+      "= lim x→2 (x + 2)",
+      "= 4",
+      "A hole doesn't stop a limit"
+     ]
+    }
+   },
+   {
+    "say": "We shrink the time interval smaller and smaller and see what the average speed approaches. That's a limit.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The derivative",
+     "lines": [
+      "f'(x) = lim h→0 [f(x + h) - f(x)]/h",
+      "f(x) = x^2 → f'(x) = 2x",
+      "Power rule: (x^n)' = n x^(n - 1)"
+     ]
+    }
+   },
+   {
+    "say": "Using the power rule, what's the derivative of x cubed?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Three x squared. Bring the power down, subtract one from the exponent.",
+    "mood": "joy"
+   },
+   {
+    "say": "You've just taken your first step into calculus. Let's practice.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "lim as x→3 of (x^2 - 9)/(x - 3) = ?",
+    "c": [
+     "0",
+     "3",
+     "6",
+     "Does not exist"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The derivative of a function gives its:",
+    "c": [
+     "Area",
+     "Instantaneous rate of change",
+     "Average value",
+     "Inverse"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Using the power rule, the derivative of x^4 is:",
+    "c": [
+     "4x^3",
+     "x^3",
+     "4x^4",
+     "x^5/5"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-ela-q4-l1",
+  "subject": "ela",
+  "title": "The senior capstone and the personal statement",
+  "blurb": "Planning a capstone argument and telling your own story well.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-ela-q4",
+  "standards": [
+   "W.11-12.1–9",
+   "SL.11-12.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English IV (British and world literature, senior capstone)",
+  "intro": "Seniors, this is the paper you'll be proudest of. Today we plan your capstone research project and start the piece of writing colleges and employers read most closely: your own story.",
+  "points": [
+   "A capstone question should connect to your interests or future plans and be answerable with research",
+   "A strong argument states a clear claim, supports it with evidence, and answers counterclaims fairly",
+   "A personal statement shows growth through one specific story, not a list of achievements",
+   "Résumés list experience clearly; cover letters connect your skills to a specific job or program",
+   "A presentation needs a clear structure, evidence and eye contact with the audience"
+  ],
+  "examples": [
+   "Weak claim: 'Nursing is a good job.' Strong claim: 'Rural hospitals should fund nursing scholarships to fix staffing shortages.'",
+   "A counterclaim: 'Some argue scholarships cost too much; however, hiring travel nurses costs hospitals even more.'",
+   "Instead of 'I am a hard worker,' a personal statement tells the story of the summer you ran your family's food truck alone."
+  ],
+  "wrap": "A great capstone makes a clear claim and answers the other side, and a great personal statement shows who you are through one true story.",
+  "homework": "Write three possible capstone questions linked to your future, and a one-paragraph story you might use in a personal statement.",
+  "glossary": {
+   "capstone": "A final project that shows everything a student has learned.",
+   "claim": "The main point an argument tries to prove.",
+   "counterclaim": "An opposing argument that a writer answers.",
+   "personal statement": "A short essay about yourself for college or job applications.",
+   "résumé": "A one-page summary of a person's experience and skills."
+  },
+  "whys": [
+   "Colleges and employers read these documents to decide on you.",
+   "Answering counterclaims makes an argument more convincing.",
+   "Presenting your work builds the confidence you'll need after graduation."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Where do you see yourself one year after graduation? Just picture it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Hold on to that picture. Your capstone question should connect to it.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "A strong capstone",
+     "lines": [
+      "Question tied to your future",
+      "Clear claim",
+      "Evidence from good sources",
+      "Fair answer to counterclaims"
+     ]
+    }
+   },
+   {
+    "say": "Arguments get stronger when you face the other side. What's one objection someone might raise to your idea?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good. Now you answer it with evidence. That's how you win a reader.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The personal statement",
+     "lines": [
+      "One specific story",
+      "Show, don't list",
+      "End with what you learned or how you grew"
+     ]
+    }
+   },
+   {
+    "say": "Admissions readers see thousands of 'I am a hard worker.' Show them the moment that proves it.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "Today you'll draft three capstone questions and one story. Let's begin.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A personal statement works best when it:",
+    "c": [
+     "Lists every award",
+     "Tells one specific story that shows growth",
+     "Repeats the résumé",
+     "Uses as many big words as possible"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A counterclaim is:",
+    "c": [
+     "The writer's main claim",
+     "An opposing argument the writer answers",
+     "A citation",
+     "A summary"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is the strongest capstone claim?",
+    "c": [
+     "Sports are fun.",
+     "Schools should start after 8:30 a.m. to improve teen sleep and grades.",
+     "Science is interesting.",
+     "Many people like music."
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-science-q4-l1",
+  "subject": "science",
+  "title": "The engineering design capstone",
+  "blurb": "Defining a real problem and designing, testing and improving a solution.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-science-q4",
+  "standards": [
+   "HS-ETS1-1 to HS-ETS1-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Earth and Space Science",
+  "intro": "Scientists ask how the world works; engineers ask how to make it better. In this capstone you'll pick a real problem, design a solution, and prove with data that it works.",
+  "points": [
+   "Define the problem with criteria, what a solution must do, and constraints, the limits like cost and time",
+   "Break a big problem into smaller problems that can be solved one at a time",
+   "Brainstorm several solutions and compare them with a decision matrix",
+   "Use models or computer simulations to test ideas before building",
+   "Test a prototype, collect data, and improve the design in cycles"
+  ],
+  "examples": [
+   "Problem: flooding on a school parking lot. Criteria: drain 2 inches of rain an hour. Constraint: under $5,000.",
+   "A decision matrix scores three water filters on cost, safety, speed and upkeep, then totals the scores.",
+   "Students model a rain garden in a spreadsheet before planting a small test bed and measuring how fast it drains."
+  ],
+  "wrap": "Good engineering starts with a clear problem, compares solutions fairly, and improves the design through testing and data.",
+  "homework": "Choose a problem in your school or neighborhood. Write one sentence describing it, three criteria for a solution, and two constraints.",
+  "glossary": {
+   "criteria": "What a successful solution must do.",
+   "constraint": "A limit on a solution, such as budget, time or materials.",
+   "prototype": "An early working model used for testing.",
+   "decision matrix": "A table for comparing solutions against criteria.",
+   "iteration": "Repeating the design cycle to improve a solution.",
+   "tradeoff": "Giving up one benefit to gain another."
+  },
+  "whys": [
+   "Every product you use went through this design process.",
+   "Weighing tradeoffs is a skill for any career and any big decision.",
+   "Data-backed solutions convince people to adopt them."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of something at school that frustrates you every day. What is it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great. Every one of those is an engineering problem waiting for a solution.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Define the problem",
+     "lines": [
+      "Criteria: what it must do",
+      "Constraints: limits like cost and time",
+      "Break it into smaller parts"
+     ]
+    }
+   },
+   {
+    "say": "A clear problem statement is half the work. Vague problems get vague solutions.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Design cycle",
+     "lines": [
+      "Brainstorm → choose with a decision matrix",
+      "Model or simulate",
+      "Build a prototype",
+      "Test → improve → test again"
+     ]
+    }
+   },
+   {
+    "say": "If two solutions both work, how do you choose between them?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Compare them on the criteria: cost, safety, reliability and impact. That's a tradeoff decision.",
+    "mood": "smile"
+   },
+   {
+    "say": "Your capstone starts today. Pick your problem and write your design brief.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A constraint is:",
+    "c": [
+     "What a solution must do",
+     "A limit such as cost or time",
+     "A test result",
+     "A finished product"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why build a model or simulation first?",
+    "c": [
+     "To test ideas cheaply before building",
+     "To skip testing",
+     "To avoid writing criteria",
+     "To make the project longer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Improving a design through repeated testing is called:",
+    "c": [
+     "Iteration",
+     "Hypothesis",
+     "Conclusion",
+     "Observation"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-history-q4-l1",
+  "subject": "history",
+  "title": "Personal finance and the global economy",
+  "blurb": "Budgets, compound interest, credit and world trade.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-history-q4",
+  "standards": [
+   "D2.Eco.9–15.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Government and Economics",
+  "intro": "Soon you'll get paychecks, maybe loans, and bills with your name on them. Today we learn the money skills that make the biggest difference, and see how your purchases connect you to the whole world.",
+  "points": [
+   "A budget plans income for needs, wants and savings; one common guide is 50% needs, 30% wants, 20% savings",
+   "Compound interest earns interest on interest: A = P(1 + r)^t",
+   "Credit scores affect the interest rates you pay on loans and cards",
+   "Inflation means prices rise over time, so money loses purchasing power",
+   "Countries trade because of comparative advantage: each produces what it gives up the least to make"
+  ],
+  "examples": [
+   "$1,000 saved at 5% a year for 10 years grows to 1,000 × 1.05^10 ≈ $1,628.89.",
+   "A $3,000 credit card balance at 24% interest costs about $720 a year in interest if it isn't paid down.",
+   "The phone in your pocket may hold parts from more than a dozen countries, each making what it does most efficiently."
+  ],
+  "wrap": "Budget on purpose, let compound interest work for you instead of against you, protect your credit, and remember your money connects you to a global economy.",
+  "homework": "Make a monthly budget for a first job paying $2,400 after taxes. Use the 50/30/20 guide and list at least three items in each group.",
+  "glossary": {
+   "budget": "A plan for spending and saving money.",
+   "compound interest": "Interest earned on both the original amount and past interest.",
+   "credit score": "A number that rates how reliably a person repays debt.",
+   "inflation": "A general rise in prices over time.",
+   "comparative advantage": "Being able to produce something at a lower opportunity cost than others.",
+   "principal": "The original amount of money saved or borrowed."
+  },
+  "whys": [
+   "These choices affect where you can live, what you can buy and how stressed you feel.",
+   "Starting to save early lets compound interest do most of the work.",
+   "Understanding trade explains prices, jobs and news about tariffs."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Would you rather have one thousand dollars today, or a penny that doubles every day for a month?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The doubling penny wins, by millions. That's the power of compounding.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Money basics",
+     "lines": [
+      "Budget: 50% needs, 30% wants, 20% savings",
+      "Compound interest: A = P(1 + r)^t",
+      "$1,000 at 5% for 10 years ≈ $1,628.89"
+     ]
+    }
+   },
+   {
+    "say": "Compound interest works for you when you save, and against you when you carry debt.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Credit and the world",
+     "lines": [
+      "Credit score affects loan rates",
+      "Inflation lowers what money buys",
+      "Trade: comparative advantage"
+     ]
+    }
+   },
+   {
+    "say": "If you only pay the minimum on a high-interest credit card, what happens to your balance?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It shrinks very slowly, and you pay far more in interest. Pay it off when you can.",
+    "mood": "stern"
+   },
+   {
+    "say": "Today you'll build your first real budget. Let's make your future self proud.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Using A = P(1 + r)^t, what is $500 at 10% after 2 years?",
+    "c": [
+     "$600",
+     "$605",
+     "$550",
+     "$1,000"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Inflation means:",
+    "c": [
+     "Prices fall over time",
+     "Prices rise over time",
+     "Interest rates are zero",
+     "Money is worth more"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In the 50/30/20 guide, the 20% is for:",
+    "c": [
+     "Needs",
+     "Wants",
+     "Savings and paying down debt",
+     "Taxes"
+    ],
+    "a": 2
+   }
+  ]
+ }
+]

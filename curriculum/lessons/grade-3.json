@@ -1,0 +1,2093 @@
+[
+ {
+  "id": "g3-math-q1-l1",
+  "subject": "math",
+  "title": "Equal groups: what multiplication and division mean",
+  "blurb": "Multiplication puts equal groups together; division splits them apart.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-math-q1",
+  "standards": [
+   "3.OA.1–4",
+   "3.NBT.1–2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Good morning, mathematicians! Today we learn a shortcut for adding the same number again and again. It is called multiplication, and its partner is division.",
+  "points": [
+   "Multiplication means equal groups: 4 x 3 is 4 groups of 3",
+   "An array shows equal rows and columns, like eggs in a carton",
+   "Division means sharing equally or making equal groups",
+   "Multiplication and division are opposites: 4 x 3 = 12, so 12 / 3 = 4",
+   "The first number in 4 x 3 tells how many groups; the second tells how many in each group"
+  ],
+  "examples": [
+   "A carton has 2 rows of 6 eggs: 2 x 6 = 12 eggs.",
+   "12 crackers shared by 3 friends: 12 / 3 = 4 crackers each.",
+   "5 bags with 4 shells each: 4 + 4 + 4 + 4 + 4 = 20, or 5 x 4 = 20."
+  ],
+  "wrap": "Multiplication joins equal groups, division splits a total into equal groups, and every multiplication fact has a division partner.",
+  "homework": "Find two arrays at home, like a muffin tin or window panes. Draw each one and write its multiplication and division facts.",
+  "glossary": {
+   "multiplication": "Joining equal groups to find a total.",
+   "division": "Splitting a total into equal groups.",
+   "array": "Objects arranged in equal rows and columns.",
+   "factor": "A number you multiply.",
+   "product": "The answer to a multiplication problem.",
+   "quotient": "The answer to a division problem."
+  },
+  "whys": [
+   "Equal groups let us count big amounts fast instead of one by one.",
+   "Knowing one fact gives you its partner fact for free.",
+   "Arrays help us see that 3 x 4 and 4 x 3 make the same total."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's start with a puzzle. I have 4 bags with 3 seashells in each. How many shells do I have?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Twelve! You could add 3 + 3 + 3 + 3. Mathematicians have a faster way to write that: 4 x 3.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiplication = equal groups",
+     "lines": [
+      "4 x 3 = 12",
+      "4 groups, 3 in each group",
+      "Factor x factor = product"
+     ]
+    }
+   },
+   {
+    "say": "Look at an egg carton. Two rows of six. Rows and columns like that are called an array. Two times six is twelve.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Division = sharing equally",
+     "lines": [
+      "12 / 3 = 4",
+      "12 shared by 3 friends: 4 each",
+      "Partner fact: 4 x 3 = 12"
+     ]
+    }
+   },
+   {
+    "say": "Now flip it around. Twelve crackers, three friends, everyone gets the same. How many does each friend get?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Four each. Notice that 4 x 3 = 12 and 12 / 3 = 4 use the same three numbers. That is a fact family.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember: multiplication puts equal groups together, division splits a total into equal groups.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which means 5 groups of 2?",
+    "c": [
+     "5 + 2",
+     "5 x 2",
+     "5 - 2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "20 stickers are shared by 4 kids equally. How many does each get?",
+    "c": [
+     "4",
+     "5",
+     "16"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a partner fact for 3 x 6 = 18?",
+    "c": [
+     "18 / 6 = 3",
+     "18 - 6 = 12",
+     "6 + 3 = 9"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-math-q2-l1",
+  "subject": "math",
+  "title": "Area: how many squares cover a shape",
+  "blurb": "Area measures the space inside a flat shape in square units.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-math-q2",
+  "standards": [
+   "3.OA.5–7",
+   "3.MD.5–7"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Builders, today we figure out how much floor a rug covers. We will measure the inside of shapes with squares, and then find a multiplication shortcut.",
+  "points": [
+   "Area is the amount of space inside a flat shape",
+   "We measure area in square units, like square inches or square feet",
+   "Count the squares that cover the shape with no gaps and no overlaps",
+   "For a rectangle, rows x columns = area",
+   "Length x width gives the same answer as counting every square"
+  ],
+  "examples": [
+   "A rectangle 3 squares tall and 5 squares long covers 15 squares: 3 x 5 = 15 square units.",
+   "A garden 4 feet by 6 feet has an area of 24 square feet.",
+   "An L-shaped room can be split into two rectangles: 2 x 3 = 6 and 4 x 2 = 8, so 6 + 8 = 14 square units."
+  ],
+  "wrap": "Area counts the squares inside a shape, and for rectangles we can multiply length times width instead of counting one by one.",
+  "homework": "Measure a book cover with sticky notes or squares of paper. Count the squares, then check your count by multiplying rows times columns.",
+  "glossary": {
+   "area": "The space inside a flat shape.",
+   "square unit": "A square that is 1 unit on each side, used to measure area.",
+   "length": "How long a shape is.",
+   "width": "How wide a shape is.",
+   "rectangle": "A shape with 4 square corners and opposite sides the same length."
+  },
+  "whys": [
+   "Area tells us how much carpet, paint or grass we need.",
+   "Multiplying is faster than counting every square.",
+   "Gaps or overlaps would make our count wrong, so squares must fit exactly."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine we want a new rug for our reading corner. How could we figure out how big it must be?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great ideas. Mathematicians measure the inside of a shape with squares. That is called area.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Area",
+     "lines": [
+      "Space inside a flat shape",
+      "Measured in square units",
+      "No gaps, no overlaps"
+     ]
+    }
+   },
+   {
+    "say": "Here is a rectangle covered with tiles. Three rows, five tiles in each row. Count with me: fifteen squares.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Shortcut for rectangles",
+     "lines": [
+      "rows x columns = area",
+      "3 x 5 = 15 square units",
+      "length x width"
+     ]
+    }
+   },
+   {
+    "say": "Three rows of five is just 3 x 5. Multiplying gives the same answer as counting, only faster!",
+    "mood": "joy"
+   },
+   {
+    "say": "Try one. A garden is 4 feet wide and 6 feet long. What is its area?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Twenty-four square feet. Don't forget the units: square feet, because we measured with squares.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A rectangle has 4 rows of 3 squares. What is its area?",
+    "c": [
+     "7 square units",
+     "12 square units",
+     "43 square units"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Area is measured in...",
+    "c": [
+     "square units",
+     "inches only",
+     "pounds"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A rug is 2 feet by 8 feet. What is its area?",
+    "c": [
+     "10 square feet",
+     "16 square feet",
+     "28 square feet"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g3-math-q3-l1",
+  "subject": "math",
+  "title": "Fractions live on the number line",
+  "blurb": "Fractions are numbers with their own spots between 0 and 1.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-math-q3",
+  "standards": [
+   "3.NF.1–3",
+   "3.OA.8–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Mathematicians, fractions are not just pieces of pizza. Today we discover that fractions are numbers with their own places on the number line.",
+  "points": [
+   "A fraction names equal parts of one whole",
+   "On a number line, split the space from 0 to 1 into equal parts",
+   "The denominator tells how many equal parts between 0 and 1",
+   "The numerator tells how many parts to count from 0",
+   "Equivalent fractions land on the same point, like 1/2 and 2/4"
+  ],
+  "examples": [
+   "Split 0 to 1 into 4 equal jumps: the marks are 1/4, 2/4, 3/4 and 4/4.",
+   "1/2 and 2/4 sit on the very same point, so they are equivalent.",
+   "4/4 sits exactly on 1, because four fourths make one whole."
+  ],
+  "wrap": "Fractions are numbers on the number line: the denominator cuts 0 to 1 into equal jumps and the numerator counts the jumps.",
+  "homework": "Draw a number line from 0 to 1. Mark thirds on it, then on a second line mark sixths. Circle two fractions that land on the same spot.",
+  "glossary": {
+   "fraction": "A number that names equal parts of a whole.",
+   "number line": "A line with numbers placed in order at equal spaces.",
+   "numerator": "The top number: how many parts you count.",
+   "denominator": "The bottom number: how many equal parts make one whole.",
+   "equivalent": "Equal in value, even if written differently."
+  },
+  "whys": [
+   "Seeing fractions on a line shows they are real numbers we can compare.",
+   "Equal jumps matter, or the fraction would not mean the same amount.",
+   "Equivalent fractions land in one spot because they name the same amount."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who has seen a ruler? Between the big numbers there are little marks. Today we find out what those marks are.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fraction on a number line",
+     "lines": [
+      "Start at 0, end at 1",
+      "Cut the space into equal jumps",
+      "Denominator = number of jumps"
+     ]
+    }
+   },
+   {
+    "say": "If I cut 0 to 1 into four equal jumps, each jump is one fourth. The marks are 1/4, 2/4, 3/4 and 4/4.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Where do you think 4/4 lands?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Right on 1! Four fourths make one whole.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Same spot = equivalent",
+     "lines": [
+      "1/2 = 2/4",
+      "Both land halfway from 0 to 1",
+      "Different names, same amount"
+     ]
+    }
+   },
+   {
+    "say": "Now let's put halves on a line right under the fourths line. Look! 1/2 lands exactly where 2/4 is. They are equivalent.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Remember, the denominator cuts, and the numerator counts.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A number line from 0 to 1 is cut into 3 equal parts. What is the first mark?",
+    "c": [
+     "1/3",
+     "3/1",
+     "1/2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which fraction lands on the same point as 1/2?",
+    "c": [
+     "1/4",
+     "2/4",
+     "3/4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where does 6/6 land?",
+    "c": [
+     "at 0",
+     "at 1/2",
+     "at 1"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g3-math-q4-l1",
+  "subject": "math",
+  "title": "Perimeter: the distance around",
+  "blurb": "Perimeter adds up every side of a shape.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-math-q4",
+  "standards": [
+   "3.MD.1–4",
+   "3.MD.8",
+   "3.G.1–2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Today we are going to build a fence. To know how much fence we need, we must measure the distance around a shape. That distance is called perimeter.",
+  "points": [
+   "Perimeter is the distance around the outside of a shape",
+   "Add the lengths of all the sides",
+   "Perimeter is measured in units like inches, feet or meters",
+   "Area is the inside; perimeter is the outside edge",
+   "Shapes with the same area can have different perimeters"
+  ],
+  "examples": [
+   "A rectangle with sides 5, 3, 5 and 3 feet has a perimeter of 16 feet.",
+   "A square with 4-inch sides has a perimeter of 4 + 4 + 4 + 4 = 16 inches.",
+   "A 1 by 6 rectangle and a 2 by 3 rectangle both have area 6, but perimeters of 14 and 10."
+  ],
+  "wrap": "Perimeter is the distance around a shape: walk every side and add the lengths.",
+  "homework": "Use string or steps to measure the perimeter of a table or rug at home. Write each side length and the total.",
+  "glossary": {
+   "perimeter": "The distance around a shape.",
+   "side": "One straight edge of a shape.",
+   "area": "The space inside a shape.",
+   "quadrilateral": "A shape with 4 sides.",
+   "attribute": "A feature of a shape, like number of sides or square corners."
+  },
+  "whys": [
+   "We need perimeter to know how much fence, ribbon or trim to buy.",
+   "Adding every side makes sure we do not miss part of the edge.",
+   "Knowing area and perimeter are different helps us choose the right one for a job."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Our class garden needs a fence so the rabbits stay out. How can we find out how much fence to buy?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes, measure all the way around! That is called perimeter.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Perimeter",
+     "lines": [
+      "Distance around a shape",
+      "Add every side",
+      "5 + 3 + 5 + 3 = 16 feet"
+     ]
+    }
+   },
+   {
+    "say": "Our garden is a rectangle 5 feet long and 3 feet wide. Two long sides and two short sides. Add them up: sixteen feet of fence.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Area vs perimeter",
+     "lines": [
+      "Area: squares inside",
+      "Perimeter: length around",
+      "1 x 6 rectangle: area 6, perimeter 14",
+      "2 x 3 rectangle: area 6, perimeter 10"
+     ]
+    }
+   },
+   {
+    "say": "Here is a surprise. These two rectangles have the same area but different perimeters!",
+    "mood": "surprised"
+   },
+   {
+    "say": "Your turn: a square has sides of 4 inches. What is its perimeter?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Sixteen inches. Four sides, four inches each. Great measuring!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A rectangle has sides 6, 2, 6 and 2 cm. What is its perimeter?",
+    "c": [
+     "12 cm",
+     "16 cm",
+     "24 cm"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Perimeter measures...",
+    "c": [
+     "the space inside",
+     "the distance around",
+     "how heavy it is"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A square has 5-foot sides. What is its perimeter?",
+    "c": [
+     "10 feet",
+     "20 feet",
+     "25 feet"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g3-ela-q1-l1",
+  "subject": "ela",
+  "title": "Character traits and motives",
+  "blurb": "What a character is like, and why they act that way.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-ela-q1",
+  "standards": [
+   "RL.3.1–3",
+   "W.3.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, every great story has characters we care about. Today we become character detectives and find clues about what a character is like and why they do what they do.",
+  "points": [
+   "A trait describes what a character is like inside, such as brave, kind or greedy",
+   "A feeling changes quickly; a trait stays the same most of the time",
+   "A motive is the reason a character acts",
+   "We find traits and motives from what characters say, do and think",
+   "Always back up your idea with evidence from the text"
+  ],
+  "examples": [
+   "In The Lion and the Mouse, the mouse is grateful: she chews the net to free the lion who spared her.",
+   "A character who shares her lunch with a new student shows the trait kind.",
+   "A boy who practices every night because he wants to make the team has the motive of reaching a goal."
+  ],
+  "wrap": "Traits tell us who a character is, motives tell us why they act, and evidence from the text proves both.",
+  "homework": "Pick a character from a book or show. Write one trait, one motive and one piece of evidence for each.",
+  "glossary": {
+   "character": "A person or animal in a story.",
+   "trait": "A word that describes what a character is like inside.",
+   "motive": "The reason a character does something.",
+   "evidence": "Details from the text that prove your idea.",
+   "feeling": "How a character feels at one moment."
+  },
+  "whys": [
+   "Understanding characters helps us understand the whole story.",
+   "Evidence keeps our ideas honest, so others can check them.",
+   "Knowing motives helps us predict what a character will do next."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of your favorite story character. What word would you use to describe them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Wonderful words! Words that tell what a character is like inside are called traits.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Traits vs feelings",
+     "lines": [
+      "Trait: what they are like (brave, kind)",
+      "Feeling: how they feel right now (scared, happy)",
+      "Traits last; feelings change"
+     ]
+    }
+   },
+   {
+    "say": "Let's read The Lion and the Mouse. The lion catches the mouse but lets her go. Later, the lion is trapped in a net, and the mouse chews him free.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "What trait does the mouse show? And what is her motive, the reason she helps?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Character detective",
+     "lines": [
+      "Trait: grateful, brave",
+      "Motive: to repay the lion's kindness",
+      "Evidence: she chews the net to free him"
+     ]
+    }
+   },
+   {
+    "say": "Yes! She is grateful and brave, and she wants to repay the lion. Our evidence is that she chews through the net.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When you read, always ask: what is this character like, why do they act, and how do I know?",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which word is a trait?",
+    "c": [
+     "honest",
+     "Tuesday",
+     "running"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A motive is...",
+    "c": [
+     "where the story happens",
+     "the reason a character acts",
+     "the title of the book"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How do we prove a trait?",
+    "c": [
+     "guess",
+     "use evidence from the text",
+     "look at the cover only"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g3-ela-q2-l1",
+  "subject": "ela",
+  "title": "Main idea and key details",
+  "blurb": "Find what a text is mostly about and the details that prove it.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-ela-q2",
+  "standards": [
+   "RI.3.2",
+   "RI.3.8",
+   "W.3.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Readers, nonfiction is full of facts. Today we learn to find the big idea that holds all those facts together, like the trunk of a tree holding up its branches.",
+  "points": [
+   "The main idea is what a text is mostly about",
+   "Key details are facts that support and explain the main idea",
+   "The title, headings and first sentence often give clues",
+   "Not every detail is key; some are just interesting",
+   "Say the main idea in your own words in one sentence"
+  ],
+  "examples": [
+   "Article: Sea turtles face many dangers. Details: plastic in the ocean, lights on beaches, fishing nets. Main idea: sea turtles need protection.",
+   "Heading 'How Bees Help Plants' tells us the section's main idea before we read.",
+   "A fun fact that a turtle can live 50 years is interesting, but it does not support the main idea about dangers."
+  ],
+  "wrap": "The main idea is the trunk of the text and the key details are the branches that hold it up.",
+  "homework": "Read a short article or a page of a nonfiction book. Write its main idea in one sentence and list three key details.",
+  "glossary": {
+   "main idea": "What a text is mostly about.",
+   "key detail": "A fact that supports the main idea.",
+   "heading": "A title for one section of a text.",
+   "nonfiction": "Writing that gives true information.",
+   "topic sentence": "The sentence that tells the main idea of a paragraph."
+  },
+  "whys": [
+   "Finding the main idea helps us remember what we read.",
+   "Key details prove the main idea is right.",
+   "Knowing what matters most helps us take good notes."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I gave you a big pile of facts, how would you know what they are all about?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "We look for the main idea: the big idea the facts have in common.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Main idea and details",
+     "lines": [
+      "Main idea = what it is mostly about",
+      "Key details = facts that prove it",
+      "Think: trunk and branches"
+     ]
+    }
+   },
+   {
+    "say": "Listen to this paragraph. Sea turtles face many dangers. Plastic in the ocean can look like food. Bright beach lights confuse baby turtles. Fishing nets can trap them.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "What is this paragraph mostly about?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Sea turtles",
+     "lines": [
+      "Main idea: sea turtles face dangers and need protection",
+      "Detail: plastic looks like food",
+      "Detail: beach lights confuse hatchlings",
+      "Detail: nets trap turtles"
+     ]
+    }
+   },
+   {
+    "say": "Yes! The main idea is that sea turtles face dangers. Each fact is a branch that holds up that trunk.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Here on the South Carolina coast, people even turn off beach lights during nesting season to help.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The main idea is...",
+    "c": [
+     "the smallest detail",
+     "what the text is mostly about",
+     "the last word"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a key detail for 'Bees help plants grow'?",
+    "c": [
+     "Bees carry pollen from flower to flower.",
+     "Bees are yellow and black.",
+     "I like honey."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Where can you often find clues to the main idea?",
+    "c": [
+     "the title and headings",
+     "the page number",
+     "the back cover price"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-ela-q3-l1",
+  "subject": "ela",
+  "title": "Opinion writing: say it and prove it",
+  "blurb": "State an opinion clearly and back it up with reasons.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-ela-q3",
+  "standards": [
+   "RL.3.6",
+   "RL.3.9",
+   "W.3.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Writers, everyone has opinions, like the best season or the best snack. Today we learn how to share an opinion in writing so that other people take it seriously.",
+  "points": [
+   "A fact can be proven; an opinion is what someone thinks or feels",
+   "Opinion writing starts by clearly stating your opinion",
+   "Give at least two reasons, each with an example",
+   "Use linking words: because, for example, also, therefore",
+   "End with a conclusion that restates your opinion"
+  ],
+  "examples": [
+   "Fact: Beaufort is in South Carolina. Opinion: Beaufort is the prettiest town in South Carolina.",
+   "Opinion: Recess should be longer. Reason: kids focus better after playing. Example: our class quiz scores were higher after a long recess.",
+   "Linking words: I think dogs are the best pets because they are loyal. Also, they keep you active."
+  ],
+  "wrap": "Good opinion writing states the opinion, proves it with reasons and examples, and ends by saying it again.",
+  "homework": "Write an opinion paragraph about your favorite season. Use two reasons and the words because and also.",
+  "glossary": {
+   "opinion": "What someone thinks or believes.",
+   "fact": "Something that can be proven true.",
+   "reason": "Why you believe your opinion.",
+   "linking words": "Words that connect ideas, like because and also.",
+   "conclusion": "The ending that sums up your writing."
+  },
+  "whys": [
+   "Reasons help others understand and maybe agree with you.",
+   "Linking words make writing flow so readers can follow.",
+   "Telling facts from opinions helps us think clearly about what we read."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Quick vote! What is the best season of the year?",
+    "mood": "joy",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "So many opinions! An opinion is what you think. A fact is something you can prove.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fact or opinion?",
+     "lines": [
+      "Fact: summer comes after spring",
+      "Opinion: summer is the best season",
+      "Facts can be proven"
+     ]
+    }
+   },
+   {
+    "say": "In opinion writing, we say our opinion clearly, then prove why we think it with reasons.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Opinion paragraph plan",
+     "lines": [
+      "1. State your opinion",
+      "2. Reason 1 + example",
+      "3. Reason 2 + example",
+      "4. Conclusion",
+      "Linking words: because, also, therefore"
+     ]
+    }
+   },
+   {
+    "say": "Let's build one together. Opinion: recess should be longer. What is a reason?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great reason! Kids focus better after playing. Let's add an example and the word because.",
+    "mood": "joy"
+   },
+   {
+    "say": "Remember: say it, prove it, and say it again at the end.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is an opinion?",
+    "c": [
+     "Pizza is the best food.",
+     "A week has 7 days.",
+     "Water freezes at 32 degrees Fahrenheit."
+    ],
+    "a": 0
+   },
+   {
+    "q": "What should come right after your opinion?",
+    "c": [
+     "a reason",
+     "the title",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a linking word?",
+    "c": [
+     "because",
+     "purple",
+     "jumped"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-ela-q4-l1",
+  "subject": "ela",
+  "title": "Researching like a scientist",
+  "blurb": "Ask a question, gather facts in your own words, and share them.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-ela-q4",
+  "standards": [
+   "W.3.7",
+   "SL.3.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Today you become researchers. Researchers ask a big question, look in more than one place for answers, and share what they found with others.",
+  "points": [
+   "Research starts with a question you want to answer",
+   "Use more than one source, like a book and a trusted website",
+   "Take notes in your own words, not copied sentences",
+   "Sort your notes into groups that become sections",
+   "Present clearly: speak slowly, look at your audience, show a picture"
+  ],
+  "examples": [
+   "Question: How do dolphins in the Beaufort River find food? Sources: an animal book and an aquarium website.",
+   "Copying: 'Dolphins use echolocation to locate prey.' In my own words: dolphins use sound echoes to find fish.",
+   "Notes sorted into three groups: what dolphins eat, how they hunt, and where they live."
+  ],
+  "wrap": "Research means asking a question, checking more than one source, writing notes in your own words and sharing them clearly.",
+  "homework": "Choose an animal you want to know more about. Write one research question and two places you could look for answers.",
+  "glossary": {
+   "research": "Looking for information to answer a question.",
+   "source": "Where information comes from, like a book or website.",
+   "notes": "Short words written to remember facts.",
+   "paraphrase": "To say something in your own words.",
+   "presentation": "Sharing information out loud with an audience."
+  },
+  "whys": [
+   "Questions keep research focused so we do not get lost.",
+   "Two sources help us check that facts are true.",
+   "Our own words show we understand, and copying is not fair to the writer."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Have you ever wondered about something so much you wanted to find out everything about it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That curiosity is how research begins. Researchers start with a question.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Research steps",
+     "lines": [
+      "1. Ask a question",
+      "2. Find 2 or more sources",
+      "3. Take notes in your own words",
+      "4. Sort notes into groups",
+      "5. Share what you learned"
+     ]
+    }
+   },
+   {
+    "say": "Our question: how do dolphins find food? Here is a sentence from a book: dolphins use echolocation to locate prey.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "How could we say that in our own words?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Own words",
+     "lines": [
+      "Book: dolphins use echolocation to locate prey",
+      "Notes: dolphins send sounds, listen for echoes, find fish"
+     ]
+    }
+   },
+   {
+    "say": "Perfect paraphrasing! When you present, speak slowly, look at your audience and point to your picture.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Researchers are curious, careful and honest. You can be all three.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What should research start with?",
+    "c": [
+     "a question",
+     "a poster",
+     "a test"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why use more than one source?",
+    "c": [
+     "to check facts",
+     "to fill time",
+     "to copy more"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Notes should be written...",
+    "c": [
+     "in your own words",
+     "exactly copied",
+     "in secret code"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-science-q1-l1",
+  "subject": "science",
+  "title": "Forces and magnets",
+  "blurb": "Pushes, pulls and the invisible pull of magnets.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-science-q1",
+  "standards": [
+   "3-PS2-1 to 3-PS2-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, everything that moves is pushed or pulled. Today we explore forces, and a special force that can work without even touching: magnetism.",
+  "points": [
+   "A force is a push or a pull",
+   "Balanced forces cancel out, so motion does not change",
+   "Unbalanced forces change motion: start, stop, speed up or turn",
+   "Magnets attract some metals, like iron, without touching them",
+   "Like poles repel and opposite poles attract"
+  ],
+  "examples": [
+   "In a tug of war, if both teams pull equally, the rope does not move: balanced forces.",
+   "A soccer ball sits still until a kick, an unbalanced force, makes it move.",
+   "Two north poles push apart; a north and a south pole snap together."
+  ],
+  "wrap": "Forces are pushes and pulls; unbalanced forces change motion, and magnets push or pull from a distance.",
+  "homework": "Test five objects at home with a refrigerator magnet. Make a chart of which ones the magnet attracts and which it does not.",
+  "glossary": {
+   "force": "A push or a pull.",
+   "balanced forces": "Equal forces in opposite directions that cancel out.",
+   "unbalanced forces": "Forces that are not equal, so motion changes.",
+   "magnet": "An object that attracts iron and some other metals.",
+   "attract": "To pull toward.",
+   "repel": "To push away.",
+   "pole": "One end of a magnet, north or south."
+  },
+  "whys": [
+   "Forces explain why things move or stay still.",
+   "Magnets help in fridge doors, speakers and even trains.",
+   "Knowing poles helps us predict if magnets will snap together or push apart."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If this ball is sitting on the floor, what will make it move?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A push or a pull! Scientists call any push or pull a force.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Forces",
+     "lines": [
+      "Force = push or pull",
+      "Balanced: motion stays the same",
+      "Unbalanced: motion changes"
+     ]
+    }
+   },
+   {
+    "say": "Imagine a tug of war. Both teams pull with the same strength. Does the rope move? No. The forces are balanced.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now one team pulls harder. Which way does the rope go?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Toward the stronger team. Unbalanced forces change motion.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Magnets",
+     "lines": [
+      "Attract iron without touching",
+      "North + South = attract",
+      "North + North = repel"
+     ]
+    }
+   },
+   {
+    "say": "Watch these magnets. Same poles push apart. Opposite poles snap together! Magnets are forces that work at a distance.",
+    "mood": "surprised",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A force is...",
+    "c": [
+     "a push or a pull",
+     "a kind of food",
+     "a color"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If forces are balanced, the object's motion...",
+    "c": [
+     "changes",
+     "stays the same",
+     "disappears"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What happens when a north pole meets a south pole?",
+    "c": [
+     "they repel",
+     "they attract",
+     "nothing"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g3-science-q2-l1",
+  "subject": "science",
+  "title": "Life cycles: from egg to adult",
+  "blurb": "Every living thing is born, grows, reproduces and dies.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-science-q2",
+  "standards": [
+   "3-LS1-1",
+   "3-LS3-1",
+   "3-LS3-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, every plant and animal goes through stages, from tiny beginnings to grown-up. Today we study life cycles, starting with an animal that nests on our own beaches.",
+  "points": [
+   "A life cycle is the series of stages a living thing goes through",
+   "All life cycles include birth, growth, reproduction and death",
+   "Some animals, like butterflies, change shape completely: metamorphosis",
+   "Plants grow from seeds, make flowers, and make new seeds",
+   "Babies inherit traits, like color and shape, from their parents"
+  ],
+  "examples": [
+   "Loggerhead sea turtle: egg buried in sand, hatchling, juvenile, adult who returns to nest.",
+   "Butterfly: egg, caterpillar, chrysalis, adult butterfly.",
+   "Bean plant: seed, sprout, seedling, adult plant with flowers and new seeds."
+  ],
+  "wrap": "Every living thing has a life cycle, and young ones inherit traits from their parents.",
+  "homework": "Draw the life cycle of an animal or plant of your choice with at least four labeled stages and arrows.",
+  "glossary": {
+   "life cycle": "The stages a living thing goes through during its life.",
+   "metamorphosis": "A big change in body shape during a life cycle.",
+   "inherit": "To get traits from parents.",
+   "trait": "A feature, like eye color or leaf shape.",
+   "offspring": "The young of a plant or animal.",
+   "hatchling": "A baby animal that just came out of its egg."
+  },
+  "whys": [
+   "Life cycles keep living things going from one generation to the next.",
+   "Knowing stages helps us protect animals at their weakest times.",
+   "Inherited traits explain why offspring look like their parents."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every summer, loggerhead sea turtles crawl up South Carolina beaches at night. What do you think they are doing?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Laying eggs! That is one stage of the sea turtle's life cycle.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sea turtle life cycle",
+     "lines": [
+      "1. Egg in the sand",
+      "2. Hatchling races to the ocean",
+      "3. Juvenile grows at sea",
+      "4. Adult returns to nest"
+     ]
+    }
+   },
+   {
+    "say": "A life cycle is a circle of stages. It goes round and round, generation after generation.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Butterfly: metamorphosis",
+     "lines": [
+      "Egg",
+      "Caterpillar",
+      "Chrysalis",
+      "Butterfly"
+     ]
+    }
+   },
+   {
+    "say": "A butterfly changes its whole body shape. That amazing change is called metamorphosis.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Look at these kittens and their mother. What do they have in common?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Their fur color and pattern! Offspring inherit traits from their parents.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which stage comes after the caterpillar?",
+    "c": [
+     "egg",
+     "chrysalis",
+     "hatchling"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where do loggerhead sea turtles lay eggs?",
+    "c": [
+     "in trees",
+     "in beach sand",
+     "underwater"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Traits passed from parents are...",
+    "c": [
+     "inherited",
+     "invented",
+     "borrowed"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-science-q3-l1",
+  "subject": "science",
+  "title": "Fossils: clues from long ago",
+  "blurb": "Fossils show what lived on Earth and what it was like.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-science-q3",
+  "standards": [
+   "3-LS2-1",
+   "3-LS4-1 to 3-LS4-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, Earth keeps a secret history buried in rock. Today we become fossil detectives and use clues to picture places from millions of years ago.",
+  "points": [
+   "A fossil is the remains or trace of a living thing from long ago",
+   "Fossils form when plants or animals are buried and turn to rock over time",
+   "Footprints and shells can be fossils too",
+   "Fossils show what living things looked like long ago",
+   "Fossils tell us about past environments, like where ancient seas once were"
+  ],
+  "examples": [
+   "Shark teeth fossils are found in South Carolina, showing the area was once covered by ocean.",
+   "A fossil fish found on a mountain tells us that land was once underwater.",
+   "Dinosaur footprints show how big an animal was and how it walked."
+  ],
+  "wrap": "Fossils are clues from long ago that show us what lived on Earth and what those places were like.",
+  "homework": "Press a shell, leaf or toy into clay to make a 'trace fossil'. Write two sentences about what a scientist could learn from it.",
+  "glossary": {
+   "fossil": "The remains or trace of a living thing from long ago.",
+   "trace fossil": "A sign of life, like a footprint, preserved in rock.",
+   "extinct": "No longer living anywhere on Earth.",
+   "environment": "All the living and nonliving things around a living thing.",
+   "sediment": "Bits of sand, mud and rock that settle in layers."
+  },
+  "whys": [
+   "Fossils are the only way to see animals that lived before people.",
+   "They show that environments change over time.",
+   "Learning from the past helps us understand changes happening today."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you walked along a river near Beaufort and found a big, black, triangle-shaped tooth, what might it be?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It could be a fossil shark tooth! People find them in South Carolina all the time.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How a fossil forms",
+     "lines": [
+      "1. A living thing dies",
+      "2. Mud and sand bury it",
+      "3. Layers press down over a very long time",
+      "4. It turns into rock"
+     ]
+    }
+   },
+   {
+    "say": "A fossil is the remains or trace of something that lived long ago. Footprints count too!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Here is a puzzle. A fossil fish is found high on a mountain. What does that tell us?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Fossil clues",
+     "lines": [
+      "Fish fossil on land = once underwater",
+      "Shark teeth in SC = ancient ocean",
+      "Footprints = size and walking"
+     ]
+    }
+   },
+   {
+    "say": "That land was once underwater! Fossils tell us how environments change.",
+    "mood": "surprised"
+   },
+   {
+    "say": "You are now official fossil detectives.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A fossil is...",
+    "c": [
+     "a new plant",
+     "the remains or trace of a living thing from long ago",
+     "a type of cloud"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A fossil fish on a mountain means...",
+    "c": [
+     "fish can climb",
+     "the land was once underwater",
+     "someone dropped it yesterday"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which can be a fossil?",
+    "c": [
+     "a footprint in rock",
+     "a plastic toy",
+     "a cloud"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-science-q4-l1",
+  "subject": "science",
+  "title": "Weather, climate and hurricanes",
+  "blurb": "Today's sky vs the pattern over many years.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-science-q4",
+  "standards": [
+   "3-ESS2-1",
+   "3-ESS2-2",
+   "3-ESS3-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Scientists, living near the coast means we keep a close eye on the sky. Today we learn the difference between weather and climate, and how people prepare for hurricanes.",
+  "points": [
+   "Weather is what the air is like today: hot, rainy, windy",
+   "Climate is the usual weather in a place over many years",
+   "Scientists measure weather with tools like thermometers and rain gauges",
+   "Hurricanes are huge storms with strong winds and heavy rain that form over warm ocean water",
+   "People reduce hurricane damage with shutters, raised houses and evacuation plans"
+  ],
+  "examples": [
+   "Weather: today in Beaufort it is 75 degrees and sunny. Climate: Beaufort usually has hot, humid summers and mild winters.",
+   "Hurricane season in the Atlantic runs from June 1 to November 30.",
+   "Houses near the coast are often built up on stilts so flood water flows underneath."
+  ],
+  "wrap": "Weather changes day to day, climate is the long-term pattern, and smart designs help people stay safe in hurricanes.",
+  "homework": "Record the weather each day for five days (temperature, sky, wind). Then write one sentence about the pattern you saw.",
+  "glossary": {
+   "weather": "What the air outside is like at a certain time.",
+   "climate": "The usual weather pattern in a place over many years.",
+   "hurricane": "A huge spinning storm with strong winds that forms over warm ocean water.",
+   "thermometer": "A tool that measures temperature.",
+   "rain gauge": "A tool that measures how much rain falls.",
+   "evacuate": "To leave an area to stay safe."
+  },
+  "whys": [
+   "Weather data helps us plan our day and stay safe.",
+   "Climate helps people decide what to plant and how to build.",
+   "Preparing for hurricanes saves lives and homes."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look out the window. How would you describe the weather today?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great observations! That is weather: what the air is like right now.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weather vs climate",
+     "lines": [
+      "Weather: today, can change fast",
+      "Climate: usual pattern over many years",
+      "Beaufort climate: hot, humid summers; mild winters"
+     ]
+    }
+   },
+   {
+    "say": "If weather is your mood today, climate is your personality: what you are usually like.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Hurricane safety",
+     "lines": [
+      "Forms over warm ocean water",
+      "Season: June 1 to November 30",
+      "Shutters, raised houses, evacuation plans"
+     ]
+    }
+   },
+   {
+    "say": "Hurricanes are giant storms that grow over warm ocean water. People on our coast prepare every year.",
+    "mood": "stern"
+   },
+   {
+    "say": "Why do you think many beach houses are built up on tall posts?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes, so flood water can flow underneath! That is engineering for safety.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which describes climate?",
+    "c": [
+     "It is raining right now.",
+     "Summers here are usually hot and humid.",
+     "It got windy at lunch."
+    ],
+    "a": 1
+   },
+   {
+    "q": "Hurricanes form over...",
+    "c": [
+     "warm ocean water",
+     "deserts",
+     "ice caps"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which tool measures temperature?",
+    "c": [
+     "rain gauge",
+     "thermometer",
+     "wind vane"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g3-history-q1-l1",
+  "subject": "history",
+  "title": "Who runs our town?",
+  "blurb": "Local government, leaders and the services they provide.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-history-q1",
+  "standards": [
+   "D2.Civ.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Citizens, who decides where a new park goes, or who keeps the streetlights on? Today we learn about local government, the people who help run our town.",
+  "points": [
+   "Government is a group of people who make rules and provide services",
+   "Local government works for a city, town or county",
+   "A mayor leads the town and a council votes on local laws",
+   "Taxes pay for services like police, fire fighters, parks and libraries",
+   "Citizens take part by voting, going to meetings and volunteering"
+  ],
+  "examples": [
+   "Most cities and towns have a mayor and a council that vote on local decisions, like where to build a park.",
+   "When there is a fire, the fire department, paid for by taxes, comes to help.",
+   "Citizens can speak at a town council meeting to ask for a new crosswalk."
+  ],
+  "wrap": "Local government makes rules and provides services for our town, and citizens help by voting and speaking up.",
+  "homework": "Make a list of four services in our community, like the library or trash pickup. Star the one you think is most important and write why.",
+  "glossary": {
+   "government": "A group of people who make rules and provide services.",
+   "mayor": "The leader of a city or town.",
+   "council": "A group of people who vote on local laws.",
+   "tax": "Money people pay to the government for services.",
+   "citizen": "A member of a community or country.",
+   "service": "Work done to help people, like fire protection."
+  },
+  "whys": [
+   "Communities need fair rules so everyone is safe.",
+   "Services like parks and libraries help everyone.",
+   "When citizens take part, government listens to what people need."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If our playground needed new swings, who do you think would decide and pay for them?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking! In a town, decisions like that are made by local government.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Local government",
+     "lines": [
+      "Mayor: leader of the town",
+      "Council: votes on local laws",
+      "Paid for by taxes"
+     ]
+    }
+   },
+   {
+    "say": "Most cities and towns have a mayor and a council. They meet and vote on things like roads, parks and safety.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Community services",
+     "lines": [
+      "Police and fire fighters",
+      "Parks and libraries",
+      "Roads and trash pickup",
+      "Schools"
+     ]
+    }
+   },
+   {
+    "say": "These services are paid for with taxes, money people give so everyone can share these helpers.",
+    "mood": "smile"
+   },
+   {
+    "say": "How could a kid like you help your community?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Wonderful ideas: picking up litter, volunteering, writing a letter to the council. That is being a good citizen!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who leads a city or town?",
+    "c": [
+     "the mayor",
+     "the principal",
+     "the coach"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Taxes pay for...",
+    "c": [
+     "community services",
+     "only toys",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a way citizens take part?",
+    "c": [
+     "speaking at a council meeting",
+     "ignoring problems",
+     "breaking rules"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g3-history-q2-l1",
+  "subject": "history",
+  "title": "Regions of the United States",
+  "blurb": "The five regions of our country and how land and water shape them.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-history-q2",
+  "standards": [
+   "D2.Geo.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Explorers, today we zoom out to see our whole country from above: fifty states, two oceans and five regions, each with its own land and weather.",
+  "points": [
+   "The United States has 50 states and a capital city, Washington, D.C.",
+   "We group the states into five regions: Northeast, Southeast, Midwest, Southwest and West.",
+   "Each region has its own landforms, weather and kinds of work.",
+   "Map tools like the key, compass rose, scale and grid help us read any map.",
+   "Land and water help explain where people live and work, including in our own state."
+  ],
+  "examples": [
+   "The Midwest is flat and full of farms, while the West has the tall Rocky Mountains.",
+   "The Southwest is dry desert, and the Southeast is warm and wet.",
+   "Towns often grew near rivers, harbors and railroads."
+  ],
+  "wrap": "Our country has five regions with different land and weather, and map tools help us find our own state among them.",
+  "homework": "On a blank U.S. map, color the five regions, star your state's capital and write which region your state is in.",
+  "glossary": {
+   "region": "An area with features that make it different from other areas.",
+   "state": "One of the 50 parts of the United States.",
+   "capital": "The city where a government meets.",
+   "compass rose": "A symbol that shows directions on a map.",
+   "map key": "A box that explains a map's symbols."
+  },
+  "whys": [
+   "Regions help us understand why life is different across the country.",
+   "Knowing where your state is helps you understand your own home.",
+   "Map skills help us travel and understand the news."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Explorers, today we zoom out to see our whole country from above: fifty states, two oceans and five regions, each with its own land and weather.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "If you could visit any region, which would you pick and why?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great choices! Each region has something special to see.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Five regions",
+     "lines": [
+      "Northeast: old cities, rocky coasts",
+      "Southeast: warm, wetlands",
+      "Midwest: farms, Great Lakes",
+      "Southwest: deserts, canyons",
+      "West: mountains, Pacific coast"
+     ]
+    }
+   },
+   {
+    "say": "We group the states into five regions: Northeast, Southeast, Midwest, Southwest and West. Each region has its own landforms, weather and kinds of work.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Map tools",
+     "lines": [
+      "Key",
+      "Compass rose",
+      "Scale",
+      "Grid"
+     ]
+    }
+   },
+   {
+    "say": "The Midwest is flat and full of farms, while the West has the tall Rocky Mountains.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Our country has five regions with different land and weather, and map tools help us find our own state among them.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many regions do we use for the United States?",
+    "c": [
+     "five",
+     "two",
+     "fifty"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which region is known for deserts and canyons?",
+    "c": [
+     "the Northeast",
+     "the Southwest",
+     "the Midwest"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A map key tells you...",
+    "c": [
+     "the time",
+     "who drew the map",
+     "what the symbols mean"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g3-history-q3-l1",
+  "subject": "history",
+  "title": "First peoples and early settlers across America",
+  "blurb": "American Indian nations in every region, and the first European settlements.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-history-q3",
+  "standards": [
+   "D2.His.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Historians, long before there were states, many nations lived all across this land. Today we visit them, and then meet the first European settlers.",
+  "points": [
+   "American Indian nations lived in every part of North America long before Europeans arrived.",
+   "Each nation used its land: the Haudenosaunee farmed in the forests, the Lakota followed the bison on the plains, and the Hopi farmed in the desert.",
+   "Spain, France, England and the Netherlands built settlements like St. Augustine (1565), Quebec (1608), Jamestown (1607) and New Amsterdam (1620s).",
+   "Meeting brought trade and new foods, but also disease, conflict and loss of land.",
+   "Many nations are still here today, with their own governments, languages and traditions."
+  ],
+  "examples": [
+   "The Haudenosaunee lived in longhouses, the Lakota in tipis and the Hopi in pueblos.",
+   "The Wampanoag helped the Pilgrims at Plymouth in 1620.",
+   "Primary sources like letters and artifacts like pottery help us learn this history."
+  ],
+  "wrap": "Nations in every region lived in ways that fit their land, and European settlement changed their lives in big ways.",
+  "homework": "Find out which American Indian nation first lived where you live, and write two facts about it.",
+  "glossary": {
+   "nation": "A group of people with their own land, government and culture.",
+   "settlement": "A place where people come to live.",
+   "primary source": "Something made by a person who was there.",
+   "artifact": "An object made or used by people long ago.",
+   "timeline": "A line that shows events in the order they happened."
+  },
+  "whys": [
+   "Every place has a history that began with its first peoples.",
+   "Learning many points of view gives us a truer picture of the past.",
+   "Understanding the past helps us treat each other fairly today."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Historians, long before there were states, many nations lived all across this land. Today we visit them, and then meet the first European settlers.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "How did the land shape the homes nations built?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes! They used what was around them: bark, bison hides or adobe.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Nations by region",
+     "lines": [
+      "Northeast: Haudenosaunee, Wampanoag",
+      "Southeast: Cherokee, Muscogee",
+      "Plains: Lakota",
+      "Southwest: Hopi, Navajo",
+      "Northwest: Coast Salish, Tlingit"
+     ]
+    }
+   },
+   {
+    "say": "Each nation used its land: the Haudenosaunee farmed in the forests, the Lakota followed the bison on the plains, and the Hopi farmed in the desert. Spain, France, England and the Netherlands built settlements like St. Augustine (1565), Quebec (1608), Jamestown (1607) and New Amsterdam (1620s).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Early settlements",
+     "lines": [
+      "St. Augustine: Spain, 1565",
+      "Jamestown: England, 1607",
+      "Quebec: France, 1608",
+      "New Amsterdam: Dutch, 1620s"
+     ]
+    }
+   },
+   {
+    "say": "The Haudenosaunee lived in longhouses, the Lakota in tipis and the Hopi in pueblos.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Nations in every region lived in ways that fit their land, and European settlement changed their lives in big ways.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Lakota lived in...",
+    "c": [
+     "tipis",
+     "pueblos",
+     "longhouses"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which settlement came first?",
+    "c": [
+     "Jamestown",
+     "St. Augustine",
+     "New Amsterdam"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A letter written long ago is a...",
+    "c": [
+     "secondary source",
+     "map key",
+     "primary source"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g3-history-q4-l1",
+  "subject": "history",
+  "title": "Economies across the states",
+  "blurb": "Goods, services, resources and trade in every region.",
+  "grade": "3",
+  "grades": "3",
+  "band": 1,
+  "unit": "g3-history-q4",
+  "standards": [
+   "D2.Eco.3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Economists, every state makes, grows and sells things. Today we see how resources and jobs differ across the country, and how states trade.",
+  "points": [
+   "Goods are things you can touch, and services are work done for others.",
+   "Producers make goods and services, and consumers buy and use them.",
+   "Each region has its own natural resources, like Midwest farmland, Texas oil and Pacific Northwest forests.",
+   "States specialize in what they make well and trade for the rest.",
+   "Because of scarcity, people must make choices, and every choice has an opportunity cost."
+  ],
+  "examples": [
+   "Florida trades oranges, and Michigan trades cars.",
+   "A Wisconsin dairy farmer is a producer, and a family buying cheese is a consumer.",
+   "Ships at big ports like Los Angeles and Houston carry goods around the world."
+  ],
+  "wrap": "Every state uses its resources to make goods and services, and states trade so everyone gets what they need.",
+  "homework": "Find three products at home and write which state or country each one came from.",
+  "glossary": {
+   "goods": "Things you can touch and buy.",
+   "service": "Work people do for others.",
+   "natural resource": "Something from nature that people use.",
+   "trade": "Buying, selling or swapping goods and services.",
+   "specialize": "To focus on one kind of work."
+  },
+  "whys": [
+   "Understanding economies helps us make smart choices.",
+   "Knowing what states produce shows how we all depend on each other.",
+   "Your own state's resources shape the jobs near you."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Economists, every state makes, grows and sells things. Today we see how resources and jobs differ across the country, and how states trade.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "What is something your state makes or grows?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Wonderful! That's part of your state's economy.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Resources by region",
+     "lines": [
+      "Midwest: corn, wheat",
+      "Southwest: oil, cattle",
+      "Pacific Northwest: forests, apples",
+      "Southeast: oranges, peanuts"
+     ]
+    }
+   },
+   {
+    "say": "Producers make goods and services, and consumers buy and use them. Each region has its own natural resources, like Midwest farmland, Texas oil and Pacific Northwest forests.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Economy words",
+     "lines": [
+      "Goods and services",
+      "Producers and consumers",
+      "Trade and specialization",
+      "Scarcity and choices"
+     ]
+    }
+   },
+   {
+    "say": "Florida trades oranges, and Michigan trades cars.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every state uses its resources to make goods and services, and states trade so everyone gets what they need.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A haircut is a...",
+    "c": [
+     "service",
+     "good",
+     "natural resource"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which state is famous for making cars?",
+    "c": [
+     "Hawaii",
+     "Michigan",
+     "Vermont"
+    ],
+    "a": 1
+   },
+   {
+    "q": "States trade because...",
+    "c": [
+     "trade is not allowed",
+     "they have too much money",
+     "no state can make everything"
+    ],
+    "a": 2
+   }
+  ]
+ }
+]

@@ -1,0 +1,4418 @@
+{
+ "grade": "11",
+ "band": "9-12",
+ "endOfYear": "",
+ "courses": {
+  "math": "Algebra II",
+  "ela": "English III (American literature)",
+  "science": "Physics",
+  "history": "US History"
+ },
+ "units": [
+  {
+   "id": "g11-math-q1",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Functions and transformations",
+   "standards": [
+    "F-BF.3",
+    "F-IF.4–9"
+   ],
+   "objectives": [
+    "I can describe how f(x) + k, f(x - h), a·f(x) and f(-x) change a graph.",
+    "I can read domain, range, intercepts, maximums and minimums from a graph or table.",
+    "I can write the rule for a transformed parent function from its graph.",
+    "I can compare two functions shown in different ways (graph, table, rule)."
+   ],
+   "weekPlan": [
+    "Week 1: Parent functions review - sketch linear, quadratic, absolute value and square root graphs",
+    "Week 2: Vertical and horizontal shifts - match rules to shifted graphs",
+    "Week 3: Stretches, compressions and reflections - graphing-calculator exploration",
+    "Week 4: Combining transformations - mid-unit check and regroup",
+    "Week 5: Key features of graphs - intervals of increase, extrema, intercepts",
+    "Week 6: Rate of change and comparing functions - tables vs graphs vs rules",
+    "Week 7: Modeling with transformed functions - fit a parent function to real data",
+    "Week 8: Review and end-of-unit assessment - transformations portfolio and test"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on graphing parent functions and evaluating f(x) from a rule.",
+    "midUnit": "Week 4 quiz writing rules for transformed graphs; below 80% joins the reteach group.",
+    "endOfUnit": "Week 8 test on F-BF.3 and F-IF.4-9 transformations and key features; 80% to move on, retake in week 9."
+   },
+   "lessons": [
+    "g11-math-q1-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-ela-q1",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Founding voices and rhetoric",
+   "standards": [
+    "RI.11-12.6",
+    "RI.11-12.9"
+   ],
+   "objectives": [
+    "I can identify ethos, pathos and logos in a founding-era speech or document.",
+    "I can explain an author's purpose and point of view and how style makes it powerful.",
+    "I can compare how two foundational US documents treat the same idea.",
+    "I can write a rhetorical analysis paragraph with quoted evidence."
+   ],
+   "weekPlan": [
+    "Week 1: Rhetoric basics - ethos, pathos, logos, audience and purpose",
+    "Week 2: Patrick Henry's 1775 speech - annotate appeals",
+    "Week 3: The Declaration of Independence - the structure of its argument",
+    "Week 4: The Constitution's Preamble and Bill of Rights - mid-unit check",
+    "Week 5: Frederick Douglass, 1852 - a different view of the founding",
+    "Week 6: Comparing founding texts - Socratic seminar",
+    "Week 7: Writing a rhetorical analysis - draft and peer review",
+    "Week 8: Final rhetorical analysis essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions identifying claims and appeals in a short paragraph.",
+    "midUnit": "Week 4 analysis of an unseen founding-era excerpt; below 80% joins the reteach group.",
+    "endOfUnit": "Week 8 rhetorical analysis essay scored on the shared rubric (RI.11-12.6, RI.11-12.9)."
+   },
+   "lessons": [
+    "g11-ela-q1-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-science-q1",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Motion and forces",
+   "standards": [
+    "HS-PS2-1 to HS-PS2-3"
+   ],
+   "objectives": [
+    "I can use Newton's second law, F = ma, to predict motion.",
+    "I can calculate momentum and use conservation of momentum in collisions.",
+    "I can explain how increasing collision time reduces force, using impulse.",
+    "I can design and test a device that protects an object in a collision."
+   ],
+   "weekPlan": [
+    "Week 1: Describing motion - position, velocity and acceleration graphs",
+    "Week 2: Newton's laws - free-body diagrams",
+    "Week 3: F = ma investigations - carts and spring scales",
+    "Week 4: Momentum - mid-unit check",
+    "Week 5: Conservation of momentum - collision lab",
+    "Week 6: Impulse and safety design - airbags and helmets",
+    "Week 7: Egg-drop engineering challenge - build and test",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on speed, velocity and reading motion graphs.",
+    "midUnit": "Week 4 quiz on free-body diagrams and F = ma problems.",
+    "endOfUnit": "Week 8 test plus the egg-drop design report (HS-PS2-1 to HS-PS2-3); 80% bar."
+   },
+   "lessons": [
+    "g11-science-q1-l1",
+    "seed-912-science-41"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-history-q1",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Founding to Reconstruction, review and depth",
+   "standards": [
+    "D2.His.9-12"
+   ],
+   "objectives": [
+    "I can place key events from 1776 to 1877 in order and explain their causes and effects.",
+    "I can explain how the Constitution and Bill of Rights set up American government.",
+    "I can analyze how the fight over slavery led to the Civil War.",
+    "I can evaluate what Reconstruction achieved and why it ended."
+   ],
+   "weekPlan": [
+    "Week 1: Revolution and the Declaration - review with primary sources",
+    "Week 2: Constitution and Bill of Rights - principles of government",
+    "Week 3: Expansion and the slavery debate - compromises of 1820 and 1850",
+    "Week 4: Road to war - mid-unit check",
+    "Week 5: The Civil War - turning points and the Emancipation Proclamation",
+    "Week 6: Reconstruction amendments - 13th, 14th and 15th",
+    "Week 7: The end of Reconstruction - DBQ practice",
+    "Week 8: Document-based essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Eight-question timeline pre-check from 1776 to 1877.",
+    "midUnit": "Week 4 sourcing quiz on two primary documents.",
+    "endOfUnit": "Week 8 document-based essay (D2.His.9-12) on the shared rubric."
+   },
+   "lessons": [
+    "g11-history-q1-l1",
+    "campus-hs_hist_3"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-math-q2",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Quadratics and complex numbers",
+   "standards": [
+    "N-CN.1–9",
+    "A-REI.4"
+   ],
+   "objectives": [
+    "I can add, subtract and multiply complex numbers and simplify powers of i.",
+    "I can solve any quadratic by factoring, completing the square or the quadratic formula.",
+    "I can use the discriminant to tell how many real or complex solutions a quadratic has.",
+    "I can explain why a quadratic with a negative discriminant has two complex conjugate solutions."
+   ],
+   "weekPlan": [
+    "Week 1: Quadratics review - factoring and solving by square roots",
+    "Week 2: Completing the square - derive vertex form",
+    "Week 3: The quadratic formula - derive it and solve real problems",
+    "Week 4: The discriminant - mid-unit check on solving quadratics",
+    "Week 5: The imaginary unit i - simplify square roots of negatives and powers of i",
+    "Week 6: Operations with complex numbers - add, subtract, multiply, conjugates",
+    "Week 7: Complex solutions of quadratics - solve and check",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Seven questions on factoring trinomials and solving x^2 = k.",
+    "midUnit": "Week 4 quiz on solving quadratics three ways and using the discriminant.",
+    "endOfUnit": "Week 8 test on N-CN and A-REI.4: quadratics with real and complex solutions; 80% bar."
+   },
+   "lessons": [
+    "g11-math-q2-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-ela-q2",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Romanticism to realism",
+   "standards": [
+    "RL.11-12.1–6"
+   ],
+   "objectives": [
+    "I can name the main traits of Romanticism, Transcendentalism and Realism.",
+    "I can cite strong textual evidence for what a text says and what it implies.",
+    "I can analyze how an author develops theme, setting and character.",
+    "I can explain how an author's choices about structure shape meaning."
+   ],
+   "weekPlan": [
+    "Week 1: American Romanticism - imagination, nature and the individual",
+    "Week 2: Transcendentalism - Emerson's 'Self-Reliance' and Thoreau's Walden",
+    "Week 3: Dark Romantics - Poe's 'The Tell-Tale Heart' and Hawthorne",
+    "Week 4: Poetry of Whitman and Dickinson - mid-unit check",
+    "Week 5: The turn to Realism - why the Civil War changed American writing",
+    "Week 6: Mark Twain and regional dialect - excerpts from Huckleberry Finn",
+    "Week 7: Literary analysis essay - draft and conference",
+    "Week 8: Final essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on theme, setting and figurative language in a short passage.",
+    "midUnit": "Week 4 close-reading quiz comparing a Romantic and a Dark Romantic text.",
+    "endOfUnit": "Week 8 literary analysis essay with cited evidence (RL.11-12.1-6), shared rubric."
+   },
+   "lessons": [
+    "g11-ela-q2-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-science-q2",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Energy",
+   "standards": [
+    "HS-PS3-1 to HS-PS3-4"
+   ],
+   "objectives": [
+    "I can calculate kinetic and gravitational potential energy.",
+    "I can show that energy is conserved as it changes form in a system.",
+    "I can explain energy at the scale of particles and fields.",
+    "I can design a device that converts one form of energy into another."
+   ],
+   "weekPlan": [
+    "Week 1: Forms of energy - kinetic, potential, thermal",
+    "Week 2: Work and power - W = Fd lab",
+    "Week 3: Kinetic and potential energy - pendulum and ramp lab",
+    "Week 4: Conservation of energy - mid-unit check",
+    "Week 5: Thermal energy and heat flow - calorimetry lab",
+    "Week 6: Energy at the particle scale - temperature and motion",
+    "Week 7: Design a device that converts energy - build and test",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on units, the formula for work and reading data tables.",
+    "midUnit": "Week 4 quiz on KE, PE and conservation problems.",
+    "endOfUnit": "Week 8 test plus design-device report (HS-PS3-1 to HS-PS3-4); 80% bar."
+   },
+   "lessons": [
+    "g11-science-q2-l1",
+    "seed-g11-science"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-history-q2",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Industrial America through World War I",
+   "standards": [
+    "D2.His.9-12",
+    "D2.Eco.9-12"
+   ],
+   "objectives": [
+    "I can explain how railroads, steel and oil transformed the US economy.",
+    "I can describe immigrants' and workers' experiences in industrial America.",
+    "I can analyze what Progressive reformers changed and why.",
+    "I can explain why the United States entered World War I and what changed afterward."
+   ],
+   "weekPlan": [
+    "Week 1: The industrial boom - railroads, steel and oil",
+    "Week 2: Immigration and cities - Ellis Island and tenements",
+    "Week 3: Labor and unions - strikes and the AFL",
+    "Week 4: The Gilded Age - mid-unit check",
+    "Week 5: Progressive reforms - muckrakers and new amendments",
+    "Week 6: Imperialism - the US in the Pacific and the Caribbean",
+    "Week 7: World War I - entry, home front and peace",
+    "Week 8: Review and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on supply, demand and the Reconstruction era.",
+    "midUnit": "Week 4 quiz on industrialization and labor with a political cartoon.",
+    "endOfUnit": "Week 8 test and short essay (D2.His.9-12, D2.Eco.9-12); 80% bar."
+   },
+   "lessons": [
+    "g11-history-q2-l1",
+    "campus-hs_hist_2",
+    "seed-g11-history"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-math-q3",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Polynomial, rational and radical functions",
+   "standards": [
+    "A-APR.2–7",
+    "A-REI.2",
+    "A-REI.11"
+   ],
+   "objectives": [
+    "I can use the remainder theorem and factors to find the zeros of a polynomial.",
+    "I can sketch a polynomial from its zeros and end behavior.",
+    "I can simplify, add and multiply rational expressions and name excluded values.",
+    "I can solve radical and rational equations and spot extraneous solutions."
+   ],
+   "weekPlan": [
+    "Week 1: Polynomial operations - add, subtract, multiply",
+    "Week 2: Division and the remainder theorem - long and synthetic division",
+    "Week 3: Zeros, factors and end behavior - sketch polynomial graphs",
+    "Week 4: Polynomial identities and modeling - mid-unit check",
+    "Week 5: Rational expressions - simplify and find excluded values",
+    "Week 6: Rational equations - solve with the LCD and check",
+    "Week 7: Radical equations - isolate, square and check for extraneous roots",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on factoring and on evaluating p(a) for a polynomial.",
+    "midUnit": "Week 4 quiz on the remainder theorem, zeros and sketching polynomials.",
+    "endOfUnit": "Week 8 test on A-APR.2-7, A-REI.2 and A-REI.11; 80% to move on."
+   },
+   "lessons": [
+    "g11-math-q3-l1",
+    "seed-g11-math"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-ela-q3",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Modernism and the Harlem Renaissance",
+   "standards": [
+    "RL.11-12.7",
+    "RL.11-12.9"
+   ],
+   "objectives": [
+    "I can explain how Modernist writers broke with older forms after World War I.",
+    "I can analyze how The Great Gatsby questions the American Dream.",
+    "I can discuss major writers of the Harlem Renaissance and their themes.",
+    "I can compare a text with a film or performance of it."
+   ],
+   "weekPlan": [
+    "Week 1: Modernism - World War I, disillusion and new forms",
+    "Week 2: The Great Gatsby, chapters 1-3 - narrator and setting",
+    "Week 3: The Great Gatsby, chapters 4-6 - symbols and the American Dream",
+    "Week 4: The Great Gatsby, chapters 7-9 - mid-unit check",
+    "Week 5: The Harlem Renaissance - Hughes, McKay and the music of Harlem",
+    "Week 6: Zora Neale Hurston - voice and dialect in Their Eyes Were Watching God",
+    "Week 7: Text versus adaptation - comparing a film version",
+    "Week 8: Comparative essay and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on symbolism and point of view in a short poem.",
+    "midUnit": "Week 4 Gatsby reading check and short analytical response.",
+    "endOfUnit": "Week 8 comparative essay (RL.11-12.7, RL.11-12.9) on the shared rubric."
+   },
+   "lessons": [
+    "g11-ela-q3-l1",
+    "campus-hs_lit_2",
+    "seed-g11-english"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-science-q3",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Waves and electromagnetic radiation",
+   "standards": [
+    "HS-PS4-1 to HS-PS4-5"
+   ],
+   "objectives": [
+    "I can use v = f·λ to relate wave speed, frequency and wavelength.",
+    "I can order the electromagnetic spectrum by frequency and energy.",
+    "I can explain evidence that light behaves as both a wave and a particle.",
+    "I can describe how waves carry digital information in technology."
+   ],
+   "weekPlan": [
+    "Week 1: Wave properties - slinky and wave-tank lab",
+    "Week 2: Wave speed, frequency and wavelength - v = fλ problems",
+    "Week 3: Sound waves - resonance and the Doppler effect",
+    "Week 4: The electromagnetic spectrum - mid-unit check",
+    "Week 5: Wave-particle duality - photons and the photoelectric effect",
+    "Week 6: Health effects of radiation - UV, X-rays and safety",
+    "Week 7: Digital signals and technology - how phones send data",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on wave diagrams and simple ratios.",
+    "midUnit": "Week 4 quiz on v = fλ and the order of the spectrum.",
+    "endOfUnit": "Week 8 test on HS-PS4-1 to HS-PS4-5 plus a technology explainer; 80% bar."
+   },
+   "lessons": [
+    "g11-science-q3-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-history-q3",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Depression, World War II and the Cold War",
+   "standards": [
+    "D2.His.9-12"
+   ],
+   "objectives": [
+    "I can explain the causes and effects of the Great Depression.",
+    "I can evaluate how the New Deal changed the role of the federal government.",
+    "I can describe the US role in World War II at home and abroad.",
+    "I can explain containment and major Cold War conflicts."
+   ],
+   "weekPlan": [
+    "Week 1: The 1920s and the crash of 1929",
+    "Week 2: The Great Depression - life on the farm and in the city",
+    "Week 3: The New Deal - programs and critics",
+    "Week 4: Road to World War II - mid-unit check",
+    "Week 5: World War II - Pearl Harbor, the home front and victory",
+    "Week 6: The atomic age and the start of the Cold War",
+    "Week 7: Korea, Cuba and containment",
+    "Week 8: Review and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on World War I and the 1920s.",
+    "midUnit": "Week 4 quiz on the Depression and the New Deal.",
+    "endOfUnit": "Week 8 test and document-based essay (D2.His.9-12); 80% bar."
+   },
+   "lessons": [
+    "g11-history-q3-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-math-q4",
+   "grade": "11",
+   "subject": "math",
+   "course": "Algebra II",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Exponential and log functions, trigonometric functions, statistical inference",
+   "standards": [
+    "F-LE.4",
+    "F-TF.1–8",
+    "S-IC.1–6"
+   ],
+   "objectives": [
+    "I can rewrite an exponential equation as a logarithm and solve it.",
+    "I can use radians and the unit circle to find sine and cosine values.",
+    "I can graph sine and cosine and describe their amplitude and period.",
+    "I can explain how a random sample lets us estimate a population value and its margin of error."
+   ],
+   "weekPlan": [
+    "Week 1: Exponential growth and decay - build models from data",
+    "Week 2: Logarithms - meaning, rules and solving exponential equations",
+    "Week 3: Radians and the unit circle - convert and find exact values",
+    "Week 4: Graphs of sine and cosine - mid-unit check",
+    "Week 5: Modeling periodic data - tides and daylight hours",
+    "Week 6: Sampling and surveys - random samples and bias",
+    "Week 7: Simulation and margin of error - estimate a proportion",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Seven questions on exponent rules and on reading a data display.",
+    "midUnit": "Week 4 quiz on logarithms, radians and unit-circle values.",
+    "endOfUnit": "Week 8 test on F-LE.4, F-TF.1-8 and S-IC.1-6; 80% to move on."
+   },
+   "lessons": [
+    "g11-math-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-math-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-ela-q4",
+   "grade": "11",
+   "subject": "ela",
+   "course": "English III (American literature)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Contemporary voices and the research paper",
+   "standards": [
+    "W.11-12.7–9"
+   ],
+   "objectives": [
+    "I can write a focused research question and narrow a broad topic.",
+    "I can find, judge and integrate credible sources without plagiarizing.",
+    "I can cite sources in MLA style in the text and in a works cited list.",
+    "I can write a researched argument that weighs evidence from contemporary voices."
+   ],
+   "weekPlan": [
+    "Week 1: Contemporary voices - essays and speeches from the last 30 years",
+    "Week 2: Choosing and narrowing a research question",
+    "Week 3: Finding and judging sources - credibility checklist",
+    "Week 4: Notes, paraphrase and quotation - mid-unit check",
+    "Week 5: Thesis and outline - conference with the teacher",
+    "Week 6: Drafting - integrating evidence and counterclaims",
+    "Week 7: Revising and MLA citations - peer review",
+    "Week 8: Final research paper and presentation"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on telling a credible source from a weak one.",
+    "midUnit": "Week 4 annotated bibliography of five sources.",
+    "endOfUnit": "Week 8 research paper (W.11-12.7-9) scored on the shared rubric; 80% bar."
+   },
+   "lessons": [
+    "g11-ela-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-ela-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-science-q4",
+   "grade": "11",
+   "subject": "science",
+   "course": "Physics",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Electricity, magnetism and fields",
+   "standards": [
+    "HS-PS2-4",
+    "HS-PS2-5",
+    "HS-PS3-5"
+   ],
+   "objectives": [
+    "I can use Coulomb's law to describe how electric force changes with charge and distance.",
+    "I can show that an electric current produces a magnetic field.",
+    "I can explain how a changing magnetic field produces a current, as in a generator.",
+    "I can use Ohm's law to analyze a simple circuit."
+   ],
+   "weekPlan": [
+    "Week 1: Electric charge and static electricity - charging lab",
+    "Week 2: Coulomb's law and the inverse-square pattern",
+    "Week 3: Electric fields and potential - field-line drawings",
+    "Week 4: Circuits and Ohm's law - mid-unit check",
+    "Week 5: Magnetism and electromagnets - build an electromagnet",
+    "Week 6: Induction - generators and motors",
+    "Week 7: Fields in action - power grid case study",
+    "Week 8: Review and end-of-unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on charges, magnets and circuit symbols.",
+    "midUnit": "Week 4 quiz on Coulomb's law and Ohm's law.",
+    "endOfUnit": "Week 8 test plus electromagnet lab report (HS-PS2-4, HS-PS2-5, HS-PS3-5); 80% bar."
+   },
+   "lessons": [
+    "g11-science-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-science-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g11-history-q4",
+   "grade": "11",
+   "subject": "history",
+   "course": "US History",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Civil rights to the present",
+   "standards": [
+    "D2.His.9-12",
+    "D2.Civ.9-12"
+   ],
+   "objectives": [
+    "I can explain the strategies and victories of the civil rights movement.",
+    "I can analyze how Vietnam and Watergate changed Americans' trust in government.",
+    "I can describe major events since 1990 and their causes.",
+    "I can take part in an inquiry on a current civic issue."
+   ],
+   "weekPlan": [
+    "Week 1: Brown v. Board and the Montgomery Bus Boycott",
+    "Week 2: Civil Rights Act and Voting Rights Act",
+    "Week 3: Movements for many groups - women, farmworkers, Native Americans",
+    "Week 4: Vietnam and protest - mid-unit check",
+    "Week 5: Watergate and trust in government",
+    "Week 6: The end of the Cold War and the 1990s",
+    "Week 7: September 11 and the 21st century - civic inquiry",
+    "Week 8: Inquiry presentation and unit assessment"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on the Reconstruction amendments and civic rights.",
+    "midUnit": "Week 4 quiz on civil rights laws and court cases.",
+    "endOfUnit": "Week 8 civic inquiry project (D2.His.9-12, D2.Civ.9-12) plus a short test; 80% bar."
+   },
+   "lessons": [
+    "g11-history-q4-l1",
+    "campus-hs_hist_1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g11-history-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  }
+ ]
+}

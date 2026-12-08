@@ -1,0 +1,2176 @@
+[
+ {
+  "id": "g6-math-q1-l1",
+  "subject": "math",
+  "title": "Ratios and rates: comparing quantities",
+  "blurb": "Ratios, unit rates and better buys.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-math-q1",
+  "standards": [
+   "6.RP.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Good morning, mathematicians! Today we learn a powerful way to compare two amounts: ratios. By the end you will be able to tell which store has the better deal.",
+  "points": [
+   "A ratio compares two quantities, like 3 cats to 5 dogs",
+   "A ratio can be written 3 to 5, 3:5 or 3/5",
+   "Equivalent ratios name the same comparison: 3:5 = 6:10",
+   "A rate compares two different units, like miles and hours",
+   "A unit rate tells how much for ONE unit, like $2 per pound"
+  ],
+  "examples": [
+   "A class has 12 girls and 15 boys. The ratio of girls to boys is 12:15, which simplifies to 4:5.",
+   "A car drives 150 miles in 3 hours. The unit rate is 50 miles per hour.",
+   "6 pencils for $3 is $0.50 each; 10 pencils for $4 is $0.40 each, so the 10-pack is the better buy."
+  ],
+  "wrap": "A ratio compares two amounts, equivalent ratios scale both parts the same way, and a unit rate tells how much for one.",
+  "homework": "Find two sizes of the same product at home or online. Find the unit price of each and write which is the better buy and why.",
+  "glossary": {
+   "ratio": "A comparison of two quantities, like 3 to 5.",
+   "rate": "A ratio that compares two different units, like miles per hour.",
+   "unit rate": "A rate for one unit, like $2 per pound.",
+   "equivalent ratios": "Ratios that make the same comparison, like 1:2 and 4:8.",
+   "ratio table": "A table that lists equivalent ratios."
+  },
+  "whys": [
+   "Ratios let us compare amounts fairly even when the totals are different.",
+   "Unit rates turn every deal into 'how much for one', so we can compare them.",
+   "Scaling both parts of a ratio by the same number keeps the comparison the same."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Quick question: a recipe uses 2 cups of flour for every 1 cup of sugar. If I double the recipe, how much sugar do I need?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Two cups of sugar and four cups of flour. You just used a ratio!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What is a ratio?",
+     "lines": [
+      "Compares two quantities",
+      "3 to 5, 3:5 or 3/5",
+      "Order matters: girls to boys is not boys to girls"
+     ]
+    }
+   },
+   {
+    "say": "A ratio always compares in a certain order. 12 girls to 15 boys is 12:15. We can simplify it by dividing both parts by 3 to get 4:5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Ratio table",
+     "lines": [
+      "Flour | Sugar",
+      "2 | 1",
+      "4 | 2",
+      "6 | 3"
+     ]
+    }
+   },
+   {
+    "say": "Every row is equivalent because we multiplied both columns by the same number.",
+    "mood": "smile"
+   },
+   {
+    "say": "A rate compares different units. If a car goes 150 miles in 3 hours, the unit rate is 150 divided by 3, which is 50 miles per hour.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn: 6 pencils cost $3, and 10 pencils cost $4. Which is the better buy?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The 10-pack! It costs 40 cents a pencil, and the 6-pack costs 50 cents a pencil.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which ratio is equivalent to 4:5?",
+    "c": [
+     "8:9",
+     "12:15",
+     "5:4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A runner goes 12 miles in 2 hours. What is the unit rate?",
+    "c": [
+     "6 miles per hour",
+     "10 miles per hour",
+     "24 miles per hour"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is the better buy?",
+    "c": [
+     "4 apples for $2 ($0.50 each)",
+     "10 apples for $4 ($0.40 each)",
+     "They cost the same"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-ela-q1-l1",
+  "subject": "ela",
+  "title": "Plot and character: how stories move",
+  "blurb": "Plot structure, conflict and how characters change.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-ela-q1",
+  "standards": [
+   "RL.6.1–3",
+   "W.6.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, readers! Every story is a journey with bumps along the road. Today we map that journey and watch how a character changes from the first page to the last.",
+  "points": [
+   "Plot is the sequence of events in a story",
+   "Most plots follow exposition, rising action, climax, falling action and resolution",
+   "Conflict is the problem that drives the story",
+   "Characters reveal themselves through what they say, do and think",
+   "A dynamic character changes during the story; a static character stays the same"
+  ],
+  "examples": [
+   "In a story where a girl is nervous about a swim meet, the exposition introduces her fear, the climax is the race, and the resolution shows her proud of trying.",
+   "Character versus nature: a hiker lost in a snowstorm must find shelter.",
+   "A boy who laughs at a new student but later defends him is a dynamic character."
+  ],
+  "wrap": "Plot is what happens, conflict drives it, and the way a character responds to the conflict shows who they are and how they change.",
+  "homework": "Choose a story or movie you know. Draw a plot mountain with the five parts and write two sentences about how the main character changed.",
+  "glossary": {
+   "plot": "The sequence of events in a story.",
+   "conflict": "The problem or struggle the characters face.",
+   "climax": "The turning point, the moment of greatest tension.",
+   "resolution": "How the problem is finally settled.",
+   "dynamic character": "A character who changes during the story.",
+   "characterization": "The ways an author shows what a character is like."
+  },
+  "whys": [
+   "Knowing plot structure helps you predict and understand what is coming.",
+   "Conflict matters because without a problem there is no story.",
+   "Watching how a character changes points us toward the story's message."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of the last movie you loved. What was the biggest problem the main character faced?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That problem is called the conflict, and it is the engine of every story.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The plot mountain",
+     "lines": [
+      "Exposition: meet the characters and setting",
+      "Rising action: the problem grows",
+      "Climax: the turning point",
+      "Falling action: things settle",
+      "Resolution: the ending"
+     ]
+    }
+   },
+   {
+    "say": "Stories climb up to the climax and then come back down to the resolution.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Types of conflict",
+     "lines": [
+      "Character vs. self",
+      "Character vs. character",
+      "Character vs. nature",
+      "Character vs. society"
+     ]
+    }
+   },
+   {
+    "say": "Authors show us characters through what they say, what they do, what they think and how others react to them.",
+    "mood": "smile"
+   },
+   {
+    "say": "Here is a short story: Maya teases the new student, Leo. When Leo's backpack spills in the hallway, Maya stops and helps him. Is Maya static or dynamic?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Dynamic! She changes from teasing to helping, and the evidence is that she stopped to help.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the climax of a story?",
+    "c": [
+     "The introduction of the characters",
+     "The turning point with the most tension",
+     "The final ending"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A sailor fights a storm at sea. What kind of conflict is this?",
+    "c": [
+     "Character vs. self",
+     "Character vs. nature",
+     "Character vs. society"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A character who changes during the story is called:",
+    "c": [
+     "Static",
+     "Dynamic",
+     "Flat"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-science-q1-l1",
+  "subject": "science",
+  "title": "Earth, sun and moon: a model that explains the sky",
+  "blurb": "Moon phases, eclipses, seasons and gravity.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-science-q1",
+  "standards": [
+   "MS-ESS1-1 to MS-ESS1-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, astronomers! Why does the moon change shape? Why is summer hot? Today we build a model with a lamp and a ball that answers both questions.",
+  "points": [
+   "Earth rotates once a day, causing day and night",
+   "The moon orbits Earth about once a month, and we see different amounts of its lit half: the phases",
+   "A solar eclipse happens when the moon blocks the sun; a lunar eclipse happens when Earth's shadow falls on the moon",
+   "Seasons are caused by Earth's tilted axis, not by distance from the sun",
+   "Gravity pulls objects toward each other and keeps the planets in orbit around the sun"
+  ],
+  "examples": [
+   "At full moon, Earth is between the sun and moon, so we see the whole lit side.",
+   "In June, the Northern Hemisphere tilts toward the sun, so sunlight hits more directly and days are longer: summer.",
+   "The sun's gravity keeps Earth moving in its orbit instead of flying off into space."
+  ],
+  "wrap": "The moon's phases come from how much of its lit half we see, the seasons come from Earth's tilt, and gravity holds the whole system together.",
+  "homework": "Look at the moon (or a moon calendar online) for four nights. Draw what you see each night and label the phase.",
+  "glossary": {
+   "rotation": "Spinning on an axis; Earth rotates once every 24 hours.",
+   "revolution": "Moving in an orbit around another object.",
+   "orbit": "The curved path of one object around another.",
+   "phase": "The shape of the lit part of the moon that we see.",
+   "eclipse": "When one object in space blocks the light reaching another.",
+   "gravity": "The force that pulls objects toward each other.",
+   "axis": "An imaginary line an object spins around."
+  },
+  "whys": [
+   "The moon makes no light; it reflects sunlight, so its look depends on where it is.",
+   "Direct sunlight concentrates energy on a small area, so it heats more.",
+   "More mass means more gravity, so the huge sun controls the planets' paths."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here is a puzzle: the moon looks different almost every night, but it is always a round ball. What is going on?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Great thinking. The secret is that the moon has no light of its own. It reflects sunlight.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Moon phases",
+     "lines": [
+      "New moon: lit side faces away from us",
+      "First quarter: half lit",
+      "Full moon: lit side faces us",
+      "Third quarter: other half lit"
+     ]
+    }
+   },
+   {
+    "say": "As the moon orbits Earth, we see more or less of its sunny side. That is all a phase is.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Why seasons happen",
+     "lines": [
+      "Earth's axis tilts about 23.5 degrees",
+      "Tilt toward the sun: direct light, long days, summer",
+      "Tilt away: slanted light, short days, winter"
+     ]
+    }
+   },
+   {
+    "say": "Many people think summer happens because Earth is closer to the sun. In fact, Earth is closest to the sun in early January, during winter in the north!",
+    "mood": "surprised"
+   },
+   {
+    "say": "Predict: if Earth had no tilt at all, what would happen to the seasons?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They would mostly disappear. Each place would get about the same sunlight all year.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Last idea: gravity. The sun's pull keeps Earth in orbit, and Earth's pull keeps the moon in orbit.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What causes the seasons?",
+    "c": [
+     "Earth's distance from the sun",
+     "The tilt of Earth's axis",
+     "The phases of the moon"
+    ],
+    "a": 1
+   },
+   {
+    "q": "During a lunar eclipse, what blocks sunlight from reaching the moon?",
+    "c": [
+     "The sun",
+     "Earth",
+     "Mars"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why does the moon have phases?",
+    "c": [
+     "Clouds cover parts of it",
+     "We see different amounts of its sunlit half",
+     "It makes its own light that dims"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-history-q1-l1",
+  "subject": "history",
+  "title": "Finding our place: maps and the first humans",
+  "blurb": "Latitude, longitude, the five themes and early humans.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-history-q1",
+  "standards": [
+   "D2.Geo.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, explorers! Before we travel back to the first humans, we need tools to find our way. Today you will learn the address system of the whole planet.",
+  "points": [
+   "Latitude lines run east and west and measure distance north or south of the equator",
+   "Longitude lines run north and south and measure distance east or west of the prime meridian",
+   "The five themes of geography are location, place, region, movement and human-environment interaction",
+   "Archaeologists study artifacts to learn how early humans lived",
+   "Early humans were hunter-gatherers; farming let people settle in villages"
+  ],
+  "examples": [
+   "Beaufort, South Carolina is at about 32 degrees north latitude and 81 degrees west longitude.",
+   "A political map shows borders; a physical map shows mountains and rivers.",
+   "Stone tools and the remains of cooking fires tell archaeologists that early humans controlled fire."
+  ],
+  "wrap": "Latitude and longitude give every place an address, and the first humans moved from hunting and gathering to farming and settled life.",
+  "homework": "Use a map or globe to find the latitude and longitude of your town and of one place you would like to visit. Write both addresses.",
+  "glossary": {
+   "latitude": "Lines that measure distance north or south of the equator.",
+   "longitude": "Lines that measure distance east or west of the prime meridian.",
+   "equator": "The line of 0 degrees latitude around the middle of Earth.",
+   "prime meridian": "The line of 0 degrees longitude.",
+   "artifact": "An object made by people long ago.",
+   "hunter-gatherer": "A person who gets food by hunting animals and gathering plants."
+  },
+  "whys": [
+   "A grid lets anyone find the exact same spot on Earth.",
+   "Artifacts are our evidence for times before writing.",
+   "Farming gave people extra food, so they could stay in one place and build villages."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a friend in Japan wanted to find our school, what address could we give that works everywhere in the world?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Earth has its own address system: latitude and longitude.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Earth's grid",
+     "lines": [
+      "Latitude: north or south of the equator",
+      "Longitude: east or west of the prime meridian",
+      "Address: latitude first, then longitude"
+     ]
+    }
+   },
+   {
+    "say": "Think of latitude as the rungs of a ladder, flat across. Longitude lines meet at the poles like slices of an orange.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Five themes of geography",
+     "lines": [
+      "Location: where is it?",
+      "Place: what is it like?",
+      "Region: what does it share with nearby places?",
+      "Movement: how do people and goods travel?",
+      "Human-environment interaction"
+     ]
+    }
+   },
+   {
+    "say": "Now let's go back thousands of years. Early humans had no writing. How do we know anything about them?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "From artifacts: tools, bones, cave paintings and the remains of old campfires.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When people learned to farm, they could stay in one place. That changed everything: villages, then cities.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which lines measure distance north or south of the equator?",
+    "c": [
+     "Longitude",
+     "Latitude",
+     "Meridians of time"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is an artifact?",
+    "c": [
+     "A written record",
+     "An object made by people long ago",
+     "A type of map"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why did farming let people settle in one place?",
+    "c": [
+     "It gave them a steady food supply",
+     "It made hunting easier",
+     "It created writing"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g6-math-q2-l1",
+  "subject": "math",
+  "title": "Dividing fractions and meeting negative numbers",
+  "blurb": "Fraction division, decimals, integers and the coordinate plane.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-math-q2",
+  "standards": [
+   "6.NS.1–4",
+   "6.NS.5–8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome back, mathematicians! Today we answer two puzzles: how many half-cup scoops fit in 3 cups, and what number is colder than zero?",
+  "points": [
+   "Dividing by a fraction asks how many groups of that size fit",
+   "To divide by a fraction, multiply by its reciprocal: 3 ÷ 1/2 = 3 × 2 = 6",
+   "Negative numbers are less than zero and sit left of zero on a number line",
+   "Absolute value is a number's distance from zero, so |−5| = 5",
+   "The coordinate plane has four quadrants; points are written (x, y)"
+  ],
+  "examples": [
+   "3 ÷ 1/2 = 6 because six half-cup scoops make 3 cups.",
+   "A temperature of −8°F is colder than −3°F, so −8 < −3.",
+   "The point (−2, 4) is 2 left and 4 up, in Quadrant II."
+  ],
+  "wrap": "Dividing by a fraction means multiplying by its reciprocal, and negative numbers extend the number line and the coordinate plane past zero.",
+  "homework": "Solve: 4 ÷ 2/3, 5/6 ÷ 1/3, and plot (3, −2), (−4, −1) and (0, 5) on a coordinate grid. Name the quadrant of each point.",
+  "glossary": {
+   "reciprocal": "A number flipped upside down; the reciprocal of 2/3 is 3/2.",
+   "quotient": "The answer to a division problem.",
+   "negative number": "A number less than zero.",
+   "absolute value": "The distance of a number from zero.",
+   "quadrant": "One of the four sections of the coordinate plane.",
+   "ordered pair": "A pair of numbers (x, y) that locates a point."
+  },
+  "whys": [
+   "Multiplying by the reciprocal works because dividing by 1/2 is the same as asking how many halves, which doubles the count.",
+   "Negative numbers let us describe owing money, being below sea level or temperatures below zero.",
+   "Absolute value is never negative because distance is never negative."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I have 3 cups of rice and a half-cup scoop. How many scoops can I make?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Six! Each cup holds two half-cups, and 3 times 2 is 6. That is 3 divided by one half.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Dividing fractions",
+     "lines": [
+      "Keep the first number",
+      "Change ÷ to ×",
+      "Flip the second number",
+      "3 ÷ 1/2 = 3 × 2/1 = 6",
+      "2/3 ÷ 1/4 = 2/3 × 4 = 8/3"
+     ]
+    }
+   },
+   {
+    "say": "Keep, change, flip. But remember why: we are counting how many groups fit.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now let's go below zero. Picture a thermometer in Alaska.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Negative numbers",
+     "lines": [
+      "−8 < −3 (farther left is smaller)",
+      "|−5| = 5 and |5| = 5",
+      "Quadrant I (+,+), II (−,+), III (−,−), IV (+,−)"
+     ]
+    }
+   },
+   {
+    "say": "Which is colder: minus 8 degrees or minus 3 degrees?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Minus 8. It is farther left on the number line, so it is smaller.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "On the coordinate plane, the first number moves left or right and the second moves up or down. The point (−2, 4) is in Quadrant II.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is 2 ÷ 1/4?",
+    "c": [
+     "1/2",
+     "6",
+     "8"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is greatest?",
+    "c": [
+     "−7",
+     "−2",
+     "−10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In which quadrant is the point (3, −5)?",
+    "c": [
+     "Quadrant I",
+     "Quadrant II",
+     "Quadrant IV"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is |−9|?",
+    "c": [
+     "−9",
+     "9",
+     "0"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-ela-q2-l1",
+  "subject": "ela",
+  "title": "Central idea and how nonfiction is built",
+  "blurb": "Central idea, key details, summary and text structure.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-ela-q2",
+  "standards": [
+   "RI.6.2",
+   "RI.6.5",
+   "W.6.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, readers! Nonfiction is like a building: there is one big idea at the center and details that hold it up. Today we find both and learn how authors arrange them.",
+  "points": [
+   "The central idea is what a whole text is mostly about",
+   "Key details support and develop the central idea",
+   "An objective summary tells the central idea and key details without opinions",
+   "Text structures include sequence, compare and contrast, cause and effect, and problem and solution",
+   "Signal words like first, however, because and as a result point to the structure"
+  ],
+  "examples": [
+   "An article about sea turtles: central idea, 'Sea turtles face dangers from people, but communities are working to protect them.'",
+   "Signal words 'because' and 'as a result' show cause and effect.",
+   "Not objective: 'This amazing article shows turtles are the best.' Objective: 'The article explains three threats to sea turtles.'"
+  ],
+  "wrap": "Find the central idea, collect the details that prove it, summarize without opinions, and notice the structure the author chose.",
+  "homework": "Read a short news article. Write its central idea in one sentence, list three key details, and name its text structure.",
+  "glossary": {
+   "central idea": "The most important point of a text.",
+   "key detail": "A fact or example that supports the central idea.",
+   "summary": "A short retelling of the central idea and key details.",
+   "objective": "Without personal opinions or feelings.",
+   "text structure": "The way an author organizes information.",
+   "signal word": "A word that shows how ideas are connected."
+  },
+  "whys": [
+   "Finding the central idea keeps you from getting lost in details.",
+   "An objective summary proves you understood the author, not just your own opinion.",
+   "Knowing the structure helps you predict where information will be."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine a table with one leg. What happens?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It falls over! A central idea needs details holding it up, like table legs.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Central idea and details",
+     "lines": [
+      "Central idea: what the whole text is mostly about",
+      "Key details: facts that support it",
+      "Ask: which detail could I NOT remove?"
+     ]
+    }
+   },
+   {
+    "say": "Here is a short passage. Sea turtles lay eggs on beaches. Bright lights confuse hatchlings. Plastic in the ocean harms adults. Volunteers now cover lights and clean beaches.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "What is the central idea of that passage?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Sea turtles face dangers from people, but people are also helping protect them.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Text structures",
+     "lines": [
+      "Sequence: first, next, finally",
+      "Compare and contrast: both, however",
+      "Cause and effect: because, as a result",
+      "Problem and solution: the problem is, one solution"
+     ]
+    }
+   },
+   {
+    "say": "That passage uses problem and solution. The problems are lights and plastic; the solution is volunteers.",
+    "mood": "smile"
+   },
+   {
+    "say": "When you summarize, leave your opinion out. Just the central idea and the most important details.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a central idea?",
+    "c": [
+     "The first sentence of a text",
+     "What a whole text is mostly about",
+     "The author's opinion only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which signal words show cause and effect?",
+    "c": [
+     "First and next",
+     "Because and as a result",
+     "Both and similarly"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which sentence belongs in an objective summary?",
+    "c": [
+     "This is the best article ever.",
+     "The article explains how volunteers protect turtle nests.",
+     "I think turtles are cute."
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-science-q2-l1",
+  "subject": "science",
+  "title": "Weather and climate: what the sky is doing and why",
+  "blurb": "Uneven heating, the water cycle, fronts and climate.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-science-q2",
+  "standards": [
+   "MS-ESS2-4 to MS-ESS2-6",
+   "MS-ESS3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, meteorologists! Weather is what you put on today; climate is what is in your closet. Today we find out what drives both.",
+  "points": [
+   "Weather is the condition of the atmosphere at one time and place; climate is the average pattern over many years",
+   "The sun heats land and water unevenly, which creates wind",
+   "The water cycle moves water by evaporation, condensation and precipitation",
+   "Fronts form where air masses meet and often bring clouds and storms",
+   "Climate depends on latitude, nearness to oceans, elevation and ocean currents"
+  ],
+  "examples": [
+   "A sea breeze: on a sunny afternoon, land heats faster than the ocean, warm air rises over land and cooler sea air rushes in.",
+   "A cold front pushes under warm air, forcing it up and causing thunderstorms.",
+   "Coastal Beaufort has milder winters than inland places at the same latitude because the ocean holds heat."
+  ],
+  "wrap": "Uneven heating moves air, the water cycle moves water, and fronts bring changes; climate is the long-term pattern those changes make.",
+  "homework": "Record the temperature, sky and wind at the same time each day for five days. Write one sentence about the weather pattern you saw.",
+  "glossary": {
+   "weather": "The condition of the atmosphere at a certain time and place.",
+   "climate": "The average weather pattern of a place over many years.",
+   "air mass": "A large body of air with similar temperature and moisture.",
+   "front": "The boundary where two air masses meet.",
+   "evaporation": "Liquid water changing into water vapor.",
+   "condensation": "Water vapor cooling into liquid droplets.",
+   "precipitation": "Water falling from clouds as rain, snow, sleet or hail."
+  },
+  "whys": [
+   "Warm air rises and cooler air moves in to replace it, which is wind.",
+   "Water absorbs and releases heat slowly, so oceans keep coasts milder.",
+   "Rising air cools, and cooler air cannot hold as much water vapor, so clouds form."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Quick check: is 'It is raining today' weather or climate? What about 'Beaufort has hot, humid summers'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The first is weather: one day. The second is climate: a long-term pattern.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weather vs. climate",
+     "lines": [
+      "Weather: right now, here",
+      "Climate: average over 30 or more years",
+      "You plan your outfit by weather and your wardrobe by climate"
+     ]
+    }
+   },
+   {
+    "say": "So what makes weather happen? It starts with the sun heating Earth unevenly.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "On a sunny beach afternoon, sand gets hot fast but the ocean warms slowly. Warm air rises over the sand, and cool air from the sea rushes in. That is a sea breeze.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The water cycle",
+     "lines": [
+      "Evaporation: water becomes vapor",
+      "Condensation: vapor forms clouds",
+      "Precipitation: rain or snow falls",
+      "Collection: rivers, lakes, oceans"
+     ]
+    }
+   },
+   {
+    "say": "When a cold air mass runs into a warm one, what do you predict happens to the warm air?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "It gets pushed up, cools, and forms clouds and often storms. That boundary is a cold front.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Climate depends on latitude, oceans, mountains and ocean currents. That is why two towns at the same latitude can feel very different.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is an example of climate?",
+    "c": [
+     "It snowed this morning.",
+     "Summers here are usually hot and humid.",
+     "A storm is coming tonight."
+    ],
+    "a": 1
+   },
+   {
+    "q": "What causes a sea breeze?",
+    "c": [
+     "Land heats faster than water",
+     "The moon pulls the air",
+     "Clouds block the sun"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Water vapor cooling into droplets is called:",
+    "c": [
+     "Evaporation",
+     "Condensation",
+     "Precipitation"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-history-q2-l1",
+  "subject": "history",
+  "title": "River valley civilizations: Mesopotamia, Egypt and Kush",
+  "blurb": "Why the first civilizations grew along rivers.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-history-q2",
+  "standards": [
+   "D2.His.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! More than 5,000 years ago, the world's first cities rose along great rivers. Today we find out why rivers mattered so much.",
+  "points": [
+   "Civilizations have cities, government, religion, jobs, social classes and writing",
+   "Mesopotamia grew between the Tigris and Euphrates rivers",
+   "The Sumerians invented cuneiform, one of the first writing systems",
+   "Egypt depended on the Nile's yearly flood to farm",
+   "Kush, south of Egypt, grew rich from trade, gold and iron"
+  ],
+  "examples": [
+   "Floods left rich silt on the fields, so farmers grew extra food.",
+   "Hammurabi's Code, carved around 1754 BCE, listed laws and punishments for Babylon.",
+   "Kush conquered Egypt for a time; its pharaohs ruled as Egypt's 25th Dynasty."
+  ],
+  "wrap": "Rivers gave water, rich soil and travel routes, which let farmers grow extra food and let cities, governments and writing develop.",
+  "homework": "Make a chart comparing Mesopotamia, Egypt and Kush: river, writing, rulers and one achievement each.",
+  "glossary": {
+   "civilization": "A complex society with cities, government, religion, jobs and writing.",
+   "silt": "Rich soil left behind by flood water.",
+   "cuneiform": "Sumerian wedge-shaped writing pressed into clay.",
+   "hieroglyphs": "Egyptian writing that uses pictures and symbols.",
+   "pharaoh": "A ruler of ancient Egypt.",
+   "surplus": "Extra food or goods beyond what people need."
+  },
+  "whys": [
+   "Extra food meant not everyone had to farm, so people could become priests, scribes and traders.",
+   "Writing helped rulers keep records of laws, taxes and trade.",
+   "Rivers were highways for moving people and goods."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you were starting a city 5,000 years ago, what would you need most?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Water! Every one of the first great civilizations grew along a river.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ingredients of a civilization",
+     "lines": [
+      "Cities",
+      "Government and laws",
+      "Religion",
+      "Specialized jobs",
+      "Social classes",
+      "Writing"
+     ]
+    }
+   },
+   {
+    "say": "In Mesopotamia, the Tigris and Euphrates flooded and left rich silt. Farmers grew a surplus, more food than they needed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "With extra food, some people could become scribes. The Sumerians pressed wedge shapes into clay: cuneiform.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three civilizations",
+     "lines": [
+      "Mesopotamia: Tigris and Euphrates, cuneiform, Hammurabi's Code",
+      "Egypt: the Nile, hieroglyphs, pyramids",
+      "Kush: the Upper Nile, gold, iron, trade"
+     ]
+    }
+   },
+   {
+    "say": "Hammurabi's Code said laws should be written where everyone could see them. Why might that be important?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because people could know the rules ahead of time. That is still an idea we use today.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Kush traded gold and ivory with Egypt and later even ruled Egypt for nearly a century.",
+    "mood": "surprised"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did early civilizations grow along rivers?",
+    "c": [
+     "Rivers gave water, rich soil and travel routes",
+     "Rivers kept enemies away completely",
+     "Rivers had gold in every one"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which writing system did the Sumerians create?",
+    "c": [
+     "Hieroglyphs",
+     "Cuneiform",
+     "The alphabet"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What helped Kush grow rich?",
+    "c": [
+     "Trade in gold and iron",
+     "Ice fishing",
+     "Printing books"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g6-math-q3-l1",
+  "subject": "math",
+  "title": "Expressions and equations: the language of algebra",
+  "blurb": "Variables, the distributive property and one-step equations.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-math-q3",
+  "standards": [
+   "6.EE.1–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, algebra beginners! Today letters join numbers. A variable is just a box holding a number we do not know yet, and you are about to become box-openers.",
+  "points": [
+   "A variable is a letter that stands for an unknown number",
+   "An expression is a math phrase, like 3x + 2; an equation says two expressions are equal, like 3x + 2 = 14",
+   "Order of operations: parentheses, exponents, multiply and divide left to right, then add and subtract left to right",
+   "The distributive property: 3(x + 4) = 3x + 12",
+   "To solve an equation, do the same inverse operation to both sides to keep it balanced"
+  ],
+  "examples": [
+   "'Five more than a number' is n + 5.",
+   "3(x + 4) means three groups of x + 4, which is 3x + 12.",
+   "x + 7 = 19: subtract 7 from both sides to get x = 12."
+  ],
+  "wrap": "Expressions describe amounts with variables, equations say two amounts are equal, and we solve by keeping both sides balanced.",
+  "homework": "Write expressions for 'twice a number', 'a number decreased by 4' and 'the product of 6 and a number plus 1'. Then solve x + 9 = 23 and 4x = 36.",
+  "glossary": {
+   "variable": "A letter that stands for an unknown number.",
+   "expression": "A math phrase with numbers, variables and operations, but no equal sign.",
+   "equation": "A statement that two expressions are equal.",
+   "coefficient": "The number multiplied by a variable, like 3 in 3x.",
+   "inverse operation": "An operation that undoes another, like subtraction undoes addition.",
+   "distributive property": "a(b + c) = ab + ac."
+  },
+  "whys": [
+   "Variables let us write one rule that works for many numbers.",
+   "We do the same thing to both sides so the equation stays balanced, like a scale.",
+   "Order of operations makes sure everyone gets the same answer."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I am thinking of a number. If you add 7 to it, you get 19. What is my number?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "12! You just solved an equation in your head: x + 7 = 19.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Words to algebra",
+     "lines": [
+      "A number: n",
+      "Five more than a number: n + 5",
+      "Twice a number: 2n",
+      "A number divided by 3: n ÷ 3"
+     ]
+    }
+   },
+   {
+    "say": "An expression is a phrase. An equation is a full sentence with an equal sign.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Balance rule",
+     "lines": [
+      "x + 7 = 19",
+      "Subtract 7 from both sides",
+      "x = 12",
+      "Check: 12 + 7 = 19"
+     ]
+    }
+   },
+   {
+    "say": "Picture a balance scale. Whatever you take off one side, take off the other.",
+    "mood": "smile"
+   },
+   {
+    "say": "Try this: 4x = 28. What do you do to both sides?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Divide both sides by 4, and x equals 7.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more tool: 3 times the quantity x plus 4 means three groups, so it equals 3x plus 12.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which expression means 'six less than a number'?",
+    "c": [
+     "6 − n",
+     "n − 6",
+     "6n"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Solve: x − 5 = 11",
+    "c": [
+     "x = 6",
+     "x = 16",
+     "x = 55"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which equals 2(x + 5)?",
+    "c": [
+     "2x + 5",
+     "2x + 10",
+     "x + 10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is 3 + 4 × 2?",
+    "c": [
+     "14",
+     "11",
+     "10"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-ela-q3-l1",
+  "subject": "ela",
+  "title": "Claims and evidence: making a case",
+  "blurb": "Claims, reasons, evidence and the argument essay.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-ela-q3",
+  "standards": [
+   "RI.6.8",
+   "W.6.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, debaters! Anyone can have an opinion, but only a strong argument can change someone's mind. Today we build arguments the way lawyers do: claim, reasons and proof.",
+  "points": [
+   "A claim is the main point an author argues",
+   "Reasons explain why the claim is true",
+   "Evidence is facts, data, examples or quotes that prove the reasons",
+   "Relevant evidence connects directly to the claim; strong arguments use enough of it",
+   "Always explain how your evidence supports your claim"
+  ],
+  "examples": [
+   "Claim: Our school should have a longer recess.",
+   "Reason: Exercise helps students focus. Evidence: A study found students paid better attention after physical activity.",
+   "Irrelevant evidence: 'My cousin likes recess' does not prove recess helps learning."
+  ],
+  "wrap": "A strong argument states a clear claim, gives reasons, proves them with relevant evidence and explains how the evidence connects.",
+  "homework": "Pick a school rule you would change. Write a claim, two reasons and one piece of evidence for each reason.",
+  "glossary": {
+   "claim": "The main point the writer wants you to accept.",
+   "reason": "A statement that explains why the claim is true.",
+   "evidence": "Facts, examples, data or quotes that support a reason.",
+   "relevant": "Closely connected to the point being made.",
+   "counterclaim": "An opposing point of view.",
+   "formal style": "Serious, clear language without slang."
+  },
+  "whys": [
+   "Evidence turns an opinion into an argument people can check.",
+   "Explaining evidence shows the reader the connection instead of hoping they see it.",
+   "Judging evidence helps you avoid being fooled by weak arguments."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who thinks our school should have a longer lunch? Okay, now convince me!",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Notice the best answers gave a reason and some proof. That is the recipe for an argument.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Argument recipe",
+     "lines": [
+      "Claim: what you want me to believe",
+      "Reason: why it is true",
+      "Evidence: proof",
+      "Explanation: how the proof supports the reason"
+     ]
+    }
+   },
+   {
+    "say": "Evidence must be relevant. 'My friend likes lunch' is not proof that a longer lunch helps students.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Strong or weak evidence?",
+     "lines": [
+      "Strong: data from a study",
+      "Strong: a quote from an expert",
+      "Weak: a personal feeling",
+      "Weak: one friend's opinion"
+     ]
+    }
+   },
+   {
+    "say": "Here is a claim: Students should read 20 minutes a day. Which is stronger evidence: 'Reading is fun' or 'Students who read 20 minutes a day see about 1.8 million words a year'?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The second one. It is specific data, and it connects to learning more words.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When you write, finish each paragraph by explaining HOW your evidence proves your reason.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a claim?",
+    "c": [
+     "A fact anyone can check",
+     "The main point the writer argues",
+     "A list of sources"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is relevant evidence for 'Schools should plant gardens'?",
+    "c": [
+     "Gardens teach science and healthy eating, according to a school study",
+     "Gardens are green",
+     "My aunt has a garden"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What should come after your evidence?",
+    "c": [
+     "A new claim",
+     "An explanation of how it supports your reason",
+     "Nothing"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-science-q3-l1",
+  "subject": "science",
+  "title": "Rocks, plates and Earth's long history",
+  "blurb": "The rock cycle, plate tectonics and reading rock layers.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-science-q3",
+  "standards": [
+   "MS-ESS1-4",
+   "MS-ESS2-1 to MS-ESS2-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, geologists! The ground under your feet feels still, but it is moving about as fast as your fingernails grow. Today we read Earth's story in its rocks.",
+  "points": [
+   "Igneous rock forms when melted rock cools; sedimentary rock forms from pressed layers of sediment; metamorphic rock forms under heat and pressure",
+   "The rock cycle shows how any rock can change into another type",
+   "Earth's crust is broken into plates that move a few centimeters a year",
+   "Earthquakes, volcanoes and mountains form mostly at plate boundaries",
+   "In undisturbed rock layers, the oldest layers are at the bottom"
+  ],
+  "examples": [
+   "Granite is igneous, sandstone is sedimentary and marble is metamorphic (it forms from limestone).",
+   "The Himalayas formed when the Indian plate collided with the Eurasian plate.",
+   "Fossils of the same reptile, Mesosaurus, are found in both South America and Africa, evidence the continents were once joined."
+  ],
+  "wrap": "Rocks change through the rock cycle, plates move and reshape the surface, and rock layers record Earth's history from the bottom up.",
+  "homework": "Find three rocks or photos of rocks. Describe each one and predict whether it is igneous, sedimentary or metamorphic and why.",
+  "glossary": {
+   "igneous rock": "Rock formed when magma or lava cools.",
+   "sedimentary rock": "Rock formed from layers of sediment pressed together.",
+   "metamorphic rock": "Rock changed by heat and pressure.",
+   "plate tectonics": "The theory that Earth's crust is made of moving plates.",
+   "fossil": "Preserved remains or traces of an ancient living thing.",
+   "superposition": "In undisturbed layers, older rock lies below younger rock."
+  },
+  "whys": [
+   "Rocks change because heat, pressure and weathering keep acting on them.",
+   "Heat flowing from deep inside Earth drives the movement of the plates.",
+   "Layers settle on top of each other, so lower layers were laid down first."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you stack homework papers every day for a week, which page is at the bottom?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Monday's! Rock layers work the same way. The oldest layers are usually at the bottom.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three rock types",
+     "lines": [
+      "Igneous: cooled magma or lava (granite)",
+      "Sedimentary: pressed layers (sandstone)",
+      "Metamorphic: changed by heat and pressure (marble)"
+     ]
+    }
+   },
+   {
+    "say": "Any rock can become any other rock over time. We call that the rock cycle.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Moving plates",
+     "lines": [
+      "Plates move a few centimeters a year",
+      "Collide: mountains",
+      "Pull apart: new crust, rift valleys",
+      "Slide past: earthquakes"
+     ]
+    }
+   },
+   {
+    "say": "Here is a clue. The same ancient reptile fossil is found in South America and in Africa. It could not swim across an ocean. What does that suggest?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The continents were once joined! That was one of the first pieces of evidence for moving plates.",
+    "mood": "surprised",
+    "gesture": "clap"
+   },
+   {
+    "say": "Most change is slow, but some is fast. An earthquake or eruption can change the land in minutes.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which rock forms from cooled lava?",
+    "c": [
+     "Sedimentary",
+     "Igneous",
+     "Metamorphic"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In undisturbed rock layers, where are the oldest rocks?",
+    "c": [
+     "At the top",
+     "In the middle",
+     "At the bottom"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Where do most earthquakes happen?",
+    "c": [
+     "At plate boundaries",
+     "In the middle of oceans only",
+     "Only near the equator"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g6-history-q3-l1",
+  "subject": "history",
+  "title": "Great ideas of India, China and Greece",
+  "blurb": "Belief systems, dynasties and Greek democracy.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-history-q3",
+  "standards": [
+   "D2.His.6-8",
+   "D2.Civ.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! Some ideas from more than 2,000 years ago still shape how billions of people live today. Let's meet three ancient civilizations and their big ideas.",
+  "points": [
+   "Ancient India grew along the Indus and Ganges rivers; Hinduism and Buddhism began there",
+   "Buddhism teaches that people can end suffering by following the Eightfold Path",
+   "Chinese dynasties claimed the Mandate of Heaven; Confucius taught respect, duty and good government",
+   "Greek city-states were separated by mountains and sea",
+   "Athens developed an early democracy; Sparta was ruled by a military government"
+  ],
+  "examples": [
+   "The Silk Road carried Chinese silk west and Buddhist ideas east into China.",
+   "Confucius taught that rulers should set a good example for the people.",
+   "In Athens, free adult male citizens voted on laws in the Assembly; women and enslaved people could not vote."
+  ],
+  "wrap": "India gave the world Hinduism and Buddhism, China gave Confucian ideas about duty and government, and Greece gave early democracy.",
+  "homework": "Choose India, China or Greece. Write about one idea or invention from that civilization that still matters today and explain why.",
+  "glossary": {
+   "dynasty": "A series of rulers from the same family.",
+   "Mandate of Heaven": "The Chinese belief that heaven gave rulers the right to rule.",
+   "democracy": "Government in which citizens hold power and vote.",
+   "city-state": "A city that rules itself and the land around it.",
+   "Buddhism": "A religion based on the teachings of the Buddha.",
+   "Confucianism": "A belief system based on the teachings of Confucius."
+  },
+  "whys": [
+   "Mountains split Greece into many separate city-states, each with its own government.",
+   "The Mandate of Heaven explained why dynasties rose and fell.",
+   "Ideas spread along trade routes along with goods."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you could make one rule that everyone in our class followed, what would it be?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Thinkers in ancient India, China and Greece asked questions like that, and their answers still matter.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Three civilizations",
+     "lines": [
+      "India: Hinduism, Buddhism, the number zero",
+      "China: dynasties, Confucius, silk, paper",
+      "Greece: city-states, democracy, philosophy"
+     ]
+    }
+   },
+   {
+    "say": "In China, rulers said they held the Mandate of Heaven. If floods and famine came, people might say the ruler had lost it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Athens vs. Sparta",
+     "lines": [
+      "Athens: democracy, arts, trade",
+      "Sparta: military, discipline, two kings",
+      "Both: Greek language and gods"
+     ]
+    }
+   },
+   {
+    "say": "Athens had a democracy, but only free men who were citizens could vote. Was that a full democracy by our standards?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not by today's standards. But it was a giant first step that later democracies built on.",
+    "mood": "smile",
+    "gesture": "clap"
+   },
+   {
+    "say": "Confucius taught that a good ruler leads by example. Many families in East Asia still value his ideas about respect.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which religion began in ancient India?",
+    "c": [
+     "Buddhism",
+     "Confucianism",
+     "Greek mythology"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What was the Mandate of Heaven?",
+    "c": [
+     "A Greek law code",
+     "The Chinese belief that heaven gave rulers the right to rule",
+     "An Indian river"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which Greek city-state developed an early democracy?",
+    "c": [
+     "Sparta",
+     "Athens",
+     "Troy"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-math-q4-l1",
+  "subject": "math",
+  "title": "Area, volume and the story data tells",
+  "blurb": "Area of polygons, volume of prisms and measures of center.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-math-q4",
+  "standards": [
+   "6.G.1–4",
+   "6.SP.1–5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, designers and data detectives! Today we measure shapes and boxes, and then we measure something new: the middle of a data set.",
+  "points": [
+   "Area of a parallelogram = base × height; area of a triangle = 1/2 × base × height",
+   "Volume of a rectangular prism = length × width × height",
+   "Surface area is the total area of all faces; a net helps you see them",
+   "The mean is the sum divided by the count; the median is the middle value in order",
+   "The range and interquartile range describe how spread out data are"
+  ],
+  "examples": [
+   "A triangle with base 10 cm and height 6 cm has area 1/2 × 10 × 6 = 30 square cm.",
+   "A box 4 by 3 by 2 inches has volume 24 cubic inches.",
+   "Quiz scores 6, 7, 7, 8, 12: the mean is 40 ÷ 5 = 8 and the median is 7."
+  ],
+  "wrap": "Area covers, volume fills, surface area wraps, and the mean, median and spread summarize what a data set says.",
+  "homework": "Measure a cereal box. Find its volume and surface area. Then ask five people how many hours they slept and find the mean and median.",
+  "glossary": {
+   "area": "The amount of space covering a flat shape, in square units.",
+   "volume": "The amount of space inside a solid, in cubic units.",
+   "surface area": "The total area of all the faces of a solid.",
+   "net": "A flat pattern that folds into a solid.",
+   "mean": "The sum of the values divided by how many values there are.",
+   "median": "The middle value when data are in order.",
+   "range": "The highest value minus the lowest value."
+  },
+  "whys": [
+   "A triangle is half of a parallelogram, so its area is half of base times height.",
+   "Volume counts how many unit cubes fit inside.",
+   "The median is not pulled by one very large or very small value the way the mean is."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you want to paint a box, do you need area or volume? What if you want to fill it with popcorn?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Paint needs surface area, the outside. Popcorn needs volume, the inside.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Area formulas",
+     "lines": [
+      "Rectangle: length × width",
+      "Parallelogram: base × height",
+      "Triangle: 1/2 × base × height"
+     ]
+    }
+   },
+   {
+    "say": "Cut a parallelogram diagonally and you get two equal triangles. That is why a triangle's area is half.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Box measures",
+     "lines": [
+      "Volume = length × width × height",
+      "4 × 3 × 2 = 24 cubic inches",
+      "Surface area: add the area of all 6 faces"
+     ]
+    }
+   },
+   {
+    "say": "Now data. Five quiz scores: 6, 7, 7, 8 and 12. What is the median?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "7, the middle value. The mean is 40 divided by 5, which is 8.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Notice the 12 pulled the mean up. That is why the median is sometimes a better middle.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the area of a triangle with base 8 and height 5?",
+    "c": [
+     "40",
+     "20",
+     "13"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the volume of a box 5 by 2 by 3?",
+    "c": [
+     "10",
+     "30",
+     "25"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the median of 3, 9, 4, 8, 6?",
+    "c": [
+     "6",
+     "4",
+     "9"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g6-ela-q4-l1",
+  "subject": "ela",
+  "title": "Research and the music of poetry",
+  "blurb": "Research skills, citing sources and figurative language.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-ela-q4",
+  "standards": [
+   "W.6.7–8",
+   "SL.6.5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, researchers and poets! First we learn to find information we can trust and give credit to who wrote it. Then we listen for the music inside poems.",
+  "points": [
+   "A good research question is focused and can be answered with sources",
+   "Use several sources and check who wrote them and why",
+   "Quote with quotation marks or paraphrase in your own words, and always cite the source",
+   "Poets use sound devices like rhyme, rhythm and alliteration",
+   "Figurative language includes similes, metaphors and personification"
+  ],
+  "examples": [
+   "Too broad: 'Animals.' Focused: 'How do sea turtles find their way back to the beach where they hatched?'",
+   "Paraphrase: 'Turtles may use Earth's magnetic field to navigate (National Geographic).'",
+   "Personification: 'The wind whispered through the marsh grass.'"
+  ],
+  "wrap": "Ask a focused question, use trustworthy sources and cite them, and in poetry notice how sound and figurative language create feeling.",
+  "homework": "Write a focused research question about a topic you love and list two trustworthy sources. Then write a four-line poem with one simile and one example of alliteration.",
+  "glossary": {
+   "research question": "A focused question you answer using sources.",
+   "source": "Where information comes from, such as a book, article or expert.",
+   "paraphrase": "To restate someone's idea in your own words.",
+   "cite": "To give credit to the source of information.",
+   "simile": "A comparison using like or as.",
+   "metaphor": "A comparison that says one thing is another.",
+   "alliteration": "Repeating the same beginning sound in nearby words."
+  },
+  "whys": [
+   "A focused question keeps research from drowning in information.",
+   "Citing sources is honest and lets readers check your facts.",
+   "Sound devices make poems memorable and help create a mood."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you wanted to know about sharks, where would you look, and how would you know the information is true?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good researchers check who wrote it and whether other sources agree.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Research steps",
+     "lines": [
+      "Ask a focused question",
+      "Find several trustworthy sources",
+      "Take notes: quote or paraphrase",
+      "Cite every source"
+     ]
+    }
+   },
+   {
+    "say": "Copying someone's words without credit is plagiarism. Quote it or put it in your own words, and always say where it came from.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "Now let's switch to poetry. Listen: 'Silver sails slide softly south.' What do you notice about the sounds?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Lots of S sounds! That is alliteration, and it makes the line sound smooth like the boat.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Poet's toolbox",
+     "lines": [
+      "Simile: brave like a lion",
+      "Metaphor: the classroom was a zoo",
+      "Personification: the wind whispered",
+      "Alliteration: silver sails slide"
+     ]
+    }
+   },
+   {
+    "say": "Poets choose every sound on purpose. When you read a poem, ask how the sounds make you feel.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is the most focused research question?",
+    "c": [
+     "Space",
+     "How do astronauts exercise on the space station?",
+     "Tell me about science"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is paraphrasing?",
+    "c": [
+     "Copying words exactly",
+     "Restating an idea in your own words",
+     "Making up information"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'The moon smiled down on us' is an example of:",
+    "c": [
+     "Simile",
+     "Personification",
+     "Alliteration"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-science-q4-l1",
+  "subject": "science",
+  "title": "Resources, people and the engineering design process",
+  "blurb": "Natural resources, human impact and designing solutions.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-science-q4",
+  "standards": [
+   "MS-ESS3-1 to MS-ESS3-4",
+   "MS-ETS1-1 to MS-ETS1-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, engineers! Everything we use comes from Earth's resources, and how we use them matters. Today we learn how engineers design solutions to real problems.",
+  "points": [
+   "Renewable resources, like sunlight and wind, can be replaced naturally; nonrenewable resources, like oil and coal, cannot be replaced quickly",
+   "Resources are unevenly spread across Earth because of geologic processes",
+   "Human activities can harm land, water and air, but we can reduce the harm",
+   "Engineers define a problem with criteria (what it must do) and constraints (limits)",
+   "The design process: define, imagine, plan, build, test and improve"
+  ],
+  "examples": [
+   "Fossil fuels formed over millions of years from ancient living things, so we cannot replace them quickly.",
+   "Rain washing fertilizer into rivers can cause algae blooms that harm fish.",
+   "Designing a water filter: criteria, it must make water clearer; constraint, it can use only sand, gravel and cloth."
+  ],
+  "wrap": "We depend on Earth's resources, our choices affect the environment, and engineers use a cycle of design, test and improve to solve problems.",
+  "homework": "Find one way your family uses water or electricity. Design a simple change that would use less, and list one criterion and one constraint.",
+  "glossary": {
+   "renewable resource": "A resource that nature replaces fairly quickly.",
+   "nonrenewable resource": "A resource that takes millions of years to form.",
+   "criteria": "The requirements a design must meet.",
+   "constraint": "A limit on a design, such as cost or materials.",
+   "prototype": "A first model built to test a design.",
+   "pollution": "Harmful materials added to air, water or land."
+  },
+  "whys": [
+   "Fossil fuels took millions of years to form, so they are limited.",
+   "Testing shows what works and what to fix.",
+   "Clear criteria help engineers know when a design succeeds."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look around the room. What here came from something that was once dug out of the ground?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Plastic from oil, metal from ore, glass from sand. We rely on Earth's resources every minute.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Resources",
+     "lines": [
+      "Renewable: sunlight, wind, water, trees",
+      "Nonrenewable: oil, coal, natural gas, minerals",
+      "Unevenly spread across Earth"
+     ]
+    }
+   },
+   {
+    "say": "When fertilizer washes into rivers, algae can grow out of control and use up the oxygen fish need.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Engineering design process",
+     "lines": [
+      "1. Define the problem, criteria and constraints",
+      "2. Imagine and plan",
+      "3. Build a prototype",
+      "4. Test",
+      "5. Improve and test again"
+     ]
+    }
+   },
+   {
+    "say": "Our challenge: clean muddy water using sand, gravel and cloth. What is one criterion and one constraint?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Criterion: the water must come out clearer. Constraint: only those three materials. Perfect!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Remember: engineers expect the first design to have problems. Failing a test teaches you what to improve.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a nonrenewable resource?",
+    "c": [
+     "Wind",
+     "Coal",
+     "Sunlight"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In engineering, a constraint is:",
+    "c": [
+     "A limit on the design",
+     "The best solution",
+     "A type of test"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What should an engineer do after a test fails?",
+    "c": [
+     "Give up",
+     "Improve the design and test again",
+     "Change the problem"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g6-history-q4-l1",
+  "subject": "history",
+  "title": "Rome: from republic to empire",
+  "blurb": "Roman government, law, trade and the spread of ideas.",
+  "grade": "6",
+  "grades": "6",
+  "band": 2,
+  "unit": "g6-history-q4",
+  "standards": [
+   "D2.His.6-8",
+   "D2.Eco.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! Words like senate, republic and veto are more than 2,000 years old, and they come from Rome. Today we see how Rome went from a small city to a giant empire.",
+  "points": [
+   "Rome became a republic in 509 BCE: citizens elected leaders",
+   "Two consuls led the republic, the Senate advised, and tribunes protected ordinary citizens",
+   "Julius Caesar's rise led to the end of the republic; Augustus became the first emperor",
+   "Roman roads, aqueducts and laws held the empire together",
+   "Trade and roads spread goods, Latin and Christianity across the empire"
+  ],
+  "examples": [
+   "'Veto' is Latin for 'I forbid'; Roman tribunes could block laws.",
+   "The Twelve Tables were Rome's written laws, displayed in public.",
+   "Roman aqueducts carried fresh water many miles into cities using gravity."
+  ],
+  "wrap": "Rome built a republic with checks on power, became an empire under Augustus, and spread its roads, laws, language and ideas across the Mediterranean.",
+  "homework": "Find three English words that come from Latin. Write each word, its Latin root and its meaning.",
+  "glossary": {
+   "republic": "A government in which citizens elect leaders.",
+   "senate": "A council of leaders; in Rome, mostly wealthy men who advised and made decisions.",
+   "consul": "One of two elected leaders of the Roman Republic.",
+   "veto": "The power to block a decision; Latin for 'I forbid'.",
+   "empire": "Many lands and peoples ruled by one ruler.",
+   "aqueduct": "A channel that carries water over long distances."
+  },
+  "whys": [
+   "Romans did not want one king, so they split power among leaders.",
+   "Good roads moved armies and traders quickly, holding the empire together.",
+   "Written laws protected citizens because everyone could know them."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who knows what a senator does in our government today?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "That job title comes straight from ancient Rome!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Roman Republic",
+     "lines": [
+      "Two consuls: led the government and army",
+      "Senate: advised and controlled money",
+      "Tribunes: protected ordinary citizens, could veto",
+      "Twelve Tables: written laws"
+     ]
+    }
+   },
+   {
+    "say": "Romans had kings before, and they hated it. So they split power so no one person ruled.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "But generals grew powerful. Julius Caesar took control, and later his heir Augustus became the first emperor.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Holding an empire together",
+     "lines": [
+      "Roads: about 50,000 miles of paved roads",
+      "Aqueducts: fresh water for cities",
+      "Latin language",
+      "Roman law",
+      "Trade across the Mediterranean"
+     ]
+    }
+   },
+   {
+    "say": "Why might roads matter for spreading new ideas like Christianity?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Travelers, traders and teachers could move quickly and safely, and ideas traveled with them.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Many of our ideas about law, government and even our alphabet come from Rome.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In the Roman Republic, who protected ordinary citizens?",
+    "c": [
+     "Tribunes",
+     "Pharaohs",
+     "Emperors"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who became the first Roman emperor?",
+    "c": [
+     "Julius Caesar",
+     "Augustus",
+     "Hammurabi"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What did aqueducts do?",
+    "c": [
+     "Carried water to cities",
+     "Defended borders",
+     "Printed laws"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

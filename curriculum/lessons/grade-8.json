@@ -1,0 +1,2100 @@
+[
+ {
+  "id": "g8-math-q1-l1",
+  "subject": "math",
+  "title": "Exponents, roots and the real numbers",
+  "blurb": "Exponent rules, scientific notation and irrational numbers.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-math-q1",
+  "standards": [
+   "8.NS.1–2",
+   "8.EE.1–4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, mathematicians! The sun is about 93,000,000 miles away and a red blood cell is about 0.000008 meters wide. Today we learn tools for numbers that huge and that tiny.",
+  "points": [
+   "When multiplying powers with the same base, add the exponents: 2³ × 2⁴ = 2⁷",
+   "When dividing, subtract exponents; any nonzero number to the zero power is 1",
+   "Scientific notation writes a number as a × 10ⁿ, where a is at least 1 and less than 10",
+   "A square root undoes squaring: √49 = 7; a cube root undoes cubing: ∛27 = 3",
+   "Irrational numbers, like √2 and π, cannot be written as fractions and their decimals never repeat or end"
+  ],
+  "examples": [
+   "93,000,000 = 9.3 × 10⁷",
+   "0.000008 = 8 × 10⁻⁶",
+   "√50 is between 7 and 8 because 7² = 49 and 8² = 64; it is about 7.07."
+  ],
+  "wrap": "Exponent rules simplify powers, scientific notation handles giant and tiny numbers, and the real numbers include both rational and irrational numbers.",
+  "homework": "Write the distance from Earth to the moon (about 384,000 km) and the width of a human hair (about 0.0001 m) in scientific notation. Then estimate √30 to one decimal place.",
+  "glossary": {
+   "exponent": "Tells how many times a base is multiplied by itself.",
+   "scientific notation": "A way to write numbers as a × 10ⁿ.",
+   "square root": "A number that times itself gives the original number.",
+   "cube root": "A number that used three times as a factor gives the original number.",
+   "irrational number": "A number that cannot be written as a fraction of integers.",
+   "real numbers": "All rational and irrational numbers."
+  },
+  "whys": [
+   "Adding exponents works because you are counting how many times the base is multiplied.",
+   "Scientific notation lets scientists compare sizes at a glance.",
+   "Some lengths, like the diagonal of a 1-by-1 square, are irrational and still very real."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Which is bigger: 4 × 10⁸ or 9 × 10⁷?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "4 × 10⁸! The power of ten matters more than the front number.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Exponent rules",
+     "lines": [
+      "aᵐ × aⁿ = aᵐ⁺ⁿ",
+      "aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+      "(aᵐ)ⁿ = aᵐⁿ",
+      "a⁰ = 1",
+      "a⁻ⁿ = 1 ÷ aⁿ"
+     ]
+    }
+   },
+   {
+    "say": "2 cubed times 2 to the fourth is 2 to the seventh, because you are multiplying seven 2s.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Scientific notation",
+     "lines": [
+      "93,000,000 = 9.3 × 10⁷",
+      "0.000008 = 8 × 10⁻⁶",
+      "Front number: at least 1, less than 10"
+     ]
+    }
+   },
+   {
+    "say": "Between which two whole numbers is the square root of 50?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "7 and 8, because 7 squared is 49 and 8 squared is 64. It is just over 7.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "The square root of 50 never ends and never repeats. That makes it irrational.",
+    "mood": "surprised"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Simplify 5³ × 5².",
+    "c": [
+     "5⁶",
+     "5⁵",
+     "25⁵"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Write 0.00042 in scientific notation.",
+    "c": [
+     "4.2 × 10⁻⁴",
+     "42 × 10⁻⁵",
+     "4.2 × 10⁴"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which number is irrational?",
+    "c": [
+     "√16",
+     "0.75",
+     "√7"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g8-ela-q1-l1",
+  "subject": "ela",
+  "title": "Dialogue and turning points",
+  "blurb": "How dialogue and incidents drive a story and reveal character.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-ela-q1",
+  "standards": [
+   "RL.8.3",
+   "W.8.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, readers and writers! Great stories reveal characters through what they say, and they hinge on moments where everything changes. Today we study both.",
+  "points": [
+   "Dialogue reveals character through word choice, tone and what is left unsaid",
+   "Incidents, or key events, propel the action forward",
+   "A turning point changes the direction of the story or a character's choices",
+   "Strong evidence is the quote that best proves your point",
+   "In your own narrative, build tension toward a turning point and use dialogue that sounds real"
+  ],
+  "examples": [
+   "'Whatever,' Jalen muttered, staring at his shoes. This line shows he is hurt, not that he does not care.",
+   "A girl finds her brother's hidden acceptance letter; that discovery is the incident that turns the plot.",
+   "Weak evidence: 'She was sad.' Strong evidence: 'She folded the letter until it was the size of a stamp.'"
+  ],
+  "wrap": "Dialogue shows who characters are, key incidents push the plot, and turning points change everything; quote the evidence that proves it.",
+  "homework": "Write a one-page scene in which two characters argue. Use dialogue to reveal what each one really feels and end with a turning point.",
+  "glossary": {
+   "dialogue": "The words characters speak.",
+   "incident": "An event in a story that moves the plot.",
+   "turning point": "A moment that changes the direction of the story.",
+   "tone": "The attitude shown by words and voice.",
+   "subtext": "The meaning under what a character says.",
+   "propel": "To push forward."
+  },
+  "whys": [
+   "Readers believe characters more when they hear them talk than when they are told about them.",
+   "Turning points create suspense and show what characters value.",
+   "The strongest evidence makes your analysis convincing."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If your friend says 'I'm fine' while slamming a locker, are they fine?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Probably not! What people say and what they mean can differ. That is subtext.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What dialogue reveals",
+     "lines": [
+      "Word choice: formal or casual",
+      "Tone: angry, joking, scared",
+      "Subtext: what is not said",
+      "How others respond"
+     ]
+    }
+   },
+   {
+    "say": "Authors also use incidents, key events, to push the story forward.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Turning point test",
+     "lines": [
+      "Before: what does the character want?",
+      "The moment: what happens?",
+      "After: what changes?"
+     ]
+    }
+   },
+   {
+    "say": "A girl finds her brother's hidden college acceptance letter the night before he says he is staying home. Why is that a turning point?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because now she knows a secret that changes how she sees him and what she will do next.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When you analyze, choose the quote that proves your point most clearly. Then explain it.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is subtext?",
+    "c": [
+     "The title of a story",
+     "The meaning under what a character says",
+     "A list of characters"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which best describes a turning point?",
+    "c": [
+     "The first sentence",
+     "A moment that changes the story's direction",
+     "The setting"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is the strongest evidence that a character is nervous?",
+    "c": [
+     "She was nervous.",
+     "Her hands shook as she unfolded the note.",
+     "It was a Tuesday."
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-science-q1-l1",
+  "subject": "science",
+  "title": "Matter and chemical reactions",
+  "blurb": "Atoms, molecules and how substances change.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-science-q1",
+  "standards": [
+   "MS-PS1-1 to MS-PS1-6"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, chemists! When you bake a cake or watch iron rust, atoms rearrange into new substances. Today we learn how to tell when that has happened.",
+  "points": [
+   "All matter is made of atoms; elements are made of one kind of atom",
+   "Atoms bond to form molecules and compounds, like H₂O",
+   "In a physical change, the substance stays the same; in a chemical change, new substances form",
+   "Signs of a chemical reaction include a color change, gas bubbles, a new solid, light, or a temperature change",
+   "Mass is conserved: atoms are rearranged, not created or destroyed"
+  ],
+  "examples": [
+   "Ice melting is physical: it is still water.",
+   "Baking soda and vinegar make carbon dioxide gas bubbles, a chemical change.",
+   "If 10 grams of reactants react in a sealed bag, the products also weigh 10 grams."
+  ],
+  "wrap": "Atoms rearrange in chemical reactions to make new substances, we spot reactions by their signs, and the total mass always stays the same.",
+  "homework": "Find three changes at home, such as cooking, melting or rusting. Classify each as physical or chemical and give your evidence.",
+  "glossary": {
+   "atom": "The smallest unit of an element.",
+   "element": "A substance made of only one kind of atom.",
+   "molecule": "Two or more atoms bonded together.",
+   "compound": "A substance made of two or more different elements bonded together.",
+   "chemical change": "A change that makes new substances.",
+   "conservation of mass": "Mass is not created or destroyed in a reaction."
+  },
+  "whys": [
+   "New properties mean new substances, which is how we know a reaction happened.",
+   "Mass stays the same because the same atoms are still there.",
+   "A sealed container keeps gases in, so the mass can be measured fairly."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you burn a log, the ashes weigh much less. Did matter disappear?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! Most of it went into the air as gases like carbon dioxide and water vapor. Matter is never lost.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Building blocks",
+     "lines": [
+      "Atom: smallest unit of an element",
+      "Element: one kind of atom (O, C, Fe)",
+      "Molecule: bonded atoms (H₂O, CO₂)"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Signs of a chemical change",
+     "lines": [
+      "Color change",
+      "Gas bubbles",
+      "A new solid forms",
+      "Light or temperature change"
+     ]
+    }
+   },
+   {
+    "say": "Melting butter: physical or chemical? Toasting bread?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Melting butter is physical; it is still butter. Toasting bread is chemical; the brown crust is a new substance.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "In a sealed bag, baking soda and vinegar fizz, but the scale reading stays the same. Atoms rearranged; none vanished.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "say": "That is the law of conservation of mass, one of the big ideas of chemistry.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a chemical change?",
+    "c": [
+     "Ice melting",
+     "Iron rusting",
+     "Cutting paper"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a compound?",
+    "c": [
+     "O₂",
+     "H₂O",
+     "Fe"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In a sealed container, 25 g of reactants react. What is the mass of the products?",
+    "c": [
+     "Less than 25 g",
+     "25 g",
+     "More than 25 g"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-history-q1-l1",
+  "subject": "history",
+  "title": "From colonies to revolution",
+  "blurb": "Colonial life, rising tensions and the Declaration of Independence.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-history-q1",
+  "standards": [
+   "D2.His.6-8",
+   "D2.Civ.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! In 1763, most colonists were proud to be British. Thirteen years later they declared independence. Today we find out what changed.",
+  "points": [
+   "The 13 colonies formed three regions with different economies: New England, Middle and Southern",
+   "The French and Indian War left Britain in debt, so Parliament taxed the colonies",
+   "Colonists protested 'taxation without representation' through boycotts and the Boston Tea Party",
+   "The Declaration of Independence, adopted July 4, 1776, said people have rights to life, liberty and the pursuit of happiness",
+   "With help from France, the colonies won the war, which ended with the Treaty of Paris in 1783"
+  ],
+  "examples": [
+   "South Carolina's Lowcountry plantations grew rice and indigo using the forced labor of enslaved Africans.",
+   "The Stamp Act of 1765 taxed newspapers, legal papers and playing cards.",
+   "At Yorktown in 1781, American and French forces trapped the British army."
+  ],
+  "wrap": "British taxes after an expensive war sparked protests, protests turned to revolution, and the Declaration put ideas of rights and self-government at the center.",
+  "homework": "Read the second paragraph of the Declaration of Independence. Rewrite two of its ideas in your own words and explain whether the nation lived up to them in 1776.",
+  "glossary": {
+   "colony": "A settlement ruled by a faraway country.",
+   "Parliament": "Britain's lawmaking body.",
+   "boycott": "Refusing to buy goods as a protest.",
+   "taxation without representation": "Being taxed by a government in which you have no vote.",
+   "Declaration of Independence": "The 1776 document announcing the colonies' break from Britain.",
+   "unalienable rights": "Rights that cannot be taken away."
+  },
+  "whys": [
+   "Colonists had no vote in Parliament, so they felt the taxes were unfair.",
+   "The Declaration explained to the world why the colonies were breaking away.",
+   "France helped because it wanted to weaken its rival, Britain."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If someone made a rule that cost you money, and you had no vote on it, how would you feel?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Unfair! That was exactly how many colonists felt.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Road to revolution",
+     "lines": [
+      "1763: French and Indian War ends; Britain in debt",
+      "1765: Stamp Act",
+      "1770: Boston Massacre",
+      "1773: Boston Tea Party",
+      "1775: Lexington and Concord",
+      "1776: Declaration of Independence"
+     ]
+    }
+   },
+   {
+    "say": "Each tax led to protests, and each protest led to tougher British laws. The circle spun faster.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Declaration of Independence",
+     "lines": [
+      "All men are created equal",
+      "Unalienable rights: life, liberty, pursuit of happiness",
+      "Governments get power from the consent of the governed"
+     ]
+    }
+   },
+   {
+    "say": "The Declaration said all men are created equal, but slavery was legal in every colony. How do historians explain that contradiction?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "They call it a contradiction the nation struggled with for generations. Enslaved and free Black Americans used those very words to argue for freedom.",
+    "mood": "stern"
+   },
+   {
+    "say": "The war ended in 1783 with the Treaty of Paris, and a new nation began.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Britain tax the colonies after 1763?",
+    "c": [
+     "To pay debts from the French and Indian War",
+     "To fund a war with Spain",
+     "To build schools"
+    ],
+    "a": 0
+   },
+   {
+    "q": "When was the Declaration of Independence adopted?",
+    "c": [
+     "July 4, 1776",
+     "1783",
+     "1765"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country helped the colonies win the war?",
+    "c": [
+     "Spain only",
+     "France",
+     "Russia"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-math-q2-l1",
+  "subject": "math",
+  "title": "Slope, linear equations and systems",
+  "blurb": "Rate of change, y = mx + b and where two lines meet.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-math-q2",
+  "standards": [
+   "8.EE.5–8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, mathematicians! Two phone plans, two prices: which is the better deal? Today you learn to answer that with slope and systems of equations.",
+  "points": [
+   "Slope is rate of change: rise over run, or change in y ÷ change in x",
+   "In y = mx + b, m is the slope and b is the y-intercept, the starting value",
+   "To solve equations with variables on both sides, move the variables to one side first",
+   "An equation can have one solution, no solution or infinitely many solutions",
+   "A system of equations is solved where the lines intersect"
+  ],
+  "examples": [
+   "Through (1, 3) and (4, 9): slope = (9 − 3) ÷ (4 − 1) = 2.",
+   "Plan A: y = 10x + 20. Plan B: y = 15x. They cost the same at 4 months: 10(4) + 20 = 60 = 15(4).",
+   "2x + 5 = 2x + 7 has no solution, because 5 never equals 7."
+  ],
+  "wrap": "Slope measures rate, b gives the starting value, and the intersection of two lines is the solution that both equations share.",
+  "homework": "Compare two plans: Gym A costs $25 to join plus $15 a month; Gym B costs $20 a month. Write equations, find when they cost the same and decide which is cheaper for one year.",
+  "glossary": {
+   "slope": "The rate of change of a line: rise over run.",
+   "y-intercept": "Where a line crosses the y-axis; the starting value.",
+   "slope-intercept form": "y = mx + b.",
+   "system of equations": "Two or more equations with the same variables.",
+   "solution of a system": "The point that makes every equation true."
+  },
+  "whys": [
+   "Slope is constant on a line, so any two points give the same slope.",
+   "The intersection is the only point on both lines.",
+   "Parallel lines never meet, so their system has no solution."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Plan A costs $20 plus $10 a month. Plan B costs $15 a month. Which is cheaper for 2 months? For 6 months?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Plan B for 2 months ($30 vs. $40), Plan A for 6 months ($80 vs. $90). There must be a month when they are equal!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Slope",
+     "lines": [
+      "m = change in y ÷ change in x",
+      "(1, 3) and (4, 9): m = 6 ÷ 3 = 2",
+      "y = mx + b: m is slope, b is start"
+     ]
+    }
+   },
+   {
+    "say": "Plan A is y = 10x + 20: slope 10, start 20. Plan B is y = 15x: slope 15, start 0.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Solve the system",
+     "lines": [
+      "10x + 20 = 15x",
+      "20 = 5x",
+      "x = 4 months",
+      "Both cost $60"
+     ]
+    }
+   },
+   {
+    "say": "If two lines have the same slope but different intercepts, how many solutions does the system have?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "None! The lines are parallel and never meet.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "And if two equations make the very same line, every point works: infinitely many solutions.",
+    "mood": "surprised"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the slope through (2, 1) and (6, 9)?",
+    "c": [
+     "2",
+     "4",
+     "1/2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In y = 3x + 7, what is the y-intercept?",
+    "c": [
+     "3",
+     "7",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Solve 3x + 4 = x + 10.",
+    "c": [
+     "x = 3",
+     "x = 7",
+     "x = 2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How many solutions does y = 2x + 1 and y = 2x + 5 have?",
+    "c": [
+     "One",
+     "None",
+     "Infinitely many"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-ela-q2-l1",
+  "subject": "ela",
+  "title": "Point of view and conflicting sources",
+  "blurb": "Author's point of view, disagreement and synthesis.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-ela-q2",
+  "standards": [
+   "RI.8.6",
+   "RI.8.9",
+   "W.8.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, readers! Two articles about the same event can tell very different stories. Today you learn to spot where and why sources disagree.",
+  "points": [
+   "An author's point of view is their position on a topic; purpose is why they write",
+   "Authors may acknowledge and respond to opposing viewpoints",
+   "Two texts can disagree on facts (what happened) or on interpretation (what it means)",
+   "Check disagreements on facts against more sources",
+   "Synthesis combines several sources into one clear explanation"
+  ],
+  "examples": [
+   "One article says a new park will 'revive downtown'; another says it will 'raise taxes for few visitors'. Same facts, different interpretation.",
+   "If one source says 500 people attended and another says 5,000, that is a disagreement on facts.",
+   "An author writes, 'Critics argue the plan costs too much; however, the savings appear within five years.' That responds to an opposing view."
+  ],
+  "wrap": "Identify each author's point of view, sort disagreements into facts or interpretations, check facts with more sources, and synthesize what you learn.",
+  "homework": "Find two articles on the same topic. Write one sentence about each author's point of view and list one place where they disagree and whether it is fact or interpretation.",
+  "glossary": {
+   "point of view": "An author's position or attitude on a topic.",
+   "purpose": "The reason an author writes: to inform, persuade or entertain.",
+   "interpretation": "An explanation of what facts mean.",
+   "bias": "An unfair leaning toward one side.",
+   "synthesis": "Combining information from several sources.",
+   "acknowledge": "To recognize or admit."
+  },
+  "whys": [
+   "Knowing an author's point of view helps you judge their claims.",
+   "Facts can be checked, but interpretations must be weighed.",
+   "Synthesis gives a fuller picture than any single source."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you and a friend watched the same game, would you both describe it the same way? Why or why not?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Probably not! You might cheer for different teams. Writers have points of view too.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Read like a detective",
+     "lines": [
+      "Who wrote it?",
+      "What is their point of view?",
+      "What is their purpose?",
+      "What do they leave out?"
+     ]
+    }
+   },
+   {
+    "say": "When two sources disagree, ask: is it about the facts or about what the facts mean?",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Two kinds of disagreement",
+     "lines": [
+      "Facts: 500 vs. 5,000 attended → check more sources",
+      "Interpretation: 'revives downtown' vs. 'wastes money' → weigh the reasons"
+     ]
+    }
+   },
+   {
+    "say": "One source says a storm caused $2 million in damage and another says $20 million. What should you do?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Check a third, reliable source, like an official report. Facts can be verified.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When you write, combine your sources into one explanation and cite each one.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is an author's purpose?",
+    "c": [
+     "The reason they write",
+     "The book's length",
+     "The main character"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'The new law is a disaster' vs. 'The new law is a success' is a disagreement about:",
+    "c": [
+     "Facts",
+     "Interpretation",
+     "Spelling"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is synthesis?",
+    "c": [
+     "Copying one source",
+     "Combining information from several sources",
+     "Writing a poem"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-science-q2-l1",
+  "subject": "science",
+  "title": "Forces and motion: Newton's laws",
+  "blurb": "Inertia, net force, action and reaction, and gravity.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-science-q2",
+  "standards": [
+   "MS-PS2-1 to MS-PS2-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, physicists! Why do you lurch forward when a car stops suddenly? Why does a rocket go up when it pushes gas down? Isaac Newton's three laws explain it all.",
+  "points": [
+   "Newton's first law: an object keeps its motion unless a net force acts on it (inertia)",
+   "Newton's second law: force = mass × acceleration; more force means more acceleration, more mass means less",
+   "Newton's third law: for every action there is an equal and opposite reaction",
+   "Gravity pulls all masses together; it is stronger with more mass and weaker with more distance",
+   "Electric and magnetic forces can push or pull without touching"
+  ],
+  "examples": [
+   "Your body keeps moving forward when the car brakes, which is why seat belts matter.",
+   "Pushing an empty cart and a full cart with the same force: the empty one accelerates more.",
+   "A rocket pushes exhaust gas down, and the gas pushes the rocket up."
+  ],
+  "wrap": "Objects keep doing what they are doing unless a net force acts, force equals mass times acceleration, and every force comes in an equal and opposite pair.",
+  "homework": "Design an egg protector for a 2-meter drop using paper and tape. Sketch it and explain which of Newton's laws it uses.",
+  "glossary": {
+   "force": "A push or pull.",
+   "net force": "The total of all forces acting on an object.",
+   "inertia": "The tendency of an object to keep doing what it is doing.",
+   "acceleration": "A change in speed or direction.",
+   "mass": "The amount of matter in an object.",
+   "gravity": "The force of attraction between masses."
+  },
+  "whys": [
+   "Seat belts supply the force that stops your body when the car stops.",
+   "Heavier objects need more force to speed up by the same amount.",
+   "Forces come in pairs because objects push on each other."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When a bus stops suddenly, which way do you lurch, and why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Forward! Your body wants to keep moving. That is inertia, Newton's first law.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Newton's three laws",
+     "lines": [
+      "1. Objects keep their motion unless a net force acts",
+      "2. F = m × a",
+      "3. Every action has an equal, opposite reaction"
+     ]
+    }
+   },
+   {
+    "say": "Push an empty shopping cart and a full one with the same force. Which speeds up more?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The empty one. Less mass means more acceleration for the same force.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Forces at a distance",
+     "lines": [
+      "Gravity: more mass = stronger pull; more distance = weaker",
+      "Magnetism: like poles repel",
+      "Static electricity: charged objects attract or repel"
+     ]
+    }
+   },
+   {
+    "say": "A rocket in space has nothing to push against, so how does it move? It pushes gas backward, and the gas pushes it forward.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "say": "In your egg-drop design, you will spread the stopping force over more time to protect the egg.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which law explains why you need a seat belt?",
+    "c": [
+     "First law (inertia)",
+     "Third law",
+     "Law of gravity only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If you push two carts with the same force, which accelerates more?",
+    "c": [
+     "The one with more mass",
+     "The one with less mass",
+     "They accelerate the same"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A swimmer pushes the water back. What pushes the swimmer forward?",
+    "c": [
+     "The water",
+     "Gravity",
+     "Inertia"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g8-history-q2-l1",
+  "subject": "history",
+  "title": "Building a government: the Constitution",
+  "blurb": "From the Articles of Confederation to the Bill of Rights.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-history-q2",
+  "standards": [
+   "D2.Civ.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! After winning independence, Americans had to answer a hard question: how do you make a government strong enough to work but not strong enough to become a tyrant?",
+  "points": [
+   "The Articles of Confederation created a weak national government that could not tax or enforce laws",
+   "At the Constitutional Convention of 1787, the Great Compromise created a Senate with equal votes and a House based on population",
+   "The Three-Fifths Compromise counted enslaved people as three-fifths of a person for representation, protecting slaveholders' power",
+   "The Constitution divides power among three branches with checks and balances, and between the states and the nation (federalism)",
+   "The Bill of Rights, the first ten amendments, was added in 1791 to protect individual rights"
+  ],
+  "examples": [
+   "Under the Articles, Congress could ask states for money but not force them to pay.",
+   "The President can veto a bill, and Congress can override the veto with a two-thirds vote.",
+   "The First Amendment protects freedom of speech, religion, press, assembly and petition."
+  ],
+  "wrap": "The Constitution fixed the Articles' weaknesses with a stronger but divided government, built on compromises, and the Bill of Rights protected individual freedoms.",
+  "homework": "Create a chart of the three branches showing what each does and one way each checks another branch.",
+  "glossary": {
+   "Articles of Confederation": "The first US plan of government, with a weak national government.",
+   "Great Compromise": "The plan for a two-house Congress: Senate equal, House by population.",
+   "checks and balances": "Ways each branch can limit the others.",
+   "federalism": "Sharing power between the national and state governments.",
+   "Bill of Rights": "The first ten amendments to the Constitution.",
+   "ratify": "To formally approve."
+  },
+  "whys": [
+   "The founders feared both a weak government and a too-powerful one.",
+   "Compromise was needed so both large and small states would agree.",
+   "Many states would only ratify the Constitution if a Bill of Rights was promised."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If our class made rules but nobody could enforce them, what would happen?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Chaos! That was the problem with the Articles of Confederation.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weak Articles",
+     "lines": [
+      "No power to tax",
+      "No national army",
+      "No national courts",
+      "Changes needed all 13 states to agree"
+     ]
+    }
+   },
+   {
+    "say": "In 1787, delegates met in Philadelphia to fix it, and they ended up writing a whole new Constitution.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Three branches",
+     "lines": [
+      "Legislative: Congress makes laws",
+      "Executive: President enforces laws",
+      "Judicial: courts interpret laws",
+      "Checks: veto, override, judicial review"
+     ]
+    }
+   },
+   {
+    "say": "Large states wanted representation by population; small states wanted equal votes. How do you think they settled it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Both! The Senate is equal and the House is by population. That's the Great Compromise.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "The Three-Fifths Compromise was a deal that protected slavery, a choice historians see as one of the Constitution's deepest flaws.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was a major weakness of the Articles of Confederation?",
+    "c": [
+     "Congress could not collect taxes",
+     "The President had too much power",
+     "There were too many courts"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What did the Great Compromise create?",
+    "c": [
+     "A two-house Congress",
+     "The Bill of Rights",
+     "The Supreme Court"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is an example of checks and balances?",
+    "c": [
+     "The President can veto a bill passed by Congress",
+     "States print their own money",
+     "Citizens elect governors"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g8-math-q3-l1",
+  "subject": "math",
+  "title": "Functions: rules that connect inputs to outputs",
+  "blurb": "What a function is and how to model with one.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-math-q3",
+  "standards": [
+   "8.F.1–5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, mathematicians! A vending machine is a function: press B4 and you always get the same snack. Today we learn what makes a rule a function and how to use one.",
+  "points": [
+   "A function assigns exactly one output to each input",
+   "Functions can be shown as tables, graphs, equations or words",
+   "A graph is a function if every vertical line crosses it at most once",
+   "Linear functions have a constant rate of change and graph as straight lines; nonlinear functions do not",
+   "In a model y = mx + b, m is the rate of change and b is the initial value"
+  ],
+  "examples": [
+   "Input: number of hours worked; output: pay at $12 an hour. y = 12x is a function.",
+   "The table x: 1, 1; y: 3, 5 is not a function, because input 1 has two outputs.",
+   "y = x² is a nonlinear function; its graph is a curve."
+  ],
+  "wrap": "A function gives one output for each input, it can be shown many ways, and linear functions have a constant rate of change you can use to model real situations.",
+  "homework": "Write a function for a real situation in your life, show it as a table and a graph, and explain the rate of change and the starting value.",
+  "glossary": {
+   "function": "A rule that gives exactly one output for each input.",
+   "input": "The value that goes into a function, often x.",
+   "output": "The value that comes out of a function, often y.",
+   "linear function": "A function with a constant rate of change.",
+   "nonlinear function": "A function whose rate of change is not constant.",
+   "initial value": "The output when the input is zero."
+  },
+  "whys": [
+   "Having one output per input makes functions predictable.",
+   "The vertical line test checks whether any input has two outputs.",
+   "Rate of change and initial value describe most real linear situations."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you press B4 on a vending machine and sometimes get chips and sometimes get a cookie, is the machine working?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! A working machine is like a function: one input, one output, every time.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Is it a function?",
+     "lines": [
+      "Each input has exactly one output",
+      "Table: no repeated x with different y",
+      "Graph: passes the vertical line test"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Modeling",
+     "lines": [
+      "A taxi charges $3 plus $2 per mile",
+      "y = 2x + 3",
+      "Rate of change: $2 per mile",
+      "Initial value: $3"
+     ]
+    }
+   },
+   {
+    "say": "Look at y = x squared. Is the rate of change constant?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! From 0 to 1 it rises 1, from 1 to 2 it rises 3. It is nonlinear, and its graph curves.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "When you see a real situation, ask: what is the starting value, and what is the rate?",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is NOT a function?",
+    "c": [
+     "(1, 2), (2, 4), (3, 6)",
+     "(1, 2), (1, 5), (2, 3)",
+     "(0, 0), (1, 1), (2, 2)"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In y = 4x + 9, what is the initial value?",
+    "c": [
+     "4",
+     "9",
+     "13"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which function is nonlinear?",
+    "c": [
+     "y = 3x − 1",
+     "y = x²",
+     "y = −2x"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-ela-q3-l1",
+  "subject": "ela",
+  "title": "Argument: claims, evidence and fallacies",
+  "blurb": "Evaluating arguments and writing one that answers the other side.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-ela-q3",
+  "standards": [
+   "RI.8.8",
+   "W.8.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, debaters! Today you learn to take an argument apart piece by piece, spot the tricks, and build an argument that can stand up to the toughest critic.",
+  "points": [
+   "To delineate an argument, identify the claim, reasons and evidence",
+   "Evaluate whether the reasoning is sound and the evidence relevant and sufficient",
+   "Watch for fallacies: attacking the person, false choices and hasty generalizations",
+   "Strong arguments acknowledge a counterclaim and rebut it with evidence",
+   "Use a formal style and credible, cited sources"
+  ],
+  "examples": [
+   "Attacking the person: 'Don't listen to her plan; she's just a kid.'",
+   "False choice: 'Either we ban phones completely or students will never learn.'",
+   "Hasty generalization: 'My cousin got sick at that restaurant, so all its food is unsafe.'"
+  ],
+  "wrap": "Break arguments into claim, reasons and evidence, spot fallacies, and make your own argument stronger by answering counterclaims fairly.",
+  "homework": "Find an advertisement or social media post that uses a fallacy. Name the fallacy and rewrite the argument so it uses real evidence instead.",
+  "glossary": {
+   "delineate": "To describe or outline clearly.",
+   "fallacy": "A mistake in reasoning.",
+   "ad hominem": "Attacking the person instead of the argument.",
+   "false choice": "Pretending there are only two options.",
+   "hasty generalization": "A conclusion based on too little evidence.",
+   "rebuttal": "An answer to a counterclaim."
+  },
+  "whys": [
+   "Spotting fallacies keeps you from being fooled.",
+   "Answering counterclaims shows you understand the whole issue.",
+   "Sound reasoning convinces careful readers, not just quick ones."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A commercial says, 'Nine out of ten dentists recommend this gum.' What questions should we ask?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "How many dentists were asked? Who paid for the survey? Recommend it compared to what? Great thinking.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Delineate the argument",
+     "lines": [
+      "Claim: what is argued?",
+      "Reasons: why?",
+      "Evidence: what proves it?",
+      "Is it relevant and enough?"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Common fallacies",
+     "lines": [
+      "Ad hominem: attack the person",
+      "False choice: only two options",
+      "Hasty generalization: too little evidence",
+      "Bandwagon: everyone does it"
+     ]
+    }
+   },
+   {
+    "say": "'Either we cancel recess or test scores will never improve.' Which fallacy is that?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A false choice! There are many other ways to improve scores.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "In your essay, name the strongest opposing argument and answer it with evidence. That earns a reader's trust.",
+    "mood": "stern",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'You can't trust his idea because he's always late' is an example of:",
+    "c": [
+     "Ad hominem",
+     "Bandwagon",
+     "Sound reasoning"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is a hasty generalization?",
+    "c": [
+     "A conclusion based on too little evidence",
+     "A strong claim",
+     "A rebuttal"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why include a counterclaim in your argument?",
+    "c": [
+     "To confuse readers",
+     "To show you understand and can answer the other side",
+     "To make the essay longer"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-science-q3-l1",
+  "subject": "science",
+  "title": "Energy: kinetic, potential and thermal",
+  "blurb": "How energy transfers and transforms.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-science-q3",
+  "standards": [
+   "MS-PS3-1 to MS-PS3-5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, scientists! A roller coaster climbs slowly and then races down. Where does all that speed come from? Today we follow energy as it changes form.",
+  "points": [
+   "Kinetic energy is energy of motion; it increases with mass and especially with speed",
+   "Potential energy is stored energy; gravitational potential energy increases with height and mass",
+   "Energy changes form but is never created or destroyed",
+   "Thermal energy flows from hotter objects to colder ones",
+   "Heat moves by conduction (touch), convection (moving fluids) and radiation (waves)"
+  ],
+  "examples": [
+   "At the top of a roller coaster, potential energy is greatest; at the bottom, kinetic energy is greatest.",
+   "Doubling speed makes kinetic energy four times as large.",
+   "A metal spoon in hot soup warms by conduction; the sun warms Earth by radiation."
+  ],
+  "wrap": "Energy shifts between potential and kinetic forms, total energy is conserved, and thermal energy always moves from hot to cold by conduction, convection or radiation.",
+  "homework": "Design a cup that keeps a drink hot longest using materials at home. Explain which kind of heat transfer each material slows.",
+  "glossary": {
+   "kinetic energy": "Energy of motion.",
+   "potential energy": "Stored energy because of position or condition.",
+   "thermal energy": "The total energy of the moving particles in a substance.",
+   "conduction": "Heat transfer by direct contact.",
+   "convection": "Heat transfer by moving liquids or gases.",
+   "radiation": "Heat transfer by waves through space."
+  },
+  "whys": [
+   "Faster objects carry much more energy because speed is squared in the kinetic energy formula.",
+   "Energy is conserved, so a coaster can never climb higher than where it started.",
+   "Insulators slow heat transfer because they conduct poorly."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A roller coaster has no engine on the way down. So where does its speed come from?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "From height! The stored potential energy at the top turns into kinetic energy on the way down.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Two main forms",
+     "lines": [
+      "Kinetic: energy of motion, KE = 1/2 m v²",
+      "Potential: stored energy, higher means more",
+      "Total energy is conserved"
+     ]
+    }
+   },
+   {
+    "say": "If you double your bike's speed, your kinetic energy is four times as big. That's why speed matters so much in crashes.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Heat on the move",
+     "lines": [
+      "Conduction: touching (hot pan handle)",
+      "Convection: moving fluid (boiling water)",
+      "Radiation: waves (sunlight)"
+     ]
+    }
+   },
+   {
+    "say": "Why does a metal bench feel colder than a wooden bench on the same cold morning?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Metal conducts heat away from your skin faster. Both are the same temperature.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Your design challenge: slow all three kinds of heat transfer to keep a drink hot.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where does a roller coaster have the most potential energy?",
+    "c": [
+     "At the top of the highest hill",
+     "At the bottom",
+     "In the middle"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Heat moving through a metal spoon is:",
+    "c": [
+     "Convection",
+     "Conduction",
+     "Radiation"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If speed doubles, kinetic energy:",
+    "c": [
+     "Doubles",
+     "Stays the same",
+     "Becomes four times as large"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g8-history-q3-l1",
+  "subject": "history",
+  "title": "Westward expansion and a dividing nation",
+  "blurb": "Growth, removal and the fight over slavery.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-history-q3",
+  "standards": [
+   "D2.His.6-8",
+   "D2.Geo.6-8",
+   "D2.Eco.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! Between 1800 and 1860 the United States more than tripled in size. But every new territory raised the same explosive question: would it allow slavery?",
+  "points": [
+   "The Louisiana Purchase of 1803 doubled the size of the nation",
+   "Manifest Destiny was the belief that the US should expand across the continent",
+   "The Indian Removal Act of 1830 forced Native nations from their homelands, including the Cherokee on the Trail of Tears",
+   "The North industrialized while the South's economy depended on enslaved labor growing cotton",
+   "Compromises over slavery in new territories, from 1820 to 1854, kept breaking down"
+  ],
+  "examples": [
+   "Thousands of Cherokee people died on the forced march west in 1838 and 1839.",
+   "The Missouri Compromise of 1820 drew a line for slavery at 36°30' north latitude.",
+   "The Kansas-Nebraska Act of 1854 let settlers vote on slavery, leading to violence in 'Bleeding Kansas'."
+  ],
+  "wrap": "The nation grew rapidly but at great cost to Native nations, and each new territory deepened the conflict between free and slave states.",
+  "homework": "Make a timeline of five events from 1803 to 1860. For each, write one sentence about how it pushed the nation toward or away from war.",
+  "glossary": {
+   "Manifest Destiny": "The belief that the US was meant to expand across North America.",
+   "Louisiana Purchase": "The 1803 purchase of a huge territory from France.",
+   "Indian Removal Act": "The 1830 law that forced Native nations to move west.",
+   "Trail of Tears": "The forced removal of the Cherokee, during which thousands died.",
+   "sectionalism": "Loyalty to one's region over the nation.",
+   "abolitionist": "A person who worked to end slavery."
+  },
+  "whys": [
+   "Expansion raised the question of whether new states would be free or slave states.",
+   "The cotton economy made Southern leaders determined to protect slavery.",
+   "Each compromise satisfied few people, so tensions kept growing."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If our class doubled in size overnight, what new problems might we face?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "New rules, more space, arguments! The United States faced the same kind of problems as it grew.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "A growing nation",
+     "lines": [
+      "1803: Louisiana Purchase",
+      "1830: Indian Removal Act",
+      "1838: Trail of Tears",
+      "1845-1848: Texas and the Mexican-American War"
+     ]
+    }
+   },
+   {
+    "say": "Growth came at a terrible cost to Native nations, who were forced from their homelands.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Slavery and new land",
+     "lines": [
+      "1820: Missouri Compromise",
+      "1850: Compromise of 1850, Fugitive Slave Act",
+      "1854: Kansas-Nebraska Act",
+      "1857: Dred Scott decision"
+     ]
+    }
+   },
+   {
+    "say": "Why did every new territory make the fight over slavery worse?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because each one could tip the balance in Congress between free and slave states.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "By 1860, compromise had failed, and the nation stood on the edge of war.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did the Louisiana Purchase do?",
+    "c": [
+     "Doubled the size of the nation",
+     "Ended slavery",
+     "Started the Civil War"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What was the Trail of Tears?",
+    "c": [
+     "A gold rush route",
+     "The forced removal of the Cherokee",
+     "A railroad"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why did new territories increase tension?",
+    "c": [
+     "They raised the question of whether slavery would be allowed",
+     "They had no people",
+     "They were all in the North"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g8-math-q4-l1",
+  "subject": "math",
+  "title": "Transformations and the Pythagorean theorem",
+  "blurb": "Moving shapes, right triangles, volume and scatter plots.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-math-q4",
+  "standards": [
+   "8.G.1–9",
+   "8.SP.1–4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, mathematicians! Today we slide, flip and turn shapes, discover a 2,500-year-old rule about right triangles, and find patterns in data.",
+  "points": [
+   "Translations, reflections and rotations move shapes without changing size, so the images are congruent",
+   "A dilation changes size but keeps shape, so the image is similar",
+   "In a right triangle, a² + b² = c², where c is the hypotenuse",
+   "Volume of a cylinder = πr²h; cone = 1/3 πr²h; sphere = 4/3 πr³",
+   "A scatter plot shows the relationship between two variables; a trend line models it"
+  ],
+  "examples": [
+   "A right triangle with legs 3 and 4 has hypotenuse 5, because 9 + 16 = 25.",
+   "A can with radius 3 cm and height 10 cm holds about 3.14 × 9 × 10 ≈ 283 cubic cm.",
+   "A scatter plot of study time and test scores usually shows a positive association."
+  ],
+  "wrap": "Rigid motions keep shapes congruent, dilations make them similar, a² + b² = c² unlocks right triangles, and scatter plots reveal trends in data.",
+  "homework": "Measure the length and width of a TV, phone or tablet screen and use the Pythagorean theorem to find its diagonal. Compare with the advertised size.",
+  "glossary": {
+   "translation": "A slide of a figure.",
+   "reflection": "A flip of a figure over a line.",
+   "rotation": "A turn of a figure around a point.",
+   "dilation": "A resizing of a figure by a scale factor.",
+   "hypotenuse": "The longest side of a right triangle, opposite the right angle.",
+   "scatter plot": "A graph of paired data points."
+  },
+  "whys": [
+   "Rigid motions do not stretch, so lengths and angles stay the same.",
+   "The Pythagorean theorem works because the squares on the legs together equal the square on the hypotenuse.",
+   "Trend lines help predict values we did not measure."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A ladder leans against a wall. Its base is 6 feet out and it reaches 8 feet up. How long is the ladder?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "10 feet! 6 squared plus 8 squared is 100, and the square root of 100 is 10.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Pythagorean theorem",
+     "lines": [
+      "a² + b² = c²",
+      "c is the hypotenuse",
+      "3² + 4² = 5²: 9 + 16 = 25"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Transformations",
+     "lines": [
+      "Translation: slide",
+      "Reflection: flip",
+      "Rotation: turn",
+      "Dilation: resize (similar, not congruent)"
+     ]
+    }
+   },
+   {
+    "say": "If I dilate a triangle by a scale factor of 2, is the new triangle congruent or similar?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Similar! Same shape, but each side is twice as long.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Last, data: plot hours of practice against free throws made. If the dots rise to the right, that's a positive association.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A right triangle has legs 5 and 12. What is the hypotenuse?",
+    "c": [
+     "13",
+     "17",
+     "15"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which transformation changes a figure's size?",
+    "c": [
+     "Translation",
+     "Rotation",
+     "Dilation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is the volume of a cylinder with radius 2 and height 5 (use 3.14)?",
+    "c": [
+     "62.8",
+     "31.4",
+     "20"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g8-ela-q4-l1",
+  "subject": "ela",
+  "title": "Research and presentation",
+  "blurb": "Credible sources, citations and speaking with confidence.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-ela-q4",
+  "standards": [
+   "W.8.7",
+   "SL.8.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, researchers! This quarter you become an expert on a question you care about, then teach it to an audience. Today we start with sources and citations.",
+  "points": [
+   "A good research question is focused and arguable or explainable with evidence",
+   "Credible sources have qualified authors, are current and can be confirmed elsewhere",
+   "Quote exact words with quotation marks; paraphrase in your own words; cite both",
+   "A works cited page lists every source in a standard format",
+   "Strong presenters make eye contact, speak clearly and use visuals that support, not distract"
+  ],
+  "examples": [
+   "Too broad: 'Hurricanes.' Focused: 'How have hurricane warning systems changed in South Carolina since Hurricane Hugo in 1989?'",
+   "A .gov weather service page is more credible than an anonymous blog.",
+   "A slide with one image and five words beats a slide crowded with paragraphs."
+  ],
+  "wrap": "Ask a focused question, use credible sources, cite everything, and present clearly so your audience learns from your research.",
+  "homework": "Write your research question and find three credible sources. For each, write the citation and one sentence explaining why it is trustworthy.",
+  "glossary": {
+   "credible": "Trustworthy and reliable.",
+   "citation": "A note that tells where information came from.",
+   "works cited": "A list of all sources used, at the end of a paper.",
+   "plagiarism": "Using someone's words or ideas without credit.",
+   "paraphrase": "To restate an idea in your own words.",
+   "multimedia": "Using images, audio or video to communicate."
+  },
+  "whys": [
+   "Credible sources make your conclusions trustworthy.",
+   "Citations give credit and let readers check your facts.",
+   "Clear presentations help the audience remember what you learned."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you read something surprising online, how can you check whether it's true?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Check who wrote it, when, and whether other trusted sources agree. That's research.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Credibility check",
+     "lines": [
+      "Author: who? qualified?",
+      "Date: current?",
+      "Purpose: inform or sell?",
+      "Confirm: do other sources agree?"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Using sources",
+     "lines": [
+      "Quote: exact words in quotation marks",
+      "Paraphrase: your own words",
+      "Cite both",
+      "Never copy without credit"
+     ]
+    }
+   },
+   {
+    "say": "Is it plagiarism if you change a few words of someone's paragraph but don't cite it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yes. If the idea came from someone else, you must give credit.",
+    "mood": "stern",
+    "gesture": "point"
+   },
+   {
+    "say": "When you present, look at your audience, speak clearly and let your visuals support your words.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which source is likely most credible for weather facts?",
+    "c": [
+     "The National Weather Service",
+     "An anonymous blog",
+     "A video with no author"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is plagiarism?",
+    "c": [
+     "Citing your sources",
+     "Using someone's words or ideas without credit",
+     "Making a works cited page"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What makes a strong presentation slide?",
+    "c": [
+     "Paragraphs of small text",
+     "One clear image and a few key words",
+     "No connection to your topic"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-science-q4-l1",
+  "subject": "science",
+  "title": "Waves and light",
+  "blurb": "Wave properties, the electromagnetic spectrum and digital signals.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-science-q4",
+  "standards": [
+   "MS-PS4-1 to MS-PS4-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, scientists! Every song you hear, every color you see and every text you send travels as a wave. Today we learn how waves carry energy and information.",
+  "points": [
+   "Waves carry energy from place to place, not matter",
+   "Amplitude is a wave's height and relates to energy; wavelength is the distance between peaks; frequency is how many waves pass each second",
+   "Sound waves need a medium; light waves can travel through empty space",
+   "Light can be reflected, absorbed, transmitted or refracted (bent)",
+   "Digital signals send information as pulses (1s and 0s), which are more reliable than analog signals"
+  ],
+  "examples": [
+   "A louder sound has a larger amplitude; a higher-pitched sound has a higher frequency.",
+   "A straw looks bent in a glass of water because light refracts.",
+   "Wi-Fi and phones send music as digital signals made of 1s and 0s."
+  ],
+  "wrap": "Waves carry energy, are described by amplitude, wavelength and frequency, light behaves in predictable ways, and digital signals carry information reliably.",
+  "homework": "Find three examples of waves at home. For each, describe what carries the wave and whether it is sound, light or another type.",
+  "glossary": {
+   "wave": "A disturbance that carries energy from place to place.",
+   "amplitude": "The height of a wave, related to its energy.",
+   "wavelength": "The distance from one peak to the next.",
+   "frequency": "The number of waves that pass a point each second.",
+   "refraction": "The bending of a wave as it passes into a new material.",
+   "digital signal": "Information sent as pulses, like 1s and 0s."
+  },
+  "whys": [
+   "Waves move energy without moving the material far, like a stadium wave.",
+   "Light travels through space because it does not need a medium.",
+   "Digital signals can be copied without losing quality."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "At a stadium, fans do 'the wave'. Does any fan travel around the stadium?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! Each person just stands and sits. The wave moves, but the people stay. Waves carry energy, not matter.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Wave properties",
+     "lines": [
+      "Amplitude: height, energy (loudness)",
+      "Wavelength: peak to peak",
+      "Frequency: waves per second (pitch)"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "What light can do",
+     "lines": [
+      "Reflect: bounce off a mirror",
+      "Absorb: dark shirt warms in sun",
+      "Transmit: pass through glass",
+      "Refract: bend in water"
+     ]
+    }
+   },
+   {
+    "say": "Why can we see the sun but not hear explosions on it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Light can travel through empty space, but sound needs a medium like air. Space has almost none.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Your phone turns sound into 1s and 0s. Digital signals stay clear even after being copied many times.",
+    "mood": "surprised",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What do waves carry?",
+    "c": [
+     "Matter",
+     "Energy",
+     "Air only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A higher-pitched sound has a higher:",
+    "c": [
+     "Amplitude",
+     "Frequency",
+     "Wavelength"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why does a straw look bent in water?",
+    "c": [
+     "Reflection",
+     "Refraction",
+     "Absorption"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g8-history-q4-l1",
+  "subject": "history",
+  "title": "Civil War and Reconstruction",
+  "blurb": "Causes, turning points and the struggle to rebuild the nation.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-history-q4",
+  "standards": [
+   "D2.His.6-8"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, historians! The Civil War was the deadliest war in American history, and Reconstruction was the first attempt to build a nation where formerly enslaved people were citizens. Today we study both, including heroes from right here in South Carolina.",
+  "points": [
+   "The central cause of the Civil War was slavery and whether it would spread",
+   "Southern states began seceding after Abraham Lincoln's election in 1860; the war began at Fort Sumter in 1861",
+   "Turning points included Antietam, Gettysburg and Vicksburg",
+   "The Emancipation Proclamation of 1863 and the 13th Amendment of 1865 ended slavery",
+   "Reconstruction's 14th and 15th Amendments promised citizenship and voting rights, but many gains were later rolled back"
+  ],
+  "examples": [
+   "Robert Smalls, enslaved in Beaufort, sailed a Confederate ship to the Union fleet in 1862 and later served in Congress.",
+   "The 54th Massachusetts, a Black regiment, fought bravely at Fort Wagner near Charleston in 1863.",
+   "After Reconstruction ended in 1877, many Southern states passed laws that kept Black citizens from voting."
+  ],
+  "wrap": "Slavery caused the war, the war ended slavery, and Reconstruction wrote freedom and citizenship into the Constitution even though it took another century to enforce them.",
+  "homework": "Research Robert Smalls or another Reconstruction leader. Write a paragraph about what they did and why it mattered.",
+  "glossary": {
+   "secession": "Formally leaving a nation.",
+   "Emancipation Proclamation": "Lincoln's 1863 order freeing enslaved people in Confederate states.",
+   "13th Amendment": "Abolished slavery in the United States.",
+   "14th Amendment": "Gave citizenship and equal protection of the laws.",
+   "15th Amendment": "Said the right to vote cannot be denied because of race.",
+   "Reconstruction": "The period after the Civil War when the South was rebuilt and rejoined the Union."
+  },
+  "whys": [
+   "Southern states seceded because they feared Lincoln would stop slavery's spread.",
+   "The amendments wrote freedom into the Constitution so it could not easily be undone.",
+   "Studying Reconstruction explains why the civil rights movement was still needed later."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What would make people in one nation decide to fight each other?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "For the United States, the deepest cause was slavery.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The war, 1861-1865",
+     "lines": [
+      "1861: Fort Sumter",
+      "1862: Antietam",
+      "1863: Emancipation Proclamation; Gettysburg and Vicksburg",
+      "1865: Lee surrenders; Lincoln assassinated"
+     ]
+    }
+   },
+   {
+    "say": "Here in Beaufort, Robert Smalls, an enslaved ship pilot, took a Confederate ship and steered it to the Union fleet with his family aboard.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Reconstruction amendments",
+     "lines": [
+      "13th (1865): ends slavery",
+      "14th (1868): citizenship and equal protection",
+      "15th (1870): voting rights regardless of race"
+     ]
+    }
+   },
+   {
+    "say": "Robert Smalls later served in the US Congress. Why was it so important that formerly enslaved people could vote and hold office?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because it gave them a voice in the laws that governed them. When Reconstruction ended, many of those rights were taken away.",
+    "mood": "stern"
+   },
+   {
+    "say": "The promises of the 14th and 15th Amendments were finally enforced during the civil rights movement a century later.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was the central cause of the Civil War?",
+    "c": [
+     "Slavery and its spread",
+     "Tea taxes",
+     "Westward railroads"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which amendment abolished slavery?",
+    "c": [
+     "13th",
+     "14th",
+     "15th"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who was Robert Smalls?",
+    "c": [
+     "A Union general from New York",
+     "An enslaved Beaufort pilot who escaped with a ship and later served in Congress",
+     "The president of the Confederacy"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

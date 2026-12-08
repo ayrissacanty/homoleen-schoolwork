@@ -1,0 +1,2113 @@
+[
+ {
+  "id": "g2-math-q1-l1",
+  "subject": "math",
+  "title": "Adding and subtracting within 100",
+  "blurb": "Use tens and ones, and regroup when you need to.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-math-q1",
+  "standards": [
+   "2.OA.1–2",
+   "2.NBT.5"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, mathematicians! You know your facts within 20. Today we will use them to add and subtract bigger numbers, up to 100, by working with tens and ones.",
+  "points": [
+   "Line up tens with tens and ones with ones",
+   "Add or subtract the ones first, then the tens",
+   "If the ones add to 10 or more, regroup 10 ones into a ten",
+   "If there are not enough ones to subtract, trade a ten for 10 ones",
+   "Check subtraction by adding"
+  ],
+  "examples": [
+   "36 + 25: 6 + 5 = 11 ones, so regroup: 1 ten and 1 one. 3 + 2 + 1 = 6 tens. Answer: 61.",
+   "52 - 17: trade a ten so 12 - 7 = 5 ones and 4 - 1 = 3 tens. Answer: 35.",
+   "Check: 35 + 17 = 52."
+  ],
+  "wrap": "Work ones first, regroup when you need to, and check subtraction with addition.",
+  "homework": "Solve 47 + 38 and 63 - 29. Draw tens and ones to show your work, then check the subtraction by adding.",
+  "glossary": {
+   "regroup": "Trade 10 ones for 1 ten, or 1 ten for 10 ones.",
+   "tens": "Groups of ten.",
+   "ones": "Single units.",
+   "sum": "The answer when you add.",
+   "difference": "The answer when you subtract.",
+   "even": "A number that can be split into two equal groups."
+  },
+  "whys": [
+   "Lining up place values keeps tens and ones from getting mixed up.",
+   "Regrouping works because 10 ones and 1 ten are the same amount.",
+   "Adding back checks that subtraction is right."
+  ],
+  "script": [
+   {
+    "say": "We have 36 stickers and get 25 more. How many in all? Let's use tens and ones.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "36 + 25",
+     "lines": [
+      "Ones: 6 + 5 = 11",
+      "Regroup: 11 ones = 1 ten + 1 one",
+      "Tens: 3 + 2 + 1 = 6",
+      "Answer: 61"
+     ]
+    }
+   },
+   {
+    "say": "When the ones make 10 or more, we trade 10 ones for a ten. That's regrouping!",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Now 52 - 17. Can I take 7 ones from 2 ones?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No! So I trade one ten for 10 ones. Now I have 12 ones. 12 - 7 = 5.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "52 - 17",
+     "lines": [
+      "Trade a ten: 4 tens, 12 ones",
+      "Ones: 12 - 7 = 5",
+      "Tens: 4 - 1 = 3",
+      "Answer: 35. Check: 35 + 17 = 52"
+     ]
+    }
+   },
+   {
+    "say": "Is 14 even or odd? Make pairs: 7 pairs and none left over. Even!",
+    "mood": "surprised"
+   },
+   {
+    "say": "Fantastic work! Ones first, regroup when needed, and always check.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "45 + 37 = ?",
+    "c": [
+     "72",
+     "82",
+     "712"
+    ],
+    "a": 1
+   },
+   {
+    "q": "60 - 24 = ?",
+    "c": [
+     "36",
+     "44",
+     "46"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which number is odd?",
+    "c": [
+     "8",
+     "12",
+     "15"
+    ],
+    "a": 2
+   },
+   {
+    "q": "To subtract 31 - 9, you need to...",
+    "c": [
+     "trade a ten for 10 ones",
+     "add the tens",
+     "skip the ones"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-ela-q1-l1",
+  "subject": "ela",
+  "title": "How characters respond",
+  "blurb": "Read longer words and describe how characters react to challenges.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-ela-q1",
+  "standards": [
+   "RF.2.3",
+   "RL.2.3",
+   "W.2.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, readers! Characters in stories face problems, just like us. Today we will notice how characters respond, and read longer words by breaking them into parts.",
+  "points": [
+   "Characters respond to events by what they feel, say and do",
+   "Clues in words and pictures show how a character feels",
+   "Long words can be split into syllables: but-ter-fly",
+   "A prefix comes at the start and changes meaning: un- means not",
+   "A suffix comes at the end: -ful means full of"
+  ],
+  "examples": [
+   "When Chrysanthemum's classmates tease her name, she wilts. That shows she feels hurt.",
+   "Un + happy = unhappy, which means not happy.",
+   "Help + ful = helpful, which means full of help."
+  ],
+  "wrap": "Watch what characters feel, say and do when things happen, and break long words into parts to read them.",
+  "homework": "Pick a story you know. Write one problem a character faced and how they responded.",
+  "glossary": {
+   "character": "A person or animal in a story.",
+   "respond": "Act or feel because of something that happened.",
+   "syllable": "A word part with one vowel sound.",
+   "prefix": "A word part added to the beginning of a word.",
+   "suffix": "A word part added to the end of a word."
+  },
+  "whys": [
+   "Noticing responses helps us understand characters.",
+   "Splitting words helps us read words we don't know.",
+   "Prefixes and suffixes help us figure out word meanings."
+  ],
+  "script": [
+   {
+    "say": "Imagine a character drops her ice cream on the ground. How might she respond?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "She might cry, frown or say 'Oh no!' Those are her responses.",
+    "mood": "frown"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Character responses",
+     "lines": [
+      "What they feel",
+      "What they say",
+      "What they do"
+     ]
+    }
+   },
+   {
+    "say": "In our story, Max loses the race but shakes the winner's hand and smiles. What does that show?",
+    "mood": "thinking"
+   },
+   {
+    "say": "He is a good sport! His actions show us who he is.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Word parts",
+     "lines": [
+      "un + happy = unhappy (not happy)",
+      "re + read = reread (read again)",
+      "help + ful = helpful",
+      "care + less = careless"
+     ]
+    }
+   },
+   {
+    "say": "Let's clap this word: but-ter-fly. Three syllables!",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Wonderful! Character responses and word parts make you super readers.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does 'unhappy' mean?",
+    "c": [
+     "very happy",
+     "not happy",
+     "happy again"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How can we tell how a character feels?",
+    "c": [
+     "By what they say and do",
+     "By the page number",
+     "By the title only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How many syllables are in 'butterfly'?",
+    "c": [
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-science-q1-l1",
+  "subject": "science",
+  "title": "Properties of materials",
+  "blurb": "Describe, sort and test materials to pick the best one for a job.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-science-q1",
+  "standards": [
+   "2-PS1-1 to 2-PS1-4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, scientists! Everything around us is made of materials like wood, metal, plastic and cloth. Today we will describe materials and test which ones work best for different jobs.",
+  "points": [
+   "Properties describe what a material is like: color, texture, hardness, flexibility",
+   "Different materials are good for different jobs",
+   "We test materials to find the best one",
+   "Many small pieces can be built into a new object",
+   "Heating or cooling can change a material; some changes can be undone and some cannot"
+  ],
+  "examples": [
+   "Rubber is flexible and waterproof, so it is good for rain boots.",
+   "The same blocks can build a house and then a bridge.",
+   "Ice melts into water and can freeze again, but a cooked egg cannot become raw again."
+  ],
+  "wrap": "Materials have properties, we test them to choose the best one, and heating or cooling can change them.",
+  "homework": "Find three objects at home made of different materials. Write one property of each.",
+  "glossary": {
+   "material": "What something is made of.",
+   "property": "A way to describe a material.",
+   "flexible": "Able to bend without breaking.",
+   "waterproof": "Does not let water through.",
+   "melt": "Change from solid to liquid when heated."
+  },
+  "whys": [
+   "Knowing properties helps us choose the right material.",
+   "Testing gives us evidence instead of guesses.",
+   "Understanding heating and cooling helps us cook and build safely."
+  ],
+  "script": [
+   {
+    "say": "Feel this rock, this sponge and this rubber band. How are they different?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The rock is hard, the sponge is soft and the rubber band stretches. Those are properties!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Properties",
+     "lines": [
+      "Hard or soft",
+      "Rough or smooth",
+      "Flexible or stiff",
+      "Waterproof or absorbent"
+     ]
+    }
+   },
+   {
+    "say": "Which material would make the best umbrella: paper, cloth or plastic? Let's test with drops of water.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "The plastic kept the water out. It's waterproof!",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Heating and cooling",
+     "lines": [
+      "Ice melts to water: can refreeze",
+      "Chocolate melts: can harden again",
+      "Egg cooks: cannot go back"
+     ]
+    }
+   },
+   {
+    "say": "Can we turn a cooked egg back into a raw egg?",
+    "mood": "thinking"
+   },
+   {
+    "say": "No! Some changes cannot be undone. Wonderful science thinking!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which material is waterproof?",
+    "c": [
+     "Paper towel",
+     "Plastic",
+     "Cotton"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A property that means 'bends without breaking' is...",
+    "c": [
+     "flexible",
+     "hard",
+     "shiny"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which change cannot be undone?",
+    "c": [
+     "Melting ice",
+     "Cooking an egg",
+     "Freezing water"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-history-q1-l1",
+  "subject": "history",
+  "title": "Good citizens and community helpers",
+  "blurb": "What good citizens do and how community helpers serve us.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-history-q1",
+  "standards": [
+   "D2.Civ.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, citizens! A community is like a big team. Today we will learn what makes a good citizen and meet the helpers who keep our community running.",
+  "points": [
+   "A citizen is a member of a community",
+   "Good citizens are honest, respectful and responsible",
+   "Community helpers give services, like keeping us safe or healthy",
+   "Communities make laws, and leaders like the mayor help run the community",
+   "Voting lets people make choices together"
+  ],
+  "examples": [
+   "Returning a lost wallet is being honest.",
+   "Firefighters put out fires and teach fire safety.",
+   "A class votes to choose a name for the class pet."
+  ],
+  "wrap": "Good citizens are honest, respectful and responsible, and community helpers and leaders keep our community safe and working.",
+  "homework": "Interview a grown-up about a community helper they know. Write two things that helper does.",
+  "glossary": {
+   "citizen": "A member of a community or country.",
+   "law": "A rule that everyone in a community must follow.",
+   "vote": "Make a choice in a group decision.",
+   "mayor": "The leader of a town or city.",
+   "service": "Work done to help others."
+  },
+  "whys": [
+   "Good citizens make communities safe and friendly.",
+   "Laws protect people and keep things fair.",
+   "Voting gives everyone a say."
+  ],
+  "script": [
+   {
+    "say": "If you found a lost toy on the playground, what would a good citizen do?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Return it to its owner or the office. That's being honest!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Good citizens",
+     "lines": [
+      "Honest",
+      "Respectful",
+      "Responsible",
+      "Helpful"
+     ]
+    }
+   },
+   {
+    "say": "Community helpers give us services. Firefighters, nurses and librarians help us every day.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Who helps us?",
+     "lines": [
+      "Firefighter: fire safety",
+      "Police officer: keeps us safe",
+      "Nurse: keeps us healthy",
+      "Librarian: helps us find books"
+     ]
+    }
+   },
+   {
+    "say": "The mayor and city council make laws for our town, like speed limits near schools.",
+    "mood": "smile"
+   },
+   {
+    "say": "Let's vote: should our class plant a flower garden or a vegetable garden? Raise your hand.",
+    "mood": "joy"
+   },
+   {
+    "say": "Wonderful citizens! You helped make a group decision.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A good citizen is...",
+    "c": [
+     "honest and respectful",
+     "mean to others",
+     "always late"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who is the leader of a city?",
+    "c": [
+     "The mayor",
+     "The mail carrier",
+     "The baker"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why do communities make laws?",
+    "c": [
+     "To keep people safe and things fair",
+     "To make people sad",
+     "To stop all fun"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-math-q2-l1",
+  "subject": "math",
+  "title": "Hundreds, tens and ones",
+  "blurb": "Build, compare and add numbers up to 1,000.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-math-q2",
+  "standards": [
+   "2.NBT.1–4",
+   "2.NBT.7–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, number builders! Today numbers get even bigger. We will build numbers with hundreds, tens and ones, and add and subtract up to 1,000.",
+  "points": [
+   "10 tens make 1 hundred, and 10 hundreds make 1 thousand",
+   "In 352, the 3 means 3 hundreds, the 5 means 5 tens and the 2 means 2 ones",
+   "Expanded form: 352 = 300 + 50 + 2",
+   "Compare hundreds first, then tens, then ones",
+   "Add or subtract hundreds with hundreds, tens with tens and ones with ones"
+  ],
+  "examples": [
+   "428 = 400 + 20 + 8.",
+   "617 > 589 because 6 hundreds is more than 5 hundreds.",
+   "245 + 132: 200 + 100 = 300, 40 + 30 = 70, 5 + 2 = 7. Answer: 377."
+  ],
+  "wrap": "Every digit has a place value, we compare from the biggest place, and we add place by place.",
+  "homework": "Write 3 three-digit numbers in expanded form, then put them in order from least to greatest.",
+  "glossary": {
+   "hundreds": "Groups of 100.",
+   "place value": "The value of a digit because of its place.",
+   "expanded form": "A number written as a sum of its place values.",
+   "digit": "One of the symbols 0 to 9.",
+   "compare": "Decide which is greater, less or equal."
+  },
+  "whys": [
+   "Place value lets us read and write big numbers.",
+   "The biggest place matters most when comparing.",
+   "Adding place by place keeps big math simple."
+  ],
+  "script": [
+   {
+    "say": "Here is a flat. It has 10 rows of 10, so it shows 100. Let's build 352.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "352",
+     "lines": [
+      "3 hundreds = 300",
+      "5 tens = 50",
+      "2 ones = 2",
+      "300 + 50 + 2 = 352"
+     ]
+    }
+   },
+   {
+    "say": "Which is greater, 617 or 589? Look at the hundreds first.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "617! 6 hundreds is more than 5 hundreds.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "245 + 132",
+     "lines": [
+      "Hundreds: 200 + 100 = 300",
+      "Tens: 40 + 30 = 70",
+      "Ones: 5 + 2 = 7",
+      "Answer: 377"
+     ]
+    }
+   },
+   {
+    "say": "Let's skip count by 100s: 100, 200, 300, all the way to 1,000!",
+    "mood": "joy"
+   },
+   {
+    "say": "What is 100 more than 456? Only the hundreds change: 556.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Super work with hundreds, tens and ones!",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the value of the 7 in 472?",
+    "c": [
+     "7",
+     "70",
+     "700"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is greater?",
+    "c": [
+     "398",
+     "401",
+     "389"
+    ],
+    "a": 1
+   },
+   {
+    "q": "200 + 60 + 3 = ?",
+    "c": [
+     "263",
+     "2603",
+     "236"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is 100 less than 845?",
+    "c": [
+     "745",
+     "835",
+     "844"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-ela-q2-l1",
+  "subject": "ela",
+  "title": "Main topic and key details",
+  "blurb": "Find what a nonfiction text is mostly about and the details that prove it.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-ela-q2",
+  "standards": [
+   "RI.2.1–2",
+   "W.2.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, fact finders! Nonfiction texts teach us about the real world. Today we will find the main topic of a text and the key details that tell about it.",
+  "points": [
+   "The main topic is what a text is mostly about",
+   "Key details are important facts that tell more about the main topic",
+   "Each paragraph can have its own focus",
+   "Asking who, what, where, when, why and how helps us understand",
+   "Informative writing has a topic sentence, facts and a closing"
+  ],
+  "examples": [
+   "Main topic: honeybees. Key details: bees make honey, live in hives and pollinate flowers.",
+   "A paragraph called 'Where Bees Live' tells about hives.",
+   "Question: Why do bees visit flowers? Answer: to collect nectar."
+  ],
+  "wrap": "The main topic is the big idea, and key details are the facts that support it.",
+  "homework": "Read a short nonfiction article with a grown-up. Write the main topic and two key details.",
+  "glossary": {
+   "main topic": "What a text is mostly about.",
+   "key detail": "An important fact that tells about the topic.",
+   "nonfiction": "Writing that gives true information.",
+   "paragraph": "A group of sentences about one idea.",
+   "topic sentence": "The sentence that tells what a paragraph is about."
+  },
+  "whys": [
+   "Knowing the main topic helps us remember what we read.",
+   "Key details give proof and examples.",
+   "Asking questions keeps our brains active while reading."
+  ],
+  "script": [
+   {
+    "say": "Let's read an article called 'Busy Bees'. What do you think the main topic is?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Bees! The title is a clue.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Main topic: Honeybees",
+     "lines": [
+      "Detail: bees make honey",
+      "Detail: bees live in hives",
+      "Detail: bees help flowers make seeds"
+     ]
+    }
+   },
+   {
+    "say": "A key detail is a fact that tells more about the topic. 'Bees have six legs' is a key detail.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Is 'My cousin likes pizza' a key detail about bees?",
+    "mood": "thinking"
+   },
+   {
+    "say": "No! It doesn't tell about bees.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Informative writing",
+     "lines": [
+      "Topic sentence",
+      "Fact, fact, fact",
+      "Closing sentence"
+     ]
+    }
+   },
+   {
+    "say": "Now you will write: 'Bees are amazing insects.' Then three facts and a closing.",
+    "mood": "smile"
+   },
+   {
+    "say": "Great fact finding today!",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The main topic is...",
+    "c": [
+     "what the text is mostly about",
+     "the last word",
+     "the author's name"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In an article about frogs, which is a key detail?",
+    "c": [
+     "Frogs lay eggs in water",
+     "I like pizza",
+     "The sky is blue"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Informative writing ends with a...",
+    "c": [
+     "closing sentence",
+     "question mark only",
+     "picture only"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-science-q2-l1",
+  "subject": "science",
+  "title": "Plants, animals and habitats",
+  "blurb": "Test what plants need, see how animals help plants, and compare habitats.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-science-q2",
+  "standards": [
+   "2-LS2-1",
+   "2-LS2-2",
+   "2-LS4-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, nature scientists! Plants need certain things to grow, and animals help plants in surprising ways. Today we will also explore different habitats.",
+  "points": [
+   "Plants need water and light to grow",
+   "A fair test changes only one thing",
+   "Bees and other animals carry pollen from flower to flower",
+   "Animals spread seeds by eating fruit or carrying seeds in their fur",
+   "A habitat is where a plant or animal lives, and different habitats have different living things"
+  ],
+  "examples": [
+   "A bean plant with no water wilts; one with water stays green.",
+   "A bee picks up pollen on its fuzzy body and drops it at the next flower.",
+   "A salt marsh near the coast is home to crabs, egrets and marsh grass."
+  ],
+  "wrap": "Plants need water and light, animals help plants spread pollen and seeds, and every habitat has its own living things.",
+  "homework": "Look at a plant or garden outside. Draw an animal that might visit it and tell how it could help the plant.",
+  "glossary": {
+   "habitat": "The place where a plant or animal lives.",
+   "pollen": "Yellow powder flowers need to make seeds.",
+   "seed": "The part of a plant that can grow into a new plant.",
+   "fair test": "An experiment where only one thing changes.",
+   "pollinate": "Move pollen from one flower to another."
+  },
+  "whys": [
+   "Without water and light, plants cannot make food.",
+   "Animals help plants make new plants.",
+   "Different habitats give different plants and animals what they need."
+  ],
+  "script": [
+   {
+    "say": "We have two bean plants. One got water and one did not. What do you predict?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The one without water drooped. Plants need water!",
+    "mood": "frown"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fair test",
+     "lines": [
+      "Change one thing: water",
+      "Keep the same: light, soil, pot",
+      "Measure and record"
+     ]
+    }
+   },
+   {
+    "say": "This bee is covered in pollen. When it visits the next flower, the pollen rubs off. That helps the flower make seeds.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Some seeds hitch a ride on fur, and birds eat berries and drop seeds far away.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Habitats",
+     "lines": [
+      "Ocean: fish, whales",
+      "Desert: cactus, lizards",
+      "Forest: deer, oak trees",
+      "Salt marsh: crabs, egrets"
+     ]
+    }
+   },
+   {
+    "say": "Would a cactus grow well in a salt marsh?",
+    "mood": "thinking"
+   },
+   {
+    "say": "No! Each habitat fits its own plants and animals. Great work, scientists!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What do plants need to grow?",
+    "c": [
+     "Water and light",
+     "Candy and toys",
+     "Only darkness"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How do bees help flowers?",
+    "c": [
+     "They carry pollen",
+     "They eat the roots",
+     "They make it rain"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In a fair test you change...",
+    "c": [
+     "only one thing",
+     "everything",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-history-q2-l1",
+  "subject": "history",
+  "title": "Landforms, maps and globes",
+  "blurb": "Name landforms and water, read map tools and find continents and oceans.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-history-q2",
+  "standards": [
+   "D2.Geo.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, geographers! Earth has mountains, plains, oceans and rivers. Today we will name landforms and bodies of water and learn to use maps and globes like experts.",
+  "points": [
+   "Landforms are shapes of land, like mountains, hills, plains and islands",
+   "Bodies of water include oceans, rivers, lakes and marshes",
+   "Maps have a title, a key and a compass rose",
+   "A compass rose shows north, south, east and west",
+   "Earth has 7 continents and 5 oceans"
+  ],
+  "examples": [
+   "An island is land with water all around it, like Hilton Head Island.",
+   "The Mississippi River is one of the longest rivers in North America.",
+   "We live on the continent of North America, next to the Atlantic Ocean."
+  ],
+  "wrap": "Landforms and bodies of water shape our world, and map tools help us find our way around it.",
+  "homework": "With a grown-up, find your state on a map. Name one landform or body of water near you.",
+  "glossary": {
+   "landform": "A natural shape of land, like a mountain.",
+   "island": "Land with water all around it.",
+   "compass rose": "A map symbol that shows directions.",
+   "continent": "One of Earth's 7 large areas of land.",
+   "ocean": "One of Earth's 5 huge bodies of salt water."
+  },
+  "whys": [
+   "Knowing landforms helps us understand where people live and why.",
+   "Map tools help us find places and directions.",
+   "Continents and oceans help us find places anywhere on Earth."
+  ],
+  "script": [
+   {
+    "say": "What's the difference between a mountain and a plain?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A mountain is very high land; a plain is flat land.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Landforms and water",
+     "lines": [
+      "Mountain, hill, plain, island",
+      "Ocean, river, lake, marsh"
+     ]
+    }
+   },
+   {
+    "say": "An island has water all around it. Our coast has many islands!",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Map tools",
+     "lines": [
+      "Title: what the map shows",
+      "Key: what symbols mean",
+      "Compass rose: N, S, E, W"
+     ]
+    }
+   },
+   {
+    "say": "On the globe, find North America. Which ocean is on its east side?",
+    "mood": "thinking"
+   },
+   {
+    "say": "The Atlantic Ocean! There are 7 continents and 5 oceans to explore.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Wonderful geographers!",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Land with water all around it is an...",
+    "c": [
+     "island",
+     "ocean",
+     "plain"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How many continents are there?",
+    "c": [
+     "5",
+     "7",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does a compass rose show?",
+    "c": [
+     "Directions",
+     "Weather",
+     "Time"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which ocean is east of the United States?",
+    "c": [
+     "Pacific",
+     "Atlantic",
+     "Arctic"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-math-q3-l1",
+  "subject": "math",
+  "title": "Measuring, money and graphs",
+  "blurb": "Measure with rulers, count coins and read bar graphs.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-math-q3",
+  "standards": [
+   "2.MD.1–8",
+   "2.MD.9–10"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, math detectives! Today we will measure with rulers, count money and read graphs. These are math tools we use every single day.",
+  "points": [
+   "Line up the end of an object with 0 on the ruler",
+   "12 inches make 1 foot; 100 centimeters make 1 meter",
+   "A penny is 1 cent, a nickel 5 cents, a dime 10 cents and a quarter 25 cents",
+   "Count coins starting with the biggest value",
+   "A bar graph uses bars to show how many are in each group"
+  ],
+  "examples": [
+   "A crayon is about 9 centimeters long.",
+   "2 quarters, 1 dime and 3 pennies = 50 + 10 + 3 = 63 cents.",
+   "On a bar graph of favorite pets, the dog bar reaches 8, so 8 children chose dogs."
+  ],
+  "wrap": "Start rulers at 0, count coins from the biggest value, and read bar graphs by finding where each bar ends.",
+  "homework": "Count the coins in a jar or wallet with a grown-up. Write the total. Then measure your bed in feet.",
+  "glossary": {
+   "inch": "A small unit of length; 12 inches make a foot.",
+   "centimeter": "A small metric unit of length.",
+   "quarter": "A coin worth 25 cents.",
+   "dime": "A coin worth 10 cents.",
+   "bar graph": "A graph that uses bars to show amounts.",
+   "estimate": "A careful guess."
+  },
+  "whys": [
+   "Starting at 0 gives a correct measurement.",
+   "Counting big coins first makes counting faster.",
+   "Graphs help us compare groups at a glance."
+  ],
+  "script": [
+   {
+    "say": "Let's measure this pencil. Where do I put the end of the pencil on the ruler?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "At 0! The pencil ends at 7, so it is 7 inches long.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Coin values",
+     "lines": [
+      "Penny: 1 cent",
+      "Nickel: 5 cents",
+      "Dime: 10 cents",
+      "Quarter: 25 cents"
+     ]
+    }
+   },
+   {
+    "say": "I have 2 quarters, 1 dime and 3 pennies. Count with me: 25, 50, 60, 61, 62, 63 cents.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Favorite pets graph",
+     "lines": [
+      "Dogs: 8",
+      "Cats: 5",
+      "Fish: 3",
+      "Dogs have 3 more than cats"
+     ]
+    }
+   },
+   {
+    "say": "How many more children chose dogs than fish?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Five more! 8 minus 3 is 5.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Great detectives! Rulers, money and graphs are everyday math tools.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many cents is a dime worth?",
+    "c": [
+     "5",
+     "10",
+     "25"
+    ],
+    "a": 1
+   },
+   {
+    "q": "When measuring, start the object at...",
+    "c": [
+     "0",
+     "1",
+     "12"
+    ],
+    "a": 0
+   },
+   {
+    "q": "1 quarter and 2 dimes = ?",
+    "c": [
+     "45 cents",
+     "35 cents",
+     "27 cents"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How many inches are in 1 foot?",
+    "c": [
+     "10",
+     "12",
+     "100"
+    ],
+    "a": 1
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-ela-q3-l1",
+  "subject": "ela",
+  "title": "Fables and their lessons",
+  "blurb": "Retell fables and find the central message.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-ela-q3",
+  "standards": [
+   "RL.2.2",
+   "RL.2.9",
+   "W.2.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Welcome, story lovers! Fables are short stories, often with animal characters, that teach a lesson. Today we will find the lessons hidden in fables.",
+  "points": [
+   "A fable is a short story that teaches a lesson",
+   "Fables often have animal characters who act like people",
+   "The central message is the lesson the story teaches",
+   "We find the lesson by looking at what characters learn",
+   "Folktales from different places can tell the same story in different ways"
+  ],
+  "examples": [
+   "The Ant and the Grasshopper teaches that it is wise to prepare for the future.",
+   "The Lion and the Mouse teaches that even small friends can help.",
+   "Cinderella stories come from many countries with different details."
+  ],
+  "wrap": "Fables teach lessons through characters, and we find the central message by asking what the characters learned.",
+  "homework": "Tell a grown-up the story of The Lion and the Mouse and its lesson in your own words.",
+  "glossary": {
+   "fable": "A short story that teaches a lesson.",
+   "folktale": "A story passed down by people over many years.",
+   "central message": "The lesson or big idea of a story.",
+   "moral": "The lesson a fable teaches.",
+   "version": "One way of telling a story."
+  },
+  "whys": [
+   "Fables help us learn how to treat others.",
+   "Finding the lesson shows we understand the story deeply.",
+   "Comparing versions shows how cultures share stories."
+  ],
+  "script": [
+   {
+    "say": "Once a tiny mouse woke a sleeping lion. The lion caught him but let him go.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "Later the lion was caught in a hunter's net. The mouse chewed the ropes and set him free!",
+    "mood": "surprised"
+   },
+   {
+    "say": "What lesson does this fable teach?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Even small friends can be a big help. Kindness comes back to you.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding the lesson",
+     "lines": [
+      "What happened?",
+      "What did the characters learn?",
+      "What should we learn?"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The Ant and the Grasshopper",
+     "lines": [
+      "Ant: works all summer",
+      "Grasshopper: plays all summer",
+      "Winter: ant has food",
+      "Lesson: prepare for the future"
+     ]
+    }
+   },
+   {
+    "say": "Many places have their own Cinderella. One version has a glass slipper, another has a golden shoe.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Great job, story detectives! Every fable has a lesson to find.",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A fable is a story that...",
+    "c": [
+     "teaches a lesson",
+     "has no characters",
+     "is always true"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is the lesson of The Lion and the Mouse?",
+    "c": [
+     "Big animals are always best",
+     "Small friends can help too",
+     "Never sleep outside"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The central message is the story's...",
+    "c": [
+     "lesson",
+     "title",
+     "setting"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-science-q3-l1",
+  "subject": "science",
+  "title": "Earth's changing land",
+  "blurb": "See how wind and water shape the land, fast and slow.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-science-q3",
+  "standards": [
+   "2-ESS1-1",
+   "2-ESS2-1 to 2-ESS2-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, Earth scientists! The ground under our feet is always changing. Some changes happen in minutes, and some take thousands of years. Let's find out how.",
+  "points": [
+   "Some Earth changes happen fast, like earthquakes, volcanoes and floods",
+   "Some happen slowly, like a river carving a canyon",
+   "Erosion is when wind or water carries soil and rock away",
+   "People slow erosion with plants, walls and fences",
+   "Maps show where land and water are"
+  ],
+  "examples": [
+   "A volcano can build new land in days.",
+   "The Grand Canyon was carved by the Colorado River over millions of years.",
+   "Sea oats on beach dunes hold sand in place."
+  ],
+  "wrap": "Wind and water change the land fast and slow, and people can slow erosion with plants and barriers.",
+  "homework": "Pour a little water onto a pile of sand or dirt with a grown-up. Watch where it goes and draw what happened.",
+  "glossary": {
+   "erosion": "When wind or water moves soil and rock away.",
+   "canyon": "A deep valley with steep sides.",
+   "volcano": "An opening in Earth where hot melted rock comes out.",
+   "flood": "When water covers land that is usually dry.",
+   "dune": "A hill of sand made by wind."
+  },
+  "whys": [
+   "Knowing how land changes helps keep homes safe.",
+   "Plants' roots hold soil so it doesn't wash away.",
+   "Maps help us see where water and land are."
+  ],
+  "script": [
+   {
+    "say": "Here is a sand hill. Watch what happens when I pour water on it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "say": "The water carried sand away! That is erosion.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fast and slow changes",
+     "lines": [
+      "Fast: earthquake, volcano, flood",
+      "Slow: river carving a canyon",
+      "Slow: wind wearing down rocks"
+     ]
+    }
+   },
+   {
+    "say": "Does it take a long time or a short time for a river to carve a canyon?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A very long time, millions of years for the Grand Canyon!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Slowing erosion",
+     "lines": [
+      "Plant grass and sea oats",
+      "Build walls",
+      "Put up fences on dunes"
+     ]
+    }
+   },
+   {
+    "say": "Let's add grass to our sand hill and pour water again. Less sand moves! Roots hold it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Great work, Earth scientists!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Wind or water carrying soil away is called...",
+    "c": [
+     "erosion",
+     "pollination",
+     "melting"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a fast change?",
+    "c": [
+     "A canyon forming",
+     "An earthquake",
+     "A mountain wearing down"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How can people slow erosion?",
+    "c": [
+     "Plant grass",
+     "Remove all plants",
+     "Pour more water"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-history-q3-l1",
+  "subject": "history",
+  "title": "Our community past and present",
+  "blurb": "Use old photos and inventions to see how communities change.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-history-q3",
+  "standards": [
+   "D2.His.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, historians! Our community looked very different 100 years ago. Today we will use old photos and objects as clues to compare our community then and now.",
+  "points": [
+   "Communities change over time",
+   "Primary sources are things from the past, like photos, letters and objects",
+   "Inventions like the light bulb, telephone and car changed how people lived",
+   "Some things stay the same, like people working, learning and helping each other",
+   "Timelines show events in order"
+  ],
+  "examples": [
+   "An old photo shows a dirt road where our paved Main Street is now.",
+   "A letter from 1920 tells how people traveled by train.",
+   "Before cars, people rode horses and wagons into town."
+  ],
+  "wrap": "Communities change over time, and primary sources help us see how life used to be.",
+  "homework": "Ask a grown-up how something in your town has changed in their lifetime. Write or draw it.",
+  "glossary": {
+   "primary source": "Something made by people who lived at the time, like a photo.",
+   "invention": "A new thing someone creates.",
+   "past": "Time that has already happened.",
+   "present": "The time now.",
+   "timeline": "A line that shows events in order."
+  },
+  "whys": [
+   "Primary sources show us real evidence of the past.",
+   "Inventions change how people live and work.",
+   "Knowing our history helps us understand our community today."
+  ],
+  "script": [
+   {
+    "say": "Look at this old photo of our town. What do you notice?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Horses, wagons and dirt roads! This is a primary source from long ago.",
+    "mood": "surprised",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Then and now",
+     "lines": [
+      "Then: horses and wagons",
+      "Now: cars and buses",
+      "Then: oil lamps",
+      "Now: electric lights"
+     ]
+    }
+   },
+   {
+    "say": "Inventions changed communities. With the telephone, people could talk across town without walking.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Community timeline",
+     "lines": [
+      "1900: town founded on the river",
+      "1925: first paved road",
+      "1960: new school built",
+      "Today: our school"
+     ]
+    }
+   },
+   {
+    "say": "Which came first, the paved road or our school?",
+    "mood": "thinking"
+   },
+   {
+    "say": "The paved road! Timelines help us see order.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Great historians! The past helps us understand today.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An old photo from the past is a...",
+    "c": [
+     "primary source",
+     "landform",
+     "fable"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which invention changed how people talk to each other?",
+    "c": [
+     "The telephone",
+     "The wagon",
+     "The candle"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A timeline shows events...",
+    "c": [
+     "in order",
+     "in colors",
+     "in rhymes"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-math-q4-l1",
+  "subject": "math",
+  "title": "Arrays, shapes and equal shares",
+  "blurb": "Count arrays, name shapes and cut shapes into equal parts.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-math-q4",
+  "standards": [
+   "2.OA.3–4",
+   "2.G.1–3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, shape and pattern experts! Today we will arrange things in rows and columns called arrays, name shapes by their sides, and cut shapes into equal parts.",
+  "points": [
+   "An array has equal rows and equal columns",
+   "We can find the total with repeated addition: 3 rows of 4 is 4 + 4 + 4 = 12",
+   "Shapes are named by their sides and angles: a pentagon has 5 sides, a hexagon has 6",
+   "Equal shares are the same size: halves (2), thirds (3), fourths (4)",
+   "Equal shares do not have to be the same shape, just the same size"
+  ],
+  "examples": [
+   "An egg carton has 2 rows of 6 eggs: 6 + 6 = 12.",
+   "A stop sign is an octagon with 8 sides.",
+   "A rectangle cut into 3 equal strips shows thirds."
+  ],
+  "wrap": "Arrays use equal rows, shapes are named by their sides, and equal shares must be the same size.",
+  "homework": "Find an array at home, like a muffin pan or window panes. Draw it and write a repeated addition equation.",
+  "glossary": {
+   "array": "Objects arranged in equal rows and columns.",
+   "row": "A line going across.",
+   "column": "A line going up and down.",
+   "hexagon": "A shape with 6 sides.",
+   "thirds": "3 equal parts of a whole.",
+   "angle": "The corner where two sides meet."
+  },
+  "whys": [
+   "Arrays make counting fast and organized.",
+   "Counting sides tells us the name of a shape.",
+   "Equal shares make sharing fair."
+  ],
+  "script": [
+   {
+    "say": "Look at this muffin pan. How are the cups arranged?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "say": "In rows and columns! That's an array. 3 rows of 4: 4 + 4 + 4 = 12 muffins.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Arrays",
+     "lines": [
+      "Equal rows",
+      "Equal columns",
+      "3 rows of 4 = 4 + 4 + 4 = 12"
+     ]
+    }
+   },
+   {
+    "say": "How many sides does a hexagon have?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Six! A pentagon has 5 and a triangle has 3.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Equal shares",
+     "lines": [
+      "Halves: 2 equal parts",
+      "Thirds: 3 equal parts",
+      "Fourths: 4 equal parts",
+      "Same size, not always same shape"
+     ]
+    }
+   },
+   {
+    "say": "If I cut a sandwich into 3 pieces of different sizes, are they thirds? No! Thirds must be equal.",
+    "mood": "stern"
+   },
+   {
+    "say": "You can split a rectangle into 2 rows of 3 squares. That's 6 squares in all.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Wonderful! Arrays, shapes and equal shares all done.",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An array has 4 rows of 5. How many in all?",
+    "c": [
+     "9",
+     "20",
+     "45"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many sides does a pentagon have?",
+    "c": [
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "3 equal parts of a whole are called...",
+    "c": [
+     "halves",
+     "thirds",
+     "fourths"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which equation matches 2 rows of 6?",
+    "c": [
+     "6 + 6",
+     "2 + 2",
+     "6 + 2"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-ela-q4-l1",
+  "subject": "ela",
+  "title": "Research reports and poems",
+  "blurb": "Research a topic with notes and enjoy the music of poems.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-ela-q4",
+  "standards": [
+   "W.2.7–8",
+   "RL.2.4"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, researchers and poets! Today we will learn how to research a topic by taking notes, and then we will listen for the music in poems.",
+  "points": [
+   "Research starts with a question",
+   "We find facts in books and trusted websites",
+   "Notes are short key words, not copied sentences",
+   "We turn notes into sentences in our own words",
+   "Poems use rhythm, rhyme and repeated words to make music"
+  ],
+  "examples": [
+   "Question: How do sea turtles grow? Note: 'eggs - sand - hatch - ocean'.",
+   "Note 'hatch 60 days' becomes 'Sea turtle eggs hatch after about two months.'",
+   "'Twinkle, twinkle, little star' repeats words and has a steady beat."
+  ],
+  "wrap": "Researchers ask questions, take short notes and write in their own words, and poems use rhythm and rhyme like music.",
+  "homework": "Find one fact about an animal you like in a book. Write it as a short note, then as a full sentence in your own words.",
+  "glossary": {
+   "research": "Looking for facts to answer a question.",
+   "notes": "Short words that help us remember facts.",
+   "source": "A place where we find information.",
+   "rhythm": "The beat in a poem.",
+   "rhyme": "Words that end with the same sound."
+  },
+  "whys": [
+   "Questions guide our research.",
+   "Writing in our own words shows we understand.",
+   "Rhythm and rhyme make poems fun to hear and easy to remember."
+  ],
+  "script": [
+   {
+    "say": "Our research question is: How do sea turtles grow? Let's find facts.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Research steps",
+     "lines": [
+      "Ask a question",
+      "Find sources",
+      "Take short notes",
+      "Write in your own words"
+     ]
+    }
+   },
+   {
+    "say": "The book says 'Mother turtles dig nests in the sand and lay their eggs.' My note: 'nest - sand - eggs'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Why don't we copy the whole sentence?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because we want to use our own words and show we understand!",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Poetry music",
+     "lines": [
+      "Rhythm: the beat",
+      "Rhyme: star / are",
+      "Repeated lines"
+     ]
+    }
+   },
+   {
+    "say": "Clap the beat with me: TWIN-kle, TWIN-kle, LIT-tle STAR.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Fantastic researchers and poets!",
+    "mood": "joy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Research starts with...",
+    "c": [
+     "a question",
+     "the last page",
+     "a drawing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Good notes are...",
+    "c": [
+     "short key words",
+     "whole pages copied",
+     "empty"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The beat in a poem is called...",
+    "c": [
+     "rhythm",
+     "title",
+     "chapter"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-science-q4-l1",
+  "subject": "science",
+  "title": "Thinking like an engineer",
+  "blurb": "Ask, imagine, plan, build, test and improve.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-science-q4",
+  "standards": [
+   "K-2-ETS1-1 to K-2-ETS1-3"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, engineers! Engineers solve problems by designing things. Today we will learn the steps engineers use, and you will design your own solution.",
+  "points": [
+   "Engineers solve problems by designing things",
+   "Step 1: ask what the problem is and what we need",
+   "Step 2: imagine ideas and sketch them",
+   "Step 3: plan and build a model",
+   "Step 4: test it, then improve it and test again"
+  ],
+  "examples": [
+   "Problem: toy cars cannot cross a gap between two desks. Solution: build a bridge.",
+   "We test the bridge by adding pennies until it bends.",
+   "If it falls, we add a support and test again."
+  ],
+  "wrap": "Engineers ask, imagine, plan, build, test and improve, and every failure teaches them something.",
+  "homework": "Think of a problem at home, like a sock that falls behind a dresser. Sketch an invention to solve it.",
+  "glossary": {
+   "engineer": "A person who designs things to solve problems.",
+   "design": "A plan for making something.",
+   "model": "A small version of something.",
+   "test": "Try something to see if it works.",
+   "improve": "Make better."
+  },
+  "whys": [
+   "Defining the problem first keeps us focused.",
+   "Sketching lets us try ideas quickly.",
+   "Testing and improving makes designs stronger."
+  ],
+  "script": [
+   {
+    "say": "Our toy car needs to cross this gap between two desks. What's the problem?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The car would fall! We need a way across. That's our problem.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Engineering steps",
+     "lines": [
+      "Ask",
+      "Imagine",
+      "Plan",
+      "Build",
+      "Test and improve"
+     ]
+    }
+   },
+   {
+    "say": "Sketch two ideas for a bridge. You can use paper, straws and tape.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Let's test this paper bridge with pennies: 5, 10, 15... it sagged at 18 pennies.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Test results",
+     "lines": [
+      "Flat paper: 18 pennies",
+      "Folded paper: 40 pennies",
+      "Folding made it stronger"
+     ]
+    }
+   },
+   {
+    "say": "How could we make it even stronger?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Add supports or fold it more! Then test again. Great engineering!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the first step engineers take?",
+    "c": [
+     "Ask what the problem is",
+     "Throw it away",
+     "Paint it"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why do engineers test their designs?",
+    "c": [
+     "To see if they work",
+     "To make them fall",
+     "To skip building"
+    ],
+    "a": 0
+   },
+   {
+    "q": "After a test, engineers...",
+    "c": [
+     "improve the design",
+     "never try again",
+     "forget the problem"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ },
+ {
+  "id": "g2-history-q4-l1",
+  "subject": "history",
+  "title": "Producers, consumers and trade",
+  "blurb": "Who makes, who buys, and why people trade.",
+  "grade": "2",
+  "grades": "2",
+  "band": 0,
+  "unit": "g2-history-q4",
+  "standards": [
+   "D2.Eco.K-2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Hello, young economists! Every day people make things, buy things and trade things. Today we will learn about producers, consumers and trade.",
+  "points": [
+   "Producers make goods or provide services",
+   "Consumers buy and use goods and services",
+   "Most people are both producers and consumers",
+   "Trade means exchanging one thing for another",
+   "People depend on each other because no one can make everything"
+  ],
+  "examples": [
+   "A farmer who grows tomatoes is a producer; the family that buys them is a consumer.",
+   "Two friends trade a sticker for a pencil.",
+   "Bananas come from farms in other countries because they need warm weather to grow."
+  ],
+  "wrap": "Producers make, consumers use, and trade lets people get what they need from each other.",
+  "homework": "Look at the labels on three foods at home. Find where they were made and tell a grown-up who produced them.",
+  "glossary": {
+   "producer": "Someone who makes goods or gives services.",
+   "consumer": "Someone who buys or uses goods and services.",
+   "trade": "Exchange one thing for another.",
+   "barter": "Trade without using money.",
+   "depend": "Need someone or something."
+  },
+  "whys": [
+   "Knowing producers and consumers shows how communities work.",
+   "Trade helps people get things they cannot make themselves.",
+   "Depending on each other connects communities around the world."
+  ],
+  "script": [
+   {
+    "say": "A farmer grows strawberries. A family buys them at the market. Who is the producer?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The farmer! The family is the consumer.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Producers and consumers",
+     "lines": [
+      "Producer: makes goods or services",
+      "Consumer: buys and uses them",
+      "Most people are both!"
+     ]
+    }
+   },
+   {
+    "say": "Your teacher is a producer of a service, teaching, and a consumer when she buys groceries.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Trade",
+     "lines": [
+      "Barter: sticker for pencil",
+      "Money makes trading easier",
+      "Countries trade too"
+     ]
+    }
+   },
+   {
+    "say": "Long ago, people bartered, trading corn for cloth. Why is money easier?",
+    "mood": "thinking"
+   },
+   {
+    "say": "You don't have to find someone who wants exactly what you have! Great thinking, economists!",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "We all depend on each other for the things we need.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A baker who makes bread is a...",
+    "c": [
+     "producer",
+     "consumer",
+     "landform"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Trading without money is called...",
+    "c": [
+     "barter",
+     "voting",
+     "erosion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why do people trade?",
+    "c": [
+     "To get things they cannot make themselves",
+     "To lose things",
+     "To stop buying"
+    ],
+    "a": 0
+   }
+  ],
+  "pics": [],
+  "videos": []
+ }
+]

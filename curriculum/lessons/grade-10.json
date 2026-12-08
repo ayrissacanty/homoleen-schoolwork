@@ -1,0 +1,2256 @@
+[
+ {
+  "id": "g10-math-q1-l1",
+  "subject": "math",
+  "title": "Proving triangles congruent",
+  "blurb": "SSS, SAS, ASA and AAS: the shortcuts that prove two triangles match.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-math-q1",
+  "standards": [
+   "G-CO.1–13"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Geometry",
+  "intro": "Welcome, geometers. To prove two triangles are identical, you do not need to check all six parts. Today we learn the four shortcuts that do the job with just three.",
+  "points": [
+   "Congruent triangles have all three pairs of sides and all three pairs of angles equal",
+   "SSS: three pairs of equal sides prove congruence",
+   "SAS: two sides and the angle between them prove congruence",
+   "ASA and AAS: two angles and a side prove congruence",
+   "SSA and AAA do not prove congruence; AAA only shows the same shape, not the same size"
+  ],
+  "examples": [
+   "Two triangles with sides 5, 7, 9 and 9, 5, 7 are congruent by SSS.",
+   "A bridge truss stays rigid because a triangle with fixed side lengths cannot change shape, which is SSS in action.",
+   "Two triangles with angles 50 and 60 degrees and the side between them equal are congruent by ASA."
+  ],
+  "wrap": "Check which three parts you know match; SSS, SAS, ASA and AAS prove congruence, but SSA and AAA do not.",
+  "homework": "Draw two triangles for each of SSS, SAS and ASA with the matching parts marked. Then draw an example showing why AAA does not prove congruence.",
+  "glossary": {
+   "congruent": "Same size and same shape.",
+   "included angle": "The angle between two given sides.",
+   "included side": "The side between two given angles.",
+   "cpctc": "Corresponding parts of congruent triangles are congruent.",
+   "rigid motion": "A move that keeps size and shape: translation, reflection or rotation.",
+   "proof": "A logical argument that shows a statement must be true."
+  },
+  "whys": [
+   "Three well-chosen parts lock a triangle's shape and size, so the other three must match.",
+   "SSA fails because the given side can swing to two different positions.",
+   "Congruence proofs let engineers and builders know two parts will fit without measuring everything."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why are bridges and roof supports built from triangles instead of squares?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A square can be pushed into a diamond, but a triangle with fixed sides cannot change. That rigidity is congruence at work.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Shortcuts that work",
+     "lines": [
+      "SSS: side, side, side",
+      "SAS: side, included angle, side",
+      "ASA: angle, included side, angle",
+      "AAS: angle, angle, non-included side"
+     ]
+    }
+   },
+   {
+    "say": "Each one uses just three matching parts to prove all six match.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Shortcuts that fail",
+     "lines": [
+      "AAA: same shape, maybe different size",
+      "SSA: the side can swing two ways"
+     ]
+    }
+   },
+   {
+    "say": "Two triangles both have angles of 30, 60 and 90 degrees. Are they congruent?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Not necessarily. One could be tiny and one huge. Same shape is similar, not congruent.",
+    "mood": "stern"
+   },
+   {
+    "say": "Once triangles are congruent, every matching part is equal. We call that CPCTC, and it powers many proofs.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which shortcut uses two sides and the angle between them?",
+    "c": [
+     "SSS",
+     "SAS",
+     "ASA",
+     "SSA"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which does NOT prove triangles congruent?",
+    "c": [
+     "SSS",
+     "ASA",
+     "AAA",
+     "AAS"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What does CPCTC stand for?",
+    "c": [
+     "Corresponding parts of congruent triangles are congruent",
+     "Congruent polygons create triangle copies",
+     "Common points create triangle centers",
+     "Corresponding perimeters of congruent triangles compare"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-ela-q1-l1",
+  "subject": "ela",
+  "title": "Theme and perspective in world literature",
+  "blurb": "How culture and point of view shape what a story means.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-ela-q1",
+  "standards": [
+   "RL.9-10.2",
+   "RL.9-10.6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English II (World literature)",
+  "intro": "Welcome, readers of the world. A story about family written in Nigeria and one written in Japan may share a theme but express it in very different ways. Today we read for theme and for the cultural perspective behind it.",
+  "points": [
+   "A theme is a message about life stated as a full sentence, not a single word",
+   "World literature reflects the culture, history and values of the place it comes from",
+   "Point of view shapes what we learn and what we miss",
+   "Context, such as colonialism, war or tradition, can deepen a theme's meaning",
+   "Themes are universal, but how they are expressed is cultural"
+  ],
+  "examples": [
+   "In Things Fall Apart by Chinua Achebe, Okonkwo's fear of weakness and the arrival of colonizers develop the theme that rigid pride can destroy a person and a culture.",
+   "A Japanese folktale about a crane who repays kindness shows the theme that gratitude and keeping promises matter.",
+   "A story narrated by a child can show a war through innocent eyes, making the adults' violence more striking."
+  ],
+  "wrap": "Find the message, notice whose eyes we see it through, and ask how the culture and history behind the story shape it.",
+  "homework": "Read a short story or folktale from a country you have never visited. Write its theme in one sentence, quote one detail that supports it, and explain one way the culture or history shapes the story.",
+  "glossary": {
+   "theme": "A story's message about life, stated as a full sentence.",
+   "world literature": "Literature written outside one's own country, often in translation.",
+   "cultural context": "The beliefs, customs and history surrounding a text.",
+   "point of view": "The perspective from which a story is told.",
+   "archetype": "A pattern or character type found across many cultures, like the trickster.",
+   "universal theme": "A message that applies across cultures and times."
+  },
+  "whys": [
+   "Reading other cultures' stories builds empathy and shows how others see the world.",
+   "Context matters because the same event can mean very different things in different places.",
+   "Point of view matters because every narrator leaves something out."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Name a story that almost every culture has some version of. Think of tricksters, floods or lost children.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly. Some themes are universal, but each culture tells them in its own voice.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Theme vs. topic",
+     "lines": [
+      "Topic: pride (one word)",
+      "Theme: rigid pride can destroy a person and a community",
+      "Always a full sentence"
+     ]
+    }
+   },
+   {
+    "say": "In Things Fall Apart, Okonkwo fears looking weak. How might that fear shape his choices?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "He acts harshly to seem strong, and it leads to tragedy. The story's context, colonization, raises the stakes even more.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Questions for any world text",
+     "lines": [
+      "Where and when was it written?",
+      "Whose eyes do we see through?",
+      "What does this culture value?",
+      "What message would fit anywhere?"
+     ]
+    }
+   },
+   {
+    "say": "Use these questions on every story this unit, and you will find both the universal and the specific.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Great readers travel without a passport.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a theme, not a topic?",
+    "c": [
+     "Family",
+     "Courage",
+     "Loyalty to family can conflict with personal dreams",
+     "War"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why does cultural context matter when reading world literature?",
+    "c": [
+     "It tells us the page count",
+     "It helps explain characters' values and choices",
+     "It replaces the theme",
+     "It is not important"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A trickster figure appearing in stories from many cultures is an example of what?",
+    "c": [
+     "An archetype",
+     "A footnote",
+     "A rhyme scheme",
+     "A thesis"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-science-q1-l1",
+  "subject": "science",
+  "title": "Reading the periodic table",
+  "blurb": "How an element's place predicts its electrons and behavior.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-science-q1",
+  "standards": [
+   "HS-PS1-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Chemistry",
+  "intro": "Welcome, chemists. The periodic table is not just a chart of names; it is a map that predicts how elements behave. Today we learn to read its rows, columns and numbers.",
+  "points": [
+   "The atomic number is the number of protons, which defines the element",
+   "In a neutral atom, the number of electrons equals the number of protons",
+   "Mass number minus atomic number gives the number of neutrons",
+   "Elements in the same group (column) have the same number of valence electrons, so they react similarly",
+   "Across a period, atoms get smaller and hold electrons more tightly; down a group, atoms get larger"
+  ],
+  "examples": [
+   "Carbon-12: atomic number 6, so 6 protons, 6 electrons and 12 - 6 = 6 neutrons.",
+   "Sodium and potassium are both in Group 1 with 1 valence electron, so both react strongly with water.",
+   "Neon has a full outer shell, so as a noble gas it almost never reacts."
+  ],
+  "wrap": "The atomic number counts protons, the group tells valence electrons, and position predicts size and reactivity.",
+  "homework": "For oxygen-16, chlorine-35 and calcium-40, list the protons, neutrons, electrons and valence electrons. Then explain why chlorine and fluorine behave alike.",
+  "glossary": {
+   "atomic number": "The number of protons in an atom's nucleus.",
+   "mass number": "The total number of protons and neutrons.",
+   "isotope": "Atoms of the same element with different numbers of neutrons.",
+   "valence electron": "An electron in the outermost energy level.",
+   "group": "A vertical column of the periodic table.",
+   "period": "A horizontal row of the periodic table.",
+   "noble gas": "A Group 18 element with a full outer shell."
+  },
+  "whys": [
+   "Valence electrons decide how atoms bond, which is why groups share properties.",
+   "Atoms shrink across a period because more protons pull the same energy level in tighter.",
+   "Noble gases rarely react because a full outer shell is very stable."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why do some metals explode in water while gold sits in it for centuries? The answer is on this chart.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading one square",
+     "lines": [
+      "Atomic number = protons",
+      "Neutral atom: electrons = protons",
+      "Neutrons = mass number - atomic number"
+     ]
+    }
+   },
+   {
+    "say": "Carbon-12 has atomic number 6. How many neutrons does it have?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "12 minus 6 is 6. Six protons, six neutrons, six electrons.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Rows and columns",
+     "lines": [
+      "Group (column): same valence electrons",
+      "Period (row): same number of energy levels",
+      "Group 1: very reactive metals",
+      "Group 18: noble gases"
+     ]
+    }
+   },
+   {
+    "say": "Sodium and potassium sit in the same column. Predict how potassium acts in water.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Like sodium, but even more violently, because its outer electron is farther from the nucleus.",
+    "mood": "surprised"
+   },
+   {
+    "say": "The table is a prediction machine. Learn to read it, and chemistry gets a lot less mysterious.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the atomic number tell you?",
+    "c": [
+     "Number of neutrons",
+     "Number of protons",
+     "Mass of the atom",
+     "Number of isotopes"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many neutrons are in chlorine-35 (atomic number 17)?",
+    "c": [
+     "17",
+     "18",
+     "35",
+     "52"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why do elements in the same group react similarly?",
+    "c": [
+     "Same mass",
+     "Same number of valence electrons",
+     "Same number of neutrons",
+     "Same color"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which element is a noble gas?",
+    "c": [
+     "Sodium",
+     "Chlorine",
+     "Argon",
+     "Calcium"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g10-history-q1-l1",
+  "subject": "history",
+  "title": "Why civilizations began in river valleys",
+  "blurb": "Water, farming and the rise of the first cities.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-history-q1",
+  "standards": [
+   "D2.His.1–5.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World History",
+  "intro": "Welcome, historians. The first great civilizations, in Mesopotamia, Egypt, the Indus Valley and China, all grew beside rivers. Today we find out why water built civilization.",
+  "points": [
+   "The Neolithic Revolution, when people began farming about 10,000 years ago, made settled life possible",
+   "Rivers provided water, fertile soil from floods, fish and an easy route for trade",
+   "Food surpluses let some people become specialists, such as priests, scribes and artisans",
+   "Managing irrigation and floods required organized governments and laws",
+   "Writing developed to keep records, such as cuneiform in Mesopotamia and hieroglyphs in Egypt"
+  ],
+  "examples": [
+   "The Nile's yearly flood left rich silt, so Egyptians planned their calendar around it.",
+   "Hammurabi's Code in Babylon, around 1754 BCE, is one of the oldest written law codes.",
+   "China's Yellow River was called 'China's Sorrow' because its floods were deadly as well as life-giving."
+  ],
+  "wrap": "Rivers gave water, food and trade; surpluses created specialists, governments and writing, the building blocks of civilization.",
+  "homework": "Choose one river valley civilization. In a paragraph, explain how its river shaped its farming, government and beliefs, using at least two specific facts.",
+  "glossary": {
+   "civilization": "A complex society with cities, government, specialized jobs and record keeping.",
+   "surplus": "More food than is needed to survive.",
+   "irrigation": "Bringing water to crops through canals and ditches.",
+   "neolithic revolution": "The shift from hunting and gathering to farming.",
+   "cuneiform": "Wedge-shaped writing from Mesopotamia.",
+   "specialization": "People doing different kinds of work."
+  },
+  "whys": [
+   "Surplus food freed people from farming, so new jobs and ideas could develop.",
+   "Shared water systems needed rules and leaders, which helped create governments.",
+   "Writing began for practical reasons, like tracking grain and taxes."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you had to start a city from nothing, where would you build it? Think about what people need first.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Water. Every one of the first four great civilizations grew along a river.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The river valley four",
+     "lines": [
+      "Mesopotamia: Tigris and Euphrates",
+      "Egypt: Nile",
+      "Indus Valley: Indus",
+      "China: Yellow River"
+     ]
+    }
+   },
+   {
+    "say": "Floods dropped rich soil, and farmers grew more food than they needed. That surplus changed everything.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "From surplus to civilization",
+     "lines": [
+      "Surplus food",
+      "Specialized jobs",
+      "Government and laws",
+      "Writing and records"
+     ]
+    }
+   },
+   {
+    "say": "Why would a city that depends on canals need a government?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Someone has to organize the digging, share the water fairly, and settle fights. That is government.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "And to keep track of it all, people invented writing.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which river did ancient Egyptian civilization depend on?",
+    "c": [
+     "Tigris",
+     "Nile",
+     "Indus",
+     "Yangtze"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why did food surpluses matter?",
+    "c": [
+     "They let some people do other jobs",
+     "They ended trade",
+     "They stopped floods",
+     "They replaced writing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What was cuneiform?",
+    "c": [
+     "An Egyptian pyramid",
+     "A Mesopotamian writing system",
+     "A Chinese dynasty",
+     "An irrigation canal"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Hammurabi's Code is an early example of what?",
+    "c": [
+     "Written law",
+     "Poetry",
+     "Coins",
+     "Maps"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-math-q2-l1",
+  "subject": "math",
+  "title": "Right-triangle trigonometry: SOH CAH TOA",
+  "blurb": "Use sine, cosine and tangent to find sides and angles.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-math-q2",
+  "standards": [
+   "G-SRT.1–8"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Geometry",
+  "intro": "Welcome, geometers. How tall is that lighthouse? You could climb it with a tape measure, or you could use an angle and some trigonometry from the ground. Today we learn sine, cosine and tangent.",
+  "points": [
+   "In a right triangle, each acute angle has an opposite side, an adjacent side and the hypotenuse",
+   "Sine = opposite / hypotenuse, cosine = adjacent / hypotenuse, tangent = opposite / adjacent (SOH CAH TOA)",
+   "Use a trig ratio to find a missing side when you know an angle and one side",
+   "Use the inverse functions (sin^-1, cos^-1, tan^-1) to find a missing angle from two sides",
+   "Make sure your calculator is in degree mode"
+  ],
+  "examples": [
+   "A ladder 10 feet long makes a 70 degree angle with the ground. Height = 10 sin 70 degrees, about 9.4 feet.",
+   "Standing 50 meters from a tower, the angle of elevation to the top is 35 degrees. Height = 50 tan 35 degrees, about 35 meters.",
+   "A ramp rises 1 foot over 12 feet. The angle is tan^-1(1/12), about 4.8 degrees."
+  ],
+  "wrap": "Label opposite, adjacent and hypotenuse from your angle, pick the ratio that links what you know to what you need, then solve.",
+  "homework": "Solve: a kite string 60 m long makes a 40 degree angle with the ground; how high is the kite? A 20 ft wheelchair ramp rises 2 ft; what angle does it make? Show the ratio you chose each time.",
+  "glossary": {
+   "hypotenuse": "The longest side of a right triangle, across from the right angle.",
+   "opposite side": "The side across from the angle you are using.",
+   "adjacent side": "The side next to the angle you are using that is not the hypotenuse.",
+   "sine": "Opposite divided by hypotenuse.",
+   "cosine": "Adjacent divided by hypotenuse.",
+   "tangent": "Opposite divided by adjacent.",
+   "angle of elevation": "The angle looking up from the horizontal."
+  },
+  "whys": [
+   "The ratios work because all right triangles with the same acute angle are similar.",
+   "Inverse functions undo the ratio to give back the angle.",
+   "Trig lets us measure things we cannot reach, like heights and distances across water."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How could we find the height of the Hunting Island lighthouse without climbing it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Walk away, measure the distance, measure the angle up to the top, and let trigonometry do the rest.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "SOH CAH TOA",
+     "lines": [
+      "Sin = Opposite / Hypotenuse",
+      "Cos = Adjacent / Hypotenuse",
+      "Tan = Opposite / Adjacent"
+     ]
+    }
+   },
+   {
+    "say": "First, label the sides from the angle you are using. Opposite is across from it; adjacent is next to it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Tower problem",
+     "lines": [
+      "Distance from tower: 50 m (adjacent)",
+      "Angle of elevation: 35 degrees",
+      "Height is opposite: tan 35 = h / 50",
+      "h = 50 tan 35 = about 35 m"
+     ]
+    }
+   },
+   {
+    "say": "If I know the hypotenuse and want the opposite side, which ratio do I use?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Sine! Opposite over hypotenuse.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One warning: check that your calculator is in degree mode, or every answer will be wrong.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which ratio is opposite over adjacent?",
+    "c": [
+     "Sine",
+     "Cosine",
+     "Tangent",
+     "Secant"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In a right triangle the hypotenuse is 10 and an angle is 30 degrees. The side opposite that angle is?",
+    "c": [
+     "5",
+     "8.66",
+     "10",
+     "20"
+    ],
+    "a": 0
+   },
+   {
+    "q": "You know two legs of a right triangle and want an angle. Which tool do you use?",
+    "c": [
+     "sin",
+     "inverse tangent",
+     "the Pythagorean theorem only",
+     "the area formula"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is cos 60 degrees?",
+    "c": [
+     "0",
+     "0.5",
+     "0.866",
+     "1"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-ela-q2-l1",
+  "subject": "ela",
+  "title": "The rhetorical situation and the three appeals",
+  "blurb": "Speaker, audience, purpose, and how ethos, pathos and logos persuade.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-ela-q2",
+  "standards": [
+   "RI.9-10.6",
+   "RI.9-10.8",
+   "W.9-10.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English II (World literature)",
+  "intro": "Welcome, rhetoricians. Every persuasive message is aimed at someone, for a reason, at a moment in time. Today we learn to see that situation and the three appeals speakers use to move us.",
+  "points": [
+   "The rhetorical situation includes the speaker, audience, purpose and context",
+   "Ethos appeals to credibility: why should we trust the speaker?",
+   "Pathos appeals to emotion: what feelings does the speaker stir?",
+   "Logos appeals to logic: facts, statistics and reasoning",
+   "Strong arguments balance all three; manipulative ones lean on emotion without evidence"
+  ],
+  "examples": [
+   "Ethos: 'As a nurse for twenty years, I have seen what this illness does.'",
+   "Pathos: a charity ad showing a shivering puppy in the rain.",
+   "Logos: 'Wearing seat belts reduces the risk of death for front-seat passengers by about 45 percent.'"
+  ],
+  "wrap": "Name the situation first, then spot which appeals the speaker uses and whether they are earned with evidence.",
+  "homework": "Find a commercial or public service announcement. Identify its speaker, audience and purpose, and give one example each of ethos, pathos and logos, or explain which appeal is missing.",
+  "glossary": {
+   "rhetoric": "The art of using language to persuade.",
+   "ethos": "An appeal to the speaker's credibility or character.",
+   "pathos": "An appeal to the audience's emotions.",
+   "logos": "An appeal to logic and evidence.",
+   "audience": "The people a message is meant for.",
+   "purpose": "What the speaker wants the audience to think or do."
+  },
+  "whys": [
+   "Knowing the audience explains why a speaker chooses certain words and examples.",
+   "Recognizing appeals helps you resist manipulation.",
+   "Balanced appeals make your own writing both convincing and fair."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of the last ad that made you want something. Was it the facts, the feeling or the person in it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Usually it is a mix. Ancient Greek thinkers named these three appeals over two thousand years ago.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The rhetorical situation",
+     "lines": [
+      "Speaker: who is talking?",
+      "Audience: who is listening?",
+      "Purpose: what do they want?",
+      "Context: when and where?"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The three appeals",
+     "lines": [
+      "Ethos: trust me",
+      "Pathos: feel this",
+      "Logos: think about this"
+     ]
+    }
+   },
+   {
+    "say": "'Nine out of ten dentists recommend this toothpaste.' Which appeals is that using?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Logos, with a statistic, and ethos, by borrowing dentists' credibility.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "say": "A sad puppy with no facts at all is pure pathos. Ask yourself: what evidence is missing?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Spot the appeals, and you stop being an easy target.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An appeal to the speaker's credibility is called what?",
+    "c": [
+     "Pathos",
+     "Logos",
+     "Ethos",
+     "Kairos"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is an example of logos?",
+    "c": [
+     "A crying child in an ad",
+     "A statistic from a study",
+     "A celebrity smiling",
+     "Sad music"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does the rhetorical situation include?",
+    "c": [
+     "Only the speaker",
+     "Speaker, audience, purpose and context",
+     "Only the facts",
+     "Rhyme and meter"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-science-q2-l1",
+  "subject": "science",
+  "title": "Balancing chemical equations",
+  "blurb": "Atoms are never created or destroyed, so equations must balance.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-science-q2",
+  "standards": [
+   "HS-PS1-2",
+   "HS-PS1-4",
+   "HS-PS1-7"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Chemistry",
+  "intro": "Welcome, chemists. When wood burns, it seems to disappear, but every atom is still here, just rearranged. Today we balance chemical equations to show that matter is conserved.",
+  "points": [
+   "The law of conservation of mass says atoms are not created or destroyed in a reaction",
+   "A balanced equation has the same number of each type of atom on both sides",
+   "Balance by changing coefficients (the numbers in front), never subscripts",
+   "Balance one element at a time, often leaving hydrogen and oxygen for last",
+   "Check by counting every atom on each side"
+  ],
+  "examples": [
+   "H2 + O2 -> H2O is unbalanced. 2H2 + O2 -> 2H2O has 4 hydrogen and 2 oxygen on each side.",
+   "CH4 + 2O2 -> CO2 + 2H2O is the balanced combustion of methane.",
+   "Changing H2O to H2O2 to fix oxygen would turn water into hydrogen peroxide, a different substance, which is why we never change subscripts."
+  ],
+  "wrap": "Count atoms, adjust coefficients only, and recount until every element matches on both sides.",
+  "homework": "Balance: Na + Cl2 -> NaCl; Fe + O2 -> Fe2O3; C3H8 + O2 -> CO2 + H2O. Show your atom counts for each side.",
+  "glossary": {
+   "chemical equation": "A description of a reaction using formulas.",
+   "reactant": "A starting substance in a reaction.",
+   "product": "A substance formed by a reaction.",
+   "coefficient": "The number in front of a formula showing how many units.",
+   "subscript": "The small number in a formula showing how many atoms of an element.",
+   "conservation of mass": "Mass is neither created nor destroyed in a chemical reaction."
+  },
+  "whys": [
+   "Equations must balance because atoms only rearrange; none appear or vanish.",
+   "We change coefficients, not subscripts, because subscripts define what the substance is.",
+   "Balanced equations let chemists predict exactly how much product they will get."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When a log burns, the ash weighs much less than the log. Did matter disappear?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "No. Most of it left as gases, carbon dioxide and water vapor. Every atom is accounted for.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The rules",
+     "lines": [
+      "Same atoms on both sides",
+      "Change coefficients only",
+      "Never change subscripts",
+      "Count to check"
+     ]
+    }
+   },
+   {
+    "say": "Look at hydrogen plus oxygen making water. Two oxygen on the left, one on the right. Unbalanced.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Balancing water",
+     "lines": [
+      "H2 + O2 -> H2O  (unbalanced)",
+      "H2 + O2 -> 2H2O  (fix O)",
+      "2H2 + O2 -> 2H2O  (fix H)",
+      "4 H and 2 O on each side"
+     ]
+    }
+   },
+   {
+    "say": "Why can't we just write H2O2 to fix the oxygen?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because H2O2 is hydrogen peroxide, a completely different substance. Subscripts are off limits.",
+    "mood": "stern"
+   },
+   {
+    "say": "Count, adjust, recount. That is the whole skill.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is balanced?",
+    "c": [
+     "H2 + O2 -> H2O",
+     "2H2 + O2 -> 2H2O",
+     "H2 + 2O2 -> H2O",
+     "2H2 + 2O2 -> H2O"
+    ],
+    "a": 1
+   },
+   {
+    "q": "When balancing, what may you change?",
+    "c": [
+     "Subscripts",
+     "Coefficients",
+     "Element symbols",
+     "Charges"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the coefficient of O2 in the balanced equation CH4 + _O2 -> CO2 + 2H2O?",
+    "c": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Why must equations balance?",
+    "c": [
+     "Because energy is lost",
+     "Because atoms are not created or destroyed",
+     "Because reactions are fast",
+     "Because products are gases"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-history-q2-l1",
+  "subject": "history",
+  "title": "The Columbian Exchange",
+  "blurb": "How plants, animals, people and germs crossed the Atlantic after 1492.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-history-q2",
+  "standards": [
+   "D2.His.6–11.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World History",
+  "intro": "Welcome, historians. Before 1492, there were no tomatoes in Italy, no horses on the Great Plains and no potatoes in Ireland. Today we study the Columbian Exchange, which reshaped diets, populations and empires.",
+  "points": [
+   "The Columbian Exchange was the transfer of plants, animals, people, ideas and diseases between the Americas and Afro-Eurasia after 1492",
+   "From the Americas came maize, potatoes, tomatoes, cacao and tobacco",
+   "From Afro-Eurasia came wheat, rice, sugar cane, horses, cattle and pigs",
+   "Diseases like smallpox killed a huge share of Indigenous peoples, perhaps up to 90 percent in some regions",
+   "Plantation crops like sugar and rice drove the forced migration of millions of enslaved Africans"
+  ],
+  "examples": [
+   "Potatoes fed Europe's growing population; by the 1800s many Irish families depended on them.",
+   "Horses transformed life for Plains nations such as the Comanche and Lakota.",
+   "Rice cultivation in the Carolina Lowcountry relied on the knowledge and forced labor of enslaved West Africans."
+  ],
+  "wrap": "The Columbian Exchange connected the hemispheres, bringing new foods and animals but also devastating disease and forced migration.",
+  "homework": "Look at a meal you ate this week. List each ingredient's origin as Americas or Afro-Eurasia, then write a paragraph on one positive and one devastating effect of the exchange.",
+  "glossary": {
+   "columbian exchange": "The transfer of plants, animals, people and diseases between hemispheres after 1492.",
+   "smallpox": "A deadly disease that spread to the Americas with Europeans.",
+   "plantation": "A large farm growing cash crops with forced or hired labor.",
+   "middle passage": "The voyage of enslaved Africans across the Atlantic.",
+   "cash crop": "A crop grown to sell for profit.",
+   "indigenous": "Native to a place."
+  },
+  "whys": [
+   "Indigenous peoples had no immunity to Afro-Eurasian diseases because they had never been exposed.",
+   "New crops raised populations because they produced more calories per acre.",
+   "Demand for labor on plantations drove the Atlantic slave trade."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine Italian food with no tomatoes, or Irish history with no potatoes. Before 1492, that was the world.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From the Americas",
+     "lines": [
+      "Maize (corn)",
+      "Potatoes",
+      "Tomatoes",
+      "Cacao (chocolate)",
+      "Tobacco"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "From Afro-Eurasia",
+     "lines": [
+      "Wheat, rice, sugar cane",
+      "Horses, cattle, pigs",
+      "Smallpox, measles, influenza"
+     ]
+    }
+   },
+   {
+    "say": "The most deadly thing that crossed the ocean was too small to see. What was it?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Germs. Smallpox and other diseases killed millions of Indigenous people who had no immunity.",
+    "mood": "stern"
+   },
+   {
+    "say": "Here in the Lowcountry, rice plantations grew rich. Whose knowledge and labor made that rice grow?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Enslaved West Africans, many from rice-growing regions. Their skill and suffering built that wealth.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every exchange has winners and losers. Historians ask who gained, who lost, and why.",
+    "mood": "smile"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which crop came from the Americas?",
+    "c": [
+     "Wheat",
+     "Potatoes",
+     "Sugar cane",
+     "Rice"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What caused the largest population loss among Indigenous Americans after 1492?",
+    "c": [
+     "Famine",
+     "Disease",
+     "Earthquakes",
+     "Migration"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which animal from Europe transformed life on the Great Plains?",
+    "c": [
+     "The horse",
+     "The llama",
+     "The turkey",
+     "The bison"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-math-q3-l1",
+  "subject": "math",
+  "title": "Equations of circles",
+  "blurb": "From the distance formula to (x - h)^2 + (y - k)^2 = r^2.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-math-q3",
+  "standards": [
+   "G-C.1–5",
+   "G-GPE.1–7"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Geometry",
+  "intro": "Welcome, geometers. A circle is every point at the same distance from a center. Today we turn that idea into an equation, so we can describe any circle on a coordinate plane.",
+  "points": [
+   "A circle is the set of all points a fixed distance, the radius, from the center",
+   "The distance formula comes from the Pythagorean theorem",
+   "A circle with center (h, k) and radius r has equation (x - h)^2 + (y - k)^2 = r^2",
+   "Watch the signs: (x + 3)^2 means h = -3",
+   "Completing the square turns a general equation back into center-radius form"
+  ],
+  "examples": [
+   "Center (2, -1), radius 4: (x - 2)^2 + (y + 1)^2 = 16.",
+   "(x + 3)^2 + (y - 5)^2 = 49 has center (-3, 5) and radius 7.",
+   "x^2 + y^2 - 6x + 4y - 12 = 0 becomes (x - 3)^2 + (y + 2)^2 = 25, so the center is (3, -2) and the radius is 5."
+  ],
+  "wrap": "Plug the center into (x - h)^2 + (y - k)^2 = r^2, mind the signs, and square the radius.",
+  "homework": "Write the equation of a circle with center (-4, 1) and radius 6. Find the center and radius of (x - 7)^2 + (y + 2)^2 = 81. Complete the square for x^2 + y^2 + 8x - 2y - 8 = 0.",
+  "glossary": {
+   "radius": "The distance from the center of a circle to any point on it.",
+   "center": "The fixed point every point on the circle is equally far from.",
+   "distance formula": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2).",
+   "standard form of a circle": "(x - h)^2 + (y - k)^2 = r^2.",
+   "completing the square": "Adding a constant to make a perfect square trinomial."
+  },
+  "whys": [
+   "The equation is just the distance formula set equal to the radius, then squared.",
+   "The signs flip because the formula subtracts the center's coordinates.",
+   "Completing the square reveals the hidden center and radius in a messy equation."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a cell tower reaches 10 miles in every direction, what shape is its coverage area?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "A circle. Every point exactly 10 miles away forms its edge.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From distance to circle",
+     "lines": [
+      "Distance from (h, k) to (x, y) = r",
+      "sqrt((x - h)^2 + (y - k)^2) = r",
+      "(x - h)^2 + (y - k)^2 = r^2"
+     ]
+    }
+   },
+   {
+    "say": "Center (2, negative 1) and radius 4. Notice how the minus 1 becomes plus 1 in the equation.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Read the circle",
+     "lines": [
+      "(x + 3)^2 + (y - 5)^2 = 49",
+      "center: (-3, 5)",
+      "radius: 7"
+     ]
+    }
+   },
+   {
+    "say": "What is the radius if the right side of the equation is 36?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "6, because 36 is the radius squared.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Most mistakes here are sign slips. Say it out loud: minus h, minus k.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the center of (x - 4)^2 + (y + 6)^2 = 25?",
+    "c": [
+     "(4, -6)",
+     "(-4, 6)",
+     "(4, 6)",
+     "(-4, -6)"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is the radius of x^2 + y^2 = 64?",
+    "c": [
+     "64",
+     "32",
+     "8",
+     "16"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is the equation of a circle with center (0, 3) and radius 2?",
+    "c": [
+     "x^2 + (y - 3)^2 = 4",
+     "x^2 + (y + 3)^2 = 2",
+     "(x - 3)^2 + y^2 = 4",
+     "x^2 + (y - 3)^2 = 2"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-ela-q3-l1",
+  "subject": "ela",
+  "title": "Tracking a motif across a novel",
+  "blurb": "Follow a repeated image or idea to discover the theme.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-ela-q3",
+  "standards": [
+   "RL.9-10.1–5"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English II (World literature)",
+  "intro": "Welcome, readers. When an author repeats something, like a color, a song or the weather, it is rarely an accident. Today we learn to track motifs and symbols across a whole novel.",
+  "points": [
+   "A motif is a repeated image, idea or phrase in a work",
+   "A symbol is an object or image that stands for a larger idea",
+   "Tracking where a motif appears, and how it changes, reveals the theme",
+   "Structure, such as foreshadowing and flashback, shapes how we experience a story",
+   "Good analysis connects the pattern to meaning, not just lists where it appears"
+  ],
+  "examples": [
+   "In The Great Gatsby, the green light across the bay symbolizes Gatsby's longing for Daisy and the American Dream.",
+   "In Lord of the Flies, the conch shell stands for order; when it shatters, order collapses.",
+   "Repeated storms in a novel might mirror a character's inner turmoil and clear when the conflict resolves."
+  ],
+  "wrap": "Notice what repeats, track how it changes, and ask what larger idea the pattern points to.",
+  "homework": "Choose one motif or symbol in our novel. Record three places it appears with page numbers, note how it changes, and write a two-sentence claim about what it means.",
+  "glossary": {
+   "motif": "A repeated image, idea or phrase in a work.",
+   "symbol": "Something that stands for a larger idea.",
+   "foreshadowing": "Hints about what will happen later.",
+   "flashback": "A scene that jumps back in time.",
+   "pacing": "How quickly or slowly a story moves.",
+   "climax": "The point of highest tension in a story."
+  },
+  "whys": [
+   "Authors repeat things on purpose to draw our attention to big ideas.",
+   "Tracking change in a motif shows how characters and themes develop.",
+   "Structure controls suspense and how we feel as we read."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Think of a movie where the same song or object kept showing up. Why did the director keep bringing it back?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Because it meant something bigger. Novels work the same way.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Motif vs. symbol",
+     "lines": [
+      "Motif: a pattern that repeats",
+      "Symbol: one thing standing for an idea",
+      "A symbol can become a motif when it keeps returning"
+     ]
+    }
+   },
+   {
+    "say": "In Lord of the Flies, the conch shell calls meetings and gives the right to speak. What does it stand for?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Order and fairness. And when the conch shatters, order shatters with it.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Tracking chart",
+     "lines": [
+      "Where it appears (page)",
+      "What is happening",
+      "How it has changed",
+      "What it might mean"
+     ]
+    }
+   },
+   {
+    "say": "Fill this chart as you read, and your essay will practically write itself.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Do not just list. Always answer: so what does the pattern mean?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a motif?",
+    "c": [
+     "A single event",
+     "A repeated image, idea or phrase",
+     "The main character",
+     "The setting"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In Lord of the Flies, the conch shell most clearly symbolizes what?",
+    "c": [
+     "Hunger",
+     "Order and fairness",
+     "Fear of the sea",
+     "Friendship"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What turns a list of motif appearances into analysis?",
+    "c": [
+     "More page numbers",
+     "Explaining what the pattern means",
+     "Summarizing the plot",
+     "Quoting the cover"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-science-q3-l1",
+  "subject": "science",
+  "title": "Stoichiometry: the recipe math of chemistry",
+  "blurb": "Use moles and mole ratios to predict how much product a reaction makes.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-science-q3",
+  "standards": [
+   "HS-PS1-5",
+   "HS-PS1-6"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Chemistry",
+  "intro": "Welcome, chemists. A recipe tells you that two cups of flour make a dozen cookies. A balanced equation is a recipe too. Today we use it to calculate exactly how much product a reaction makes.",
+  "points": [
+   "A mole is 6.02 x 10^23 particles, chemistry's counting unit",
+   "Molar mass is the mass of one mole of a substance in grams, found from the periodic table",
+   "Coefficients in a balanced equation give mole ratios",
+   "Stoichiometry path: grams -> moles -> mole ratio -> moles -> grams",
+   "The limiting reactant runs out first and decides how much product forms"
+  ],
+  "examples": [
+   "Molar mass of water: 2(1.01) + 16.00 = 18.02 g/mol.",
+   "In 2H2 + O2 -> 2H2O, 4 moles of H2 make 4 moles of H2O.",
+   "36.04 g of water is 2 moles; making it requires 2 moles of H2, which is 4.04 g of hydrogen."
+  ],
+  "wrap": "Convert to moles, use the balanced equation's ratio, and convert back to the units you need.",
+  "homework": "Using 2H2 + O2 -> 2H2O, how many grams of water form from 8.08 g of hydrogen with plenty of oxygen? Show each step of the grams-to-moles-to-grams path.",
+  "glossary": {
+   "mole": "6.02 x 10^23 particles of a substance.",
+   "molar mass": "The mass in grams of one mole of a substance.",
+   "mole ratio": "The ratio of moles of two substances from a balanced equation.",
+   "stoichiometry": "Calculating amounts of substances in a reaction.",
+   "limiting reactant": "The reactant that runs out first.",
+   "excess reactant": "The reactant left over after a reaction."
+  },
+  "whys": [
+   "We use moles because atoms are too small to count one at a time.",
+   "Mole ratios come from coefficients because coefficients tell how many units react.",
+   "Knowing the limiting reactant prevents waste in labs and factories."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If one burger needs one patty and two buns, and you have 10 patties and 14 buns, how many burgers can you make?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Seven! The buns run out first. In chemistry, the buns are the limiting reactant.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The stoichiometry path",
+     "lines": [
+      "grams of A",
+      "-> moles of A (divide by molar mass)",
+      "-> moles of B (mole ratio)",
+      "-> grams of B (multiply by molar mass)"
+     ]
+    }
+   },
+   {
+    "say": "Let's make water: 2H2 plus O2 makes 2H2O. The ratio of hydrogen to water is 2 to 2, or 1 to 1.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Example",
+     "lines": [
+      "4.04 g H2 / 2.02 g/mol = 2 mol H2",
+      "2 mol H2 x (2 H2O / 2 H2) = 2 mol H2O",
+      "2 mol x 18.02 g/mol = 36.04 g H2O"
+     ]
+    }
+   },
+   {
+    "say": "If we started with 6 moles of hydrogen, how many moles of water could we make?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "6 moles, because the ratio is one to one.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Always convert to moles first. Grams cannot be compared directly.",
+    "mood": "stern"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the molar mass of CO2 (C = 12.01, O = 16.00)?",
+    "c": [
+     "28.01 g/mol",
+     "44.01 g/mol",
+     "32.00 g/mol",
+     "60.01 g/mol"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In N2 + 3H2 -> 2NH3, how many moles of NH3 form from 3 moles of N2?",
+    "c": [
+     "3",
+     "6",
+     "2",
+     "9"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is the limiting reactant?",
+    "c": [
+     "The reactant left over",
+     "The reactant that runs out first",
+     "The product",
+     "The catalyst"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many particles are in one mole?",
+    "c": [
+     "6.02 x 10^23",
+     "1,000",
+     "3.14 x 10^8",
+     "100"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-history-q3-l1",
+  "subject": "history",
+  "title": "The Haitian Revolution",
+  "blurb": "The only successful revolution led by enslaved people that founded a nation.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-history-q3",
+  "standards": [
+   "D2.His.12–17.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World History",
+  "intro": "Welcome, historians. In 1791 enslaved people in the French colony of Saint-Domingue rose up, and by 1804 they had created Haiti, the first free Black republic. Today we study how they did it and why it shook the world.",
+  "points": [
+   "Saint-Domingue was France's richest colony, producing sugar and coffee with the forced labor of about half a million enslaved Africans",
+   "The French Revolution's ideas of liberty and equality inspired people of color in the colony",
+   "The uprising began in August 1791; Toussaint Louverture became its most famous leader",
+   "Jean-Jacques Dessalines declared independence on January 1, 1804",
+   "Haiti's revolution frightened slaveholders across the Americas and inspired enslaved people and abolitionists"
+  ],
+  "examples": [
+   "The Declaration of the Rights of Man in 1789 said 'men are born and remain free and equal in rights,' words the enslaved majority took seriously.",
+   "Napoleon sent an army to restore slavery in 1802; yellow fever and determined resistance defeated it.",
+   "In 1825 France forced Haiti to pay a huge indemnity for its independence, which burdened Haiti's economy for generations."
+  ],
+  "wrap": "Enslaved people turned revolutionary ideals into real freedom, created Haiti in 1804, and changed the history of slavery in the Americas.",
+  "homework": "Write a paragraph comparing the American and Haitian Revolutions: one similarity in their ideas and one major difference in who fought and what freedom meant.",
+  "glossary": {
+   "saint-domingue": "The French colony that became Haiti.",
+   "toussaint louverture": "A formerly enslaved leader of the Haitian Revolution.",
+   "abolition": "The movement to end slavery.",
+   "indemnity": "A payment demanded to cover claimed losses.",
+   "revolution": "The overthrow of a government or social order.",
+   "enlightenment": "An 18th-century movement emphasizing reason and rights."
+  },
+  "whys": [
+   "Revolutionary ideas about rights spread through the Atlantic world, and the enslaved applied them to themselves.",
+   "The revolution succeeded through leadership, persistence and the toll of disease on European armies.",
+   "It mattered beyond Haiti because it proved slavery could be overthrown."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If a government says all people are free and equal, who do you think will take those words most seriously?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The people who are not free. In Saint-Domingue, that was the enslaved majority.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Timeline",
+     "lines": [
+      "1789: French Revolution begins",
+      "1791: uprising in Saint-Domingue",
+      "1802: Napoleon's army arrives",
+      "1804: Haiti declares independence"
+     ]
+    }
+   },
+   {
+    "say": "Toussaint Louverture, born into slavery, became a brilliant general and leader.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Napoleon sent thousands of soldiers to restore slavery. Why do you think they lost?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Fierce resistance and yellow fever. The army melted away.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Why it mattered",
+     "lines": [
+      "First free Black republic",
+      "Ended slavery in the colony",
+      "Frightened slaveholders everywhere",
+      "Inspired abolitionists"
+     ]
+    }
+   },
+   {
+    "say": "Haiti proved that freedom written on paper could be won in practice.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was Haiti called before independence?",
+    "c": [
+     "New Spain",
+     "Saint-Domingue",
+     "Guadeloupe",
+     "Louisiana"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In what year did Haiti declare independence?",
+    "c": [
+     "1776",
+     "1789",
+     "1804",
+     "1825"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which revolution's ideas helped inspire the Haitian Revolution?",
+    "c": [
+     "The French Revolution",
+     "The Russian Revolution",
+     "The Chinese Revolution",
+     "The Glorious Revolution of 1917"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-math-q4-l1",
+  "subject": "math",
+  "title": "Volume of cones, pyramids and spheres",
+  "blurb": "Why a cone holds one-third of a cylinder, and how to find any solid's volume.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-math-q4",
+  "standards": [
+   "G-GMD.1–4",
+   "G-MG.1–3",
+   "S-CP.1–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Geometry",
+  "intro": "Welcome, geometers. An ice cream shop sells cones and cups of the same height and width. Which holds more? Today we discover the volume formulas for cones, pyramids and spheres.",
+  "points": [
+   "Prism and cylinder volume = base area x height (V = Bh)",
+   "A pyramid or cone holds one-third as much as a prism or cylinder with the same base and height: V = (1/3)Bh",
+   "Cylinder: V = pi r^2 h; cone: V = (1/3) pi r^2 h",
+   "Sphere: V = (4/3) pi r^3",
+   "Volume is measured in cubic units"
+  ],
+  "examples": [
+   "A cylinder with radius 3 cm and height 10 cm holds pi(9)(10), about 283 cubic cm; a cone with the same size holds about 94 cubic cm.",
+   "A square pyramid with base 6 m by 6 m and height 10 m has volume (1/3)(36)(10) = 120 cubic meters.",
+   "A basketball with radius about 12 cm has volume (4/3) pi (12)^3, about 7,238 cubic cm."
+  ],
+  "wrap": "Find the base area, multiply by height, and take one-third for pointed solids; spheres use (4/3) pi r cubed.",
+  "homework": "Find the volume of a cone with radius 4 in and height 9 in, a sphere with radius 5 cm, and a rectangular pyramid with base 8 ft by 5 ft and height 12 ft. Round to the nearest whole number.",
+  "glossary": {
+   "volume": "The amount of space a solid takes up, in cubic units.",
+   "base area": "The area of the solid's base, B.",
+   "cone": "A solid with a circular base that narrows to a point.",
+   "pyramid": "A solid with a polygon base and triangular faces meeting at a point.",
+   "sphere": "A perfectly round solid where every point is the same distance from the center.",
+   "cubic unit": "A cube 1 unit on each side, used to measure volume."
+  },
+  "whys": [
+   "A cone fills one-third of a matching cylinder; you can test it by pouring water or sand.",
+   "Volume is cubed because it measures three dimensions.",
+   "Knowing volume helps with real design choices, like packaging, tanks and concrete."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A cone and a cylinder have the same height and the same width. How many cones of water fill the cylinder?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exactly three! A cone holds one-third as much.",
+    "mood": "surprised"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Volume formulas",
+     "lines": [
+      "Prism or cylinder: V = Bh",
+      "Pyramid or cone: V = (1/3)Bh",
+      "Cylinder: pi r^2 h",
+      "Cone: (1/3) pi r^2 h",
+      "Sphere: (4/3) pi r^3"
+     ]
+    }
+   },
+   {
+    "say": "A cylinder with radius 3 and height 10 holds about 283 cubic centimeters. What does the matching cone hold?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "About 94 cubic centimeters, one-third of 283.",
+    "mood": "joy",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Pyramid example",
+     "lines": [
+      "Base: 6 m x 6 m = 36 square meters",
+      "Height: 10 m",
+      "V = (1/3)(36)(10) = 120 cubic meters"
+     ]
+    }
+   },
+   {
+    "say": "Always cube your units. Volume is three-dimensional.",
+    "mood": "stern"
+   },
+   {
+    "say": "So, the cup or the cone? The cup gives you three times the ice cream.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the volume of a cone with radius 3 and height 4? (Use pi)",
+    "c": [
+     "12 pi",
+     "36 pi",
+     "9 pi",
+     "4 pi"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A pyramid and a prism have the same base and height. How do their volumes compare?",
+    "c": [
+     "Equal",
+     "Pyramid is half",
+     "Pyramid is one-third",
+     "Pyramid is double"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is the volume formula for a sphere?",
+    "c": [
+     "4 pi r^2",
+     "(4/3) pi r^3",
+     "pi r^2 h",
+     "(1/3) pi r^2 h"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Volume is measured in which units?",
+    "c": [
+     "Linear",
+     "Square",
+     "Cubic",
+     "Degrees"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g10-ela-q4-l1",
+  "subject": "ela",
+  "title": "Synthesis: weaving sources into one argument",
+  "blurb": "Combine several sources around your own ideas instead of summarizing one at a time.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-ela-q4",
+  "standards": [
+   "W.9-10.7–9"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "English II (World literature)",
+  "intro": "Welcome, researchers. A weak research essay marches through sources one by one. A strong one puts sources in conversation. Today we learn synthesis, the skill that makes research sound like your own thinking.",
+  "points": [
+   "Synthesis combines ideas from several sources to support a point of your own",
+   "Organize paragraphs by idea, not by source",
+   "Show how sources agree, disagree or build on each other",
+   "Use signal phrases to introduce evidence and commentary to explain it",
+   "Your voice should lead; sources support your claims"
+  ],
+  "examples": [
+   "Summary: 'Source A says... Source B says...' Synthesis: 'While Smith argues phones distract students, Lee's study shows structured use improves notes, suggesting the issue is how phones are used.'",
+   "Signal phrase: 'According to the National Oceanic and Atmospheric Administration...'",
+   "Commentary: 'This matters because it shows the problem is growing faster than predicted.'"
+  ],
+  "wrap": "Lead with your idea, bring in sources that agree and disagree, and explain how they fit together.",
+  "homework": "Take three sources on one topic. Write one paragraph that synthesizes them around a single claim, using at least two signal phrases and correct in-text citations.",
+  "glossary": {
+   "synthesis": "Combining ideas from several sources to support your own point.",
+   "signal phrase": "Words that introduce a source, such as 'According to...'.",
+   "commentary": "Your explanation of what evidence means.",
+   "in-text citation": "A short reference in the essay pointing to a source.",
+   "works cited": "The list of sources at the end of an MLA paper.",
+   "bias": "A one-sided view that can distort information."
+  },
+  "whys": [
+   "Synthesis shows understanding, not just copying.",
+   "Organizing by idea keeps the essay focused on your argument.",
+   "Showing disagreement makes your argument more honest and more convincing."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imagine three friends each tell you about a movie. Would you repeat them one by one, or combine what they said?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "You would combine them: two loved it, one found it slow. That is synthesis.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Summary vs. synthesis",
+     "lines": [
+      "Summary: one source at a time",
+      "Synthesis: sources in conversation",
+      "Organize by idea, not by source"
+     ]
+    }
+   },
+   {
+    "say": "Look at this sentence: 'While Smith argues phones distract students, Lee shows structured use helps.' What is it doing?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Putting two sources side by side and drawing a conclusion. That is the move.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Build a synthesis paragraph",
+     "lines": [
+      "Your claim",
+      "Source 1 + signal phrase",
+      "Source 2: agrees, disagrees or adds",
+      "Your commentary: what it all means"
+     ]
+    }
+   },
+   {
+    "say": "Your voice opens and closes the paragraph. The sources are the support beams, not the building.",
+    "mood": "smile"
+   },
+   {
+    "say": "Do that, and your essay reads like a conversation you are leading.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is synthesis?",
+    "c": [
+     "Summarizing one source",
+     "Combining several sources to support your own point",
+     "Copying quotations",
+     "Listing sources"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A research essay should be organized by what?",
+    "c": [
+     "Source",
+     "Idea",
+     "Page number",
+     "Date published"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a signal phrase?",
+    "c": [
+     "In conclusion",
+     "According to the CDC,",
+     "First of all",
+     "The end"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-science-q4-l1",
+  "subject": "science",
+  "title": "Half-life and radioactive decay",
+  "blurb": "How unstable nuclei break down at a steady, predictable rate.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-science-q4",
+  "standards": [
+   "HS-PS1-8",
+   "HS-PS3-1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Chemistry",
+  "intro": "Welcome, chemists. Scientists can tell that a mammoth bone is about 20,000 years old without any calendar. The secret is radioactive decay and half-life. Let's find out how.",
+  "points": [
+   "Unstable nuclei release particles or energy to become more stable: this is radioactive decay",
+   "Alpha decay emits a helium nucleus; beta decay emits an electron; gamma decay emits high-energy light",
+   "Half-life is the time it takes for half of a radioactive sample to decay",
+   "After n half-lives, the fraction remaining is (1/2)^n",
+   "Carbon-14 has a half-life of about 5,730 years, which makes it useful for dating once-living things"
+  ],
+  "examples": [
+   "A 100 g sample with a half-life of 10 days: 50 g after 10 days, 25 g after 20 days, 12.5 g after 30 days.",
+   "A bone with one-fourth of its original carbon-14 is about 2 half-lives old, roughly 11,460 years.",
+   "Iodine-131, with a half-life of about 8 days, is used in medicine because it decays quickly."
+  ],
+  "wrap": "Each half-life cuts the sample in half; count the half-lives to find what is left or how old something is.",
+  "homework": "A 240 g sample has a half-life of 3 hours. Make a table of mass remaining every 3 hours for 15 hours. Then find how many half-lives have passed when 15 g remain.",
+  "glossary": {
+   "radioactive decay": "The breakdown of an unstable nucleus, releasing radiation.",
+   "half-life": "The time for half of a radioactive sample to decay.",
+   "alpha particle": "A helium nucleus: 2 protons and 2 neutrons.",
+   "beta particle": "A high-speed electron from a nucleus.",
+   "gamma ray": "High-energy electromagnetic radiation.",
+   "isotope": "An atom of an element with a different number of neutrons."
+  },
+  "whys": [
+   "Half-life is steady because each nucleus has the same chance of decaying in a given time.",
+   "Carbon dating works because living things stop taking in carbon-14 when they die.",
+   "Short half-lives suit medicine, while long ones matter for nuclear waste storage."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How could a scientist know a fossil bone is 20,000 years old?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Radioactive decay is a natural clock that never stops ticking.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Types of decay",
+     "lines": [
+      "Alpha: helium nucleus, stopped by paper",
+      "Beta: electron, stopped by aluminum",
+      "Gamma: energy, needs thick lead or concrete"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Half-life example",
+     "lines": [
+      "Start: 100 g, half-life 10 days",
+      "10 days: 50 g",
+      "20 days: 25 g",
+      "30 days: 12.5 g"
+     ]
+    }
+   },
+   {
+    "say": "After three half-lives, what fraction of the sample is left?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "One-eighth. One-half times one-half times one-half.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Carbon-14's half-life is about 5,730 years, so a bone with one-fourth of its carbon-14 is about 11,460 years old.",
+    "mood": "smile"
+   },
+   {
+    "say": "Note: the sample never truly hits zero; it just keeps halving.",
+    "mood": "thinking"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A sample has a half-life of 5 years. What fraction remains after 15 years?",
+    "c": [
+     "1/2",
+     "1/4",
+     "1/8",
+     "1/16"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which radiation is a helium nucleus?",
+    "c": [
+     "Alpha",
+     "Beta",
+     "Gamma",
+     "X-ray"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why is carbon-14 useful for dating?",
+    "c": [
+     "It never decays",
+     "Living things stop taking it in when they die",
+     "It is in rocks only",
+     "It has a 1-day half-life"
+    ],
+    "a": 1
+   },
+   {
+    "q": "80 g of a substance decays to 20 g. How many half-lives passed?",
+    "c": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g10-history-q4-l1",
+  "subject": "history",
+  "title": "The causes of World War I",
+  "blurb": "Militarism, alliances, imperialism and nationalism lit the fuse in 1914.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-history-q4",
+  "standards": [
+   "D2.His.1–17.9-12",
+   "D2.Civ.9-12"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "World History",
+  "intro": "Welcome, historians. In June 1914 one assassination in Sarajevo led to a war that killed about 20 million people. Today we ask how a single spark could set a whole continent on fire.",
+  "points": [
+   "Historians often summarize the long-term causes as MAIN: militarism, alliances, imperialism and nationalism",
+   "Militarism: European powers built huge armies and navies and planned for war",
+   "Alliances: the Triple Entente (France, Russia, Britain) faced the Triple Alliance (Germany, Austria-Hungary, Italy)",
+   "Imperialism and nationalism created rivalries over colonies and pride, especially in the Balkans",
+   "The spark was the assassination of Archduke Franz Ferdinand on June 28, 1914, by Gavrilo Princip"
+  ],
+  "examples": [
+   "Britain and Germany raced to build the most powerful battleships, called dreadnoughts.",
+   "When Austria-Hungary declared war on Serbia, Russia mobilized to defend Serbia, and the alliances pulled in Germany, France and Britain within weeks.",
+   "Serbian nationalists wanted to unite South Slavic peoples, which Austria-Hungary saw as a threat."
+  ],
+  "wrap": "MAIN tensions built for decades, and the archduke's assassination set off a chain of alliances that turned a regional crisis into a world war.",
+  "homework": "Make a cause-and-effect chain from June 28, 1914, to the British declaration of war on August 4, 1914, using at least five links. Then explain which MAIN cause you think mattered most and why.",
+  "glossary": {
+   "militarism": "Glorifying military power and preparing for war.",
+   "alliance": "An agreement between nations to support each other.",
+   "imperialism": "Extending a nation's power over other lands.",
+   "nationalism": "Strong pride in and loyalty to one's nation.",
+   "mobilization": "Preparing an army for war.",
+   "archduke franz ferdinand": "The heir to the Austro-Hungarian throne, assassinated in 1914."
+  },
+  "whys": [
+   "Alliances turned a local conflict into a world war because each nation was pledged to defend others.",
+   "Militarism made war seem acceptable and made plans move faster than diplomacy.",
+   "Nationalism stirred both pride at home and resentment in subject peoples."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Have you ever seen one small argument pull a whole group of friends into a fight? Europe in 1914 was like that, but deadly.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "MAIN causes",
+     "lines": [
+      "Militarism",
+      "Alliances",
+      "Imperialism",
+      "Nationalism"
+     ]
+    }
+   },
+   {
+    "say": "These four built tension for decades, like gas filling a room.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Then came the spark: on June 28, 1914, a Serbian nationalist shot Archduke Franz Ferdinand in Sarajevo.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "The chain reaction",
+     "lines": [
+      "Austria-Hungary declares war on Serbia",
+      "Russia mobilizes to protect Serbia",
+      "Germany declares war on Russia and France",
+      "Germany invades Belgium; Britain declares war"
+     ]
+    }
+   },
+   {
+    "say": "Why did a fight between Austria-Hungary and Serbia drag in Britain?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Alliances and Belgium. Britain had promised to protect Belgium's neutrality, and Germany marched through it.",
+    "mood": "surprised"
+   },
+   {
+    "say": "Which MAIN cause do you think mattered most? Be ready to defend it with evidence.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the M in MAIN stand for?",
+    "c": [
+     "Monarchy",
+     "Militarism",
+     "Migration",
+     "Mercantilism"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Whose assassination sparked World War I?",
+    "c": [
+     "Kaiser Wilhelm II",
+     "Archduke Franz Ferdinand",
+     "Tsar Nicholas II",
+     "Otto von Bismarck"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which countries formed the Triple Entente?",
+    "c": [
+     "Germany, Austria-Hungary, Italy",
+     "France, Russia, Britain",
+     "Britain, the United States, Japan",
+     "Serbia, Russia, Germany"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Germany's invasion of which country brought Britain into the war?",
+    "c": [
+     "Spain",
+     "Belgium",
+     "Norway",
+     "Greece"
+    ],
+    "a": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,3168 @@
+{
+ "title": "Homoleen K-12 Core Curriculum",
+ "standards": {
+  "math": "Common Core State Standards",
+  "ela": "Common Core State Standards",
+  "science": "Next Generation Science Standards (NGSS)",
+  "history": "C3 Framework for Social Studies"
+ },
+ "year": {
+  "weeks": 36,
+  "quarters": 4,
+  "teachWeeksPerQuarter": 8,
+  "reviewWeek": 9,
+  "note": "Week 1 is the diagnostic week; weeks 9, 18 and 27 are review, reteach and benchmark; week 36 is the end-of-year assessment."
+ },
+ "masteryBar": 0.8,
+ "lessonsPerUnit": {
+  "classDays": 40,
+  "lessons": 36,
+  "checkpointDays": [
+   "week 1 day 1: pre-check",
+   "week 4 day 5: mid-unit check",
+   "week 8 day 4: review",
+   "week 8 day 5: end-of-unit assessment"
+  ]
+ },
+ "checkpoints": [
+  "Pre-check on day 1 of a unit (5-8 questions)",
+  "Exit tickets 2-3 times a week",
+  "Mid-unit check",
+  "End-of-unit assessment at the 80% mastery bar",
+  "Quarterly benchmark in weeks 9, 18 and 27; end-of-year assessment in week 36"
+ ],
+ "fluencyTargets": {
+  "1": 60,
+  "2": 100,
+  "3": 112,
+  "4": 133,
+  "5": 146,
+  "6": 146
+ },
+ "grades": [
+  {
+   "grade": "K",
+   "band": "K-2",
+   "file": "curriculum/grades/grade-k.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "counts to 100 by ones and tens, adds and subtracts within 5 fluently, reads CVC words and about 25 sight words, writes a sentence with a drawing.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/gk-math.json",
+    "ela": "curriculum/lessons/daily/gk-ela.json",
+    "science": "curriculum/lessons/daily/gk-science.json",
+    "history": "curriculum/lessons/daily/gk-history.json"
+   },
+   "units": [
+    {
+     "id": "gk-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Counting to 10 and cardinality; naming shapes",
+     "standards": [
+      "K.CC.1–5",
+      "K.G.1–3"
+     ],
+     "lessons": [
+      "gk-math-q1-l1",
+      "seed-g0-math"
+     ]
+    },
+    {
+     "id": "gk-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Concepts of print, letter names and sounds; story read-alouds; drawing and telling",
+     "standards": [
+      "RF.K.1–3",
+      "RL.K.1–3",
+      "W.K.3",
+      "SL.K.1"
+     ],
+     "lessons": [
+      "gk-ela-q1-l1",
+      "seed-g0-english",
+      "campus-k_read_1"
+     ]
+    },
+    {
+     "id": "gk-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Weather and sunlight",
+     "standards": [
+      "K-ESS2-1",
+      "K-PS3-1",
+      "K-PS3-2"
+     ],
+     "lessons": [
+      "gk-science-q1-l1",
+      "seed-k2-science-05",
+      "s0b"
+     ]
+    },
+    {
+     "id": "gk-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Me and my classroom: rules, roles, feelings",
+     "standards": [
+      "D2.Civ.K-2"
+     ],
+     "lessons": [
+      "gk-history-q1-l1",
+      "h0a"
+     ]
+    },
+    {
+     "id": "gk-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Comparing numbers, counting to 20; adding and subtracting within 5",
+     "standards": [
+      "K.CC.6–7",
+      "K.OA.1–2"
+     ],
+     "lessons": [
+      "gk-math-q2-l1",
+      "m0a"
+     ]
+    },
+    {
+     "id": "gk-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Rhyming, blending, CVC words; informational read-alouds; opinion by drawing and writing",
+     "standards": [
+      "RF.K.2–3",
+      "RI.K.1–4",
+      "W.K.1"
+     ],
+     "lessons": [
+      "gk-ela-q2-l1",
+      "campus-k_read_2",
+      "e0a",
+      "seed-k2-english-03"
+     ]
+    },
+    {
+     "id": "gk-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Pushes and pulls",
+     "standards": [
+      "K-PS2-1",
+      "K-PS2-2"
+     ],
+     "lessons": [
+      "gk-science-q2-l1"
+     ]
+    },
+    {
+     "id": "gk-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Families and traditions",
+     "standards": [
+      "D2.His.K-2"
+     ],
+     "lessons": [
+      "gk-history-q2-l1",
+      "seed-g0-history"
+     ]
+    },
+    {
+     "id": "gk-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Adding and subtracting within 10, breaking numbers apart; teen numbers",
+     "standards": [
+      "K.OA.3–5",
+      "K.NBT.1"
+     ],
+     "lessons": [
+      "gk-math-q3-l1"
+     ]
+    },
+    {
+     "id": "gk-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Decodable books, sight words; story elements; informative writing",
+     "standards": [
+      "RF.K.3–4",
+      "RL.K.3",
+      "RL.K.9",
+      "W.K.2"
+     ],
+     "lessons": [
+      "gk-ela-q3-l1",
+      "campus-k_read_3"
+     ]
+    },
+    {
+     "id": "gk-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "What living things need",
+     "standards": [
+      "K-LS1-1",
+      "K-ESS2-2",
+      "K-ESS3-1"
+     ],
+     "lessons": [
+      "gk-science-q3-l1",
+      "seed-k2-science-06",
+      "s0a"
+     ]
+    },
+    {
+     "id": "gk-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Maps of my school and neighborhood",
+     "standards": [
+      "D2.Geo.K-2"
+     ],
+     "lessons": [
+      "gk-history-q3-l1",
+      "seed-g0-geography",
+      "h0b"
+     ]
+    },
+    {
+     "id": "gk-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Measuring and sorting; counting to 100; 2D and 3D shapes",
+     "standards": [
+      "K.MD.1–3",
+      "K.CC.1",
+      "K.G.4–6"
+     ],
+     "lessons": [
+      "gk-math-q4-l1",
+      "m0b",
+      "seed-k2-math-01"
+     ]
+    },
+    {
+     "id": "gk-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Reading with purpose; shared research; narrative",
+     "standards": [
+      "RF.K.4",
+      "W.K.7",
+      "W.K.3"
+     ],
+     "lessons": [
+      "gk-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "gk-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "People and the environment, severe weather",
+     "standards": [
+      "K-ESS3-2",
+      "K-ESS3-3"
+     ],
+     "lessons": [
+      "gk-science-q4-l1"
+     ]
+    },
+    {
+     "id": "gk-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Needs, wants and jobs",
+     "standards": [
+      "D2.Eco.K-2"
+     ],
+     "lessons": [
+      "gk-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "1",
+   "band": "K-2",
+   "file": "curriculum/grades/grade-1.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "adds and subtracts within 10 fluently, understands tens and ones, reads grade 1 text at about 60 words a minute, writes three linked sentences.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g1-math.json",
+    "ela": "curriculum/lessons/daily/g1-ela.json",
+    "science": "curriculum/lessons/daily/g1-science.json",
+    "history": "curriculum/lessons/daily/g1-history.json"
+   },
+   "units": [
+    {
+     "id": "g1-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Adding and subtracting within 20, strategies",
+     "standards": [
+      "1.OA.1–6"
+     ],
+     "lessons": [
+      "g1-math-q1-l1",
+      "seed-k2-math-02",
+      "campus-e_math_2"
+     ]
+    },
+    {
+     "id": "g1-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Short vowels, blends, digraphs; retelling stories; narrative",
+     "standards": [
+      "RF.1.2–3",
+      "RL.1.1–3",
+      "W.1.3"
+     ],
+     "lessons": [
+      "g1-ela-q1-l1",
+      "seed-k2-english-04",
+      "e0b"
+     ]
+    },
+    {
+     "id": "g1-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Light and sound",
+     "standards": [
+      "1-PS4-1 to 1-PS4-4"
+     ],
+     "lessons": [
+      "g1-science-q1-l1",
+      "seed-g0-science"
+     ]
+    },
+    {
+     "id": "g1-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Rules and responsibilities at school and home",
+     "standards": [
+      "D2.Civ.K-2"
+     ],
+     "lessons": [
+      "g1-history-q1-l1",
+      "seed-g1-history"
+     ]
+    },
+    {
+     "id": "g1-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Place value to 120; equations with unknowns",
+     "standards": [
+      "1.NBT.1–3",
+      "1.OA.7–8"
+     ],
+     "lessons": [
+      "g1-math-q2-l1",
+      "seed-g1-math",
+      "campus-e_math_1"
+     ]
+    },
+    {
+     "id": "g1-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Long vowels and silent e; text features; informative writing",
+     "standards": [
+      "RF.1.3",
+      "RI.1.5–7",
+      "W.1.2"
+     ],
+     "lessons": [
+      "g1-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g1-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Plant and animal parts",
+     "standards": [
+      "1-LS1-1",
+      "1-LS1-2"
+     ],
+     "lessons": [
+      "g1-science-q2-l1",
+      "seed-g1-science"
+     ]
+    },
+    {
+     "id": "g1-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Families then and now",
+     "standards": [
+      "D2.His.K-2"
+     ],
+     "lessons": [
+      "g1-history-q2-l1",
+      "seed-k2-history-07"
+     ]
+    },
+    {
+     "id": "g1-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Adding within 100 with place value; measuring length",
+     "standards": [
+      "1.NBT.4–6",
+      "1.MD.1–2"
+     ],
+     "lessons": [
+      "g1-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g1-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Vowel teams, two-syllable words; comparing two texts; opinion",
+     "standards": [
+      "RF.1.3–4",
+      "RL.1.9",
+      "RI.1.9",
+      "W.1.1"
+     ],
+     "lessons": [
+      "g1-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g1-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Parents and offspring",
+     "standards": [
+      "1-LS3-1"
+     ],
+     "lessons": [
+      "g1-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g1-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Communities and maps",
+     "standards": [
+      "D2.Geo.K-2"
+     ],
+     "lessons": [
+      "g1-history-q3-l1",
+      "seed-g1-geography",
+      "seed-k2-geography-09"
+     ]
+    },
+    {
+     "id": "g1-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Time and data; shapes, halves and fourths",
+     "standards": [
+      "1.MD.3–4",
+      "1.G.1–3"
+     ],
+     "lessons": [
+      "g1-math-q4-l1",
+      "campus-e_math_3"
+     ]
+    },
+    {
+     "id": "g1-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Fluency; shared research",
+     "standards": [
+      "RF.1.4",
+      "W.1.7"
+     ],
+     "lessons": [
+      "g1-ela-q4-l1",
+      "seed-g1-english"
+     ]
+    },
+    {
+     "id": "g1-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Patterns in the sky: sun, moon, stars, daylight",
+     "standards": [
+      "1-ESS1-1",
+      "1-ESS1-2"
+     ],
+     "lessons": [
+      "g1-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g1-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Goods, services and saving",
+     "standards": [
+      "D2.Eco.K-2"
+     ],
+     "lessons": [
+      "g1-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "2",
+   "band": "K-2",
+   "file": "curriculum/grades/grade-2.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "adds and subtracts within 20 mentally and within 100 fluently, reads at about 100 words a minute, writes a paragraph with a topic sentence.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g2-math.json",
+    "ela": "curriculum/lessons/daily/g2-ela.json",
+    "science": "curriculum/lessons/daily/g2-science.json",
+    "history": "curriculum/lessons/daily/g2-history.json"
+   },
+   "units": [
+    {
+     "id": "g2-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Fluency within 20; adding and subtracting within 100",
+     "standards": [
+      "2.OA.1–2",
+      "2.NBT.5"
+     ],
+     "lessons": [
+      "g2-math-q1-l1",
+      "seed-g2-math"
+     ]
+    },
+    {
+     "id": "g2-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Decoding longer words; how characters respond; narrative",
+     "standards": [
+      "RF.2.3",
+      "RL.2.3",
+      "W.2.3"
+     ],
+     "lessons": [
+      "g2-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g2-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Properties of materials",
+     "standards": [
+      "2-PS1-1 to 2-PS1-4"
+     ],
+     "lessons": [
+      "g2-science-q1-l1",
+      "seed-g2-science"
+     ]
+    },
+    {
+     "id": "g2-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Citizenship and community helpers",
+     "standards": [
+      "D2.Civ.K-2"
+     ],
+     "lessons": [
+      "g2-history-q1-l1",
+      "seed-k2-history-08"
+     ]
+    },
+    {
+     "id": "g2-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Place value to 1,000; adding and subtracting within 1,000",
+     "standards": [
+      "2.NBT.1–4",
+      "2.NBT.7–9"
+     ],
+     "lessons": [
+      "g2-math-q2-l1"
+     ]
+    },
+    {
+     "id": "g2-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Main topic and key details; informative writing",
+     "standards": [
+      "RI.2.1–2",
+      "W.2.2"
+     ],
+     "lessons": [
+      "g2-ela-q2-l1",
+      "seed-g2-english"
+     ]
+    },
+    {
+     "id": "g2-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Plants, animals and habitats",
+     "standards": [
+      "2-LS2-1",
+      "2-LS2-2",
+      "2-LS4-1"
+     ],
+     "lessons": [
+      "g2-science-q2-l1"
+     ]
+    },
+    {
+     "id": "g2-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Landforms, maps and globes",
+     "standards": [
+      "D2.Geo.K-2"
+     ],
+     "lessons": [
+      "g2-history-q2-l1",
+      "seed-k2-geography-10",
+      "seed-g2-geography"
+     ]
+    },
+    {
+     "id": "g2-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Measurement and money; picture and bar graphs",
+     "standards": [
+      "2.MD.1–8",
+      "2.MD.9–10"
+     ],
+     "lessons": [
+      "g2-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g2-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Fables and folktales, central message; opinion",
+     "standards": [
+      "RL.2.2",
+      "RL.2.9",
+      "W.2.1"
+     ],
+     "lessons": [
+      "g2-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g2-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Earth's changing land",
+     "standards": [
+      "2-ESS1-1",
+      "2-ESS2-1 to 2-ESS2-3"
+     ],
+     "lessons": [
+      "g2-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g2-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Our community past and present",
+     "standards": [
+      "D2.His.K-2"
+     ],
+     "lessons": [
+      "g2-history-q3-l1",
+      "seed-g2-history"
+     ]
+    },
+    {
+     "id": "g2-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Equal groups and arrays; shapes and fractions",
+     "standards": [
+      "2.OA.3–4",
+      "2.G.1–3"
+     ],
+     "lessons": [
+      "g2-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g2-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research project; poetry",
+     "standards": [
+      "W.2.7–8",
+      "RL.2.4"
+     ],
+     "lessons": [
+      "g2-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g2-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Engineering design challenge",
+     "standards": [
+      "K-2-ETS1-1 to K-2-ETS1-3"
+     ],
+     "lessons": [
+      "g2-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g2-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Producers, consumers and trade",
+     "standards": [
+      "D2.Eco.K-2"
+     ],
+     "lessons": [
+      "g2-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "3",
+   "band": "3-5",
+   "file": "curriculum/grades/grade-3.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "knows multiplication facts to 10 x 10, places fractions on a number line, reads at about 112 words a minute, writes a multi-paragraph piece.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g3-math.json",
+    "ela": "curriculum/lessons/daily/g3-ela.json",
+    "science": "curriculum/lessons/daily/g3-science.json",
+    "history": "curriculum/lessons/daily/g3-history.json"
+   },
+   "units": [
+    {
+     "id": "g3-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Meaning of multiplication and division; rounding, adding and subtracting within 1,000",
+     "standards": [
+      "3.OA.1–4",
+      "3.NBT.1–2"
+     ],
+     "lessons": [
+      "g3-math-q1-l1",
+      "seed-35-math-13",
+      "seed-g3-math",
+      "m1b"
+     ]
+    },
+    {
+     "id": "g3-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Character traits and motives; narrative",
+     "standards": [
+      "RL.3.1–3",
+      "W.3.3"
+     ],
+     "lessons": [
+      "g3-ela-q1-l1",
+      "seed-g3-english"
+     ]
+    },
+    {
+     "id": "g3-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Forces, motion and magnets",
+     "standards": [
+      "3-PS2-1 to 3-PS2-4"
+     ],
+     "lessons": [
+      "g3-science-q1-l1",
+      "seed-g3-science"
+     ]
+    },
+    {
+     "id": "g3-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Local government and services",
+     "standards": [
+      "D2.Civ.3-5"
+     ],
+     "lessons": [
+      "g3-history-q1-l1"
+     ]
+    },
+    {
+     "id": "g3-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Multiplication facts and properties; area",
+     "standards": [
+      "3.OA.5–7",
+      "3.MD.5–7"
+     ],
+     "lessons": [
+      "g3-math-q2-l1",
+      "m1a"
+     ]
+    },
+    {
+     "id": "g3-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Main idea and text structure; informative writing",
+     "standards": [
+      "RI.3.2",
+      "RI.3.8",
+      "W.3.2"
+     ],
+     "lessons": [
+      "g3-ela-q2-l1",
+      "seed-35-english-15",
+      "e1b",
+      "seed-35-english-16"
+     ]
+    },
+    {
+     "id": "g3-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Life cycles and traits",
+     "standards": [
+      "3-LS1-1",
+      "3-LS3-1",
+      "3-LS3-2"
+     ],
+     "lessons": [
+      "g3-science-q2-l1",
+      "campus-e_sci_1",
+      "s1a"
+     ]
+    },
+    {
+     "id": "g3-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Geography of the United States: regions and states",
+     "standards": [
+      "D2.Geo.3-5"
+     ],
+     "lessons": [
+      "g3-history-q2-l1",
+      "seed-35-geography-21",
+      "campus-e_ss_1",
+      "seed-g3-geography",
+      "h1a"
+     ]
+    },
+    {
+     "id": "g3-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Fractions on a number line, equivalent fractions; two-step word problems",
+     "standards": [
+      "3.NF.1–3",
+      "3.OA.8–9"
+     ],
+     "lessons": [
+      "g3-math-q3-l1",
+      "seed-35-math-14"
+     ]
+    },
+    {
+     "id": "g3-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Point of view, comparing texts; opinion",
+     "standards": [
+      "RL.3.6",
+      "RL.3.9",
+      "W.3.1"
+     ],
+     "lessons": [
+      "g3-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g3-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Environments, survival and fossils",
+     "standards": [
+      "3-LS2-1",
+      "3-LS4-1 to 3-LS4-4"
+     ],
+     "lessons": [
+      "g3-science-q3-l1",
+      "campus-e_sci_3"
+     ]
+    },
+    {
+     "id": "g3-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "First peoples and early settlement across America",
+     "standards": [
+      "D2.His.3-5"
+     ],
+     "lessons": [
+      "g3-history-q3-l1",
+      "seed-g3-history"
+     ]
+    },
+    {
+     "id": "g3-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Time, measurement and data; perimeter and shapes",
+     "standards": [
+      "3.MD.1–4",
+      "3.MD.8",
+      "3.G.1–2"
+     ],
+     "lessons": [
+      "g3-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g3-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research and presenting",
+     "standards": [
+      "W.3.7",
+      "SL.3.4"
+     ],
+     "lessons": [
+      "g3-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g3-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Weather, climate and hazards",
+     "standards": [
+      "3-ESS2-1",
+      "3-ESS2-2",
+      "3-ESS3-1"
+     ],
+     "lessons": [
+      "g3-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g3-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Economies and resources across the states",
+     "standards": [
+      "D2.Eco.3-5"
+     ],
+     "lessons": [
+      "g3-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "4",
+   "band": "3-5",
+   "file": "curriculum/grades/grade-4.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "multiplies multi-digit numbers, works with equivalent fractions and tenths and hundredths, reads at about 133 words a minute, writes an opinion piece with evidence.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g4-math.json",
+    "ela": "curriculum/lessons/daily/g4-ela.json",
+    "science": "curriculum/lessons/daily/g4-science.json",
+    "history": "curriculum/lessons/daily/g4-history.json"
+   },
+   "units": [
+    {
+     "id": "g4-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Place value to 1,000,000; multi-digit adding and subtracting",
+     "standards": [
+      "4.NBT.1–4"
+     ],
+     "lessons": [
+      "g4-math-q1-l1"
+     ]
+    },
+    {
+     "id": "g4-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Theme and summary; narrative",
+     "standards": [
+      "RL.4.2",
+      "W.4.3"
+     ],
+     "lessons": [
+      "g4-ela-q1-l1",
+      "seed-g4-english",
+      "theme"
+     ]
+    },
+    {
+     "id": "g4-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Energy, speed and collisions",
+     "standards": [
+      "4-PS3-1 to 4-PS3-4"
+     ],
+     "lessons": [
+      "g4-science-q1-l1",
+      "seed-g4-science"
+     ]
+    },
+    {
+     "id": "g4-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "The states I: land and first peoples",
+     "standards": [
+      "D2.Geo.3-5",
+      "D2.His.3-5"
+     ],
+     "lessons": [
+      "g4-history-q1-l1"
+     ]
+    },
+    {
+     "id": "g4-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Multi-digit multiplication and division",
+     "standards": [
+      "4.NBT.5–6",
+      "4.OA.1–3"
+     ],
+     "lessons": [
+      "g4-math-q2-l1",
+      "seed-g4-math"
+     ]
+    },
+    {
+     "id": "g4-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Text structures, firsthand and secondhand accounts; informative writing",
+     "standards": [
+      "RI.4.5–6",
+      "W.4.2"
+     ],
+     "lessons": [
+      "g4-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g4-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Waves and sending information",
+     "standards": [
+      "4-PS4-1",
+      "4-PS4-3"
+     ],
+     "lessons": [
+      "g4-science-q2-l1"
+     ]
+    },
+    {
+     "id": "g4-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "The states II: colonies to statehood",
+     "standards": [],
+     "lessons": [
+      "g4-history-q2-l1",
+      "campus-e_ss_2"
+     ]
+    },
+    {
+     "id": "g4-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Equivalent fractions, adding and subtracting fractions, multiplying by a whole number; decimals",
+     "standards": [
+      "4.NF.1–4",
+      "4.NF.5–7"
+     ],
+     "lessons": [
+      "g4-math-q3-l1",
+      "fractions"
+     ]
+    },
+    {
+     "id": "g4-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Opinion with reasons and evidence; themes across cultures",
+     "standards": [
+      "W.4.1",
+      "RL.4.9"
+     ],
+     "lessons": [
+      "g4-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g4-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Body structures and senses",
+     "standards": [
+      "4-PS4-2",
+      "4-LS1-1",
+      "4-LS1-2"
+     ],
+     "lessons": [
+      "g4-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g4-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "State governments and taking part",
+     "standards": [
+      "D2.Civ.3-5"
+     ],
+     "lessons": [
+      "g4-history-q3-l1",
+      "campus-e_ss_3"
+     ]
+    },
+    {
+     "id": "g4-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Converting measurements; angles and lines",
+     "standards": [
+      "4.MD.1–3",
+      "4.MD.5–7",
+      "4.G.1–3"
+     ],
+     "lessons": [
+      "g4-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g4-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research; drama and poetry",
+     "standards": [
+      "W.4.7–9",
+      "RL.4.5"
+     ],
+     "lessons": [
+      "g4-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g4-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Rocks, landforms and natural hazards",
+     "standards": [
+      "4-ESS1-1",
+      "4-ESS2-1",
+      "4-ESS2-2",
+      "4-ESS3-1",
+      "4-ESS3-2"
+     ],
+     "lessons": [
+      "g4-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g4-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "State economies past and present",
+     "standards": [
+      "D2.Eco.3-5"
+     ],
+     "lessons": [
+      "g4-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "5",
+   "band": "3-5",
+   "file": "curriculum/grades/grade-5.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science",
+    "history": "Social studies"
+   },
+   "endOfYear": "fluent with all four operations on fractions and decimals, reads at about 146 words a minute, writes an argument citing two sources.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g5-math.json",
+    "ela": "curriculum/lessons/daily/g5-ela.json",
+    "science": "curriculum/lessons/daily/g5-science.json",
+    "history": "curriculum/lessons/daily/g5-history.json"
+   },
+   "units": [
+    {
+     "id": "g5-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Decimal place value, powers of 10; multi-digit multiplication and division",
+     "standards": [
+      "5.NBT.1–4",
+      "5.NBT.5–6"
+     ],
+     "lessons": [
+      "g5-math-q1-l1"
+     ]
+    },
+    {
+     "id": "g5-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Comparing characters, theme; narrative",
+     "standards": [
+      "RL.5.2–3",
+      "W.5.3"
+     ],
+     "lessons": [
+      "g5-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g5-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Properties of matter",
+     "standards": [
+      "5-PS1-1 to 5-PS1-4"
+     ],
+     "lessons": [
+      "g5-science-q1-l1",
+      "campus-e_sci_2",
+      "seed-g5-science",
+      "s1b"
+     ]
+    },
+    {
+     "id": "g5-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "First Americans and exploration",
+     "standards": [
+      "D2.His.3-5"
+     ],
+     "lessons": [
+      "g5-history-q1-l1",
+      "h1b"
+     ]
+    },
+    {
+     "id": "g5-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Decimal operations; adding and subtracting fractions with unlike denominators",
+     "standards": [
+      "5.NBT.7",
+      "5.NF.1–2"
+     ],
+     "lessons": [
+      "g5-math-q2-l1",
+      "seed-g5-math"
+     ]
+    },
+    {
+     "id": "g5-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Several accounts of one event; informative writing",
+     "standards": [
+      "RI.5.6",
+      "W.5.2"
+     ],
+     "lessons": [
+      "g5-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g5-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Food, energy and ecosystems",
+     "standards": [
+      "5-PS3-1",
+      "5-LS1-1",
+      "5-LS2-1"
+     ],
+     "lessons": [
+      "g5-science-q2-l1",
+      "seed-35-science-18"
+     ]
+    },
+    {
+     "id": "g5-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Colonial America",
+     "standards": [
+      "D2.His.3-5",
+      "D2.Geo.3-5"
+     ],
+     "lessons": [
+      "g5-history-q2-l1",
+      "seed-35-history-20"
+     ]
+    },
+    {
+     "id": "g5-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Multiplying and dividing fractions; volume",
+     "standards": [
+      "5.NF.3–7",
+      "5.MD.3–5"
+     ],
+     "lessons": [
+      "g5-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g5-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Argument from evidence",
+     "standards": [
+      "RI.5.8",
+      "W.5.1"
+     ],
+     "lessons": [
+      "g5-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g5-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Earth's systems and water",
+     "standards": [
+      "5-ESS2-1",
+      "5-ESS2-2",
+      "5-ESS3-1"
+     ],
+     "lessons": [
+      "g5-science-q3-l1",
+      "seed-35-science-17"
+     ]
+    },
+    {
+     "id": "g5-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "The American Revolution and founding documents",
+     "standards": [
+      "D2.Civ.3-5",
+      "D2.His.3-5"
+     ],
+     "lessons": [
+      "g5-history-q3-l1",
+      "seed-g5-history"
+     ]
+    },
+    {
+     "id": "g5-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Coordinate plane and patterns; classifying shapes; unit conversion",
+     "standards": [
+      "5.G.1–2",
+      "5.OA.1–3",
+      "5.G.3–4",
+      "5.MD.1–2"
+     ],
+     "lessons": [
+      "g5-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g5-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research across sources; poetry",
+     "standards": [
+      "W.5.7–9",
+      "RL.5.4"
+     ],
+     "lessons": [
+      "g5-ela-q4-l1",
+      "seed-g5-english"
+     ]
+    },
+    {
+     "id": "g5-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Sun, stars, shadows and gravity",
+     "standards": [
+      "5-PS2-1",
+      "5-ESS1-1",
+      "5-ESS1-2"
+     ],
+     "lessons": [
+      "g5-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g5-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "The Constitution and a growing nation to 1850",
+     "standards": [
+      "D2.Civ.3-5",
+      "D2.Eco.3-5"
+     ],
+     "lessons": [
+      "g5-history-q4-l1",
+      "seed-g4-history",
+      "seed-35-geography-22",
+      "seed-g4-geography",
+      "seed-g5-geography"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "6",
+   "band": "6-8",
+   "file": "curriculum/grades/grade-6.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science (Earth and space)",
+    "history": "Social studies (Ancient world)"
+   },
+   "endOfYear": "reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g6-math.json",
+    "ela": "curriculum/lessons/daily/g6-ela.json",
+    "science": "curriculum/lessons/daily/g6-science.json",
+    "history": "curriculum/lessons/daily/g6-history.json"
+   },
+   "units": [
+    {
+     "id": "g6-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Ratios and rates",
+     "standards": [
+      "6.RP.1–3"
+     ],
+     "lessons": [
+      "g6-math-q1-l1",
+      "seed-68-math-25",
+      "campus-m_math_1"
+     ]
+    },
+    {
+     "id": "g6-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Plot and character; narrative",
+     "standards": [
+      "RL.6.1–3",
+      "W.6.3"
+     ],
+     "lessons": [
+      "g6-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g6-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Earth, sun, moon and gravity",
+     "standards": [
+      "MS-ESS1-1 to MS-ESS1-3"
+     ],
+     "lessons": [
+      "g6-science-q1-l1",
+      "campus-m_sci_1"
+     ]
+    },
+    {
+     "id": "g6-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Geography skills and early humans",
+     "standards": [
+      "D2.Geo.6-8"
+     ],
+     "lessons": [
+      "g6-history-q1-l1",
+      "seed-68-geography-33",
+      "seed-68-geography-34"
+     ]
+    },
+    {
+     "id": "g6-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Dividing fractions, decimals; negative numbers and the coordinate plane",
+     "standards": [
+      "6.NS.1–4",
+      "6.NS.5–8"
+     ],
+     "lessons": [
+      "g6-math-q2-l1",
+      "campus-m_math_2"
+     ]
+    },
+    {
+     "id": "g6-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Central idea and structure; informative writing",
+     "standards": [
+      "RI.6.2",
+      "RI.6.5",
+      "W.6.2"
+     ],
+     "lessons": [
+      "g6-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g6-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Weather and climate",
+     "standards": [
+      "MS-ESS2-4 to MS-ESS2-6",
+      "MS-ESS3-5"
+     ],
+     "lessons": [
+      "g6-science-q2-l1",
+      "campus-m_sci_3"
+     ]
+    },
+    {
+     "id": "g6-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Mesopotamia, Egypt and Kush",
+     "standards": [
+      "D2.His.6-8"
+     ],
+     "lessons": [
+      "g6-history-q2-l1",
+      "seed-68-history-32",
+      "h2a"
+     ]
+    },
+    {
+     "id": "g6-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Expressions and equations",
+     "standards": [
+      "6.EE.1–9"
+     ],
+     "lessons": [
+      "g6-math-q3-l1",
+      "campus-m_math_3",
+      "m2b"
+     ]
+    },
+    {
+     "id": "g6-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Claims and evidence",
+     "standards": [
+      "RI.6.8",
+      "W.6.1"
+     ],
+     "lessons": [
+      "g6-ela-q3-l1",
+      "seed-68-english-27",
+      "e2b"
+     ]
+    },
+    {
+     "id": "g6-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Rocks, plate tectonics and Earth's history",
+     "standards": [
+      "MS-ESS1-4",
+      "MS-ESS2-1 to MS-ESS2-3"
+     ],
+     "lessons": [
+      "g6-science-q3-l1",
+      "seed-68-science-30"
+     ]
+    },
+    {
+     "id": "g6-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "India, China and Greece",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Civ.6-8"
+     ],
+     "lessons": [
+      "g6-history-q3-l1",
+      "seed-g6-history"
+     ]
+    },
+    {
+     "id": "g6-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Area, surface area and volume; statistics",
+     "standards": [
+      "6.G.1–4",
+      "6.SP.1–5"
+     ],
+     "lessons": [
+      "g6-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g6-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research and multimedia; poetry and drama",
+     "standards": [
+      "W.6.7–8",
+      "SL.6.5"
+     ],
+     "lessons": [
+      "g6-ela-q4-l1",
+      "seed-g6-english",
+      "campus-m_ela_3"
+     ]
+    },
+    {
+     "id": "g6-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Resources, human impact and engineering",
+     "standards": [
+      "MS-ESS3-1 to MS-ESS3-4",
+      "MS-ETS1-1 to MS-ETS1-4"
+     ],
+     "lessons": [
+      "g6-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g6-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Rome and the spread of ideas",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Eco.6-8"
+     ],
+     "lessons": [
+      "g6-history-q4-l1",
+      "seed-g6-geography"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "7",
+   "band": "6-8",
+   "file": "curriculum/grades/grade-7.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science (Life science)",
+    "history": "Social studies (Medieval to early modern world)"
+   },
+   "endOfYear": "solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g7-math.json",
+    "ela": "curriculum/lessons/daily/g7-ela.json",
+    "science": "curriculum/lessons/daily/g7-science.json",
+    "history": "curriculum/lessons/daily/g7-history.json"
+   },
+   "units": [
+    {
+     "id": "g7-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Operations with positive and negative numbers",
+     "standards": [
+      "7.NS.1–3"
+     ],
+     "lessons": [
+      "g7-math-q1-l1",
+      "seed-g6-math"
+     ]
+    },
+    {
+     "id": "g7-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Theme and character development; narrative",
+     "standards": [
+      "RL.7.2–3",
+      "W.7.3"
+     ],
+     "lessons": [
+      "g7-ela-q1-l1",
+      "seed-g7-english",
+      "campus-m_ela_1"
+     ]
+    },
+    {
+     "id": "g7-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Cells and body systems",
+     "standards": [
+      "MS-LS1-1 to MS-LS1-3"
+     ],
+     "lessons": [
+      "g7-science-q1-l1",
+      "seed-g6-science",
+      "campus-m_sci_2"
+     ]
+    },
+    {
+     "id": "g7-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Fall of Rome, the Byzantine and Islamic worlds",
+     "standards": [
+      "D2.His.6-8"
+     ],
+     "lessons": [
+      "g7-history-q1-l1"
+     ]
+    },
+    {
+     "id": "g7-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Expressions, equations and inequalities",
+     "standards": [
+      "7.EE.1–4"
+     ],
+     "lessons": [
+      "g7-math-q2-l1",
+      "seed-68-math-26"
+     ]
+    },
+    {
+     "id": "g7-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "How ideas and events interact; informative writing",
+     "standards": [
+      "RI.7.3",
+      "W.7.2"
+     ],
+     "lessons": [
+      "g7-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g7-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Photosynthesis, food and energy flow",
+     "standards": [
+      "MS-LS1-6",
+      "MS-LS1-7",
+      "MS-LS2-3"
+     ],
+     "lessons": [
+      "g7-science-q2-l1",
+      "photosynthesis"
+     ]
+    },
+    {
+     "id": "g7-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Medieval Africa, Asia and Europe",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Geo.6-8"
+     ],
+     "lessons": [
+      "g7-history-q2-l1",
+      "seed-g7-history",
+      "silkroad"
+     ]
+    },
+    {
+     "id": "g7-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Proportional relationships and percent",
+     "standards": [
+      "7.RP.1–3"
+     ],
+     "lessons": [
+      "g7-math-q3-l1",
+      "m2a"
+     ]
+    },
+    {
+     "id": "g7-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Judging claims and arguments",
+     "standards": [
+      "RI.7.8",
+      "W.7.1"
+     ],
+     "lessons": [
+      "g7-ela-q3-l1",
+      "seed-68-english-28"
+     ]
+    },
+    {
+     "id": "g7-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Ecosystems and interactions",
+     "standards": [
+      "MS-LS2-1",
+      "MS-LS2-2",
+      "MS-LS2-4",
+      "MS-LS2-5"
+     ],
+     "lessons": [
+      "g7-science-q3-l1",
+      "seed-g7-science"
+     ]
+    },
+    {
+     "id": "g7-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Renaissance, Reformation and global exchange",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Eco.6-8"
+     ],
+     "lessons": [
+      "g7-history-q3-l1"
+     ]
+    },
+    {
+     "id": "g7-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Scale drawings, angles, circles; probability and sampling",
+     "standards": [
+      "7.G.1–6",
+      "7.SP.1–8"
+     ],
+     "lessons": [
+      "g7-math-q4-l1",
+      "seed-g7-math"
+     ]
+    },
+    {
+     "id": "g7-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research; fiction and history side by side",
+     "standards": [
+      "W.7.7",
+      "RL.7.9"
+     ],
+     "lessons": [
+      "g7-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g7-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Growth, heredity and natural selection",
+     "standards": [
+      "MS-LS1-4",
+      "MS-LS1-5",
+      "MS-LS3-1",
+      "MS-LS3-2",
+      "MS-LS4-1 to MS-LS4-6"
+     ],
+     "lessons": [
+      "g7-science-q4-l1",
+      "seed-g8-science"
+     ]
+    },
+    {
+     "id": "g7-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Exploration and early modern empires",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Geo.6-8"
+     ],
+     "lessons": [
+      "g7-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "8",
+   "band": "6-8",
+   "file": "curriculum/grades/grade-8.json",
+   "courses": {
+    "math": "Math",
+    "ela": "ELA",
+    "science": "Science (Physical science)",
+    "history": "Social studies (US History to 1877)"
+   },
+   "endOfYear": "writes and graphs linear functions, writes a research paper with citations, ready for Algebra I and Biology.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g8-math.json",
+    "ela": "curriculum/lessons/daily/g8-ela.json",
+    "science": "curriculum/lessons/daily/g8-science.json",
+    "history": "curriculum/lessons/daily/g8-history.json"
+   },
+   "units": [
+    {
+     "id": "g8-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Exponents, roots, scientific notation, irrational numbers",
+     "standards": [
+      "8.NS.1–2",
+      "8.EE.1–4"
+     ],
+     "lessons": [
+      "g8-math-q1-l1"
+     ]
+    },
+    {
+     "id": "g8-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Dialogue and turning points; narrative",
+     "standards": [
+      "RL.8.3",
+      "W.8.3"
+     ],
+     "lessons": [
+      "g8-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Matter and chemical reactions",
+     "standards": [
+      "MS-PS1-1 to MS-PS1-6"
+     ],
+     "lessons": [
+      "g8-science-q1-l1",
+      "seed-68-science-29"
+     ]
+    },
+    {
+     "id": "g8-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Colonies to Revolution",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Civ.6-8"
+     ],
+     "lessons": [
+      "g8-history-q1-l1",
+      "seed-68-history-31",
+      "campus-m_ss_3"
+     ]
+    },
+    {
+     "id": "g8-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Linear equations and systems",
+     "standards": [
+      "8.EE.5–8"
+     ],
+     "lessons": [
+      "g8-math-q2-l1",
+      "seed-g8-math"
+     ]
+    },
+    {
+     "id": "g8-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Author's point of view, conflicting sources; informative writing",
+     "standards": [
+      "RI.8.6",
+      "RI.8.9",
+      "W.8.2"
+     ],
+     "lessons": [
+      "g8-ela-q2-l1",
+      "seed-g8-english"
+     ]
+    },
+    {
+     "id": "g8-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Forces and motion",
+     "standards": [
+      "MS-PS2-1 to MS-PS2-5"
+     ],
+     "lessons": [
+      "g8-science-q2-l1",
+      "s2a"
+     ]
+    },
+    {
+     "id": "g8-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "The Constitution and the early republic",
+     "standards": [
+      "D2.Civ.6-8"
+     ],
+     "lessons": [
+      "g8-history-q2-l1",
+      "campus-m_ss_2",
+      "h2b"
+     ]
+    },
+    {
+     "id": "g8-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Functions",
+     "standards": [
+      "8.F.1–5"
+     ],
+     "lessons": [
+      "g8-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Argument",
+     "standards": [
+      "RI.8.8",
+      "W.8.1"
+     ],
+     "lessons": [
+      "g8-ela-q3-l1",
+      "campus-m_ela_2"
+     ]
+    },
+    {
+     "id": "g8-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Energy",
+     "standards": [
+      "MS-PS3-1 to MS-PS3-5"
+     ],
+     "lessons": [
+      "g8-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Westward expansion and a dividing nation",
+     "standards": [
+      "D2.His.6-8",
+      "D2.Geo.6-8",
+      "D2.Eco.6-8"
+     ],
+     "lessons": [
+      "g8-history-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Transformations, Pythagorean theorem, volume; scatter plots and trends",
+     "standards": [
+      "8.G.1–9",
+      "8.SP.1–4"
+     ],
+     "lessons": [
+      "g8-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g8-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research and presentation",
+     "standards": [
+      "W.8.7",
+      "SL.8.4"
+     ],
+     "lessons": [
+      "g8-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Waves and light",
+     "standards": [
+      "MS-PS4-1 to MS-PS4-3"
+     ],
+     "lessons": [
+      "g8-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g8-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Civil War and Reconstruction",
+     "standards": [
+      "D2.His.6-8"
+     ],
+     "lessons": [
+      "g8-history-q4-l1",
+      "seed-g8-history",
+      "campus-m_ss_1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "9",
+   "band": "9-12",
+   "file": "curriculum/grades/grade-9.json",
+   "courses": {
+    "math": "Algebra I",
+    "ela": "English I",
+    "science": "Biology",
+    "history": "World Geography"
+   },
+   "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g9-math.json",
+    "ela": "curriculum/lessons/daily/g9-ela.json",
+    "science": "curriculum/lessons/daily/g9-science.json",
+    "history": "curriculum/lessons/daily/g9-history.json"
+   },
+   "units": [
+    {
+     "id": "g9-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Expressions, linear equations and inequalities",
+     "standards": [
+      "A-SSE.1",
+      "A-CED.1–4",
+      "A-REI.1–3"
+     ],
+     "lessons": [
+      "g9-math-q1-l1",
+      "seed-g9-math"
+     ]
+    },
+    {
+     "id": "g9-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Short story and narrative",
+     "standards": [
+      "RL.9-10.1–3",
+      "W.9-10.3"
+     ],
+     "lessons": [
+      "g9-ela-q1-l1",
+      "seed-g9-english",
+      "campus-hs_cw_1"
+     ]
+    },
+    {
+     "id": "g9-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Cells, structure and function",
+     "standards": [
+      "HS-LS1-1 to HS-LS1-3"
+     ],
+     "lessons": [
+      "g9-science-q1-l1",
+      "seed-g9-science"
+     ]
+    },
+    {
+     "id": "g9-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Geographic tools and Earth's physical systems",
+     "standards": [
+      "D2.Geo.1–3.9-12"
+     ],
+     "lessons": [
+      "g9-history-q1-l1",
+      "campus-hs_geo_1",
+      "seed-g9-geography",
+      "campus-hs_geo_3"
+     ]
+    },
+    {
+     "id": "g9-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Linear functions and systems",
+     "standards": [
+      "F-IF.1–9",
+      "F-BF.1",
+      "A-REI.5–6"
+     ],
+     "lessons": [
+      "g9-math-q2-l1",
+      "campus-hs_alg_1",
+      "campus-hs_alg_2"
+     ]
+    },
+    {
+     "id": "g9-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Nonfiction and argument",
+     "standards": [
+      "RI.9-10.1–8",
+      "W.9-10.1"
+     ],
+     "lessons": [
+      "g9-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g9-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Photosynthesis, respiration and cycles of matter",
+     "standards": [
+      "HS-LS1-5 to HS-LS1-7",
+      "HS-LS2-3 to HS-LS2-5"
+     ],
+     "lessons": [
+      "g9-science-q2-l1",
+      "campus-hs_bio_2"
+     ]
+    },
+    {
+     "id": "g9-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Population and migration",
+     "standards": [
+      "D2.Geo.7–8.9-12"
+     ],
+     "lessons": [
+      "g9-history-q2-l1",
+      "seed-912-geography-45",
+      "seed-g10-geography"
+     ]
+    },
+    {
+     "id": "g9-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Exponents and exponential functions; polynomials",
+     "standards": [
+      "N-RN.1–2",
+      "F-LE.1–5",
+      "A-APR.1"
+     ],
+     "lessons": [
+      "g9-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g9-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Drama: a Shakespeare play",
+     "standards": [
+      "RL.9-10.5",
+      "RL.9-10.9"
+     ],
+     "lessons": [
+      "g9-ela-q3-l1",
+      "campus-hs_lit_1"
+     ]
+    },
+    {
+     "id": "g9-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Ecosystems and human impact",
+     "standards": [
+      "HS-LS2-1",
+      "HS-LS2-2",
+      "HS-LS2-6 to HS-LS2-8"
+     ],
+     "lessons": [
+      "g9-science-q3-l1",
+      "campus-hs_bio_3"
+     ]
+    },
+    {
+     "id": "g9-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Cultures and world regions",
+     "standards": [
+      "D2.Geo.4–6.9-12"
+     ],
+     "lessons": [
+      "g9-history-q3-l1",
+      "campus-hs_geo_2"
+     ]
+    },
+    {
+     "id": "g9-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Quadratics; statistics",
+     "standards": [
+      "A-SSE.3",
+      "A-REI.4",
+      "F-IF.8",
+      "S-ID.1–9"
+     ],
+     "lessons": [
+      "g9-math-q4-l1",
+      "seed-912-math-37",
+      "campus-hs_alg_3",
+      "seed-912-math-38"
+     ]
+    },
+    {
+     "id": "g9-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research paper; poetry",
+     "standards": [
+      "W.9-10.7–9",
+      "RL.9-10.4"
+     ],
+     "lessons": [
+      "g9-ela-q4-l1",
+      "campus-hs_cw_3"
+     ]
+    },
+    {
+     "id": "g9-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Heredity and evolution",
+     "standards": [
+      "HS-LS3-1 to HS-LS3-3",
+      "HS-LS4-1 to HS-LS4-5"
+     ],
+     "lessons": [
+      "g9-science-q4-l1",
+      "campus-hs_bio_1"
+     ]
+    },
+    {
+     "id": "g9-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Economic geography and the environment",
+     "standards": [
+      "D2.Geo.9–12.9-12"
+     ],
+     "lessons": [
+      "g9-history-q4-l1",
+      "seed-912-geography-46"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "10",
+   "band": "9-12",
+   "file": "curriculum/grades/grade-10.json",
+   "courses": {
+    "math": "Geometry",
+    "ela": "English II (World literature)",
+    "science": "Chemistry",
+    "history": "World History"
+   },
+   "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g10-math.json",
+    "ela": "curriculum/lessons/daily/g10-ela.json",
+    "science": "curriculum/lessons/daily/g10-science.json",
+    "history": "curriculum/lessons/daily/g10-history.json"
+   },
+   "units": [
+    {
+     "id": "g10-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Transformations and congruence",
+     "standards": [
+      "G-CO.1–13"
+     ],
+     "lessons": [
+      "g10-math-q1-l1",
+      "seed-g10-math"
+     ]
+    },
+    {
+     "id": "g10-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "World fiction and theme",
+     "standards": [
+      "RL.9-10.2",
+      "RL.9-10.6"
+     ],
+     "lessons": [
+      "g10-ela-q1-l1",
+      "seed-g10-english",
+      "campus-hs_lit_3"
+     ]
+    },
+    {
+     "id": "g10-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Atoms and the periodic table",
+     "standards": [
+      "HS-PS1-1"
+     ],
+     "lessons": [
+      "g10-science-q1-l1",
+      "seed-g10-science",
+      "campus-hs_chem_1"
+     ]
+    },
+    {
+     "id": "g10-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Early civilizations to 1450",
+     "standards": [
+      "D2.His.1–5.9-12"
+     ],
+     "lessons": [
+      "g10-history-q1-l1",
+      "seed-g9-history",
+      "seed-912-history-43"
+     ]
+    },
+    {
+     "id": "g10-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Similarity and right-triangle trigonometry",
+     "standards": [
+      "G-SRT.1–8"
+     ],
+     "lessons": [
+      "g10-math-q2-l1"
+     ]
+    },
+    {
+     "id": "g10-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Rhetoric and argument",
+     "standards": [
+      "RI.9-10.6",
+      "RI.9-10.8",
+      "W.9-10.1"
+     ],
+     "lessons": [
+      "g10-ela-q2-l1",
+      "seed-912-english-39"
+     ]
+    },
+    {
+     "id": "g10-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Bonding and chemical reactions",
+     "standards": [
+      "HS-PS1-2",
+      "HS-PS1-4",
+      "HS-PS1-7"
+     ],
+     "lessons": [
+      "g10-science-q2-l1",
+      "campus-hs_chem_2"
+     ]
+    },
+    {
+     "id": "g10-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Global connections, 1450 to 1750",
+     "standards": [
+      "D2.His.6–11.9-12"
+     ],
+     "lessons": [
+      "g10-history-q2-l1"
+     ]
+    },
+    {
+     "id": "g10-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Circles and coordinate geometry",
+     "standards": [
+      "G-C.1–5",
+      "G-GPE.1–7"
+     ],
+     "lessons": [
+      "g10-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g10-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Novel study",
+     "standards": [
+      "RL.9-10.1–5"
+     ],
+     "lessons": [
+      "g10-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g10-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Reaction rates, equilibrium, stoichiometry",
+     "standards": [
+      "HS-PS1-5",
+      "HS-PS1-6"
+     ],
+     "lessons": [
+      "g10-science-q3-l1",
+      "campus-hs_chem_3"
+     ]
+    },
+    {
+     "id": "g10-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Revolutions and industrialization, 1750 to 1900",
+     "standards": [
+      "D2.His.12–17.9-12"
+     ],
+     "lessons": [
+      "g10-history-q3-l1",
+      "seed-g10-history",
+      "seed-912-history-44"
+     ]
+    },
+    {
+     "id": "g10-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Volume, modeling and probability",
+     "standards": [
+      "G-GMD.1–4",
+      "G-MG.1–3",
+      "S-CP.1–9"
+     ],
+     "lessons": [
+      "g10-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g10-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Research essay",
+     "standards": [
+      "W.9-10.7–9"
+     ],
+     "lessons": [
+      "g10-ela-q4-l1",
+      "seed-912-english-40"
+     ]
+    },
+    {
+     "id": "g10-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Nuclear processes and energy in reactions",
+     "standards": [
+      "HS-PS1-8",
+      "HS-PS3-1"
+     ],
+     "lessons": [
+      "g10-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g10-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "The 20th century to today",
+     "standards": [
+      "D2.His.1–17.9-12",
+      "D2.Civ.9-12"
+     ],
+     "lessons": [
+      "g10-history-q4-l1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "11",
+   "band": "9-12",
+   "file": "curriculum/grades/grade-11.json",
+   "courses": {
+    "math": "Algebra II",
+    "ela": "English III (American literature)",
+    "science": "Physics",
+    "history": "US History"
+   },
+   "endOfYear": "",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g11-math.json",
+    "ela": "curriculum/lessons/daily/g11-ela.json",
+    "science": "curriculum/lessons/daily/g11-science.json",
+    "history": "curriculum/lessons/daily/g11-history.json"
+   },
+   "units": [
+    {
+     "id": "g11-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Functions and transformations",
+     "standards": [
+      "F-BF.3",
+      "F-IF.4–9"
+     ],
+     "lessons": [
+      "g11-math-q1-l1"
+     ]
+    },
+    {
+     "id": "g11-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Founding voices and rhetoric",
+     "standards": [
+      "RI.11-12.6",
+      "RI.11-12.9"
+     ],
+     "lessons": [
+      "g11-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g11-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Motion and forces",
+     "standards": [
+      "HS-PS2-1 to HS-PS2-3"
+     ],
+     "lessons": [
+      "g11-science-q1-l1",
+      "seed-912-science-41"
+     ]
+    },
+    {
+     "id": "g11-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Founding to Reconstruction, review and depth",
+     "standards": [
+      "D2.His.9-12"
+     ],
+     "lessons": [
+      "g11-history-q1-l1",
+      "campus-hs_hist_3"
+     ]
+    },
+    {
+     "id": "g11-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Quadratics and complex numbers",
+     "standards": [
+      "N-CN.1–9",
+      "A-REI.4"
+     ],
+     "lessons": [
+      "g11-math-q2-l1"
+     ]
+    },
+    {
+     "id": "g11-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Romanticism to realism",
+     "standards": [
+      "RL.11-12.1–6"
+     ],
+     "lessons": [
+      "g11-ela-q2-l1"
+     ]
+    },
+    {
+     "id": "g11-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Energy",
+     "standards": [
+      "HS-PS3-1 to HS-PS3-4"
+     ],
+     "lessons": [
+      "g11-science-q2-l1",
+      "seed-g11-science"
+     ]
+    },
+    {
+     "id": "g11-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Industrial America through World War I",
+     "standards": [
+      "D2.His.9-12",
+      "D2.Eco.9-12"
+     ],
+     "lessons": [
+      "g11-history-q2-l1",
+      "campus-hs_hist_2",
+      "seed-g11-history"
+     ]
+    },
+    {
+     "id": "g11-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Polynomial, rational and radical functions",
+     "standards": [
+      "A-APR.2–7",
+      "A-REI.2",
+      "A-REI.11"
+     ],
+     "lessons": [
+      "g11-math-q3-l1",
+      "seed-g11-math"
+     ]
+    },
+    {
+     "id": "g11-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Modernism and the Harlem Renaissance",
+     "standards": [
+      "RL.11-12.7",
+      "RL.11-12.9"
+     ],
+     "lessons": [
+      "g11-ela-q3-l1",
+      "campus-hs_lit_2",
+      "seed-g11-english"
+     ]
+    },
+    {
+     "id": "g11-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Waves and electromagnetic radiation",
+     "standards": [
+      "HS-PS4-1 to HS-PS4-5"
+     ],
+     "lessons": [
+      "g11-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g11-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Depression, World War II and the Cold War",
+     "standards": [
+      "D2.His.9-12"
+     ],
+     "lessons": [
+      "g11-history-q3-l1"
+     ]
+    },
+    {
+     "id": "g11-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Exponential and log functions, trigonometric functions, statistical inference",
+     "standards": [
+      "F-LE.4",
+      "F-TF.1–8",
+      "S-IC.1–6"
+     ],
+     "lessons": [
+      "g11-math-q4-l1"
+     ]
+    },
+    {
+     "id": "g11-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Contemporary voices and the research paper",
+     "standards": [
+      "W.11-12.7–9"
+     ],
+     "lessons": [
+      "g11-ela-q4-l1"
+     ]
+    },
+    {
+     "id": "g11-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Electricity, magnetism and fields",
+     "standards": [
+      "HS-PS2-4",
+      "HS-PS2-5",
+      "HS-PS3-5"
+     ],
+     "lessons": [
+      "g11-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g11-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Civil rights to the present",
+     "standards": [
+      "D2.His.9-12",
+      "D2.Civ.9-12"
+     ],
+     "lessons": [
+      "g11-history-q4-l1",
+      "campus-hs_hist_1"
+     ]
+    }
+   ]
+  },
+  {
+   "grade": "12",
+   "band": "9-12",
+   "file": "curriculum/grades/grade-12.json",
+   "courses": {
+    "math": "Precalculus",
+    "ela": "English IV (British and world literature, senior capstone)",
+    "science": "Earth and Space Science",
+    "history": "Government and Economics"
+   },
+   "endOfYear": "four years of each core subject, a senior research paper, a science capstone and a civics inquiry project.",
+   "dailyLessons": {
+    "math": "curriculum/lessons/daily/g12-math.json",
+    "ela": "curriculum/lessons/daily/g12-ela.json",
+    "science": "curriculum/lessons/daily/g12-science.json",
+    "history": "curriculum/lessons/daily/g12-history.json"
+   },
+   "units": [
+    {
+     "id": "g12-math-q1",
+     "subject": "math",
+     "quarter": 1,
+     "title": "Functions and modeling",
+     "standards": [
+      "F-IF",
+      "F-BF.4–5"
+     ],
+     "lessons": [
+      "g12-math-q1-l1"
+     ]
+    },
+    {
+     "id": "g12-ela-q1",
+     "subject": "ela",
+     "quarter": 1,
+     "title": "Early and medieval literature",
+     "standards": [
+      "RL.11-12.1–4"
+     ],
+     "lessons": [
+      "g12-ela-q1-l1"
+     ]
+    },
+    {
+     "id": "g12-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "The universe and stars",
+     "standards": [
+      "HS-ESS1-1 to HS-ESS1-3"
+     ],
+     "lessons": [
+      "g12-science-q1-l1"
+     ]
+    },
+    {
+     "id": "g12-history-q1",
+     "subject": "history",
+     "quarter": 1,
+     "title": "Foundations of American government",
+     "standards": [
+      "D2.Civ.1–8.9-12"
+     ],
+     "lessons": [
+      "g12-history-q1-l1",
+      "seed-g12-history"
+     ]
+    },
+    {
+     "id": "g12-math-q2",
+     "subject": "math",
+     "quarter": 2,
+     "title": "Trigonometry and identities",
+     "standards": [
+      "F-TF.3–9"
+     ],
+     "lessons": [
+      "g12-math-q2-l1"
+     ]
+    },
+    {
+     "id": "g12-ela-q2",
+     "subject": "ela",
+     "quarter": 2,
+     "title": "Renaissance and Enlightenment",
+     "standards": [
+      "RL.11-12.5",
+      "RI.11-12.8"
+     ],
+     "lessons": [
+      "g12-ela-q2-l1",
+      "seed-g12-english"
+     ]
+    },
+    {
+     "id": "g12-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Earth's history and plate tectonics",
+     "standards": [
+      "HS-ESS1-5",
+      "HS-ESS1-6",
+      "HS-ESS2-1 to HS-ESS2-3"
+     ],
+     "lessons": [
+      "g12-science-q2-l1"
+     ]
+    },
+    {
+     "id": "g12-history-q2",
+     "subject": "history",
+     "quarter": 2,
+     "title": "Rights, law and civic action",
+     "standards": [
+      "D2.Civ.9–14.9-12"
+     ],
+     "lessons": [
+      "g12-history-q2-l1"
+     ]
+    },
+    {
+     "id": "g12-math-q3",
+     "subject": "math",
+     "quarter": 3,
+     "title": "Vectors, matrices and sequences",
+     "standards": [
+      "N-VM.1–12",
+      "F-BF.2"
+     ],
+     "lessons": [
+      "g12-math-q3-l1"
+     ]
+    },
+    {
+     "id": "g12-ela-q3",
+     "subject": "ela",
+     "quarter": 3,
+     "title": "Modern and world literature",
+     "standards": [
+      "RL.11-12.6–9"
+     ],
+     "lessons": [
+      "g12-ela-q3-l1"
+     ]
+    },
+    {
+     "id": "g12-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Climate, water and resources",
+     "standards": [
+      "HS-ESS2-4 to HS-ESS2-7",
+      "HS-ESS3-1 to HS-ESS3-6"
+     ],
+     "lessons": [
+      "g12-science-q3-l1",
+      "seed-912-science-42",
+      "seed-g12-science"
+     ]
+    },
+    {
+     "id": "g12-history-q3",
+     "subject": "history",
+     "quarter": 3,
+     "title": "Economics: markets and choices",
+     "standards": [
+      "D2.Eco.1–8.9-12"
+     ],
+     "lessons": [
+      "g12-history-q3-l1"
+     ]
+    },
+    {
+     "id": "g12-math-q4",
+     "subject": "math",
+     "quarter": 4,
+     "title": "Limits and an introduction to calculus",
+     "standards": [],
+     "lessons": [
+      "g12-math-q4-l1",
+      "seed-g12-math"
+     ]
+    },
+    {
+     "id": "g12-ela-q4",
+     "subject": "ela",
+     "quarter": 4,
+     "title": "Senior research capstone and college or career writing",
+     "standards": [
+      "W.11-12.1–9",
+      "SL.11-12.4"
+     ],
+     "lessons": [
+      "g12-ela-q4-l1",
+      "campus-hs_cw_2"
+     ]
+    },
+    {
+     "id": "g12-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Science capstone investigation",
+     "standards": [
+      "HS-ETS1-1 to HS-ETS1-4"
+     ],
+     "lessons": [
+      "g12-science-q4-l1"
+     ]
+    },
+    {
+     "id": "g12-history-q4",
+     "subject": "history",
+     "quarter": 4,
+     "title": "Personal finance and the global economy",
+     "standards": [
+      "D2.Eco.9–15.9-12"
+     ],
+     "lessons": [
+      "g12-history-q4-l1"
+     ]
+    }
+   ]
+  }
+ ],
+ "gapModules": "curriculum/gap-modules.json",
+ "electives": "curriculum/electives.json",
+ "lessonFiles": [
+  "curriculum/lessons/grade-1.json",
+  "curriculum/lessons/grade-10.json",
+  "curriculum/lessons/grade-11.json",
+  "curriculum/lessons/grade-12.json",
+  "curriculum/lessons/grade-2.json",
+  "curriculum/lessons/grade-3.json",
+  "curriculum/lessons/grade-4.json",
+  "curriculum/lessons/grade-5.json",
+  "curriculum/lessons/grade-6.json",
+  "curriculum/lessons/grade-7.json",
+  "curriculum/lessons/grade-8.json",
+  "curriculum/lessons/grade-9.json",
+  "curriculum/lessons/grade-k.json",
+  "curriculum/lessons/imported.json"
+ ]
+}

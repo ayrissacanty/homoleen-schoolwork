@@ -1,14 +1,45 @@
 // homoleen-curriculum.ts
-// Consolidated curriculum module: best of unify-academy-complete + alley + packs.
-// - Rich LessonDef (intro, points, examples, whys, glossary, homework, script, lab, bookRef)
-// - Full taught lessons with teacher scripts (moods, gestures, board writing, questions)
-// - Pack system: import JSON or Markdown, validate untrusted input, electives + replace
-// - Grade banding, progress tracking, today's lesson rotation
-// - Auto-generated textbook from lessons
-// - NPC explainLesson helper for Gemini chat layer
-// - Minimal curriculum browser UI (home, subject shelf, lesson detail, read-aloud)
+// Core curriculum module for Homoleen. The pieces:
+// - LessonDef: intro, points, examples, whys, glossary, homework, teacher script, quiz, lab, standards
+// - The K-12 curriculum: 13 grades x 4 core subjects x 4 quarterly units (curriculum/grades/*.json), every unit with
+//   objectives, an 8-week plan, assessments and lessons (curriculum/lessons/*.json); index in curriculum/catalog.json
+// - Family profiles: every save is namespaced homoleen:{profileId}:{what}
+// - Grade banding, progress tracking, today's lesson rotation, unit-for-week lookup
+// - NPC explainLesson helper for the chat layer
+// - Packs, textbooks: homoleen-packs.ts. Bell schedule and NPC class pull: homoleen-schedule.ts.
+//   Curriculum browser and lesson anchors: homoleen-browser.ts.
 
-export type Subject = "math" | "ela" | "science" | "history" | "careers" | "life";
+// ---------------- curriculum data (JSON, see curriculum/catalog.json) ----------------
+import importedLessons from "./curriculum/lessons/imported.json";
+import lessonsK from "./curriculum/lessons/grade-k.json";
+import lessons1 from "./curriculum/lessons/grade-1.json";
+import lessons2 from "./curriculum/lessons/grade-2.json";
+import lessons3 from "./curriculum/lessons/grade-3.json";
+import lessons4 from "./curriculum/lessons/grade-4.json";
+import lessons5 from "./curriculum/lessons/grade-5.json";
+import lessons6 from "./curriculum/lessons/grade-6.json";
+import lessons7 from "./curriculum/lessons/grade-7.json";
+import lessons8 from "./curriculum/lessons/grade-8.json";
+import lessons9 from "./curriculum/lessons/grade-9.json";
+import lessons10 from "./curriculum/lessons/grade-10.json";
+import lessons11 from "./curriculum/lessons/grade-11.json";
+import lessons12 from "./curriculum/lessons/grade-12.json";
+import planK from "./curriculum/grades/grade-k.json";
+import plan1 from "./curriculum/grades/grade-1.json";
+import plan2 from "./curriculum/grades/grade-2.json";
+import plan3 from "./curriculum/grades/grade-3.json";
+import plan4 from "./curriculum/grades/grade-4.json";
+import plan5 from "./curriculum/grades/grade-5.json";
+import plan6 from "./curriculum/grades/grade-6.json";
+import plan7 from "./curriculum/grades/grade-7.json";
+import plan8 from "./curriculum/grades/grade-8.json";
+import plan9 from "./curriculum/grades/grade-9.json";
+import plan10 from "./curriculum/grades/grade-10.json";
+import plan11 from "./curriculum/grades/grade-11.json";
+import plan12 from "./curriculum/grades/grade-12.json";
+
+export type Subject = "math" | "ela" | "science" | "history" | "careers" | "life" | "art" | "tech";
+export type Grade = "K" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12";
 
 export interface LabRef { id: string; cfg?: string; title: string; intro: string; }
 export interface ScriptStep {
@@ -23,10 +54,34 @@ export interface LessonDef {
   id: string; subject: Subject; title: string; blurb: string;
   intro: string; points: string[]; examples: string[]; wrap: string;
   homework: string; glossary: Record<string, string>; whys: string[];
-  pics: string[]; videos: string[]; lab: LabRef;
+  pics: string[]; videos: string[]; lab?: LabRef;
   script?: ScriptStep[]; bookRef?: string; elective?: string;
   grades?: string; pack?: string; band?: number; extra?: boolean;
+  /** Single grade this lesson is written for, and the unit (curriculum/grades/*.json) it belongs to. */
+  grade?: Grade; unit?: string; standards?: string[];
+  /** Multiple-choice check: c = choices, a = index of the right one. */
+  quiz?: QuizQuestion[];
+  /** Where the lesson came from (unify-academy seed, homoleen campus, homoleen-schoolwork, ...). */
+  source?: string; course?: string; topic?: string;
 }
+
+export interface QuizQuestion { q: string; c: string[]; a: number; }
+
+export interface UnitDef {
+  id: string; grade: Grade; subject: Subject; course: string; quarter: number; weeks: string;
+  title: string; standards: string[]; objectives: string[]; weekPlan: string[];
+  assessments: { preCheck?: string; midUnit?: string; endOfUnit?: string };
+  lessons: string[];
+  /** The unit's 40 class days: 36 daily lessons plus pre-check, mid-unit check, review and end-of-unit assessment. */
+  days?: UnitDay[];
+}
+export interface UnitDay {
+  week: number; day: number;
+  kind: "lesson" | "pre-check" | "mid-unit" | "review" | "end-of-unit";
+  /** Daily lesson id (only on lesson days), found in curriculum/lessons/daily/g<grade>-<subject>.json. */
+  lesson?: string;
+}
+export interface GradePlan { grade: Grade; band: string; endOfYear: string; courses: Record<string, string>; units: UnitDef[]; }
 
 export interface BookSection { heading: string; body: string; }
 export interface BookChapter { id: string; title: string; sections: BookSection[]; }
@@ -47,30 +102,53 @@ export interface Pack {
   grades?: string; course?: string; book?: Omit<Book, "pack">; lessons: PackLesson[];
 }
 
-// ---------------- progress ----------------
-const PROGRESS_KEY = "homoleen.progress.v1";
-export const Progress = {
-  studiedIds(subject: Subject): string[] {
-    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{})[subject] || []; }
-    catch { return []; }
+// ---------------- family profiles and progress ----------------
+// Every save is namespaced by profile so family members never overwrite each other: homoleen:{profileId}:{what}.
+const PROFILE_KEY = "homoleen:profile";
+const LEGACY_PROGRESS_KEY = "homoleen.progress.v1";
+const store = () => (typeof localStorage === "undefined" ? null : localStorage);
+let profileId = (() => { try { return store()?.getItem(PROFILE_KEY) || "default"; } catch { return "default"; } })();
+
+export const Profiles = {
+  current: () => profileId,
+  /** Switch the active family member. Ids are kept to letters, digits, - and _. */
+  use(id: string) {
+    profileId = (id || "default").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40) || "default";
+    try { store()?.setItem(PROFILE_KEY, profileId); } catch { /* private mode */ }
   },
+};
+/** The storage key for one kind of save for the current profile, e.g. profileKey("progress") -> homoleen:{profileId}:progress. */
+export const profileKey = (what: string) => `homoleen:${profileId}:${what}`;
+
+function readProgress(): Record<string, any> {
+  try {
+    const own = store()?.getItem(profileKey("progress"));
+    if (own) return JSON.parse(own);
+    // first run after the update: the default profile keeps the progress saved before profiles existed
+    if (profileId === "default") return JSON.parse(store()?.getItem(LEGACY_PROGRESS_KEY) || "{}");
+  } catch { /* corrupt or unavailable storage */ }
+  return {};
+}
+function writeProgress(all: Record<string, any>) {
+  try { store()?.setItem(profileKey("progress"), JSON.stringify(all)); } catch { /* storage full or private mode */ }
+}
+
+export const Progress = {
+  studiedIds(subject: Subject): string[] { return readProgress()[subject] || []; },
   setStudied(subject: Subject, id: string, on: boolean) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "});
+    const all = readProgress();
     const set = new Set<string>(all[subject] || []);
     if (on) set.add(id); else set.delete(id);
     all[subject] = [...set];
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    writeProgress(all);
   },
-  level(subject: Subject): number | null {
-    try { const l = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}).levels || {}; return l[subject] ?? null; }
-    catch { return null; }
-  },
+  level(subject: Subject): number | null { return (readProgress().levels || {})[subject] ?? null; },
   setLevel(subject: Subject, grade: number) {
-    const all = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "});
+    const all = readProgress();
     all.levels = { ...all.levels, [subject]: grade };
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    writeProgress(all);
   },
-);
+};
 
 // ---------------- grade banding ----------------
 export function lessonsForBand(lessons: LessonDef[], band?: number | null): LessonDef[] {
@@ -82,7 +160,7 @@ export function lessonsForBand(lessons: LessonDef[], band?: number | null): Less
 export function todaysLesson(subject: Subject): LessonDef {
   const list = CURRICULUM[subject];
   const d = Math.floor(Date.now() / 864e5);
-  return list[d % list.length];
+  return list[d % Math.max(1, list.length)];
 }
 
 // ---------------- NPC helper: answer student questions from lesson data ----------------
@@ -226,4 +304,82 @@ const FULL: Record<string, LessonDef[]> = {
     whys: ["Plants cannot hunt or eat, so they make food from light.", "Light is the energy that powers the reaction.",
       "Oxygen is a leftover the plant releases.", "Leaves are green because chlorophyll reflects green light and absorbs the rest."],
   }],
+};
+
+// ---------------- the whole curriculum ----------------
+const asLessons = (x: unknown) => x as LessonDef[];
+const GRADE_LESSONS: LessonDef[] = [lessonsK, lessons1, lessons2, lessons3, lessons4, lessons5, lessons6,
+  lessons7, lessons8, lessons9, lessons10, lessons11, lessons12].flatMap(asLessons);
+
+/** Every lesson, newest first: the hand-taught lessons above, lessons written per unit, then imported lessons. Ids are unique. */
+export const ALL_LESSONS: LessonDef[] = (() => {
+  const seen = new Set<string>();
+  return [...Object.values(FULL).flat(), ...GRADE_LESSONS, ...asLessons(importedLessons)]
+    .filter((l) => (seen.has(l.id) ? false : (seen.add(l.id), true)));
+})();
+
+const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "careers", "life", "art", "tech"];
+export const CURRICULUM: Record<Subject, LessonDef[]> = Object.fromEntries(
+  SUBJECTS.map((s) => [s, ALL_LESSONS.filter((l) => l.subject === s)])) as Record<Subject, LessonDef[]>;
+
+export const GRADES: Grade[] = ["K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
+export const GRADE_PLANS: Record<Grade, GradePlan> = Object.fromEntries(
+  [planK, plan1, plan2, plan3, plan4, plan5, plan6, plan7, plan8, plan9, plan10, plan11, plan12]
+    .map((p, i) => [GRADES[i], p as unknown as GradePlan])) as Record<Grade, GradePlan>;
+
+const BY_ID = new Map(ALL_LESSONS.map((l) => [l.id, l]));
+export const lessonById = (id: string): LessonDef | undefined => BY_ID.get(id);
+
+/** The units of one grade, in quarter order, optionally for one subject. */
+export function unitsFor(grade: Grade, subject?: Subject): UnitDef[] {
+  return GRADE_PLANS[grade].units.filter((u) => !subject || u.subject === subject).sort((a, b) => a.quarter - b.quarter);
+}
+
+/** The lessons of one grade, in the order the year teaches them. */
+export function lessonsForGrade(grade: Grade, subject?: Subject): LessonDef[] {
+  return unitsFor(grade, subject).flatMap((u) => u.lessons.map((id) => BY_ID.get(id)).filter((l): l is LessonDef => !!l));
+}
+
+/** The unit a calendar week (1-36) falls in, or null in a review/benchmark week (9, 18, 27, 36). */
+export function unitForWeek(grade: Grade, subject: Subject, week: number): UnitDef | null {
+  if (week % 9 === 0) return null;
+  const q = Math.min(4, Math.floor((week - 1) / 9) + 1);
+  return unitsFor(grade, subject).find((u) => u.quarter === q) ?? null;
+}
+
+// ---------------- daily lessons (fetched, not bundled: 7,488 lessons) ----------------
+export interface DailyLessonDef extends LessonDef { week: number; day: number; practice?: string; }
+
+const DAILY_CACHE = new Map<string, Promise<DailyLessonDef[]>>();
+const dailyFile = (grade: Grade, subject: Subject) => `g${grade.toLowerCase()}-${subject}.json`;
+
+/** The class day of a calendar week (1-36) and weekday (1-5): which unit day it is, or null in a review/benchmark week. */
+export function classDay(grade: Grade, subject: Subject, week: number, day: number): UnitDay | null {
+  const unit = unitForWeek(grade, subject, week);
+  if (!unit?.days) return null;
+  const unitWeek = ((week - 1) % 9) + 1;
+  return unit.days.find((d) => d.week === unitWeek && d.day === day) ?? null;
+}
+
+export const DailyLessons = {
+  /** Load one grade and subject's 144 daily lessons from `base` (defaults to the repo layout). Cached per file. */
+  load(grade: Grade, subject: Subject, base = "curriculum/lessons/daily/"): Promise<DailyLessonDef[]> {
+    const url = base + dailyFile(grade, subject);
+    let p = DAILY_CACHE.get(url);
+    if (!p) {
+      p = fetch(url).then((r) => {
+        if (!r.ok) throw new Error(`daily lessons ${url}: ${r.status}`);
+        return r.json() as Promise<DailyLessonDef[]>;
+      });
+      p.catch(() => DAILY_CACHE.delete(url));
+      DAILY_CACHE.set(url, p);
+    }
+    return p;
+  },
+  /** The daily lesson taught on a calendar week (1-36) and weekday (1-5), or null on a check, review or benchmark day. */
+  async forDay(grade: Grade, subject: Subject, week: number, day: number, base?: string): Promise<DailyLessonDef | null> {
+    const d = classDay(grade, subject, week, day);
+    if (!d?.lesson) return null;
+    return (await DailyLessons.load(grade, subject, base)).find((l) => l.id === d.lesson) ?? null;
+  },
 };

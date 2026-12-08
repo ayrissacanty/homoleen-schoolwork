@@ -1,0 +1,176 @@
+{
+ "source": "K-12 Gap Courses: Scope Map (Dec 7, 2026)",
+ "how": "A learner takes only the modules their results point to. Each module runs 6-9 weeks, three 40-minute sessions a week, in the intervention block and an extra period; at most two at a time, reading first, then math. Checkpoint in the quarter's week 9 window at 80%.",
+ "placement": {
+  "math": "Below the 25th national percentile on the normed math diagnostic, overall or on a strand",
+  "reading": "Spring oral reading fluency below the 25th national percentile (Hasbrouck and Tindal 2017): grade 2: 72 wcpm, 3: 91, 4: 105, 5: 119, 6: 122; grade 1 winter: 34",
+  "writing": "Below the 25th percentile on a normed writing measure, otherwise below 2 of 4 on the shared rubric",
+  "science": "Below NAEP Basic on a 15-item placement probe (teacher referral until the probe exists)",
+  "socialStudies": "Below NAEP Basic on a 15-item civics and US history probe (teacher referral until the probe exists)",
+  "intensive": "Below the 10th percentile: the module runs in both the intervention block and the extra period"
+ },
+ "modules": [
+  {
+   "id": "M1",
+   "subject": "math",
+   "title": "Number foundations",
+   "grades": "K-2",
+   "closes": "Counting and cardinality (K.CC); adding and subtracting within 20 fluently (1.OA, 2.OA.2); place value to 1,000 (1.NBT, 2.NBT)",
+   "handsBackTo": "Grade 3, Q1",
+   "lessons": []
+  },
+  {
+   "id": "M2",
+   "subject": "math",
+   "title": "Multiplication and division",
+   "grades": "3-4",
+   "closes": "Meaning of multiplication and division and facts to 10 x 10 (3.OA); multi-digit multiplication and division (4.NBT.5-6)",
+   "handsBackTo": "Grade 4, Q2 or Grade 5, Q1",
+   "lessons": []
+  },
+  {
+   "id": "M3",
+   "subject": "math",
+   "title": "Fractions and decimals",
+   "grades": "3-5",
+   "closes": "Fractions on a number line and equivalence (3.NF, 4.NF.1-2); all four operations with fractions (4.NF.3-4, 5.NF); decimal place value and operations (4.NF.5-7, 5.NBT)",
+   "handsBackTo": "Grade 6, Q1",
+   "lessons": []
+  },
+  {
+   "id": "M4",
+   "subject": "math",
+   "title": "Middle school math gap course",
+   "grades": "6-8",
+   "closes": "The existing seven-unit course: rational numbers, ratios and percent, integers, equations, linear functions, geometry, data",
+   "handsBackTo": "Grade 8 or Algebra I",
+   "lessons": []
+  },
+  {
+   "id": "M5",
+   "subject": "math",
+   "title": "Algebra bridge",
+   "grades": "9-12",
+   "closes": "Multi-step equations and inequalities (8.EE.7, A-REI.3); slope and linear functions (8.F); exponent rules (8.EE.1); factoring readiness (A-SSE.2)",
+   "handsBackTo": "Algebra I, Q1, or Algebra II, Q1",
+   "lessons": []
+  },
+  {
+   "id": "E1",
+   "subject": "ela",
+   "title": "Phonics and decoding",
+   "grades": "K-3, and any older non-decoder",
+   "closes": "Phonemic awareness; letter sounds; CVC words, blends and digraphs; vowel teams; multisyllable words (RF.K.2-3 to RF.3.3)",
+   "handsBackTo": "Grade 2 or Grade 3 ELA, Q1",
+   "lessons": []
+  },
+  {
+   "id": "E2",
+   "subject": "ela",
+   "title": "Fluency",
+   "grades": "2-6",
+   "closes": "Accuracy, rate and expression up to the plan's fluency targets (RF.2.4 to RF.5.4)",
+   "handsBackTo": "Current grade ELA",
+   "lessons": []
+  },
+  {
+   "id": "E3",
+   "subject": "ela",
+   "title": "Comprehension and vocabulary",
+   "grades": "3-8",
+   "closes": "Main idea and key details; text structure; inference and theme; summary; academic vocabulary (RL and RI.3-6, L.4-6)",
+   "handsBackTo": "Grade 6 or 7 ELA",
+   "lessons": []
+  },
+  {
+   "id": "E4",
+   "subject": "ela",
+   "title": "Writing foundations",
+   "grades": "2-8",
+   "closes": "Complete sentences; a paragraph with a topic sentence; organizing a multi-paragraph piece (W.2.2 to W.5.2, L.2-5 conventions)",
+   "handsBackTo": "Current grade ELA",
+   "lessons": []
+  },
+  {
+   "id": "E5",
+   "subject": "ela",
+   "title": "Argument and research bridge",
+   "grades": "6-12",
+   "closes": "Claims, evidence and reasoning; citing and weighing sources; the research paper (W.6.1 to W.9-10.1, W.7-9)",
+   "handsBackTo": "English I to IV",
+   "lessons": []
+  },
+  {
+   "id": "S1",
+   "subject": "science",
+   "title": "Science practices",
+   "grades": "3-8",
+   "closes": "Asking testable questions; planning a fair test; recording data in tables and graphs; claim, evidence and reasoning (NGSS science and engineering practices 1, 3, 4, 7)",
+   "handsBackTo": "Current grade science",
+   "lessons": []
+  },
+  {
+   "id": "S2",
+   "subject": "science",
+   "title": "Middle school core ideas review",
+   "grades": "8-9",
+   "closes": "Short refreshers on the grade 6 to 8 strands: Earth and space, life science, physical science (MS-ESS, MS-LS, MS-PS)",
+   "handsBackTo": "Biology, Q1",
+   "lessons": []
+  },
+  {
+   "id": "S3",
+   "subject": "science",
+   "title": "Biology readiness",
+   "grades": "8-10",
+   "closes": "Cells and body systems (MS-LS1); energy flow (MS-LS2); heredity and selection (MS-LS3, MS-LS4); reading a diagram or model",
+   "handsBackTo": "Biology, Q1",
+   "lessons": []
+  },
+  {
+   "id": "S4",
+   "subject": "science",
+   "title": "Chemistry and physics readiness",
+   "grades": "9-11",
+   "closes": "Matter and reactions (MS-PS1); forces and energy (MS-PS2, MS-PS3); the math they need: ratios, unit conversion, scientific notation, reading a linear graph (from M3 to M5)",
+   "handsBackTo": "Chemistry or Physics, Q1",
+   "lessons": []
+  },
+  {
+   "id": "SS1",
+   "subject": "history",
+   "title": "Maps, time and community",
+   "grades": "3-5",
+   "closes": "Reading maps and globes; timelines and sequence; how local and state government work (D2.Geo.3-5, D2.His.3-5, D2.Civ.3-5)",
+   "handsBackTo": "Grade 4 or 5 social studies",
+   "lessons": []
+  },
+  {
+   "id": "SS2",
+   "subject": "history",
+   "title": "Historical thinking",
+   "grades": "6-8",
+   "closes": "Chronology; cause and effect; sourcing and corroborating a primary source; comparing two accounts (D2.His.6-8)",
+   "handsBackTo": "Current grade social studies",
+   "lessons": []
+  },
+  {
+   "id": "SS3",
+   "subject": "history",
+   "title": "US history and civics readiness",
+   "grades": "8-12",
+   "closes": "The core story to 1877; the Constitution, the three branches and rights; how a bill becomes law (D2.His and D2.Civ.6-8)",
+   "handsBackTo": "US History or Government and Economics",
+   "lessons": []
+  },
+  {
+   "id": "SS4",
+   "subject": "history",
+   "title": "Inquiry and argument",
+   "grades": "6-12",
+   "closes": "Building a claim from sources and writing it up (C3 Inquiry Arc, dimensions 3 and 4); taught together with E5",
+   "handsBackTo": "Current grade social studies",
+   "lessons": []
+  }
+ ]
+}

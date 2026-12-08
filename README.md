@@ -1,18 +1,31 @@
 # Homoleen Schoolwork
 
-The educational layer for Homoleen World — curriculum, lessons, schedules, study mode, and family profiles, packaged so any agent or project can integrate it.
+The educational layer for Homoleen World: a full K-12 curriculum, lessons with teacher scripts, gap courses, the school schedule, textbooks and family profiles, packaged so any agent or project can integrate it.
 
 ## What's in here
 
-- **Curriculum catalog** — K-8 and high school course listings (mirrors `curriculum_k8.js` / `curriculum_hs.js` from the main world repo)
-- **Lesson objects** — structured lesson plans with objectives, activities, and assessment hooks
-- **Schedules** — period and daily schedules the crowd simulator can bias NPCs around
-- **Study mode** — the desk/study UI state and save format
-- **Family profiles** — per-profile progress, namespaced saves (the open wiring hook from the upgrades repo)
+| Path | What it is |
+| --- | --- |
+| `curriculum/catalog.json` | The index. 13 grades, 208 units, standards, calendar, checkpoints, and the list of lesson files. |
+| `curriculum/grades/grade-<g>.json` | One file per grade, K to 12. Each has 16 units (math, ELA, science, social studies, one per quarter), each with standards, "I can" objectives, an 8-week plan, pre-check / mid-unit / end-of-unit assessments, and its lessons. |
+| `curriculum/lessons/grade-<g>.json` | One anchor lesson written for every unit (208 in all): intro, teaching points, examples, glossary, whys, a teacher script an NPC can perform, a quiz and homework. |
+| `curriculum/lessons/daily/g<g>-<subject>.json` | The daily lessons: 36 per unit, 144 per grade and subject, 7,488 in all. Each unit's 40 class days (in `days` in the grade plan) are 36 lessons plus a pre-check, a mid-unit check, a review day and the end-of-unit assessment. Load them with `DailyLessons.load()` or `DailyLessons.forDay(grade, subject, week, day)`; they are fetched, not bundled. Spec: `tools/DAILY_LESSONS.md`. |
+| `curriculum/lessons/imported.json` | 211 lessons brought in from your other projects, converted to the same format (see Sources). 170 of them are placed in grade units. |
+| `curriculum/electives.json` | Life Skills, Careers, Art, Music, Computer Science, Geography and extra lessons that sit outside the four core subjects. |
+| `curriculum/gap-modules.json` | The 18 K-12 gap modules (M1-M5, E1-E5, S1-S4, SS1-SS4) with placement rules and the unit each hands learners back to. |
+| `curriculum/packs/` | Curriculum packs that ship with the app (`index.json` lists them). |
+| `homoleen-curriculum.ts` | Core module: types, the whole curriculum, `lessonsForGrade`, `unitsFor`, `unitForWeek`, profiles, progress, `explainLesson`. |
+| `homoleen-packs.ts` | Import packs (JSON or Markdown), electives, `gradeBook()` textbooks. |
+| `homoleen-schedule.ts` | Bell schedule, school-year weeks, `whereToBe()` and `classPull()` for NPC crowds. |
+| `homoleen-browser.ts` | A small curriculum browser with read-aloud, and `bindLessonAnchors()`. |
+| `sources/` | The original files, unchanged, so the import can be rerun. |
+| `tools/` | `import-sources.mjs`, `build-catalog.mjs`, `validate.mjs`. |
+
+Standards are national: Common Core (math, ELA), NGSS (science), C3 (social studies). The year is 36 weeks in four 9-week quarters; weeks 9, 18 and 27 are review and benchmark weeks, week 36 is the end-of-year assessment. The grade 3 and 4 social studies units cover all the states, region by region, and each unit has students apply it to their own state.
 
 ## How to integrate
 
-### 1. Clone or sparse-checkout this repo
+### 1. Add the repo
 
 ```bash
 git clone https://github.com/ayrissacanty/homoleen-schoolwork.git
@@ -20,36 +33,71 @@ git clone https://github.com/ayrissacanty/homoleen-schoolwork.git
 git subtree add --prefix=schoolwork https://github.com/ayrissacanty/homoleen-schoolwork.git main
 ```
 
-### 2. Load the curriculum catalog
+### 2. Load the curriculum
+
+With a bundler (Vite, esbuild, webpack), import the module; it pulls in the JSON:
+
+```ts
+import { lessonsForGrade, unitsFor, unitForWeek } from "./schoolwork/homoleen-curriculum";
+const thisWeek = unitForWeek("3", "math", 12); // grade 3 math, week 12 -> unit g3-math-q2
+```
+
+Without a bundler, fetch the JSON directly:
 
 ```js
 const catalog = await fetch('schoolwork/curriculum/catalog.json').then(r => r.json());
+const grade3 = await fetch('schoolwork/curriculum/grades/grade-3.json').then(r => r.json());
 ```
-
-The catalog is the index; individual subject files live alongside it.
 
 ### 3. Wire lesson anchors
 
-In the main world's `actions.js` / `events.js`, tag interactive objects with a `data-lesson` attribute matching a lesson ID from the catalog. The study-mode loader picks them up:
+Tag campus objects with `data-lesson="<lesson id>"` (for example `data-lesson="g3-math-q2-l1"`), then:
 
-```js
-activateLesson(element.dataset.lesson);
+```ts
+import { bindLessonAnchors } from "./schoolwork/homoleen-browser";
+bindLessonAnchors(document, (lesson) => activateLesson(lesson));
 ```
 
 ### 4. Bias NPC schedules
 
-Pass the schedule data into the crowd loop (the open hook in `crowd.js`) so NPCs path toward class periods instead of wandering uniformly.
+In the crowd loop, ask where each NPC student should be and how strongly to pull them there:
 
-### 5. Namespace saves by profile
+```ts
+import { whereToBe, classPull } from "./schoolwork/homoleen-schedule";
+const dest = whereToBe(npc.grade, hour, weekday, schoolWeek); // { kind: "class", subject: "math", unit, period }
+npc.target = dest.kind === "class" ? roomFor(npc.grade, dest.subject) : npc.wanderTarget;
+npc.urgency = classPull(hour);
+```
 
-Family profiles write saves to `localStorage` keys prefixed with the profile ID — `homoleen:{profileId}:progress` — so multiple family members never clobber each other.
+### 5. Family profiles
+
+```ts
+import { Profiles, Progress } from "./schoolwork/homoleen-curriculum";
+import { Packs } from "./schoolwork/homoleen-packs";
+Profiles.use(familyMemberId); // saves go to homoleen:{profileId}:progress and homoleen:{profileId}:packs
+Packs.reloadProfile();
+```
+
+Progress saved before profiles existed is kept for the `default` profile.
+
+## Checking it
+
+```bash
+npm install
+npm run check      # type-check + every grade, unit and lesson is complete
+npm run import     # re-convert sources/ into curriculum/lessons/imported.json
+npm run catalog    # rebuild catalog.json and electives.json from the grade files
+```
+
+## Sources
+
+All lesson files were brought in from these projects and converted to one format:
+
+- **K-12 Core Curriculum: Scope and Sequence** (Nov 21, 2026): the 208 units and their standards.
+- **K-12 Gap Courses: Scope Map** (Dec 7, 2026): the 18 gap modules.
+- **unify-academy-complete**: 126 curriculum seed lessons (K-2 to 9-12, six subjects), 6 full taught lessons, 24 catch-up lessons, and the pack and textbook code.
+- **Homoleen campus** (homoleen-world copy): 55 lessons from the K-8 and high school course lists, the bell schedule and textbook figures.
 
 ## Open access for agents
 
-Public repo, same policy as homoleen-npc-share: any agent may read and propose via pull request. The three open wiring hooks (lesson anchors, schedule bias, profile-namespaced saves) are fair game for agents to implement in branches.
-
-## Open hooks (still TODO)
-
-1. Tag lesson anchors on campus interactables
-2. Bias NPC schedules in the crowd loop
-3. Namespace saves by family profile
+Public repo, same policy as homoleen-npc-share: any agent may read and propose changes via pull request. See `REMAINING.md` for what is still open.
