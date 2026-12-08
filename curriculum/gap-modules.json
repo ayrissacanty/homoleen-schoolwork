@@ -1381,7 +1381,245 @@
    "grades": "2-6",
    "closes": "Accuracy, rate and expression up to the plan's fluency targets (RF.2.4 to RF.5.4)",
    "handsBackTo": "Current grade ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e2-w1s1",
+    "gap-e2-w1s2",
+    "gap-e2-w1s3",
+    "gap-e2-w2s1",
+    "gap-e2-w2s2",
+    "gap-e2-w2s3",
+    "gap-e2-w3s1",
+    "gap-e2-w3s2",
+    "gap-e2-w3s3",
+    "gap-e2-w4s1",
+    "gap-e2-w4s2",
+    "gap-e2-w4s3",
+    "gap-e2-w5s1",
+    "gap-e2-w5s2",
+    "gap-e2-w5s3",
+    "gap-e2-w6s1",
+    "gap-e2-w6s2",
+    "gap-e2-w6s3",
+    "gap-e2-w7s1",
+    "gap-e2-w7s2",
+    "gap-e2-w7s3",
+    "gap-e2-w8s1",
+    "gap-e2-w8s2",
+    "gap-e2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 30,
+   "weekPlan": [
+    "What fluent reading sounds like; taking a baseline words-correct-per-minute",
+    "Accuracy: phrase-level decoding, high-frequency words and self-correction",
+    "Rate: repeated reading, timed rereads and graphing progress",
+    "Phrasing: reading in meaningful chunks and using punctuation",
+    "Expression: voice, emphasis and dialogue",
+    "Fluency with informational text: headings, numbers and new terms",
+    "Reader's theater and poetry for performance",
+    "Putting it together: cold reads, a final timing and setting next goals"
+   ],
+   "olderReaders": "Grades 5 and 6 use passages at or slightly below their instructional level (news briefs, sports write-ups, science explainers) and set targets from the grade-level fluency norms rather than the grade 2 to 3 ones.",
+   "preCheck": [
+    {
+     "q": "Teacher times a one-minute cold read. Did the learner read at least 90% of words correctly?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w2s1"
+    },
+    {
+     "q": "Did the learner reach the grade's spring words-correct-per-minute target on the cold read?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w3s1"
+    },
+    {
+     "q": "Did the learner pause at periods and commas on the cold read?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w4s2"
+    },
+    {
+     "q": "Did the learner read in phrases rather than word by word?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w4s1"
+    },
+    {
+     "q": "Did the learner's voice change for questions and dialogue?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w5s1"
+    },
+    {
+     "q": "On a short informational passage, did the learner read numbers and headings smoothly?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w6s1"
+    }
+   ],
+   "preCheckRule": "Run a one-minute cold read of a grade-level passage, then answer each item from what you heard. A learner starts at the first lesson whose item was answered No. A learner with all Yes skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "What does WCPM stand for?",
+      "c": [
+       "words correct per minute",
+       "words copied per minute",
+       "writing checks per month"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fluent reading is",
+      "c": [
+       "accurate, at a good pace, with expression",
+       "as fast as possible",
+       "slow and careful on every word"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What should you do at a period?",
+      "c": [
+       "Stop briefly",
+       "Keep going without a break",
+       "Raise your voice"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A question mark tells your voice to",
+      "c": [
+       "go up at the end",
+       "go down and stop",
+       "whisper"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is read in good phrases?",
+      "c": [
+       "The / big / dog / ran / across",
+       "The big / dog ran across the / yard.",
+       "The big dog / ran across / the yard."
+      ],
+      "a": 2
+     },
+     {
+      "q": "When you misread a word and it doesn't make sense, you should",
+      "c": [
+       "skip it",
+       "read faster",
+       "go back and fix it"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Repeated reading means",
+      "c": [
+       "reading the same passage several times",
+       "reading many books once",
+       "reading only in your head"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Words in italics or bold usually get",
+      "c": [
+       "skipped",
+       "a whisper",
+       "extra emphasis"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How should you read 1,250?",
+      "c": [
+       "twelve fifty only",
+       "one thousand two hundred fifty",
+       "one two five zero"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Quotation marks show",
+      "c": [
+       "someone speaking",
+       "a title of a book",
+       "the end of a paragraph"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An exclamation point tells your voice to show",
+      "c": [
+       "a question",
+       "nothing",
+       "strong feeling"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Why do readers graph their timings?",
+      "c": [
+       "to make it harder",
+       "to skip passages",
+       "to see progress"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A cold read is",
+      "c": [
+       "a reread",
+       "a first read of a new passage",
+       "reading outside"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reading too fast can hurt",
+      "c": [
+       "understanding",
+       "your eyes",
+       "spelling"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Reader's theater helps practise",
+      "c": [
+       "expression",
+       "multiplication",
+       "handwriting"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e2.json"
   },
   {
    "id": "E3",
