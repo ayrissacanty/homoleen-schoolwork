@@ -1,6 +1,7 @@
 """Write gap module lessons into homoleen-schoolwork.
 
-Usage (from the repo root): python3 tools/gap/build-gap.py . tools/gap/m3.py tools/gap/e1.py
+Usage (from the repo root): python3 tools/gap/build-gap.py . tools/gap/*.py
+(Pass every module file each time; this script skips itself.)
 Each module file defines MODULE (metadata) and L (lesson dicts).
 """
 
@@ -54,6 +55,8 @@ def script_for(lesson, mod_id):
 
 
 for path in sys.argv[2:]:
+    if Path(path).name == Path(__file__).name:
+        continue
     spec = importlib.util.spec_from_file_location(Path(path).stem, path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
