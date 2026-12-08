@@ -3201,7 +3201,260 @@
    "grades": "9-11",
    "closes": "Matter and reactions (MS-PS1); forces and energy (MS-PS2, MS-PS3); the math they need: ratios, unit conversion, scientific notation, reading a linear graph (from M3 to M5)",
    "handsBackTo": "Chemistry or Physics, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s4-w1s1",
+    "gap-s4-w1s2",
+    "gap-s4-w1s3",
+    "gap-s4-w2s1",
+    "gap-s4-w2s2",
+    "gap-s4-w2s3",
+    "gap-s4-w3s1",
+    "gap-s4-w3s2",
+    "gap-s4-w3s3",
+    "gap-s4-w4s1",
+    "gap-s4-w4s2",
+    "gap-s4-w4s3",
+    "gap-s4-w5s1",
+    "gap-s4-w5s2",
+    "gap-s4-w5s3",
+    "gap-s4-w6s1",
+    "gap-s4-w6s2",
+    "gap-s4-w6s3",
+    "gap-s4-w7s1",
+    "gap-s4-w7s2",
+    "gap-s4-w7s3",
+    "gap-s4-w8s1",
+    "gap-s4-w8s2",
+    "gap-s4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "The math of science: ratios, rates and unit conversion",
+    "Scientific notation, significant figures and reading linear graphs",
+    "Atoms: structure, the periodic table and isotopes",
+    "Bonding, compounds, formulas and balancing equations",
+    "Reactions: types, rates and conservation of mass",
+    "Motion: speed, velocity, acceleration and motion graphs",
+    "Forces: Newton's laws, weight, friction and momentum",
+    "Energy, work, power and heat transfer"
+   ],
+   "preCheck": [
+    {
+     "q": "Convert 2.5 km to meters",
+     "c": [
+      "250 m",
+      "25,000 m",
+      "2,500 m"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w1s2"
+    },
+    {
+     "q": "Write 0.00072 in scientific notation",
+     "c": [
+      "7.2 x 10^-4",
+      "7.2 x 10^4",
+      "72 x 10^-5"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w2s1"
+    },
+    {
+     "q": "An atom's atomic number equals its number of",
+     "c": [
+      "protons",
+      "neutrons",
+      "electrons in the outer shell"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w3s1"
+    },
+    {
+     "q": "Balance: _H2 + O2 -> _H2O",
+     "c": [
+      "2, 2",
+      "1, 1",
+      "2, 1"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w4s3"
+    },
+    {
+     "q": "A car travels 150 km in 3 hours. Average speed?",
+     "c": [
+      "50 km/h",
+      "450 km/h",
+      "153 km/h"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w6s1"
+    },
+    {
+     "q": "A 2 kg object accelerates at 3 m/s^2. Net force?",
+     "c": [
+      "1.5 N",
+      "5 N",
+      "6 N"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w7s2"
+    },
+    {
+     "q": "Kinetic energy depends on",
+     "c": [
+      "height only",
+      "colour",
+      "mass and speed"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items with a calculator allowed. A learner starts at the first lesson whose item they missed. Physics-bound learners may skip weeks 3 to 5 if items 3 and 4 are right; chemistry-bound learners may skip weeks 6 and 7 if items 5 and 6 are right.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Convert 450 g to kg",
+      "c": [
+       "450,000 kg",
+       "0.45 kg",
+       "4.5 kg"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A rate of 12 m in 4 s is",
+      "c": [
+       "16 m/s",
+       "3 m/s",
+       "48 m/s"
+      ],
+      "a": 1
+     },
+     {
+      "q": "(3 x 10^4)(2 x 10^3) =",
+      "c": [
+       "6 x 10^7",
+       "6 x 10^12",
+       "5 x 10^7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many significant figures in 0.0450?",
+      "c": [
+       "2",
+       "5",
+       "3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "On a distance-time graph, a steeper line means",
+      "c": [
+       "stopped",
+       "faster speed",
+       "slower speed"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Carbon-14 has 6 protons. How many neutrons?",
+      "c": [
+       "8",
+       "6",
+       "14"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Elements in the same column (group) have similar",
+      "c": [
+       "masses",
+       "colours",
+       "chemical properties"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sodium (metal) and chlorine (nonmetal) form",
+      "c": [
+       "no bond",
+       "an ionic bond",
+       "a covalent bond"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many oxygen atoms in 2H2O?",
+      "c": [
+       "4",
+       "1",
+       "2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Raising temperature usually makes reaction rates",
+      "c": [
+       "slower",
+       "unchanged",
+       "faster"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Velocity differs from speed because it includes",
+      "c": [
+       "time",
+       "direction",
+       "mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A car goes from 0 to 20 m/s in 5 s. Acceleration?",
+      "c": [
+       "25 m/s^2",
+       "4 m/s^2",
+       "100 m/s^2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Weight of a 10 kg mass on Earth (g = 9.8 m/s^2)",
+      "c": [
+       "98 N",
+       "10 N",
+       "0.98 N"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Momentum of a 3 kg ball at 4 m/s",
+      "c": [
+       "12 kg m/s",
+       "7 kg m/s",
+       "0.75 kg m/s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Work done lifting 50 N up 2 m",
+      "c": [
+       "100 J",
+       "25 J",
+       "52 J"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s4.json"
   },
   {
    "id": "SS1",
