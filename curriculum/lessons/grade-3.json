@@ -1595,7 +1595,7 @@
    "Citizens take part by voting, going to meetings and volunteering"
   ],
   "examples": [
-   "The City of Beaufort has a mayor and a city council that vote on local decisions.",
+   "Most cities and towns have a mayor and a council that vote on local decisions, like where to build a park.",
    "When there is a fire, the fire department, paid for by taxes, comes to help.",
    "Citizens can speak at a town council meeting to ask for a new crosswalk."
   ],
@@ -1641,7 +1641,7 @@
     }
    },
    {
-    "say": "The City of Beaufort has a mayor and a city council. They meet and vote on things like roads, parks and safety.",
+    "say": "Most cities and towns have a mayor and a council. They meet and vote on things like roads, parks and safety.",
     "mood": "smile",
     "gesture": "point"
    },
@@ -1707,8 +1707,8 @@
  {
   "id": "g3-history-q2-l1",
   "subject": "history",
-  "title": "South Carolina's regions",
-  "blurb": "From mountains to marshes: the land of our state.",
+  "title": "Regions of the United States",
+  "blurb": "The five regions of our country and how land and water shape them.",
   "grade": "3",
   "grades": "3",
   "band": 1,
@@ -1717,63 +1717,67 @@
    "D2.Geo.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Explorers, South Carolina has mountains, rolling hills, sandy ridges and salt marshes, all in one state. Today we take a trip across our state's regions, starting right here in the Lowcountry.",
+  "intro": "Explorers, today we zoom out to see our whole country from above: fifty states, two oceans and five regions, each with its own land and weather.",
   "points": [
-   "South Carolina is on the Atlantic coast, between North Carolina and Georgia",
-   "The capital is Columbia, near the middle of the state",
-   "The Coastal Plain is low and flat, with marshes, beaches and the Lowcountry",
-   "The Piedmont has rolling hills; the fall line, where rivers drop, divides it from the Coastal Plain",
-   "The Blue Ridge Mountains are in the northwest corner, the highest land in the state"
+   "The United States has 50 states and a capital city, Washington, D.C.",
+   "We group the states into five regions: Northeast, Southeast, Midwest, Southwest and West.",
+   "Each region has its own landforms, weather and kinds of work.",
+   "Map tools like the key, compass rose, scale and grid help us read any map.",
+   "Land and water help explain where people live and work, including in our own state."
   ],
   "examples": [
-   "Beaufort is in the Lowcountry, part of the Coastal Plain, surrounded by salt marshes and tidal rivers.",
-   "Sassafras Mountain, in the Blue Ridge, is the highest point in South Carolina.",
-   "Towns like Columbia grew near the fall line, where rivers once powered mills."
+   "The Midwest is flat and full of farms, while the West has the tall Rocky Mountains.",
+   "The Southwest is dry desert, and the Southeast is warm and wet.",
+   "Towns often grew near rivers, harbors and railroads."
   ],
-  "wrap": "South Carolina stretches from the Blue Ridge Mountains through the Piedmont and Sandhills down to the Coastal Plain and the sea.",
-  "homework": "Draw a simple outline of South Carolina. Label the Atlantic Ocean, Columbia, Beaufort and the mountain corner, and add a compass rose.",
+  "wrap": "Our country has five regions with different land and weather, and map tools help us find our own state among them.",
+  "homework": "On a blank U.S. map, color the five regions, star your state's capital and write which region your state is in.",
   "glossary": {
-   "region": "An area with features in common.",
-   "coastal plain": "Low, flat land near the ocean.",
-   "piedmont": "An area of rolling hills at the foot of mountains.",
-   "fall line": "Where rivers drop from higher land to lower land, making falls and rapids.",
-   "compass rose": "A map symbol showing north, south, east and west.",
+   "region": "An area with features that make it different from other areas.",
+   "state": "One of the 50 parts of the United States.",
+   "capital": "The city where a government meets.",
+   "compass rose": "A symbol that shows directions on a map.",
    "map key": "A box that explains a map's symbols."
   },
   "whys": [
-   "Knowing regions helps us understand how people live in different places.",
-   "Land and water shape where farms, towns and ports are built.",
-   "Map skills help us find our way anywhere."
+   "Regions help us understand why life is different across the country.",
+   "Knowing where your state is helps you understand your own home.",
+   "Map skills help us travel and understand the news."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "If you drove from Beaufort to the top of our state, what do you think the land would look like along the way?",
-    "mood": "thinking",
+    "say": "Explorers, today we zoom out to see our whole country from above: fifty states, two oceans and five regions, each with its own land and weather.",
+    "mood": "smile",
     "gesture": "wave"
+   },
+   {
+    "say": "If you could visit any region, which would you pick and why?",
+    "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "It changes a lot! South Carolina has different regions, areas with features in common.",
-    "mood": "joy"
+    "say": "Great choices! Each region has something special to see.",
+    "mood": "smile"
    },
    {
     "board": {
      "side": "left",
-     "title": "South Carolina regions",
+     "title": "Five regions",
      "lines": [
-      "Blue Ridge: mountains (northwest)",
-      "Piedmont: rolling hills",
-      "Sandhills: sandy ridges along the fall line",
-      "Coastal Plain: flat land, marshes, beaches"
+      "Northeast: old cities, rocky coasts",
+      "Southeast: warm, wetlands",
+      "Midwest: farms, Great Lakes",
+      "Southwest: deserts, canyons",
+      "West: mountains, Pacific coast"
      ]
     }
    },
    {
-    "say": "We live in the Lowcountry, part of the Coastal Plain. Our land is low and flat, with salt marshes and tidal rivers.",
+    "say": "We group the states into five regions: Northeast, Southeast, Midwest, Southwest and West. Each region has its own landforms, weather and kinds of work.",
     "mood": "smile",
     "gesture": "point"
    },
@@ -1782,64 +1786,58 @@
      "side": "right",
      "title": "Map tools",
      "lines": [
-      "Compass rose: N, S, E, W",
-      "Map key: explains symbols",
-      "Columbia: the capital, near the middle"
+      "Key",
+      "Compass rose",
+      "Scale",
+      "Grid"
      ]
     }
    },
    {
-    "say": "Find north on the compass rose. Which direction would we travel from Beaufort to reach the mountains?",
+    "say": "The Midwest is flat and full of farms, while the West has the tall Rocky Mountains.",
     "mood": "thinking"
    },
    {
-    "ask": true
-   },
-   {
-    "say": "Northwest! All the way to Sassafras Mountain, the highest point in our state.",
+    "say": "Our country has five regions with different land and weather, and map tools help us find our own state among them.",
     "mood": "joy",
     "gesture": "clap"
-   },
-   {
-    "say": "From mountains to marshes, that is South Carolina.",
-    "mood": "smile"
    }
   ],
   "quiz": [
    {
-    "q": "Which region is Beaufort in?",
+    "q": "How many regions do we use for the United States?",
     "c": [
-     "Blue Ridge",
-     "Coastal Plain",
-     "Piedmont"
-    ],
-    "a": 1
-   },
-   {
-    "q": "What is the capital of South Carolina?",
-    "c": [
-     "Charleston",
-     "Columbia",
-     "Greenville"
-    ],
-    "a": 1
-   },
-   {
-    "q": "Which map tool shows directions?",
-    "c": [
-     "compass rose",
-     "map key",
-     "title"
+     "five",
+     "two",
+     "fifty"
     ],
     "a": 0
+   },
+   {
+    "q": "Which region is known for deserts and canyons?",
+    "c": [
+     "the Northeast",
+     "the Southwest",
+     "the Midwest"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A map key tells you...",
+    "c": [
+     "the time",
+     "who drew the map",
+     "what the symbols mean"
+    ],
+    "a": 2
    }
   ]
  },
  {
   "id": "g3-history-q3-l1",
   "subject": "history",
-  "title": "First peoples and early settlers of the Carolina coast",
-  "blurb": "Who lived here first, and who came next.",
+  "title": "First peoples and early settlers across America",
+  "blurb": "American Indian nations in every region, and the first European settlements.",
   "grade": "3",
   "grades": "3",
   "band": 1,
@@ -1848,128 +1846,127 @@
    "D2.His.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Historians, long before there were roads or bridges in Beaufort, people fished these rivers and farmed this land. Today we meet the first peoples of our region and the first settlers who came across the ocean.",
+  "intro": "Historians, long before there were states, many nations lived all across this land. Today we visit them, and then meet the first European settlers.",
   "points": [
-   "American Indian nations lived in the Carolina region for thousands of years",
-   "Coastal peoples like the Cusabo fished, gathered shellfish and farmed corn, beans and squash",
-   "The Catawba lived in the Piedmont and the Cherokee in the mountains",
-   "Spanish settlers built Santa Elena on Parris Island in 1566",
-   "English colonists founded Charles Town, now Charleston, in 1670"
+   "American Indian nations lived in every part of North America long before Europeans arrived.",
+   "Each nation used its land: the Haudenosaunee farmed in the forests, the Lakota followed the bison on the plains, and the Hopi farmed in the desert.",
+   "Spain, France, England and the Netherlands built settlements like St. Augustine (1565), Quebec (1608), Jamestown (1607) and New Amsterdam (1620s).",
+   "Meeting brought trade and new foods, but also disease, conflict and loss of land.",
+   "Many nations are still here today, with their own governments, languages and traditions."
   ],
   "examples": [
-   "Large shell rings made of oyster shells, left by early peoples, can still be seen on the South Carolina coast.",
-   "French explorers built Charlesfort on Parris Island in 1562, but left within about a year.",
-   "Santa Elena, near Beaufort, was once the capital of Spanish Florida."
+   "The Haudenosaunee lived in longhouses, the Lakota in tipis and the Hopi in pueblos.",
+   "The Wampanoag helped the Pilgrims at Plymouth in 1620.",
+   "Primary sources like letters and artifacts like pottery help us learn this history."
   ],
-  "wrap": "American Indian nations lived here first, then Spanish, French and English settlers arrived, and life in the region changed forever.",
-  "homework": "Make a timeline with four events from today's lesson. Draw a small picture for each one.",
+  "wrap": "Nations in every region lived in ways that fit their land, and European settlement changed their lives in big ways.",
+  "homework": "Find out which American Indian nation first lived where you live, and write two facts about it.",
   "glossary": {
-   "american indian": "A member of the first peoples who lived in the Americas.",
+   "nation": "A group of people with their own land, government and culture.",
    "settlement": "A place where people come to live.",
-   "colonist": "A person who settles in a new land ruled by their home country.",
-   "timeline": "A line that shows events in the order they happened.",
-   "primary source": "Something made by people who lived at the time, like a letter or tool."
+   "primary source": "Something made by a person who was there.",
+   "artifact": "An object made or used by people long ago.",
+   "timeline": "A line that shows events in the order they happened."
   },
   "whys": [
-   "Learning about first peoples honors those who lived here first.",
-   "Timelines help us understand what came before and after.",
-   "Settlement changes still shape our region today."
+   "Every place has a history that began with its first peoples.",
+   "Learning many points of view gives us a truer picture of the past.",
+   "Understanding the past helps us treat each other fairly today."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "Close your eyes and imagine Beaufort five hundred years ago. No cars, no buildings. What would you see?",
-    "mood": "thinking",
+    "say": "Historians, long before there were states, many nations lived all across this land. Today we visit them, and then meet the first European settlers.",
+    "mood": "smile",
     "gesture": "wave"
    },
    {
-    "ask": true
-   },
-   {
-    "say": "Rivers, marshes, forests, and people! American Indian nations lived here for thousands of years.",
-    "mood": "smile"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "First peoples",
-     "lines": [
-      "Coast: Cusabo fished and gathered oysters",
-      "Piedmont: Catawba",
-      "Mountains: Cherokee",
-      "Farmed corn, beans and squash"
-     ]
-    }
-   },
-   {
-    "say": "Coastal peoples left huge rings of oyster shells that we can still see today. Those are clues historians study.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Timeline",
-     "lines": [
-      "1562: French build Charlesfort on Parris Island",
-      "1566: Spanish build Santa Elena",
-      "1670: English found Charles Town"
-     ]
-    }
-   },
-   {
-    "say": "Which came first, Charlesfort or Charles Town?",
+    "say": "How did the land shape the homes nations built?",
     "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "Charlesfort, in 1562, more than one hundred years before Charles Town! Timelines help us see the order.",
-    "mood": "joy",
-    "gesture": "clap"
+    "say": "Yes! They used what was around them: bark, bison hides or adobe.",
+    "mood": "smile"
    },
    {
-    "say": "Our own Parris Island, right near Beaufort, is one of the oldest European settlement sites in the United States.",
-    "mood": "surprised"
+    "board": {
+     "side": "left",
+     "title": "Nations by region",
+     "lines": [
+      "Northeast: Haudenosaunee, Wampanoag",
+      "Southeast: Cherokee, Muscogee",
+      "Plains: Lakota",
+      "Southwest: Hopi, Navajo",
+      "Northwest: Coast Salish, Tlingit"
+     ]
+    }
+   },
+   {
+    "say": "Each nation used its land: the Haudenosaunee farmed in the forests, the Lakota followed the bison on the plains, and the Hopi farmed in the desert. Spain, France, England and the Netherlands built settlements like St. Augustine (1565), Quebec (1608), Jamestown (1607) and New Amsterdam (1620s).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Early settlements",
+     "lines": [
+      "St. Augustine: Spain, 1565",
+      "Jamestown: England, 1607",
+      "Quebec: France, 1608",
+      "New Amsterdam: Dutch, 1620s"
+     ]
+    }
+   },
+   {
+    "say": "The Haudenosaunee lived in longhouses, the Lakota in tipis and the Hopi in pueblos.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Nations in every region lived in ways that fit their land, and European settlement changed their lives in big ways.",
+    "mood": "joy",
+    "gesture": "clap"
    }
   ],
   "quiz": [
    {
-    "q": "Who lived in the Carolina region first?",
+    "q": "The Lakota lived in...",
     "c": [
-     "English colonists",
-     "American Indian nations",
-     "Spanish soldiers"
+     "tipis",
+     "pueblos",
+     "longhouses"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which settlement came first?",
+    "c": [
+     "Jamestown",
+     "St. Augustine",
+     "New Amsterdam"
     ],
     "a": 1
    },
    {
-    "q": "Charles Town was founded in...",
+    "q": "A letter written long ago is a...",
     "c": [
-     "1670",
-     "1776",
-     "1962"
+     "secondary source",
+     "map key",
+     "primary source"
     ],
-    "a": 0
-   },
-   {
-    "q": "Santa Elena was built on...",
-    "c": [
-     "Parris Island",
-     "the moon",
-     "Sassafras Mountain"
-    ],
-    "a": 0
+    "a": 2
    }
   ]
  },
  {
   "id": "g3-history-q4-l1",
   "subject": "history",
-  "title": "Our local economy",
-  "blurb": "Goods, services, resources and jobs in the Lowcountry.",
+  "title": "Economies across the states",
+  "blurb": "Goods, services, resources and trade in every region.",
   "grade": "3",
   "grades": "3",
   "band": 1,
@@ -1978,122 +1975,118 @@
    "D2.Eco.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Today we look at how our community makes, buys and sells things. That is called an economy, and the Lowcountry's economy is full of shrimp boats, visitors and busy workers.",
+  "intro": "Economists, every state makes, grows and sells things. Today we see how resources and jobs differ across the country, and how states trade.",
   "points": [
-   "Goods are things you can touch and use; services are work done for others",
-   "Producers make goods or services; consumers buy and use them",
-   "Natural resources come from nature, like water, soil, fish and trees",
-   "Scarcity means we cannot have everything, so we make choices",
-   "People trade and specialize so everyone can get what they need"
+   "Goods are things you can touch, and services are work done for others.",
+   "Producers make goods and services, and consumers buy and use them.",
+   "Each region has its own natural resources, like Midwest farmland, Texas oil and Pacific Northwest forests.",
+   "States specialize in what they make well and trade for the rest.",
+   "Because of scarcity, people must make choices, and every choice has an opportunity cost."
   ],
   "examples": [
-   "A shrimp boat captain is a producer of goods; the family buying shrimp at the market is a consumer.",
-   "A tour guide in Beaufort provides a service to visitors.",
-   "If you spend your money on a book, you cannot also spend it on a game: that is a choice caused by scarcity."
+   "Florida trades oranges, and Michigan trades cars.",
+   "A Wisconsin dairy farmer is a producer, and a family buying cheese is a consumer.",
+   "Ships at big ports like Los Angeles and Houston carry goods around the world."
   ],
-  "wrap": "An economy is how people produce, buy and trade goods and services, using resources and making choices.",
-  "homework": "Interview a family member about their job. Is it a good or a service? Write three sentences about what they produce.",
+  "wrap": "Every state uses its resources to make goods and services, and states trade so everyone gets what they need.",
+  "homework": "Find three products at home and write which state or country each one came from.",
   "glossary": {
-   "economy": "How people make, buy, sell and trade goods and services.",
-   "goods": "Things you can touch and use.",
-   "services": "Work done to help others.",
-   "producer": "Someone who makes goods or provides services.",
-   "consumer": "Someone who buys and uses goods and services.",
+   "goods": "Things you can touch and buy.",
+   "service": "Work people do for others.",
    "natural resource": "Something from nature that people use.",
-   "scarcity": "Not having enough of something for everyone's wants."
+   "trade": "Buying, selling or swapping goods and services.",
+   "specialize": "To focus on one kind of work."
   },
   "whys": [
-   "Knowing the economy helps us understand jobs in our town.",
-   "Making careful choices helps families spend wisely.",
-   "Trade lets us get things we cannot make ourselves."
+   "Understanding economies helps us make smart choices.",
+   "Knowing what states produce shows how we all depend on each other.",
+   "Your own state's resources shape the jobs near you."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "What did you eat for dinner last night? Where did it come from before your table?",
-    "mood": "thinking",
+    "say": "Economists, every state makes, grows and sells things. Today we see how resources and jobs differ across the country, and how states trade.",
+    "mood": "smile",
     "gesture": "wave"
+   },
+   {
+    "say": "What is something your state makes or grows?",
+    "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "Food comes from farms, boats and stores. The way people make and trade things is called an economy.",
+    "say": "Wonderful! That's part of your state's economy.",
     "mood": "smile"
    },
    {
     "board": {
      "side": "left",
-     "title": "Goods and services",
+     "title": "Resources by region",
      "lines": [
-      "Goods: shrimp, bread, shoes",
-      "Services: haircut, tour guide, doctor",
-      "Producers make; consumers buy"
+      "Midwest: corn, wheat",
+      "Southwest: oil, cattle",
+      "Pacific Northwest: forests, apples",
+      "Southeast: oranges, peanuts"
      ]
     }
    },
    {
-    "say": "In the Lowcountry, shrimp boats bring in seafood. The captain is a producer. Who are the consumers?",
+    "say": "Producers make goods and services, and consumers buy and use them. Each region has its own natural resources, like Midwest farmland, Texas oil and Pacific Northwest forests.",
     "mood": "smile",
     "gesture": "point"
    },
    {
-    "ask": true
-   },
-   {
-    "say": "Families and restaurants who buy the shrimp! Great job.",
-    "mood": "joy"
-   },
-   {
     "board": {
      "side": "right",
-     "title": "Natural resources here",
+     "title": "Economy words",
      "lines": [
-      "Water and marshes",
-      "Seafood: shrimp, oysters, crabs",
-      "Trees for lumber",
-      "Soil for farms"
+      "Goods and services",
+      "Producers and consumers",
+      "Trade and specialization",
+      "Scarcity and choices"
      ]
     }
    },
    {
-    "say": "We cannot have everything we want. That is scarcity, so we make choices.",
+    "say": "Florida trades oranges, and Michigan trades cars.",
     "mood": "thinking"
    },
    {
-    "say": "Next week we will hold our own class market and trade goods and services!",
+    "say": "Every state uses its resources to make goods and services, and states trade so everyone gets what they need.",
     "mood": "joy",
     "gesture": "clap"
    }
   ],
   "quiz": [
    {
-    "q": "Which is a service?",
+    "q": "A haircut is a...",
     "c": [
-     "a haircut",
-     "a pencil",
-     "an apple"
+     "service",
+     "good",
+     "natural resource"
     ],
     "a": 0
    },
    {
-    "q": "A person who buys shrimp at the market is a...",
+    "q": "Which state is famous for making cars?",
     "c": [
-     "producer",
-     "consumer",
-     "resource"
+     "Hawaii",
+     "Michigan",
+     "Vermont"
     ],
     "a": 1
    },
    {
-    "q": "Which is a natural resource?",
+    "q": "States trade because...",
     "c": [
-     "a river",
-     "a video game",
-     "a bicycle"
+     "trade is not allowed",
+     "they have too much money",
+     "no state can make everything"
     ],
-    "a": 0
+    "a": 2
    }
   ]
  }

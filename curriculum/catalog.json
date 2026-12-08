@@ -886,7 +886,7 @@
      "id": "g3-history-q2",
      "subject": "history",
      "quarter": 2,
-     "title": "Geography of our state",
+     "title": "Geography of the United States: regions and states",
      "standards": [
       "D2.Geo.3-5"
      ],
@@ -944,7 +944,7 @@
      "id": "g3-history-q3",
      "subject": "history",
      "quarter": 3,
-     "title": "First peoples and early settlement of our region",
+     "title": "First peoples and early settlement across America",
      "standards": [
       "D2.His.3-5"
      ],
@@ -998,7 +998,7 @@
      "id": "g3-history-q4",
      "subject": "history",
      "quarter": 4,
-     "title": "Our local economy and resources",
+     "title": "Economies and resources across the states",
      "standards": [
       "D2.Eco.3-5"
      ],
@@ -1070,7 +1070,7 @@
      "id": "g4-history-q1",
      "subject": "history",
      "quarter": 1,
-     "title": "State history I: land and first peoples",
+     "title": "The states I: land and first peoples",
      "standards": [
       "D2.Geo.3-5",
       "D2.His.3-5"
@@ -1123,7 +1123,7 @@
      "id": "g4-history-q2",
      "subject": "history",
      "quarter": 2,
-     "title": "State history II: colony to statehood",
+     "title": "The states II: colonies to statehood",
      "standards": [],
      "lessons": [
       "g4-history-q2-l1",
@@ -1175,7 +1175,7 @@
      "id": "g4-history-q3",
      "subject": "history",
      "quarter": 3,
-     "title": "State government and taking part",
+     "title": "State governments and taking part",
      "standards": [
       "D2.Civ.3-5"
      ],
@@ -1231,7 +1231,7 @@
      "id": "g4-history-q4",
      "subject": "history",
      "quarter": 4,
-     "title": "Our state's economy past and present",
+     "title": "State economies past and present",
      "standards": [
       "D2.Eco.3-5"
      ],

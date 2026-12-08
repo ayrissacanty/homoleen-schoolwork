@@ -842,31 +842,31 @@
    "course": "Social studies",
    "quarter": 1,
    "weeks": "1-8",
-   "title": "State history I: land and first peoples",
+   "title": "The states I: land and first peoples",
    "standards": [
     "D2.Geo.3-5",
     "D2.His.3-5"
    ],
    "objectives": [
-    "I can describe South Carolina's land, rivers and coast and how they shaped where people lived (South Carolina state history).",
-    "I can name American Indian nations of South Carolina, such as the Catawba, Cherokee, Cusabo and Yamasee.",
-    "I can explain how American Indian nations used natural resources.",
-    "I can describe what happened when Europeans arrived in the area."
+    "I can describe the land, rivers and coasts of each U.S. region and how they shaped where people lived.",
+    "I can name American Indian nations from across the country and the regions where they lived.",
+    "I can explain how American Indian nations used natural resources in different environments.",
+    "I can describe what happened when Europeans arrived in different regions, and find out the story of my own state."
    ],
    "weekPlan": [
-    "Week 1: South Carolina's land and rivers - regions review",
+    "Week 1: The regions review - land, rivers and climate",
     "Week 2: Archaeology - how we learn about early peoples",
-    "Week 3: Coastal nations - Cusabo, Edisto and Yamasee",
-    "Week 4: The Catawba of the Piedmont",
-    "Week 5: The Cherokee of the mountains",
-    "Week 6: Trade and change - deerskin trade with Europeans",
-    "Week 7: Conflict and loss - the Yamasee War of 1715",
-    "Week 8: Review and end-of-unit assessment - first peoples project"
+    "Week 3: Eastern Woodlands nations - farming, forests and the Haudenosaunee Confederacy",
+    "Week 4: Plains nations - bison, horses and movement",
+    "Week 5: Southwest and Pacific nations - pueblos, desert farming and salmon",
+    "Week 6: Trade and change - furs, deerskins and horses",
+    "Week 7: Conflict and loss - land, disease and removal",
+    "Week 8: Review and end-of-unit assessment - first peoples of my state project"
    ],
    "assessments": {
-    "preCheck": "Five questions on SC regions and what an archaeologist does.",
+    "preCheck": "Five questions on U.S. regions and what an archaeologist does.",
     "midUnit": "A mid-unit check comparing two American Indian nations.",
-    "endOfUnit": "An end-of-unit test and a first-peoples comparison chart; 80% to move on."
+    "endOfUnit": "An end-of-unit test and a first-peoples comparison chart with a nation from your state; 80% to move on."
    },
    "lessons": [
     "g4-history-q1-l1"
@@ -1943,28 +1943,28 @@
    "course": "Social studies",
    "quarter": 2,
    "weeks": "10-17",
-   "title": "State history II: colony to statehood",
+   "title": "The states II: colonies to statehood",
    "standards": [],
    "objectives": [
-    "I can explain how Carolina grew from an English colony to a state (South Carolina state history).",
-    "I can describe the plantation economy of rice and indigo and the enslaved Africans whose labor and knowledge built it.",
-    "I can explain how Gullah Geechee culture formed in the Lowcountry.",
-    "I can describe South Carolina's role in the American Revolution and how it became the eighth state."
+    "I can explain how the thirteen colonies grew and how the country added states over time.",
+    "I can compare the New England, Middle and Southern colonies, including the enslaved Africans whose labor and knowledge built much of the colonial economy.",
+    "I can describe the American Revolution and how the first thirteen states formed a union.",
+    "I can explain how territories became states, from Ohio in 1803 to Alaska and Hawaii in 1959, and when my state joined."
    ],
    "weekPlan": [
-    "Week 1: The Carolina colony - charter of 1663 and Charles Town 1670",
-    "Week 2: Life in the colony - farms, towns and trade",
-    "Week 3: Rice and indigo - the Lowcountry economy",
-    "Week 4: Enslaved Africans - knowledge, labor and resistance (Stono Rebellion, 1739)",
-    "Week 5: Gullah Geechee culture - language, food and stories",
-    "Week 6: The American Revolution in South Carolina - Fort Moultrie, Kings Mountain, Cowpens",
-    "Week 7: Statehood - ratifying the Constitution in 1788",
-    "Week 8: Review and end-of-unit assessment - colony-to-state timeline"
+    "Week 1: Why colonies? - England, Spain, France and the Netherlands",
+    "Week 2: New England and Middle colonies - towns, farms and trade",
+    "Week 3: Southern colonies - plantations, rice, tobacco and indigo",
+    "Week 4: Enslaved Africans - knowledge, labor, culture and resistance",
+    "Week 5: The American Revolution - from Lexington to Yorktown",
+    "Week 6: The Constitution and the first thirteen states",
+    "Week 7: From territory to state - westward growth to 50 states, and when my state joined",
+    "Week 8: Review and end-of-unit assessment - statehood timeline"
    ],
    "assessments": {
     "preCheck": "Five timeline and vocabulary questions on colonies.",
-    "midUnit": "A mid-unit check on the colonial economy and Gullah culture.",
-    "endOfUnit": "An end-of-unit test and illustrated timeline; 80% to move on."
+    "midUnit": "A mid-unit check comparing the three colonial regions.",
+    "endOfUnit": "An end-of-unit test and a statehood timeline with your state on it; 80% to move on."
    },
    "lessons": [
     "g4-history-q2-l1",
@@ -3044,24 +3044,24 @@
    "course": "Social studies",
    "quarter": 3,
    "weeks": "19-26",
-   "title": "State government and taking part",
+   "title": "State governments and taking part",
    "standards": [
     "D2.Civ.3-5"
    ],
    "objectives": [
-    "I can describe the three branches of South Carolina's government (South Carolina state history and civics).",
-    "I can name the jobs of the governor, the General Assembly and the courts.",
-    "I can explain how a bill becomes a state law.",
-    "I can describe ways young citizens can take part in their state."
+    "I can explain why every state has its own constitution and government.",
+    "I can describe the three branches of a state government: the governor, the state legislature and the state courts.",
+    "I can explain how a bill becomes a state law, and compare state and federal government.",
+    "I can find out who leads my own state and describe ways young citizens can take part."
    ],
    "weekPlan": [
-    "Week 1: Why states have governments - the South Carolina Constitution",
-    "Week 2: Executive branch - the governor",
-    "Week 3: Legislative branch - the General Assembly",
-    "Week 4: Judicial branch - the courts",
+    "Week 1: Why states have governments - state constitutions",
+    "Week 2: Executive branch - governors",
+    "Week 3: Legislative branch - state legislatures",
+    "Week 4: Judicial branch - state courts",
     "Week 5: How a bill becomes a law - class bill simulation",
-    "Week 6: Rights and responsibilities of citizens",
-    "Week 7: Taking part - letters, voting and service projects",
+    "Week 6: State and federal powers - who does what",
+    "Week 7: Taking part - letters, voting and service projects in my state",
     "Week 8: Review and end-of-unit assessment - state government test"
    ],
    "assessments": {
@@ -4148,24 +4148,24 @@
    "course": "Social studies",
    "quarter": 4,
    "weeks": "28-35",
-   "title": "Our state's economy past and present",
+   "title": "State economies past and present",
    "standards": [
     "D2.Eco.3-5"
    ],
    "objectives": [
-    "I can describe how South Carolina's economy changed from rice, indigo and cotton to manufacturing, tourism and trade (South Carolina state history).",
-    "I can explain how natural resources, ports and transportation shape the state's economy.",
+    "I can describe how state economies changed from farming and trapping to factories, services and technology.",
+    "I can explain how natural resources, ports, rivers and railroads shaped different states' economies.",
     "I can explain supply and demand with simple examples.",
-    "I can describe jobs in the Lowcountry today, like tourism, fishing and military bases."
+    "I can describe what my state produces today and how it trades with other states and countries."
    ],
    "weekPlan": [
     "Week 1: Economy basics review - goods, services, resources",
-    "Week 2: Colonial cash crops - rice and indigo",
-    "Week 3: Cotton and textile mills of the Piedmont",
-    "Week 4: Railroads, rivers and the Port of Charleston",
+    "Week 2: Early economies - farming, fishing, furs and cash crops",
+    "Week 3: Factories and mills - the Northeast and the Industrial Revolution",
+    "Week 4: Railroads, rivers and ports - connecting the states",
     "Week 5: Supply and demand - price and choices",
-    "Week 6: Today's economy - cars, planes, tourism and farms",
-    "Week 7: Lowcountry jobs - Parris Island, MCAS Beaufort, shrimping, tourism",
+    "Week 6: Today's economies - cars, planes, farms, tourism and technology",
+    "Week 7: My state's economy - what we make, grow and sell",
     "Week 8: Review and end-of-unit assessment - economy then-and-now project"
    ],
    "assessments": {

@@ -850,15 +850,15 @@
     "D2.Civ.3-5"
    ],
    "objectives": [
-    "I can explain what local government is and why communities have it.",
-    "I can name local leaders like a mayor and town council and describe their jobs.",
-    "I can describe services our community provides, like fire, police, parks and libraries.",
-    "I can explain how citizens can take part in their community."
+    "I can explain what local government is and why every community has it.",
+    "I can name local leaders like a mayor, county commissioners and a town council and describe their jobs.",
+    "I can describe services communities provide, like fire, police, parks and libraries.",
+    "I can explain how citizens anywhere in the country can take part in their community."
    ],
    "weekPlan": [
     "Week 1: What is a community? - rules and needs",
     "Week 2: Why we have government - making rules fairly",
-    "Week 3: Local leaders - mayor and town council",
+    "Week 3: Local leaders - mayors, councils and county boards",
     "Week 4: Community services - fire, police, schools",
     "Week 5: Parks, libraries and taxes - how services are paid for",
     "Week 6: How citizens take part - voting and volunteering",
@@ -1952,30 +1952,30 @@
    "course": "Social studies",
    "quarter": 2,
    "weeks": "10-17",
-   "title": "Geography of our state",
+   "title": "Geography of the United States: regions and states",
    "standards": [
     "D2.Geo.3-5"
    ],
    "objectives": [
-    "I can locate South Carolina on a map and name its neighbors and the Atlantic Ocean.",
-    "I can describe South Carolina's regions: the Coastal Plain, the Sandhills, the Piedmont and the Blue Ridge.",
-    "I can use a map key, compass rose and scale.",
-    "I can explain how land and water affect where people live and work."
+    "I can find the United States, its 50 states, its neighbors and its oceans on a map.",
+    "I can name the five regions of the United States (Northeast, Southeast, Midwest, Southwest and West) and a few states in each.",
+    "I can use a map key, compass rose, scale and grid.",
+    "I can explain how land and water affect where people live and work in different states, including my own."
    ],
    "weekPlan": [
-    "Week 1: Map tools - key, compass rose and scale",
-    "Week 2: Where is South Carolina? - neighbors, ocean and capital",
-    "Week 3: Landforms and bodies of water - rivers, marshes, mountains",
-    "Week 4: The Coastal Plain and the Lowcountry - Beaufort's region",
-    "Week 5: The Sandhills and the Piedmont - fall line and cities",
-    "Week 6: The Blue Ridge - mountains of the upstate",
-    "Week 7: People and places - why towns grew where they did",
-    "Week 8: Review and end-of-unit assessment - map of South Carolina project"
+    "Week 1: Map tools - key, compass rose, scale and grid",
+    "Week 2: The United States - 50 states, capitals, neighbors and oceans",
+    "Week 3: Landforms and bodies of water - mountains, plains, rivers, coasts",
+    "Week 4: The Northeast and the Southeast - coasts, cities and farms",
+    "Week 5: The Midwest - plains, lakes and the Mississippi",
+    "Week 6: The Southwest and the West - deserts, mountains and the Pacific",
+    "Week 7: My state - where it is, its region and why towns grew there",
+    "Week 8: Review and end-of-unit assessment - labeled map of the regions"
    ],
    "assessments": {
-    "preCheck": "Five map questions: find north, read a key, name our state.",
-    "midUnit": "A mid-unit map-skills check on a South Carolina map.",
-    "endOfUnit": "An end-of-unit test and a labeled regions map; 80% to move on."
+    "preCheck": "Five map questions: find north, read a key, name your state and its region.",
+    "midUnit": "A mid-unit map-skills check on a map of the United States.",
+    "endOfUnit": "An end-of-unit test and a labeled regions map with your state marked; 80% to move on."
    },
    "lessons": [
     "g3-history-q2-l1",
@@ -3058,24 +3058,24 @@
    "course": "Social studies",
    "quarter": 3,
    "weeks": "19-26",
-   "title": "First peoples and early settlement of our region",
+   "title": "First peoples and early settlement across America",
    "standards": [
     "D2.His.3-5"
    ],
    "objectives": [
-    "I can describe American Indian nations who lived in our region long ago, like the Cusabo, Catawba and Cherokee.",
-    "I can explain how people used land and water to meet their needs.",
-    "I can describe the first European settlements in the Carolina region.",
+    "I can describe American Indian nations from different regions, like the Haudenosaunee, Cherokee, Lakota, Hopi and Coast Salish.",
+    "I can explain how people in each region used land and water to meet their needs.",
+    "I can describe early Spanish, French, English and Dutch settlements in different parts of North America.",
     "I can use primary sources and timelines to learn about the past."
    ],
    "weekPlan": [
     "Week 1: What is history? - timelines and sources",
-    "Week 2: First peoples of the Lowcountry - the Cusabo and others",
-    "Week 3: The Catawba and Cherokee - Piedmont and mountains",
-    "Week 4: Meeting needs - food, shelter and trade",
-    "Week 5: Europeans arrive - Spanish and French at Santa Elena and Charlesfort",
-    "Week 6: English settlement - Charles Town in 1670",
-    "Week 7: Changes and effects - how settlement changed life",
+    "Week 2: Peoples of the Northeast and Southeast - Haudenosaunee, Cherokee and others",
+    "Week 3: Peoples of the Plains and Southwest - Lakota, Hopi and Navajo",
+    "Week 4: Peoples of the Pacific Northwest and California - fishing, cedar and trade",
+    "Week 5: Europeans arrive - Spanish at St. Augustine and Santa Fe, French on the rivers",
+    "Week 6: English and Dutch settlement - Jamestown, Plymouth and New Amsterdam",
+    "Week 7: Changes and effects - how settlement changed life, and the first peoples of my state",
     "Week 8: Review and end-of-unit assessment - timeline project"
    ],
    "assessments": {
@@ -4160,25 +4160,25 @@
    "course": "Social studies",
    "quarter": 4,
    "weeks": "28-35",
-   "title": "Our local economy and resources",
+   "title": "Economies and resources across the states",
    "standards": [
     "D2.Eco.3-5"
    ],
    "objectives": [
     "I can explain goods and services and producers and consumers.",
-    "I can describe natural resources in our region, like water, soil, seafood and trees.",
-    "I can explain how people in our community earn money and make choices.",
-    "I can explain why people trade and specialize."
+    "I can describe natural resources in different regions, like timber, corn, oil, fish and minerals.",
+    "I can explain how people earn money and make choices, using examples from my state and others.",
+    "I can explain why states and people trade and specialize."
    ],
    "weekPlan": [
     "Week 1: Needs and wants - make a choice",
     "Week 2: Goods and services - sort the community",
     "Week 3: Producers and consumers - who makes, who buys",
-    "Week 4: Natural resources of the Lowcountry - shrimp, timber, farms",
-    "Week 5: Jobs in our community - tourism, military, fishing",
+    "Week 4: Natural resources by region - forests, farms, oil and the sea",
+    "Week 5: Jobs across the country - farming, factories, tourism and technology",
     "Week 6: Scarcity and choices - opportunity cost",
-    "Week 7: Trade and specialization - class market day",
-    "Week 8: Review and end-of-unit assessment - local economy project"
+    "Week 7: Trade and specialization - class market day with goods from many states",
+    "Week 8: Review and end-of-unit assessment - my state's resources project"
    ],
    "assessments": {
     "preCheck": "Sort six items into goods or services and needs or wants.",

@@ -21,7 +21,7 @@ The educational layer for Homoleen World: a full K-12 curriculum, lessons with t
 | `sources/` | The original files, unchanged, so the import can be rerun. |
 | `tools/` | `import-sources.mjs`, `build-catalog.mjs`, `validate.mjs`. |
 
-Standards are national: Common Core (math, ELA), NGSS (science), C3 (social studies). The year is 36 weeks in four 9-week quarters; weeks 9, 18 and 27 are review and benchmark weeks, week 36 is the end-of-year assessment. The grade 3 and 4 state-history units use South Carolina.
+Standards are national: Common Core (math, ELA), NGSS (science), C3 (social studies). The year is 36 weeks in four 9-week quarters; weeks 9, 18 and 27 are review and benchmark weeks, week 36 is the end-of-year assessment. The grade 3 and 4 social studies units cover all the states, region by region, and each unit has students apply it to their own state.
 
 ## How to integrate
 

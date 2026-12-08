@@ -79,9 +79,9 @@ Writing is scored on one shared rubric across grades (ideas, organization, evide
 | Quarter | Math | ELA | Science | Social studies |
 | --- | --- | --- | --- | --- |
 | Q1 | Meaning of multiplication and division (3.OA.1–4); rounding, adding and subtracting within 1,000 (3.NBT.1–2) | Character traits and motives (RL.3.1–3); narrative (W.3.3) | Forces, motion and magnets (3-PS2-1 to 3-PS2-4) | Local government and services (D2.Civ.3-5) |
-| Q2 | Multiplication facts and properties (3.OA.5–7); area (3.MD.5–7) | Main idea and text structure (RI.3.2, RI.3.8); informative writing (W.3.2) | Life cycles and traits (3-LS1-1, 3-LS3-1, 3-LS3-2) | Geography of our state (D2.Geo.3-5) **\[Confirm state\]** |
-| Q3 | Fractions on a number line, equivalent fractions (3.NF.1–3); two-step word problems (3.OA.8–9) | Point of view, comparing texts (RL.3.6, RL.3.9); opinion (W.3.1) | Environments, survival and fossils (3-LS2-1, 3-LS4-1 to 3-LS4-4) | First peoples and early settlement of our region (D2.His.3-5) |
-| Q4 | Time, measurement and data (3.MD.1–4); perimeter and shapes (3.MD.8, 3.G.1–2) | Research and presenting (W.3.7, SL.3.4) | Weather, climate and hazards (3-ESS2-1, 3-ESS2-2, 3-ESS3-1) | Our local economy and resources (D2.Eco.3-5) |
+| Q2 | Multiplication facts and properties (3.OA.5–7); area (3.MD.5–7) | Main idea and text structure (RI.3.2, RI.3.8); informative writing (W.3.2) | Life cycles and traits (3-LS1-1, 3-LS3-1, 3-LS3-2) | Geography of the United States: regions and states (D2.Geo.3-5) |
+| Q3 | Fractions on a number line, equivalent fractions (3.NF.1–3); two-step word problems (3.OA.8–9) | Point of view, comparing texts (RL.3.6, RL.3.9); opinion (W.3.1) | Environments, survival and fossils (3-LS2-1, 3-LS4-1 to 3-LS4-4) | First peoples and early settlement across America (D2.His.3-5) |
+| Q4 | Time, measurement and data (3.MD.1–4); perimeter and shapes (3.MD.8, 3.G.1–2) | Research and presenting (W.3.7, SL.3.4) | Weather, climate and hazards (3-ESS2-1, 3-ESS2-2, 3-ESS3-1) | Economies and resources across the states (D2.Eco.3-5) |
 
 **End of year:** knows multiplication facts to 10 x 10, places fractions on a number line, reads at about 112 words a minute, writes a multi-paragraph piece.
 
@@ -89,10 +89,10 @@ Writing is scored on one shared rubric across grades (ideas, organization, evide
 
 | Quarter | Math | ELA | Science | Social studies |
 | --- | --- | --- | --- | --- |
-| Q1 | Place value to 1,000,000; multi-digit adding and subtracting (4.NBT.1–4) | Theme and summary (RL.4.2); narrative (W.4.3) | Energy, speed and collisions (4-PS3-1 to 4-PS3-4) | State history I: land and first peoples (D2.Geo.3-5, D2.His.3-5) **\[Confirm state\]** |
-| Q2 | Multi-digit multiplication and division (4.NBT.5–6, 4.OA.1–3) | Text structures, firsthand and secondhand accounts (RI.4.5–6); informative writing (W.4.2) | Waves and sending information (4-PS4-1, 4-PS4-3) | State history II: colony to statehood |
-| Q3 | Equivalent fractions, adding and subtracting fractions, multiplying by a whole number (4.NF.1–4); decimals (4.NF.5–7) | Opinion with reasons and evidence (W.4.1); themes across cultures (RL.4.9) | Body structures and senses (4-PS4-2, 4-LS1-1, 4-LS1-2) | State government and taking part (D2.Civ.3-5) |
-| Q4 | Converting measurements (4.MD.1–3); angles and lines (4.MD.5–7, 4.G.1–3) | Research (W.4.7–9); drama and poetry (RL.4.5) | Rocks, landforms and natural hazards (4-ESS1-1, 4-ESS2-1, 4-ESS2-2, 4-ESS3-1, 4-ESS3-2) | Our state's economy past and present (D2.Eco.3-5) |
+| Q1 | Place value to 1,000,000; multi-digit adding and subtracting (4.NBT.1–4) | Theme and summary (RL.4.2); narrative (W.4.3) | Energy, speed and collisions (4-PS3-1 to 4-PS3-4) | The states I: land and first peoples (D2.Geo.3-5, D2.His.3-5) |
+| Q2 | Multi-digit multiplication and division (4.NBT.5–6, 4.OA.1–3) | Text structures, firsthand and secondhand accounts (RI.4.5–6); informative writing (W.4.2) | Waves and sending information (4-PS4-1, 4-PS4-3) | The states II: colonies to statehood |
+| Q3 | Equivalent fractions, adding and subtracting fractions, multiplying by a whole number (4.NF.1–4); decimals (4.NF.5–7) | Opinion with reasons and evidence (W.4.1); themes across cultures (RL.4.9) | Body structures and senses (4-PS4-2, 4-LS1-1, 4-LS1-2) | State governments and taking part (D2.Civ.3-5) |
+| Q4 | Converting measurements (4.MD.1–3); angles and lines (4.MD.5–7, 4.G.1–3) | Research (W.4.7–9); drama and poetry (RL.4.5) | Rocks, landforms and natural hazards (4-ESS1-1, 4-ESS2-1, 4-ESS2-2, 4-ESS3-1, 4-ESS3-2) | State economies past and present (D2.Eco.3-5) |
 
 **End of year:** multiplies multi-digit numbers, works with equivalent fractions and tenths and hundredths, reads at about 133 words a minute, writes an opinion piece with evidence.
 
@@ -199,7 +199,7 @@ Writing is scored on one shared rubric across grades (ideas, organization, evide
 
 1. **Standards set:** national (Common Core, NGSS, C3) or your state's. This has the most knock-on effect.
 2. **Calendar:** 36 weeks in quarters, or semesters, or a different length.
-3. **State:** which state the grade 3 and 4 state history units should cover.
+3. **State:** decided Dec 8: grades 3 and 4 cover all the states by region, and students apply each unit to their own state.
 4. **Middle school science model:** one theme per grade, or integrated.
 5. **Accelerated math:** Algebra I in grade 8, and the entry test for it.
 6. **Grade 12 math and science:** Precalculus or Statistics; Earth and Space or Environmental; whether to add AP options.

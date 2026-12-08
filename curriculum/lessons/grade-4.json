@@ -1585,8 +1585,8 @@
  {
   "id": "g4-history-q1-l1",
   "subject": "history",
-  "title": "South Carolina's first peoples",
-  "blurb": "The Catawba, Cherokee and coastal nations of our state.",
+  "title": "First peoples across America",
+  "blurb": "How nations in every region lived with their land.",
   "grade": "4",
   "grades": "4",
   "band": 1,
@@ -1596,38 +1596,38 @@
    "D2.His.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Historians, the story of South Carolina did not begin with ships from Europe. It began thousands of years earlier with the American Indian nations who made this land their home.",
+  "intro": "Historians, the story of every state began long before ships came from Europe. It began with the American Indian nations who made each region their home.",
   "points": [
-   "American Indian nations lived in South Carolina for thousands of years before Europeans arrived",
-   "Coastal peoples like the Cusabo and Yamasee fished, gathered oysters and farmed",
-   "The Catawba lived along rivers in the Piedmont and were known for pottery",
-   "The Cherokee lived in the mountains and had towns with council houses",
-   "Trade with Europeans brought new goods, but also disease and conflict, like the Yamasee War of 1715"
+   "American Indian nations lived in every part of what is now the United States for thousands of years",
+   "Eastern Woodlands nations like the Haudenosaunee and Cherokee farmed the Three Sisters and built villages and towns",
+   "Plains nations like the Lakota followed the bison, and later rode horses brought by the Spanish",
+   "Southwest nations like the Hopi built adobe pueblos and farmed the desert, and Pacific Northwest nations like the Haida fished for salmon and carved cedar",
+   "Contact with Europeans brought trade, but also disease, war and the loss of land"
   ],
   "examples": [
-   "Catawba potters still make pottery today, a tradition thousands of years old.",
-   "Many South Carolina rivers and places have American Indian names, like the Combahee, Edisto and Congaree.",
-   "The deerskin trade sent hundreds of thousands of deerskins from Carolina to England."
+   "The Haudenosaunee Confederacy joined five nations under the Great Law of Peace.",
+   "Acoma Pueblo in New Mexico has been lived in since about 1150.",
+   "Many state names, like Massachusetts, Illinois and Utah, come from American Indian nations."
   ],
-  "wrap": "South Carolina's first peoples built rich cultures across the state, and their names and traditions are still part of our home today.",
-  "homework": "Find three South Carolina place names that come from American Indian nations. Write where each place is on a map.",
+  "wrap": "First peoples built rich, different cultures in every region, and more than 570 tribal nations carry those cultures on today.",
+  "homework": "Find the name of one American Indian nation from your own state's history and write two facts about it.",
   "glossary": {
    "american indian nation": "A group of first peoples with its own government and culture.",
-   "archaeologist": "A scientist who studies objects left by people long ago.",
-   "council house": "A building where leaders met to make decisions.",
-   "trade": "Exchanging goods with others.",
+   "region": "An area whose places share land, climate and history.",
+   "adobe": "A sun-dried brick of mud and straw.",
+   "longhouse": "A long home shared by several families.",
    "artifact": "An object made and used by people long ago."
   },
   "whys": [
-   "The first peoples are an important part of our state's story.",
-   "Their knowledge of the land helped later settlers survive.",
-   "Place names around us honor these nations."
+   "First peoples are the start of every state's story.",
+   "Their knowledge of the land shaped where and how later settlers lived.",
+   "Tribal nations are living communities today, not only history."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "The Edisto River, the Combahee River, the Congaree. Where do you think these names come from?",
+    "say": "Massachusetts, Illinois, Utah. What do these state names have in common?",
     "mood": "thinking",
     "gesture": "wave"
    },
@@ -1635,33 +1635,34 @@
     "ask": true
    },
    {
-    "say": "They come from American Indian nations who lived here long before Europeans arrived.",
+    "say": "They all come from American Indian nations who lived there long before Europeans arrived.",
     "mood": "smile"
    },
    {
     "board": {
      "side": "left",
-     "title": "First peoples of South Carolina",
+     "title": "First peoples by region",
      "lines": [
-      "Coast: Cusabo, Edisto, Yamasee",
-      "Piedmont: Catawba",
-      "Mountains: Cherokee"
+      "Eastern Woodlands: Haudenosaunee, Cherokee",
+      "Plains: Lakota, Comanche",
+      "Southwest: Hopi, Diné",
+      "Pacific Northwest: Haida, Tlingit"
      ]
     }
    },
    {
-    "say": "Coastal peoples fished and gathered oysters. The Catawba made beautiful pottery, and the Cherokee built towns with council houses.",
+    "say": "Each nation used its land in its own way: farming, hunting bison, building pueblos or fishing for salmon.",
     "mood": "smile",
     "gesture": "point"
    },
    {
     "board": {
      "side": "right",
-     "title": "When Europeans arrived",
+     "title": "After Europeans arrived",
      "lines": [
-      "Trade: deerskins for cloth, tools and guns",
+      "Trade: furs, deerskins, horses",
       "Disease spread quickly",
-      "Conflict: Yamasee War, 1715"
+      "Wars and removal took land"
      ]
     }
    },
@@ -1673,89 +1674,88 @@
     "ask": true
    },
    {
-    "say": "Very wise thinking. Many lost land and loved ones, yet nations like the Catawba still keep their traditions alive today.",
+    "say": "Very wise thinking. Many lost land and loved ones, yet hundreds of nations keep their languages and traditions alive today.",
     "mood": "smile"
    },
    {
-    "say": "When you see an American Indian place name, remember the people who named it.",
-    "mood": "smile",
+    "say": "Your job this unit: discover the first peoples of your own state.",
+    "mood": "joy",
     "gesture": "clap"
    }
   ],
   "quiz": [
    {
-    "q": "Which nation lived in South Carolina's mountains?",
+    "q": "Which nations followed the bison on the Plains?",
     "c": [
-     "Cherokee",
-     "Catawba",
-     "Cusabo"
+     "Hopi and Zuni",
+     "Lakota and Comanche",
+     "Haida and Tlingit"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What did Pueblo peoples build their homes from?",
+    "c": [
+     "adobe",
+     "bison hides",
+     "birchbark"
     ],
     "a": 0
    },
    {
-    "q": "The Catawba are well known for their...",
+    "q": "About how many tribal nations are recognized in the U.S. today?",
     "c": [
-     "pottery",
-     "skyscrapers",
-     "submarines"
+     "about 10",
+     "exactly 50",
+     "more than 570"
     ],
-    "a": 0
-   },
-   {
-    "q": "The Yamasee War happened in...",
-    "c": [
-     "1715",
-     "1865",
-     "1969"
-    ],
-    "a": 0
+    "a": 2
    }
   ]
  },
  {
   "id": "g4-history-q2-l1",
   "subject": "history",
-  "title": "From colony to state",
-  "blurb": "How Carolina became the eighth state.",
+  "title": "From thirteen colonies to fifty states",
+  "blurb": "How the country grew one state at a time.",
   "grade": "4",
   "grades": "4",
   "band": 1,
   "unit": "g4-history-q2",
   "standards": [],
   "source": "homoleen-schoolwork",
-  "intro": "Historians, South Carolina began as an English colony in 1670 and became the eighth state in 1788. Today we travel that path and meet the people who shaped it.",
+  "intro": "Historians, the United States did not start with 50 states. It started with 13 colonies on the Atlantic coast and grew for almost 200 years.",
   "points": [
-   "In 1670, English colonists founded Charles Town, now called Charleston",
-   "Rice and indigo grown on Lowcountry plantations made some colonists very rich",
-   "That wealth came from the forced labor of enslaved Africans, many of whom knew how to grow rice",
-   "Enslaved Africans created Gullah Geechee culture, with its own language, food and stories",
-   "South Carolinians fought in the Revolution, and the state approved the Constitution on May 23, 1788, becoming the eighth state"
+   "Spain, France, the Netherlands and England all built colonies in North America",
+   "England's thirteen colonies formed three regions: New England, Middle and Southern",
+   "Enslaved Africans were forced to work in every colony, and their knowledge and labor built much of the economy",
+   "After the Revolution and the Constitution, the thirteen colonies became the first thirteen states",
+   "Territories became new states, from Vermont in 1791 to Hawaii in 1959"
   ],
   "examples": [
-   "At Fort Moultrie on Sullivan's Island in 1776, a fort made of palmetto logs held off British warships; the palmetto is now on our state flag.",
-   "Gullah words like 'dayclean' (dawn) and dishes like red rice and shrimp and grits are part of Lowcountry life.",
-   "The Stono Rebellion of 1739 was one of the largest uprisings of enslaved people in the colonies."
+   "Delaware was the first state to approve the Constitution, on December 7, 1787.",
+   "The Louisiana Purchase of 1803 almost doubled the size of the country.",
+   "Alaska and Hawaii both became states in 1959."
   ],
-  "wrap": "South Carolina grew from a colony built on rice, indigo and enslaved labor into the eighth state, and Gullah Geechee culture shaped the Lowcountry along the way.",
-  "homework": "Draw the South Carolina state flag. Write two sentences explaining why the palmetto tree is on it.",
+  "wrap": "The country grew from thirteen colonies to fifty states, and every state, including ours, has its own place on that timeline.",
+  "homework": "Find the year your state joined the Union and what number state it was.",
   "glossary": {
-   "colony": "A place ruled by a faraway country.",
-   "plantation": "A large farm worked by many laborers, often enslaved people.",
-   "indigo": "A plant used to make blue dye.",
-   "enslaved": "Forced to work without pay or freedom.",
-   "gullah geechee": "The culture and people descended from enslaved Africans of the Lowcountry coast.",
-   "ratify": "To formally approve."
+   "colony": "A settlement ruled by a faraway country.",
+   "territory": "Land owned by a country but not yet a state.",
+   "ratify": "To approve officially.",
+   "statehood": "Becoming a state.",
+   "Union": "The United States as one country."
   },
   "whys": [
-   "Knowing our state's past helps us understand our communities today.",
-   "Remembering enslaved people honors their strength and contributions.",
-   "The Revolution shows how ordinary people helped build a new country."
+   "Knowing how states joined explains the map we use today.",
+   "Every state's history connects to the nation's history.",
+   "The story includes everyone, including enslaved people and American Indian nations."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "Look at our state flag. Do you know why there is a palmetto tree on it?",
+    "say": "How many stars were on the first U.S. flag? How many are on it now?",
     "mood": "thinking",
     "gesture": "wave"
    },
@@ -1763,91 +1763,89 @@
     "ask": true
    },
    {
-    "say": "Let's find out by traveling back to colonial Carolina.",
+    "say": "Thirteen then and fifty now. Each new star is a new state.",
     "mood": "smile"
    },
    {
     "board": {
      "side": "left",
-     "title": "Colony to state timeline",
+     "title": "Three colonial regions",
      "lines": [
-      "1670: Charles Town founded",
-      "1739: Stono Rebellion",
-      "1776: Battle of Sullivan's Island",
-      "1788: South Carolina becomes the 8th state"
+      "New England: fishing, ships, town meetings",
+      "Middle: wheat, mills, many peoples",
+      "Southern: plantations, cash crops, enslaved labor"
      ]
     }
    },
    {
-    "say": "Lowcountry plantations grew rice and indigo. That wealth came from the work and the farming knowledge of enslaved Africans.",
-    "mood": "stern"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Gullah Geechee culture",
-     "lines": [
-      "Created by enslaved Africans of the coast",
-      "Own language: Gullah",
-      "Food: red rice, okra, seafood",
-      "Stories: Brer Rabbit",
-      "Still alive in Beaufort today"
-     ]
-    }
-   },
-   {
-    "say": "Here in Beaufort and on the Sea Islands, Gullah Geechee culture is still alive, in food, words, baskets and stories.",
+    "say": "After winning independence, the thirteen colonies became the first thirteen states.",
     "mood": "smile",
     "gesture": "point"
    },
    {
-    "say": "In 1776, soldiers in a fort made of palmetto logs on Sullivan's Island stopped British cannonballs. The soft wood absorbed the hits! Now what do you think about our flag?",
-    "mood": "surprised"
+    "board": {
+     "side": "right",
+     "title": "Growing to fifty",
+     "lines": [
+      "1787: Delaware first",
+      "1803: Louisiana Purchase",
+      "1850: California",
+      "1959: Alaska and Hawaii"
+     ]
+    }
+   },
+   {
+    "say": "Which do you think was harder: winning independence or growing to fifty states?",
+    "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "Exactly. The palmetto stands for strength and courage. Then in 1788, South Carolina became the eighth state.",
+    "say": "Great reasons! Both took many people and many years.",
+    "mood": "smile"
+   },
+   {
+    "say": "This unit you'll find where your own state fits on the timeline.",
     "mood": "joy",
     "gesture": "clap"
    }
   ],
   "quiz": [
    {
-    "q": "Charles Town was founded in...",
+    "q": "Which was the first state to approve the Constitution?",
     "c": [
-     "1670",
-     "1776",
-     "1788"
+     "Delaware",
+     "Virginia",
+     "Hawaii"
     ],
     "a": 0
    },
    {
-    "q": "Which crops made Lowcountry plantations rich?",
+    "q": "Which colonial region was known for fishing and ships?",
     "c": [
-     "rice and indigo",
-     "apples and pears",
-     "wheat and corn only"
-    ],
-    "a": 0
-   },
-   {
-    "q": "South Carolina became the ___ state.",
-    "c": [
-     "first",
-     "eighth",
-     "fiftieth"
+     "Southern",
+     "New England",
+     "Middle"
     ],
     "a": 1
+   },
+   {
+    "q": "When did Alaska and Hawaii become states?",
+    "c": [
+     "1787",
+     "1850",
+     "1959"
+    ],
+    "a": 2
    }
   ]
  },
  {
   "id": "g4-history-q3-l1",
   "subject": "history",
-  "title": "South Carolina's three branches",
-  "blurb": "Who makes, carries out and judges our state laws.",
+  "title": "How state governments work",
+  "blurb": "Three branches in every state.",
   "grade": "4",
   "grades": "4",
   "band": 1,
@@ -1856,39 +1854,38 @@
    "D2.Civ.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Citizens, our state government works a lot like a team with three players, each with a different job. Today we learn the three branches of South Carolina's government.",
+  "intro": "Citizens, every one of the 50 states has its own government with its own constitution, capital and leaders.",
   "points": [
-   "South Carolina's government is split into three branches so no one has too much power",
-   "The legislative branch, the General Assembly, makes laws",
-   "The General Assembly has two parts: a Senate with 46 members and a House of Representatives with 124 members",
-   "The executive branch, led by the governor, carries out the laws",
-   "The judicial branch, the courts led by the state Supreme Court, decides what laws mean"
+   "Every state has a constitution that sets up its government and lists people's rights",
+   "The governor leads the executive branch and carries out state laws",
+   "The legislature makes state laws; 49 states have two houses and Nebraska has one",
+   "State courts decide what laws mean and settle disagreements",
+   "States share power with the national government, which is called federalism"
   ],
   "examples": [
-   "The General Assembly meets at the State House in Columbia.",
-   "The governor can sign a bill to make it law or veto it.",
-   "If people disagree about what a law means, the courts decide."
+   "Massachusetts' constitution from 1780 is the oldest written constitution still in use in the world.",
+   "Nebraska has had a one-house legislature since 1937.",
+   "In 1974 Delaware made the ladybug its state bug after second graders asked lawmakers."
   ],
-  "wrap": "The legislative branch makes laws, the executive branch carries them out and the judicial branch decides what they mean.",
-  "homework": "Write a short letter to an imaginary state senator suggesting one new law you think would help kids, with two reasons.",
+  "wrap": "Every state has three branches that share power, and citizens of any age can take part.",
+  "homework": "Find the name of your state's governor and the name of your state's legislature.",
   "glossary": {
-   "legislative branch": "The part of government that makes laws.",
-   "executive branch": "The part of government that carries out laws.",
-   "judicial branch": "The part of government that decides what laws mean.",
-   "general assembly": "South Carolina's lawmaking body.",
-   "governor": "The leader of a state's executive branch.",
-   "veto": "To reject a bill."
+   "governor": "The leader of a state.",
+   "legislature": "The group that makes laws.",
+   "veto": "To reject a bill.",
+   "federalism": "Sharing power between national and state governments.",
+   "constitution": "A written plan for a government."
   },
   "whys": [
-   "Splitting power keeps any one person from ruling alone.",
-   "Knowing who does what helps citizens ask the right people for help.",
-   "Understanding laws helps us take part in our democracy."
+   "State laws affect schools, roads and many parts of daily life.",
+   "Knowing how government works helps us take part.",
+   "Even students can share ideas that become laws."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "If one person could make every rule, enforce every rule and judge every rule, would that be fair?",
+    "say": "Who decides how many days are in your school year? Your town, your state or the president?",
     "mood": "thinking",
     "gesture": "wave"
    },
@@ -1896,22 +1893,22 @@
     "ask": true
    },
    {
-    "say": "Not fair! That's why our state government is split into three branches.",
+    "say": "Usually the state! State governments make many rules about schools.",
     "mood": "smile"
    },
    {
     "board": {
      "side": "left",
-     "title": "Three branches",
+     "title": "Three branches of state government",
      "lines": [
-      "Legislative: makes laws (General Assembly)",
-      "Executive: carries out laws (Governor)",
-      "Judicial: decides what laws mean (Courts)"
+      "Legislative: makes laws",
+      "Executive: governor carries out laws",
+      "Judicial: courts decide what laws mean"
      ]
     }
    },
    {
-    "say": "The General Assembly has a Senate with 46 members and a House with 124 members. They meet at the State House in Columbia.",
+    "say": "Every state has all three branches, just like the national government.",
     "mood": "smile",
     "gesture": "point"
    },
@@ -1920,65 +1917,65 @@
      "side": "right",
      "title": "How a bill becomes a law",
      "lines": [
-      "1. A lawmaker writes a bill",
-      "2. House and Senate debate and vote",
-      "3. Governor signs or vetoes",
-      "4. Signed bill becomes law"
+      "Idea and bill",
+      "Committee",
+      "Votes in both houses",
+      "Governor signs or vetoes"
      ]
     }
    },
    {
-    "say": "If the governor does not like a bill, what can the governor do?",
+    "say": "Second graders in Delaware helped make the ladybug the state bug. What idea would you bring to your lawmakers?",
     "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "Veto it! Then lawmakers can try to override the veto with enough votes. Checks and balances!",
+    "say": "Wonderful ideas! That is how citizens take part.",
     "mood": "joy",
     "gesture": "clap"
    },
    {
-    "say": "And you can take part too, by writing to your lawmakers and, one day, by voting.",
+    "say": "This unit you'll learn who leads your state and how to make your voice heard.",
     "mood": "smile"
    }
   ],
   "quiz": [
    {
-    "q": "Which branch makes laws?",
-    "c": [
-     "legislative",
-     "executive",
-     "judicial"
-    ],
-    "a": 0
-   },
-   {
-    "q": "Who leads the executive branch of South Carolina?",
+    "q": "Who leads a state's executive branch?",
     "c": [
      "the governor",
-     "the mayor",
-     "the principal"
+     "a judge",
+     "the mayor"
     ],
     "a": 0
    },
    {
-    "q": "The South Carolina Senate has how many members?",
+    "q": "Which state has a one-house legislature?",
     "c": [
-     "46",
-     "124",
-     "50"
+     "Texas",
+     "Nebraska",
+     "Ohio"
     ],
-    "a": 0
+    "a": 1
+   },
+   {
+    "q": "What is sharing power between national and state governments called?",
+    "c": [
+     "a veto",
+     "an appeal",
+     "federalism"
+    ],
+    "a": 2
    }
   ]
  },
  {
   "id": "g4-history-q4-l1",
   "subject": "history",
-  "title": "South Carolina's economy, then and now",
-  "blurb": "From rice fields to car factories and beaches.",
+  "title": "State economies past and present",
+  "blurb": "How the states earn a living.",
   "grade": "4",
   "grades": "4",
   "band": 1,
@@ -1987,39 +1984,38 @@
    "D2.Eco.3-5"
   ],
   "source": "homoleen-schoolwork",
-  "intro": "Economists, what South Carolinians make and sell has changed a lot over 350 years. Today we compare the state's economy long ago with the busy economy of today.",
+  "intro": "Economists, every state earns its living in its own way, and those ways have changed a lot over time.",
   "points": [
-   "In colonial times, rice and indigo were South Carolina's main crops",
-   "After 1800, cotton grew across the state and textile mills opened in the Piedmont",
-   "Ports like Charleston connect South Carolina to the world through trade",
-   "Today, the state makes cars and airplanes, grows crops and welcomes millions of tourists",
-   "Supply and demand helps set prices: when something is scarce and wanted, its price goes up"
+   "Early economies were built on farming, fishing, furs and cash crops, including crops grown by enslaved people",
+   "Factories, canals and railroads changed work and trade in the 1800s",
+   "Supply and demand help set prices",
+   "Today most jobs are services, and states specialize in products like technology, cars, planes, crops and tourism",
+   "States trade with each other and with other countries"
   ],
   "examples": [
-   "BMW builds cars near Greer, and Boeing builds airplanes in North Charleston.",
-   "Visitors to Hilton Head, Myrtle Beach and Beaufort support hotels, restaurants and tour businesses.",
-   "In Beaufort County, Marine Corps Recruit Depot Parris Island and Marine Corps Air Station Beaufort employ many people."
+   "Slater's mill in Rhode Island, built in 1793, helped start American factories.",
+   "The Erie Canal opened in 1825 and linked the Great Lakes to New York City.",
+   "Iowa grows the most corn, Wisconsin makes the most cheese and Texas produces the most oil."
   ],
-  "wrap": "South Carolina's economy grew from rice, indigo and cotton to manufacturing, trade and tourism, and resources and ports have shaped it the whole way.",
-  "homework": "Make a two-column chart called Then and Now. List three jobs or products from long ago and three from today.",
+  "wrap": "State economies grew from farms and furs to factories and services, and each state uses its own resources to make and trade.",
+  "homework": "Find one good or service your state is known for and where it is made or grown.",
   "glossary": {
-   "economy": "How people make, buy and sell goods and services.",
-   "cash crop": "A crop grown to sell for money.",
-   "textile": "Cloth, or something made from cloth.",
-   "manufacturing": "Making products in factories.",
-   "tourism": "The business of serving visitors.",
-   "supply and demand": "How the amount available and the amount wanted affect price."
+   "economy": "How people make, buy and sell things.",
+   "natural resource": "Something from nature that people use.",
+   "supply": "How much of something is for sale.",
+   "demand": "How much people want to buy.",
+   "specialize": "To focus on making one kind of thing."
   },
   "whys": [
-   "Knowing our economy helps us understand the jobs around us.",
-   "History shows how economies change with new ideas and inventions.",
-   "Supply and demand explains why prices go up and down."
+   "Knowing our state's economy helps us understand local jobs.",
+   "Supply and demand explain why prices change.",
+   "Trade connects every state to the rest of the world."
   ],
   "pics": [],
   "videos": [],
   "script": [
    {
-    "say": "If you visited South Carolina 300 years ago, what would most people be working on? And what about today?",
+    "say": "Look at your breakfast. Which state might your cereal, milk or juice have come from?",
     "mood": "thinking",
     "gesture": "wave"
    },
@@ -2027,7 +2023,7 @@
     "ask": true
    },
    {
-    "say": "Long ago, farming! Today, all kinds of jobs. Let's compare.",
+    "say": "Probably many different states! States depend on each other.",
     "mood": "smile"
    },
    {
@@ -2035,73 +2031,72 @@
      "side": "left",
      "title": "Then",
      "lines": [
-      "Colonial: rice and indigo",
-      "1800s: cotton and textile mills",
-      "Trade through Charleston's port"
+      "Farming, fishing and furs",
+      "Cash crops grown by enslaved people",
+      "Mills and factories"
      ]
     }
+   },
+   {
+    "say": "Canals and railroads let goods travel farther and faster.",
+    "mood": "smile",
+    "gesture": "point"
    },
    {
     "board": {
      "side": "right",
      "title": "Now",
      "lines": [
-      "Cars and airplanes",
-      "Tourism: beaches and historic towns",
-      "Farms: peaches, poultry, timber",
-      "Military: Parris Island, MCAS Beaufort"
+      "Most jobs are services",
+      "Technology, cars and planes",
+      "Farms, tourism and energy"
      ]
     }
    },
    {
-    "say": "Did you know South Carolina grows more peaches than Georgia most years, even though Georgia is called the Peach State?",
-    "mood": "surprised",
-    "gesture": "point"
-   },
-   {
-    "say": "Here's an economics puzzle. If a storm ruins half the shrimp catch, what happens to the price of shrimp?",
+    "say": "If oranges freeze in Florida, what happens to the price of orange juice?",
     "mood": "thinking"
    },
    {
     "ask": true
    },
    {
-    "say": "It goes up! When supply drops and people still want shrimp, prices rise. That is supply and demand.",
+    "say": "It goes up, because the supply goes down!",
     "mood": "joy",
     "gesture": "clap"
    },
    {
-    "say": "Our state's economy keeps changing, and you might invent its next big job.",
+    "say": "This unit you'll tell the then-and-now story of your own state's economy.",
     "mood": "smile"
    }
   ],
   "quiz": [
    {
-    "q": "Which crops were most important in colonial South Carolina?",
+    "q": "What usually happens to prices when supply is low and demand is high?",
     "c": [
-     "rice and indigo",
-     "corn and potatoes",
-     "oranges"
+     "they rise",
+     "they fall",
+     "they stay the same"
     ],
     "a": 0
    },
    {
-    "q": "Which company builds airplanes in North Charleston?",
+    "q": "Where was Slater's mill?",
     "c": [
-     "Boeing",
-     "a pizza shop",
-     "a bank"
+     "Texas",
+     "Rhode Island",
+     "Oregon"
     ],
-    "a": 0
+    "a": 1
    },
    {
-    "q": "If supply drops but demand stays the same, the price usually...",
+    "q": "What kind of jobs do most Americans have today?",
     "c": [
-     "goes up",
-     "goes down",
-     "disappears"
+     "fur trapping",
+     "whaling",
+     "service jobs"
     ],
-    "a": 0
+    "a": 2
    }
   ]
  }
