@@ -1,0 +1,2806 @@
+[
+ {
+  "id": "gap-e5-w1s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "W.6.1a",
+   "W.7.1a"
+  ],
+  "title": "What makes a claim",
+  "blurb": "Arguable, specific, defensible.",
+  "intro": "'Dogs are mammals.' Can anyone argue with that? Then it's not a claim.",
+  "points": [
+   "A claim is a position someone could reasonably disagree with",
+   "It's specific: who, what, should or should not",
+   "It can be backed with evidence",
+   "Facts and pure preferences aren't claims"
+  ],
+  "examples": [
+   "Fact: School starts at 8. Claim: School should start at 9.",
+   "Preference: Pizza is tasty. Claim: Schools should offer more plant-based lunches.",
+   "Too vague: Phones are bad. Specific: Phones should be locked away during class."
+  ],
+  "practice": "Sort twelve statements into fact, preference and claim; sharpen three vague claims.",
+  "wrap": "If no one could disagree, it's not a claim.",
+  "homework": "Write two claims about a rule at home or school.",
+  "glossary": {
+   "claim": "an arguable position",
+   "arguable": "able to be reasonably disputed",
+   "position": "the side you take"
+  },
+  "whys": [
+   "Every argument starts with a claim.",
+   "Clear claims make the whole essay clear."
+  ],
+  "misconception": "If you kept it as a fact, add 'should' and a specific position.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Dogs are mammals.' Can anyone argue with that? Then it's not a claim.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What makes a claim",
+     "lines": [
+      "A claim is a position someone could reasonably disagree with",
+      "It's specific: who, what, should or should not",
+      "It can be backed with evidence",
+      "Facts and pure preferences aren't claims"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Fact: School starts at 8. Claim: School should start at 9.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Turn into a claim: 'Some kids play sports.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Every student should play at least one team sport.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept it as a fact, add 'should' and a specific position.",
+    "mood": "thinking"
+   },
+   {
+    "say": "If no one could disagree, it's not a claim.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a claim?",
+    "c": [
+     "Bikes have two wheels.",
+     "I like bikes.",
+     "Cities should add bike lanes."
+    ],
+    "a": 2
+   },
+   {
+    "q": "A claim must be",
+    "c": [
+     "obvious",
+     "a question",
+     "arguable"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is more specific?",
+    "c": [
+     "Students should get 30 minutes of recess.",
+     "Recess is important.",
+     "Recess."
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w1s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "W.6.1a",
+   "RI.6.8"
+  ],
+  "title": "Fact, opinion and claim",
+  "blurb": "Know what you're reading.",
+  "intro": "An ad says 'Our shoes are the best.' Fact, opinion or claim?",
+  "points": [
+   "A fact can be proven true or false",
+   "An opinion is a personal belief or feeling",
+   "A claim is an opinion you argue with evidence",
+   "Strong writing uses facts to support claims"
+  ],
+  "examples": [
+   "Fact: The shoe weighs 200 grams.",
+   "Opinion: These shoes are ugly.",
+   "Claim with support: These shoes are best for runners because they weigh 30% less."
+  ],
+  "practice": "Highlight facts and opinions in an opinion article.",
+  "wrap": "Facts prove; opinions argue.",
+  "homework": "Find two facts and two opinions in an ad.",
+  "glossary": {
+   "fact": "something provable",
+   "opinion": "a belief or feeling",
+   "support": "evidence that backs a claim"
+  },
+  "whys": [
+   "Readers must separate fact from spin.",
+   "Writers must back claims with facts."
+  ],
+  "misconception": "If you said opinion, it can be checked with a map or encyclopedia.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "An ad says 'Our shoes are the best.' Fact, opinion or claim?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fact, opinion and claim",
+     "lines": [
+      "A fact can be proven true or false",
+      "An opinion is a personal belief or feeling",
+      "A claim is an opinion you argue with evidence",
+      "Strong writing uses facts to support claims"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Fact: The shoe weighs 200 grams.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'The Nile is about 6,650 km long.' Fact or opinion?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Fact.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said opinion, it can be checked with a map or encyclopedia.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Facts prove; opinions argue.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Summer is the best season' is",
+    "c": [
+     "an opinion",
+     "a fact"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A claim is supported by",
+    "c": [
+     "nothing",
+     "evidence",
+     "feelings only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which can be proven?",
+    "c": [
+     "The team should win.",
+     "The game ended 3-1.",
+     "The game was boring."
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w1s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "W.7.1a",
+   "W.9-10.1a"
+  ],
+  "title": "Writing a thesis",
+  "blurb": "Claim plus reasons in one sentence.",
+  "intro": "Let's turn a claim into a roadmap for the whole essay.",
+  "points": [
+   "A thesis states the claim and previews the reasons",
+   "Formula: claim because reason, reason and reason",
+   "It goes at the end of the introduction",
+   "Each reason becomes a body paragraph"
+  ],
+  "examples": [
+   "Schools should start at 9 because teens need more sleep, attendance improves and fewer students drive drowsy.",
+   "Too thin: Schools should start later.",
+   "Reasons should be different, not repeats."
+  ],
+  "practice": "Write theses for three claims and map each reason to a paragraph.",
+  "wrap": "Claim plus reasons equals a roadmap.",
+  "homework": "Write a thesis for one of your claims from session 1.",
+  "glossary": {
+   "thesis": "the main claim of an essay",
+   "reason": "why the claim is true",
+   "roadmap": "a preview of the essay's parts"
+  },
+  "whys": [
+   "The thesis organizes everything.",
+   "Graders look for it first."
+  ],
+  "misconception": "If your reasons repeat each other, choose distinct ones.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's turn a claim into a roadmap for the whole essay.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Writing a thesis",
+     "lines": [
+      "A thesis states the claim and previews the reasons",
+      "Formula: claim because reason, reason and reason",
+      "It goes at the end of the introduction",
+      "Each reason becomes a body paragraph"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Schools should start at 9 because teens need more sleep, attendance improves and fewer students drive drowsy.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Add reasons: 'Students should have a longer lunch.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: '...because they need time to eat, rest, and socialize.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your reasons repeat each other, choose distinct ones.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim plus reasons equals a roadmap.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A thesis usually goes",
+    "c": [
+     "in the title",
+     "at the end of the introduction",
+     "in the conclusion only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Each reason in the thesis becomes",
+    "c": [
+     "a body paragraph",
+     "a citation",
+     "a title"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a full thesis?",
+    "c": [
+     "Phones?",
+     "Phones should be banned in class because they distract, hurt grades and encourage cheating.",
+     "Phones are common."
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w2s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "W.6.1b",
+   "RI.7.8"
+  ],
+  "title": "Types of evidence",
+  "blurb": "Facts, statistics, examples, expert quotes.",
+  "intro": "What would convince you more: 'lots of people' or '72% of teens'?",
+  "points": [
+   "Statistics: numbers from studies or surveys",
+   "Facts: verifiable information",
+   "Examples: specific cases",
+   "Expert testimony: quotes from qualified people"
+  ],
+  "examples": [
+   "Statistic: teens who slept 8+ hours scored 10% higher.",
+   "Expert: a sleep doctor says teens' clocks shift later.",
+   "Example: one district's attendance rose after a later start."
+  ],
+  "practice": "Label evidence types in an article and rank them by strength.",
+  "wrap": "Specific, credible evidence wins.",
+  "homework": "Find one statistic and one expert quote on a topic you care about.",
+  "glossary": {
+   "evidence": "information that supports a claim",
+   "statistic": "a number from data",
+   "expert testimony": "words from a qualified person"
+  },
+  "whys": [
+   "Evidence is what makes an argument believable.",
+   "Different evidence persuades different readers."
+  ],
+  "misconception": "If you chose 'many kids', it's vague and can't be checked.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What would convince you more: 'lots of people' or '72% of teens'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Types of evidence",
+     "lines": [
+      "Statistics: numbers from studies or surveys",
+      "Facts: verifiable information",
+      "Examples: specific cases",
+      "Expert testimony: quotes from qualified people"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Statistic: teens who slept 8+ hours scored 10% higher.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Stronger: 'Many kids are tired' or 'A survey of 2,000 students found 60% sleep under 7 hours'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The survey.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you chose 'many kids', it's vague and can't be checked.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Specific, credible evidence wins.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A quote from a doctor is",
+    "c": [
+     "a statistic",
+     "an opinion only",
+     "expert testimony"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is a statistic?",
+    "c": [
+     "Voters were happy",
+     "I voted",
+     "45% of voters agreed"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The strongest evidence is",
+    "c": [
+     "specific and credible",
+     "vague and popular",
+     "personal feelings"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w2s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "W.7.1b",
+   "W.8.1b"
+  ],
+  "title": "Choosing relevant evidence",
+  "blurb": "Does it actually prove the claim?",
+  "intro": "This fact is true. But does it help our argument?",
+  "points": [
+   "Relevant: directly connected to the claim",
+   "Sufficient: enough to be convincing",
+   "Current: recent enough to matter",
+   "Drop true but off-point facts"
+  ],
+  "examples": [
+   "Claim: later start helps teens. Relevant: sleep study. Not relevant: the history of school bells.",
+   "One example isn't sufficient; three sources are better.",
+   "A 1970 study may be outdated."
+  ],
+  "practice": "Evaluate eight pieces of evidence for one claim: relevant, sufficient, current.",
+  "wrap": "True isn't enough; it must prove the point.",
+  "homework": "Gather three relevant pieces of evidence for your thesis.",
+  "glossary": {
+   "relevant": "connected to the point",
+   "sufficient": "enough",
+   "current": "recent"
+  },
+  "whys": [
+   "Irrelevant evidence weakens arguments.",
+   "Graders check that evidence fits the claim."
+  ],
+  "misconception": "If you said yes, ask how the fact proves the need for weekend hours.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This fact is true. But does it help our argument?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Choosing relevant evidence",
+     "lines": [
+      "Relevant: directly connected to the claim",
+      "Sufficient: enough to be convincing",
+      "Current: recent enough to matter",
+      "Drop true but off-point facts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim: later start helps teens. Relevant: sleep study. Not relevant: the history of school bells.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Claim: libraries should open on weekends. Is 'Libraries have many books' relevant?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Not very; it doesn't show why weekend hours matter.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, ask how the fact proves the need for weekend hours.",
+    "mood": "thinking"
+   },
+   {
+    "say": "True isn't enough; it must prove the point.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Relevant evidence",
+    "c": [
+     "connects directly to the claim",
+     "is always a quote",
+     "is long"
+    ],
+    "a": 0
+   },
+   {
+    "q": "One example alone may not be",
+    "c": [
+     "true",
+     "a fact",
+     "sufficient"
+    ],
+    "a": 2
+   },
+   {
+    "q": "For technology topics, prefer evidence that is",
+    "c": [
+     "current",
+     "very old",
+     "anonymous"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w2s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "W.6.8",
+   "W.8.8"
+  ],
+  "title": "Quoting and paraphrasing",
+  "blurb": "Use sources honestly.",
+  "intro": "Should you copy the source's words or say it yourself?",
+  "points": [
+   "Quote: exact words in quotation marks, for powerful or precise wording",
+   "Paraphrase: the idea in your own words and structure",
+   "Both need a citation",
+   "Change more than a few words when paraphrasing"
+  ],
+  "examples": [
+   "Quote: \"Teens' internal clocks shift two hours later\" (Ruiz 12).",
+   "Paraphrase: Ruiz explains that teenagers naturally fall asleep and wake up later (12).",
+   "Bad paraphrase: swapping a few words but keeping the sentence."
+  ],
+  "practice": "Paraphrase four passages and choose one line worth quoting.",
+  "wrap": "Quote the gold; paraphrase the rest; cite both.",
+  "homework": "Paraphrase one paragraph from an article you found.",
+  "glossary": {
+   "quote": "exact words from a source",
+   "paraphrase": "a source's idea in your own words",
+   "citation": "a note showing where information came from"
+  },
+  "whys": [
+   "Honest use of sources avoids plagiarism.",
+   "Mixing quotes and paraphrase reads smoothly."
+  ],
+  "misconception": "If you only swapped one word, rewrite the whole sentence in your own way.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Should you copy the source's words or say it yourself?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Quoting and paraphrasing",
+     "lines": [
+      "Quote: exact words in quotation marks, for powerful or precise wording",
+      "Paraphrase: the idea in your own words and structure",
+      "Both need a citation",
+      "Change more than a few words when paraphrasing"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Quote: \"Teens' internal clocks shift two hours later\" (Ruiz 12).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Paraphrase: 'Exercise boosts mood by releasing endorphins.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Physical activity makes people feel happier because the body releases feel-good chemicals.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you only swapped one word, rewrite the whole sentence in your own way.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Quote the gold; paraphrase the rest; cite both.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A paraphrase needs a citation.",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Quotation marks are used for",
+    "c": [
+     "paraphrases",
+     "exact words",
+     "your ideas"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Quote when the wording is",
+    "c": [
+     "long and wordy",
+     "powerful or precise",
+     "boring"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w3s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "W.7.1b",
+   "W.8.1c"
+  ],
+  "title": "Claim, evidence, reasoning",
+  "blurb": "The CER paragraph.",
+  "intro": "Evidence doesn't speak for itself. You have to explain it.",
+  "points": [
+   "Claim: the point of the paragraph",
+   "Evidence: the fact, quote or data",
+   "Reasoning: why the evidence proves the claim",
+   "Reasoning is often the longest part"
+  ],
+  "examples": [
+   "Claim: Later starts improve attendance. Evidence: one district's absences dropped 15%. Reasoning: rested students are less likely to oversleep or get sick.",
+   "Without reasoning, the reader must guess the link.",
+   "Phrases: This shows... This matters because..."
+  ],
+  "practice": "Write CER paragraphs for two claims using provided evidence.",
+  "wrap": "Claim, evidence, then explain it.",
+  "homework": "Write one CER paragraph for your thesis.",
+  "glossary": {
+   "CER": "claim, evidence, reasoning",
+   "reasoning": "explanation linking evidence to claim",
+   "analysis": "breaking down what evidence means"
+  },
+  "whys": [
+   "Reasoning is where your thinking shows.",
+   "It's the most-missed part in student essays."
+  ],
+  "misconception": "If you repeated the statistic, explain why it proves the claim.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Evidence doesn't speak for itself. You have to explain it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Claim, evidence, reasoning",
+     "lines": [
+      "Claim: the point of the paragraph",
+      "Evidence: the fact, quote or data",
+      "Reasoning: why the evidence proves the claim",
+      "Reasoning is often the longest part"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim: Later starts improve attendance. Evidence: one district's absences dropped 15%. Reasoning: rested students are less likely to oversleep or get sick.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Evidence: 'Students with recess scored 5% higher on afternoon tests.' Write reasoning for 'Recess should be daily'.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'This shows that a break helps students focus, so daily recess would raise learning.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you repeated the statistic, explain why it proves the claim.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, evidence, then explain it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Reasoning",
+    "c": [
+     "adds a new claim",
+     "explains how evidence supports the claim",
+     "repeats the evidence"
+    ],
+    "a": 1
+   },
+   {
+    "q": "CER stands for",
+    "c": [
+     "claim, evidence, reasoning",
+     "copy, edit, revise",
+     "cite, explain, repeat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which phrase starts reasoning?",
+    "c": [
+     "This shows that",
+     "In conclusion",
+     "Once upon a time"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w3s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "W.8.1c",
+   "W.9-10.1c"
+  ],
+  "title": "Linking evidence to reasons",
+  "blurb": "Make each link explicit.",
+  "intro": "Two pieces of evidence: how do they work together?",
+  "points": [
+   "Each body paragraph: one reason, two pieces of evidence",
+   "Explain each piece",
+   "Connect them: together they show...",
+   "Use transitions: furthermore, in addition, similarly"
+  ],
+  "examples": [
+   "Reason: better health. Evidence 1: fewer sick days. Evidence 2: lower injury rates.",
+   "Together: rested students are healthier overall.",
+   "Transition: 'Furthermore, ...'"
+  ],
+  "practice": "Build a full body paragraph with two pieces of evidence.",
+  "wrap": "Two pieces, each explained, then connected.",
+  "homework": "Expand your CER paragraph to include a second piece of evidence.",
+  "glossary": {
+   "body paragraph": "a paragraph developing one reason",
+   "connect": "show how ideas relate",
+   "furthermore": "in addition"
+  },
+  "whys": [
+   "Multiple sources make arguments sturdier.",
+   "Connecting evidence shows synthesis."
+  ],
+  "misconception": "If you used 'However', that signals a contrast, not more support.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two pieces of evidence: how do they work together?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Linking evidence to reasons",
+     "lines": [
+      "Each body paragraph: one reason, two pieces of evidence",
+      "Explain each piece",
+      "Connect them: together they show...",
+      "Use transitions: furthermore, in addition, similarly"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Reason: better health. Evidence 1: fewer sick days. Evidence 2: lower injury rates.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which transition adds a second piece of evidence?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Furthermore (or In addition).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you used 'However', that signals a contrast, not more support.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Two pieces, each explained, then connected.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A body paragraph focuses on",
+    "c": [
+     "the counterclaim only",
+     "one reason",
+     "every reason"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Synthesis means",
+    "c": [
+     "ignoring sources",
+     "combining sources to make a point",
+     "copying a source"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Similarly' shows",
+    "c": [
+     "a similar point",
+     "a contrast",
+     "an ending"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w3s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "W.7.1d",
+   "W.9-10.1d"
+  ],
+  "title": "Formal style and tone",
+  "blurb": "Sound credible.",
+  "intro": "'Honestly, it's super dumb that school starts so early.' Would that persuade a school board?",
+  "points": [
+   "Use formal, objective language",
+   "Avoid slang, 'you', and 'I think' in academic essays",
+   "Be respectful of the other side",
+   "Precise words over emotional ones"
+  ],
+  "examples": [
+   "Informal: 'That's crazy.' Formal: 'This is concerning.'",
+   "Instead of 'I think schools should...', write 'Schools should...'",
+   "Respectful: 'Some argue that...'"
+  ],
+  "practice": "Revise an informal paragraph into a formal one.",
+  "wrap": "Credible voice, respectful tone.",
+  "homework": "Revise your paragraph for formal tone.",
+  "glossary": {
+   "formal": "serious and polished",
+   "tone": "the writer's attitude",
+   "objective": "not based on feelings"
+  },
+  "whys": [
+   "Tone affects whether readers trust you.",
+   "Formal style is expected in high school writing."
+  ],
+  "misconception": "If you kept 'way too' or 'huge deal', replace slang with precise words.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Honestly, it's super dumb that school starts so early.' Would that persuade a school board?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Formal style and tone",
+     "lines": [
+      "Use formal, objective language",
+      "Avoid slang, 'you', and 'I think' in academic essays",
+      "Be respectful of the other side",
+      "Precise words over emotional ones"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Informal: 'That's crazy.' Formal: 'This is concerning.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Make formal: 'Kids are way too tired, which is a huge deal.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Many students are chronically tired, which is a serious problem.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept 'way too' or 'huge deal', replace slang with precise words.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Credible voice, respectful tone.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Formal writing avoids",
+    "c": [
+     "slang",
+     "evidence",
+     "transitions"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Some argue that...' is",
+    "c": [
+     "respectful",
+     "rude",
+     "informal"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is formal?",
+    "c": [
+     "This policy is so lame.",
+     "The policy is ineffective.",
+     "The policy stinks."
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w4s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "W.7.1a",
+   "W.8.1a"
+  ],
+  "title": "Counterclaims",
+  "blurb": "Show you know the other side.",
+  "intro": "What would someone who disagrees say? Saying it first makes you stronger.",
+  "points": [
+   "A counterclaim is a reasonable opposing view",
+   "Present it fairly, not as a straw man",
+   "Signal it: Some argue... Critics claim...",
+   "Acknowledging it builds credibility"
+  ],
+  "examples": [
+   "Some argue that later starts disrupt after-school jobs.",
+   "Not fair: 'Some people are just lazy and want early starts.'",
+   "Place it in its own paragraph or before the conclusion."
+  ],
+  "practice": "Write fair counterclaims for three theses.",
+  "wrap": "State the other side fairly.",
+  "homework": "Write a counterclaim for your thesis.",
+  "glossary": {
+   "counterclaim": "an opposing argument",
+   "straw man": "a weak, distorted version of the other side",
+   "credibility": "trustworthiness"
+  },
+  "whys": [
+   "Readers trust writers who are fair.",
+   "Advanced essays require counterclaims."
+  ],
+  "misconception": "If your counterclaim mocked the other side, rewrite it as their best argument.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What would someone who disagrees say? Saying it first makes you stronger.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Counterclaims",
+     "lines": [
+      "A counterclaim is a reasonable opposing view",
+      "Present it fairly, not as a straw man",
+      "Signal it: Some argue... Critics claim...",
+      "Acknowledging it builds credibility"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Some argue that later starts disrupt after-school jobs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Thesis: Homework should be limited. Counterclaim?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Some argue homework builds discipline and practice.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your counterclaim mocked the other side, rewrite it as their best argument.",
+    "mood": "thinking"
+   },
+   {
+    "say": "State the other side fairly.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A counterclaim is",
+    "c": [
+     "an opposing view",
+     "your thesis",
+     "a statistic"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which introduces a counterclaim?",
+    "c": [
+     "First",
+     "Some argue that",
+     "In conclusion"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A straw man",
+    "c": [
+     "distorts the other side",
+     "is fair",
+     "is evidence"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w4s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "W.8.1a",
+   "W.9-10.1b"
+  ],
+  "title": "Rebuttals",
+  "blurb": "Answer the other side with evidence.",
+  "intro": "We stated the other side. Now let's answer it.",
+  "points": [
+   "Concede what's true: while it's true that...",
+   "Then respond with evidence or reasoning",
+   "Show why your claim still holds",
+   "Signals: however, nevertheless, even so"
+  ],
+  "examples": [
+   "While some students work after school, a 9 a.m. start ends only one hour later; however, the health benefits outweigh this.",
+   "Evidence in the rebuttal: districts adjusted job schedules.",
+   "Don't ignore the counterclaim's strongest point."
+  ],
+  "practice": "Write rebuttals for the counterclaims from last lesson.",
+  "wrap": "Concede, then counter.",
+  "homework": "Write the rebuttal for your counterclaim.",
+  "glossary": {
+   "rebuttal": "a response to a counterclaim",
+   "concede": "admit something is true",
+   "nevertheless": "even so"
+  },
+  "whys": [
+   "A rebuttal turns a weakness into a strength.",
+   "It shows complex thinking."
+  ],
+  "misconception": "If you just said 'That's wrong', give evidence or a reason.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "We stated the other side. Now let's answer it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Rebuttals",
+     "lines": [
+      "Concede what's true: while it's true that...",
+      "Then respond with evidence or reasoning",
+      "Show why your claim still holds",
+      "Signals: however, nevertheless, even so"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. While some students work after school, a 9 a.m. start ends only one hour later; however, the health benefits outweigh this.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Counterclaim: 'Later starts cost money for buses.' Write a rebuttal.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'While bus changes cost money, districts saved on fewer absences and dropout costs.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you just said 'That's wrong', give evidence or a reason.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Concede, then counter.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A rebuttal",
+    "c": [
+     "answers the counterclaim",
+     "agrees completely",
+     "is the thesis"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'While it's true that...' is used to",
+    "c": [
+     "cite a source",
+     "concede a point",
+     "end the essay"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Rebuttals need",
+    "c": [
+     "evidence or reasoning",
+     "insults",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w4s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "RI.8.8",
+   "SL.8.3"
+  ],
+  "title": "Logical fallacies",
+  "blurb": "Errors that sink arguments.",
+  "intro": "'If we allow phones, next we'll allow video games, then no one will learn!' Does that follow?",
+  "points": [
+   "Ad hominem: attacking the person",
+   "Bandwagon: everyone does it",
+   "Slippery slope: one step leads to disaster",
+   "Hasty generalization: too few examples"
+  ],
+  "examples": [
+   "Ad hominem: 'She's too young to know.'",
+   "Bandwagon: 'All schools are doing it.'",
+   "Hasty generalization: 'My cousin hated it, so it's bad.'"
+  ],
+  "practice": "Spot fallacies in ten ad and speech clips; rewrite two fairly.",
+  "wrap": "Attack ideas with evidence, not people with insults.",
+  "homework": "Find a fallacy in an ad or a comment section.",
+  "glossary": {
+   "fallacy": "an error in reasoning",
+   "ad hominem": "attacking the person",
+   "bandwagon": "it's popular so it's right"
+  },
+  "whys": [
+   "Spotting fallacies protects you from manipulation.",
+   "Avoiding them keeps your argument strong."
+  ],
+  "misconception": "If you said slippery slope, nothing here predicts a chain of disasters; it's about popularity.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'If we allow phones, next we'll allow video games, then no one will learn!' Does that follow?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Logical fallacies",
+     "lines": [
+      "Ad hominem: attacking the person",
+      "Bandwagon: everyone does it",
+      "Slippery slope: one step leads to disaster",
+      "Hasty generalization: too few examples"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ad hominem: 'She's too young to know.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Millions bought this phone, so it must be the best.' Fallacy?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Bandwagon.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said slippery slope, nothing here predicts a chain of disasters; it's about popularity.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Attack ideas with evidence, not people with insults.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'He failed math once, so his budget plan is wrong' is",
+    "c": [
+     "strong logic",
+     "ad hominem",
+     "bandwagon"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Slippery slope claims",
+    "c": [
+     "experts say so",
+     "one step leads to disaster",
+     "everyone agrees"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Judging from one example is",
+    "c": [
+     "a rebuttal",
+     "hasty generalization",
+     "a statistic"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w5s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "W.7.7",
+   "W.8.7"
+  ],
+  "title": "Research questions",
+  "blurb": "Ask something worth investigating.",
+  "intro": "'What is sleep?' versus 'How do school start times affect teen health?' Which is better?",
+  "points": [
+   "Good questions are open: how, why, to what extent",
+   "Focused enough to answer in a few weeks",
+   "Not answered by one fact",
+   "Generate sub-questions to guide searching"
+  ],
+  "examples": [
+   "Too broad: 'What about the ocean?'",
+   "Too narrow: 'How deep is the Pacific?'",
+   "Just right: 'How does plastic pollution affect ocean food chains?'"
+  ],
+  "practice": "Draft and refine three research questions; write sub-questions for one.",
+  "wrap": "Open, focused, researchable.",
+  "homework": "Write a research question for the topic of your thesis.",
+  "glossary": {
+   "research question": "the question an investigation answers",
+   "sub-question": "a smaller question that helps answer the main one",
+   "focused": "narrow enough to answer"
+  },
+  "whys": [
+   "Good questions guide good research.",
+   "They keep you from drowning in information."
+  ],
+  "misconception": "If your version can still be answered yes or no, start with how or why.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'What is sleep?' versus 'How do school start times affect teen health?' Which is better?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Research questions",
+     "lines": [
+      "Good questions are open: how, why, to what extent",
+      "Focused enough to answer in a few weeks",
+      "Not answered by one fact",
+      "Generate sub-questions to guide searching"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Too broad: 'What about the ocean?'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Improve: 'Are video games bad?'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'How does daily gaming time affect middle schoolers' sleep?'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your version can still be answered yes or no, start with how or why.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Open, focused, researchable.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A good research question starts with",
+    "c": [
+     "how or why",
+     "is or are",
+     "who only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'What is the capital of France?' is",
+    "c": [
+     "just right",
+     "too broad",
+     "too narrow"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Sub-questions help",
+    "c": [
+     "guide searching",
+     "end research",
+     "replace the main question"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w5s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "W.7.8",
+   "W.8.8"
+  ],
+  "title": "Search strategies",
+  "blurb": "Find the good stuff fast.",
+  "intro": "Typing a whole question into a search bar isn't always best. Let's try keywords.",
+  "points": [
+   "Use key terms, not full sentences",
+   "Add specific words: study, data, 2024",
+   "Use quotation marks for exact phrases",
+   "Try library databases, not just open web search"
+  ],
+  "examples": [
+   "\"school start times\" teen sleep study",
+   "site:.gov sleep teens",
+   "Library database: search by subject heading."
+  ],
+  "practice": "Search challenge: find two credible sources for a research question in 15 minutes.",
+  "wrap": "Keywords, precise terms, better places.",
+  "homework": "Find three sources for your research question and log them.",
+  "glossary": {
+   "keyword": "an important search term",
+   "database": "an organized collection of articles",
+   "search operator": "a symbol that changes a search"
+  },
+  "whys": [
+   "Smart searches save hours.",
+   "Databases have more reliable sources."
+  ],
+  "misconception": "If you typed the whole sentence, pull out the key nouns.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Typing a whole question into a search bar isn't always best. Let's try keywords.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Search strategies",
+     "lines": [
+      "Use key terms, not full sentences",
+      "Add specific words: study, data, 2024",
+      "Use quotation marks for exact phrases",
+      "Try library databases, not just open web search"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. \"school start times\" teen sleep study",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Turn into keywords: 'How does social media affect how teens feel about themselves?'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: social media teen self-esteem study.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you typed the whole sentence, pull out the key nouns.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Keywords, precise terms, better places.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Quotation marks in a search find",
+    "c": [
+     "pictures",
+     "nothing",
+     "an exact phrase"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which search is most focused?",
+    "c": [
+     "ocean",
+     "pollution bad",
+     "plastic pollution ocean food chain study"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Library databases often have",
+    "c": [
+     "no articles",
+     "reviewed articles",
+     "only ads"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w5s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "W.8.8",
+   "W.9-10.8"
+  ],
+  "title": "Primary and secondary sources",
+  "blurb": "First-hand or about it?",
+  "intro": "A diary from 1863 and a textbook chapter about 1863. What's different?",
+  "points": [
+   "Primary: first-hand: data, interviews, original documents",
+   "Secondary: interprets or summarizes primary sources",
+   "Both are useful",
+   "Use primary sources for strong original evidence"
+  ],
+  "examples": [
+   "Primary: a study's data, a speech, a photo.",
+   "Secondary: a news article about the study.",
+   "Best: cite the original study when you can."
+  ],
+  "practice": "Sort fifteen sources into primary and secondary.",
+  "wrap": "First-hand or second-hand?",
+  "homework": "Label each source in your log as primary or secondary.",
+  "glossary": {
+   "primary source": "a first-hand record or original data",
+   "secondary source": "a source that interprets others",
+   "original": "first or source"
+  },
+  "whys": [
+   "Knowing the difference judges reliability.",
+   "Teachers often require a primary source."
+  ],
+  "misconception": "If you said secondary, she's reporting first-hand on her own work.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A diary from 1863 and a textbook chapter about 1863. What's different?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Primary and secondary sources",
+     "lines": [
+      "Primary: first-hand: data, interviews, original documents",
+      "Secondary: interprets or summarizes primary sources",
+      "Both are useful",
+      "Use primary sources for strong original evidence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Primary: a study's data, a speech, a photo.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. An interview with a scientist about her own experiment is",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Primary.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said secondary, she's reporting first-hand on her own work.",
+    "mood": "thinking"
+   },
+   {
+    "say": "First-hand or second-hand?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A textbook is usually",
+    "c": [
+     "secondary",
+     "primary"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A letter written by a soldier during a war is",
+    "c": [
+     "primary",
+     "secondary"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A news story summarizing a study is",
+    "c": [
+     "secondary",
+     "primary"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w6s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "RI.8.8",
+   "W.8.8"
+  ],
+  "title": "Judging credibility",
+  "blurb": "Who made this and why?",
+  "intro": "Two websites say opposite things. Which do we trust?",
+  "points": [
+   "Author: qualified? named?",
+   "Purpose: inform or sell?",
+   "Date: current enough?",
+   "Evidence: cites sources? matches others?"
+  ],
+  "examples": [
+   "A university study: high credibility.",
+   "A product company's blog on its own product: low.",
+   "An undated, anonymous page: low."
+  ],
+  "practice": "Rate six sources on author, purpose, date and evidence.",
+  "wrap": "Check who, why, when and what backs it.",
+  "homework": "Rate each source in your log for credibility.",
+  "glossary": {
+   "credibility": "how trustworthy a source is",
+   "qualified": "having the right knowledge",
+   "domain": "the ending of a web address"
+  },
+  "whys": [
+   "Bad sources sink good arguments.",
+   "Credibility checks are a life skill."
+  ],
+  "misconception": "If you trusted it, ask what the company gains if you believe it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two websites say opposite things. Which do we trust?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Judging credibility",
+     "lines": [
+      "Author: qualified? named?",
+      "Purpose: inform or sell?",
+      "Date: current enough?",
+      "Evidence: cites sources? matches others?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A university study: high credibility.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A sports drink company's site says its drink improves grades. Credible?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Low credibility: it sells the product.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you trusted it, ask what the company gains if you believe it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Check who, why, when and what backs it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which suggests credibility?",
+    "c": [
+     "lots of ads",
+     "named expert author",
+     "no author"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A current date matters most for",
+    "c": [
+     "ancient history",
+     "fairy tales",
+     "technology topics"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A source that cites studies is",
+    "c": [
+     "less credible",
+     "the same",
+     "more credible"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w6s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "RI.9-10.6",
+   "SL.8.2"
+  ],
+  "title": "Bias and lateral reading",
+  "blurb": "Leave the page to check the page.",
+  "intro": "This site looks professional. How do we find out who's behind it?",
+  "points": [
+   "Bias: one-sided presentation",
+   "Look for loaded words and missing sides",
+   "Lateral reading: open new tabs and see what others say about the source",
+   "Check the 'About' page and funding"
+  ],
+  "examples": [
+   "Loaded: 'disastrous scheme' vs 'new plan'.",
+   "Lateral read: search the group's name plus 'funding'.",
+   "A balanced source mentions other views."
+  ],
+  "practice": "Lateral-read three sites and report who runs them.",
+  "wrap": "Check the source from the outside.",
+  "homework": "Lateral-read one of your sources.",
+  "glossary": {
+   "bias": "a one-sided slant",
+   "lateral reading": "checking other sites about a source",
+   "loaded language": "words with strong feelings attached"
+  },
+  "whys": [
+   "Professional design can hide bias.",
+   "Fact-checkers read laterally."
+  ],
+  "misconception": "If you picked 'the plan', that's neutral; 'reckless' adds a judgment.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This site looks professional. How do we find out who's behind it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Bias and lateral reading",
+     "lines": [
+      "Bias: one-sided presentation",
+      "Look for loaded words and missing sides",
+      "Lateral reading: open new tabs and see what others say about the source",
+      "Check the 'About' page and funding"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Loaded: 'disastrous scheme' vs 'new plan'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which is loaded language: 'the plan' or 'the reckless plan'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: the reckless plan.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 'the plan', that's neutral; 'reckless' adds a judgment.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Check the source from the outside.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lateral reading means",
+    "c": [
+     "reading slowly",
+     "reading only the page",
+     "checking other sources about a site"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Bias is",
+    "c": [
+     "a one-sided slant",
+     "a citation",
+     "a fact"
+    ],
+    "a": 0
+   },
+   {
+    "q": "To find who funds a site, check",
+    "c": [
+     "the pictures",
+     "its About page and other sites",
+     "the font"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w6s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "W.8.8",
+   "W.9-10.8"
+  ],
+  "title": "Note-taking without plagiarism",
+  "blurb": "Notes in your words, source attached.",
+  "intro": "Copying and pasting into notes is how accidental plagiarism starts.",
+  "points": [
+   "Record the source for every note",
+   "Write notes in short phrases, your words",
+   "Use quotation marks for anything copied",
+   "Mark which notes are quotes, paraphrases and your ideas"
+  ],
+  "examples": [
+   "Note: Ruiz p.12: teens' clocks shift ~2 hrs later (paraphrase).",
+   "Quote note: \"chronically sleep-deprived\" (Ruiz 14).",
+   "My idea: link to attendance data."
+  ],
+  "practice": "Take notes on two sources using a three-column note sheet.",
+  "wrap": "Source, note, type.",
+  "homework": "Take notes on two of your sources.",
+  "glossary": {
+   "plagiarism": "using others' words or ideas without credit",
+   "note sheet": "an organized place for notes",
+   "attribution": "giving credit"
+  },
+  "whys": [
+   "Plagiarism has serious consequences.",
+   "Good notes make drafting easy."
+  ],
+  "misconception": "If you'd add nothing, you might later think it's your own words.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Copying and pasting into notes is how accidental plagiarism starts.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Note-taking without plagiarism",
+     "lines": [
+      "Record the source for every note",
+      "Write notes in short phrases, your words",
+      "Use quotation marks for anything copied",
+      "Mark which notes are quotes, paraphrases and your ideas"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Note: Ruiz p.12: teens' clocks shift ~2 hrs later (paraphrase).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. You copy a sentence into notes. What must you add?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Quotation marks and the source.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd add nothing, you might later think it's your own words.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Source, note, type.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Plagiarism is",
+    "c": [
+     "using others' work without credit",
+     "paraphrasing with citation",
+     "quoting correctly"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Every note should include",
+    "c": [
+     "nothing extra",
+     "its source",
+     "a drawing"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Notes are best written as",
+    "c": [
+     "short phrases in your words",
+     "full copied paragraphs",
+     "blank"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w7s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "W.8.8",
+   "L.8.3"
+  ],
+  "title": "MLA in-text citations",
+  "blurb": "Credit right in the sentence.",
+  "intro": "How does a reader know which source a fact came from?",
+  "points": [
+   "Put author's last name and page in parentheses: (Ruiz 12)",
+   "No page online? Just the name: (Ruiz)",
+   "No author? Use a short title: (\"Sleep Facts\")",
+   "The period goes after the parentheses"
+  ],
+  "examples": [
+   "Teens need nine hours of sleep (Ruiz 12).",
+   "As Ruiz explains, teens' clocks shift later (12).",
+   "Many districts changed start times (\"School Start Times\")."
+  ],
+  "practice": "Add in-text citations to a paragraph with five sourced facts.",
+  "wrap": "Name and page, period after.",
+  "homework": "Add citations to your body paragraphs.",
+  "glossary": {
+   "in-text citation": "a short source note in the sentence",
+   "MLA": "a common citation style",
+   "signal phrase": "words introducing a source, like 'According to'"
+  },
+  "whys": [
+   "Citations let readers check your facts.",
+   "They're required in high school and college."
+  ],
+  "misconception": "If you wrote (Maya Chen, page 7), MLA uses just the last name and number.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How does a reader know which source a fact came from?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "MLA in-text citations",
+     "lines": [
+      "Put author's last name and page in parentheses: (Ruiz 12)",
+      "No page online? Just the name: (Ruiz)",
+      "No author? Use a short title: (\"Sleep Facts\")",
+      "The period goes after the parentheses"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Teens need nine hours of sleep (Ruiz 12).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Cite: a fact from page 7 of a book by Maya Chen.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: (Chen 7).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote (Maya Chen, page 7), MLA uses just the last name and number.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Name and page, period after.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "MLA in-text citations include",
+    "c": [
+     "the full URL",
+     "the date only",
+     "author's last name and page"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Where does the period go?",
+    "c": [
+     "after the parentheses",
+     "before the parentheses",
+     "nowhere"
+    ],
+    "a": 0
+   },
+   {
+    "q": "No author? Use",
+    "c": [
+     "your name",
+     "a short title",
+     "nothing"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w7s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "W.8.8",
+   "W.9-10.8"
+  ],
+  "title": "Works Cited",
+  "blurb": "The full list at the end.",
+  "intro": "Each in-text citation points to a full entry at the end.",
+  "points": [
+   "Title the page Works Cited",
+   "Alphabetize by author's last name",
+   "Use a hanging indent",
+   "Include author, title, container, date, location"
+  ],
+  "examples": [
+   "Ruiz, Ana. \"Teen Sleep and School.\" Health Today, 12 Mar. 2025, healthtoday.org/teen-sleep.",
+   "Entries without authors alphabetize by title.",
+   "Every in-text citation has a matching entry."
+  ],
+  "practice": "Build a Works Cited for four sources from provided details.",
+  "wrap": "Every in-text citation needs a full entry.",
+  "homework": "Write your Works Cited page.",
+  "glossary": {
+   "Works Cited": "the list of sources in MLA",
+   "hanging indent": "first line out, rest indented",
+   "container": "the larger work a source is in"
+  },
+  "whys": [
+   "Readers can find your sources.",
+   "It shows academic honesty."
+  ],
+  "misconception": "If you ordered by when you used them, MLA alphabetizes instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Each in-text citation points to a full entry at the end.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Works Cited",
+     "lines": [
+      "Title the page Works Cited",
+      "Alphabetize by author's last name",
+      "Use a hanging indent",
+      "Include author, title, container, date, location"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ruiz, Ana. \"Teen Sleep and School.\" Health Today, 12 Mar. 2025, healthtoday.org/teen-sleep.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How do you order Works Cited entries?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Alphabetically by author's last name (or title).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you ordered by when you used them, MLA alphabetizes instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every in-text citation needs a full entry.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Works Cited is",
+    "c": [
+     "in the order used",
+     "random",
+     "alphabetical"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A hanging indent",
+    "c": [
+     "is not used",
+     "indents every line but the first",
+     "indents only the first line"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Every in-text citation needs",
+    "c": [
+     "a matching Works Cited entry",
+     "a picture",
+     "a footnote"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w7s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "W.8.1b",
+   "W.9-10.1b"
+  ],
+  "title": "Integrating quotes",
+  "blurb": "Sandwich every quote.",
+  "intro": "A quote dropped in alone is a 'floating quote'. Let's anchor it.",
+  "points": [
+   "Introduce: signal phrase naming the source",
+   "Quote: short and powerful",
+   "Cite",
+   "Explain: what it means and why it matters"
+  ],
+  "examples": [
+   "According to sleep researcher Ana Ruiz, \"teens are chronically sleep-deprived\" (14). This shows that early starts cut into sleep teens need.",
+   "Floating: \"Teens are sleep-deprived.\" That's bad.",
+   "Trim long quotes with an ellipsis (...)."
+  ],
+  "practice": "Fix five floating quotes using the quote sandwich.",
+  "wrap": "Introduce, quote, cite, explain.",
+  "homework": "Sandwich every quote in your draft.",
+  "glossary": {
+   "signal phrase": "words that introduce a quote",
+   "floating quote": "a quote with no introduction",
+   "ellipsis": "three dots showing words were left out"
+  },
+  "whys": [
+   "Smooth integration reads professionally.",
+   "It keeps your voice in charge."
+  ],
+  "misconception": "If the quote still starts the sentence alone, add who said it first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A quote dropped in alone is a 'floating quote'. Let's anchor it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Integrating quotes",
+     "lines": [
+      "Introduce: signal phrase naming the source",
+      "Quote: short and powerful",
+      "Cite",
+      "Explain: what it means and why it matters"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. According to sleep researcher Ana Ruiz, \"teens are chronically sleep-deprived\" (14). This shows that early starts cut into sleep teens need.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Fix: '\"Recess improves focus.\" So schools need recess.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Education researcher Tom Park finds that \"recess improves focus\" (8), which means schools should protect it.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If the quote still starts the sentence alone, add who said it first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Introduce, quote, cite, explain.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The quote sandwich ends with",
+    "c": [
+     "another quote",
+     "nothing",
+     "explanation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'According to Dr. Lee,' is a",
+    "c": [
+     "thesis",
+     "signal phrase",
+     "citation"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A floating quote",
+    "c": [
+     "has no introduction",
+     "is well integrated",
+     "is a paraphrase"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w8s1",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "W.8.1",
+   "W.9-10.1",
+   "W.8.5"
+  ],
+  "title": "Drafting the argument essay",
+  "blurb": "Put the pieces together.",
+  "intro": "Thesis, reasons, evidence, counterclaim, sources. Time to build.",
+  "points": [
+   "Introduction: hook, background, thesis",
+   "Body: one reason per paragraph with CER",
+   "Counterclaim and rebuttal paragraph",
+   "Conclusion: restate, why it matters, call to action"
+  ],
+  "examples": [
+   "Hook: 'Imagine starting a math test after five hours of sleep.'",
+   "Body 1: health; Body 2: attendance; Body 3: safety.",
+   "Call to action: 'The board should vote for a 9 a.m. start.'"
+  ],
+  "practice": "Draft the full essay from notes and outline.",
+  "wrap": "Follow the outline; cite as you go.",
+  "homework": "Finish your draft.",
+  "glossary": {
+   "draft": "a first full version",
+   "call to action": "asking readers to act",
+   "outline": "an ordered plan"
+  },
+  "whys": [
+   "Real argument writing follows this shape.",
+   "Citing while drafting saves time."
+  ],
+  "misconception": "If you put it first, readers meet the other side before your argument; place it later.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Thesis, reasons, evidence, counterclaim, sources. Time to build.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Drafting the argument essay",
+     "lines": [
+      "Introduction: hook, background, thesis",
+      "Body: one reason per paragraph with CER",
+      "Counterclaim and rebuttal paragraph",
+      "Conclusion: restate, why it matters, call to action"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Hook: 'Imagine starting a math test after five hours of sleep.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Where does the counterclaim paragraph usually go?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: After the body paragraphs, before the conclusion.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you put it first, readers meet the other side before your argument; place it later.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Follow the outline; cite as you go.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The thesis goes in",
+    "c": [
+     "the introduction",
+     "the Works Cited",
+     "a footnote"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A call to action belongs in",
+    "c": [
+     "the introduction only",
+     "the citations",
+     "the conclusion"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Each body paragraph develops",
+    "c": [
+     "the counterclaim only",
+     "one reason",
+     "every reason"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w8s2",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "W.8.5",
+   "W.9-10.5"
+  ],
+  "title": "Revising for argument",
+  "blurb": "Stronger claims, tighter reasoning.",
+  "intro": "Let's read each paragraph and ask: does it prove the thesis?",
+  "points": [
+   "Check every paragraph supports the thesis",
+   "Check each piece of evidence is explained",
+   "Check citations match Works Cited",
+   "Check tone is formal and fair"
+  ],
+  "examples": [
+   "Cut a paragraph that drifts off-topic.",
+   "Add reasoning after an unexplained statistic.",
+   "Fix a citation with a missing page."
+  ],
+  "practice": "Peer review with an argument checklist, then revise.",
+  "wrap": "Every paragraph proves the thesis.",
+  "homework": "Make the revisions from your peer review.",
+  "glossary": {
+   "peer review": "feedback from a classmate",
+   "checklist": "a list of things to check",
+   "revise": "improve ideas and structure"
+  },
+  "whys": [
+   "Revision makes arguments persuasive.",
+   "Feedback shows what readers miss."
+  ],
+  "misconception": "If you'd add a third statistic, the paragraph needs explanation, not more numbers.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's read each paragraph and ask: does it prove the thesis?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Revising for argument",
+     "lines": [
+      "Check every paragraph supports the thesis",
+      "Check each piece of evidence is explained",
+      "Check citations match Works Cited",
+      "Check tone is formal and fair"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Cut a paragraph that drifts off-topic.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A paragraph lists two statistics with no explanation. What revision?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Add reasoning after each.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd add a third statistic, the paragraph needs explanation, not more numbers.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every paragraph proves the thesis.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Revising checks that paragraphs",
+    "c": [
+     "support the thesis",
+     "are all the same length",
+     "have no evidence"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Unexplained evidence needs",
+    "c": [
+     "a new thesis",
+     "reasoning",
+     "deletion always"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Citations should match",
+    "c": [
+     "the Works Cited",
+     "the title",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e5-w8s3",
+  "subject": "ela",
+  "grades": "6-12",
+  "band": 3,
+  "module": "E5",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "SL.8.4",
+   "SL.9-10.4"
+  ],
+  "title": "Presenting the argument",
+  "blurb": "Speak it clearly.",
+  "intro": "Now share your argument in three minutes.",
+  "points": [
+   "Open with your hook and thesis",
+   "Give each reason with one strong piece of evidence",
+   "Address the counterclaim briefly",
+   "Close with the call to action; take questions"
+  ],
+  "examples": [
+   "Eye contact and steady pace.",
+   "A slide with one key statistic.",
+   "Answer questions with evidence, not emotion."
+  ],
+  "practice": "Present to the group; listeners score claim, evidence, reasoning and delivery.",
+  "wrap": "Clear claim, strong evidence, confident close.",
+  "homework": "Rehearse your talk once for someone at home.",
+  "glossary": {
+   "presentation": "a spoken explanation to an audience",
+   "delivery": "how you speak",
+   "Q and A": "questions and answers"
+  },
+  "whys": [
+   "Arguments are spoken as often as written.",
+   "This hands you back to English class ready for essays and debates."
+  ],
+  "misconception": "If you'd say 'You're wrong', answer with evidence instead of emotion.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Now share your argument in three minutes.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Presenting the argument",
+     "lines": [
+      "Open with your hook and thesis",
+      "Give each reason with one strong piece of evidence",
+      "Address the counterclaim briefly",
+      "Close with the call to action; take questions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Eye contact and steady pace.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Someone challenges your evidence. Best response?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Calmly explain the source and why it's credible.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd say 'You're wrong', answer with evidence instead of emotion.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Clear claim, strong evidence, confident close.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A presentation should open with",
+    "c": [
+     "a joke only",
+     "a hook and thesis",
+     "the Works Cited"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Good delivery includes",
+    "c": [
+     "mumbling",
+     "eye contact",
+     "reading every word from notes"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Answer questions with",
+    "c": [
+     "evidence",
+     "insults",
+     "silence"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

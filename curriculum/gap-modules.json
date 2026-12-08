@@ -2143,7 +2143,260 @@
    "grades": "6-12",
    "closes": "Claims, evidence and reasoning; citing and weighing sources; the research paper (W.6.1 to W.9-10.1, W.7-9)",
    "handsBackTo": "English I to IV",
-   "lessons": []
+   "lessons": [
+    "gap-e5-w1s1",
+    "gap-e5-w1s2",
+    "gap-e5-w1s3",
+    "gap-e5-w2s1",
+    "gap-e5-w2s2",
+    "gap-e5-w2s3",
+    "gap-e5-w3s1",
+    "gap-e5-w3s2",
+    "gap-e5-w3s3",
+    "gap-e5-w4s1",
+    "gap-e5-w4s2",
+    "gap-e5-w4s3",
+    "gap-e5-w5s1",
+    "gap-e5-w5s2",
+    "gap-e5-w5s3",
+    "gap-e5-w6s1",
+    "gap-e5-w6s2",
+    "gap-e5-w6s3",
+    "gap-e5-w7s1",
+    "gap-e5-w7s2",
+    "gap-e5-w7s3",
+    "gap-e5-w8s1",
+    "gap-e5-w8s2",
+    "gap-e5-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Claims: arguable, specific and defensible; fact versus opinion versus claim",
+    "Evidence: types of evidence, choosing the strongest, quoting and paraphrasing",
+    "Reasoning: explaining how evidence supports the claim (claim, evidence, reasoning)",
+    "Counterclaims and rebuttals; logical fallacies to avoid",
+    "Research questions and finding sources",
+    "Evaluating sources for credibility and bias; taking notes without plagiarizing",
+    "Citing sources (MLA in-text and works cited) and integrating quotes",
+    "Drafting, revising and presenting the argumentative research essay"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is an arguable claim?",
+     "c": [
+      "Schools should start later to improve student sleep.",
+      "School starts at 8 a.m.",
+      "Sleep is a biological need."
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w1s1"
+    },
+    {
+     "q": "Which is the strongest evidence that a later start helps students?",
+     "c": [
+      "My friend is always tired",
+      "Many people like sleeping in",
+      "A study showing grades rose after a district started later"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w2s1"
+    },
+    {
+     "q": "After a quote, the writer should",
+     "c": [
+      "start a new topic",
+      "add another quote right away",
+      "explain how it supports the claim"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w3s1"
+    },
+    {
+     "q": "A counterclaim is",
+     "c": [
+      "an opposing argument",
+      "your main claim",
+      "a source list"
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w4s1"
+    },
+    {
+     "q": "Which source is most credible for health facts?",
+     "c": [
+      "A government health agency site",
+      "An anonymous blog",
+      "A product ad"
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w6s1"
+    },
+    {
+     "q": "Copying a sentence without quotation marks or citation is",
+     "c": [
+      "paraphrasing",
+      "summarizing",
+      "plagiarism"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w6s3"
+    },
+    {
+     "q": "An MLA in-text citation usually gives",
+     "c": [
+      "the publisher's phone",
+      "the author's last name and page",
+      "the full web address"
+     ],
+     "a": 1,
+     "lesson": "gap-e5-w7s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items, then a 20-minute response: 'Should homework be limited? Use the two short articles provided.' A learner who misses an item starts at its lesson; a learner who gets them all and writes a supported claim skips to week 5.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A claim must be",
+      "c": [
+       "a fact everyone agrees on",
+       "a question",
+       "arguable"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'Video games are the best hobby' is mainly",
+      "c": [
+       "evidence",
+       "an opinion",
+       "a fact"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Statistics are",
+      "c": [
+       "opinions",
+       "counterclaims",
+       "numerical evidence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Paraphrasing means",
+      "c": [
+       "giving your opinion",
+       "putting a source's idea in your own words and citing it",
+       "copying exactly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reasoning",
+      "c": [
+       "lists sources",
+       "explains why the evidence proves the claim",
+       "repeats the evidence"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A rebuttal",
+      "c": [
+       "answers a counterclaim",
+       "agrees with the opposing side",
+       "ends the essay"
+      ],
+      "a": 0
+     },
+     {
+      "q": "'Everyone is doing it, so you should too' is a",
+      "c": [
+       "strong reason",
+       "statistic",
+       "bandwagon fallacy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'My opponent is ugly, so his plan is bad' is",
+      "c": [
+       "a statistic",
+       "an ad hominem attack",
+       "a fair rebuttal"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A good research question is",
+      "c": [
+       "about everything",
+       "open and focused",
+       "answered with yes or no"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which search term is most focused?",
+      "c": [
+       "school",
+       "school start times teen sleep study",
+       "sleep"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lateral reading means",
+      "c": [
+       "reading sideways",
+       "reading only the first paragraph",
+       "checking what other sites say about a source"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A source funded by a company selling the product may have",
+      "c": [
+       "no purpose",
+       "more credibility",
+       "bias"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In MLA, the list of sources at the end is the",
+      "c": [
+       "Glossary",
+       "Index",
+       "Works Cited"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which integrates a quote best?",
+      "c": [
+       "\"Teens need nine hours.\" That's true.",
+       "Teens. \"Nine hours.\"",
+       "As Dr. Lee notes, \"teens need nine hours\" (Lee 4)."
+      ],
+      "a": 2
+     },
+     {
+      "q": "In an argumentative essay, the thesis usually appears",
+      "c": [
+       "in the Works Cited",
+       "at the end of the introduction",
+       "only in the conclusion"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e5.json"
   },
   {
    "id": "S1",
