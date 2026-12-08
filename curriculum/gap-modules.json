@@ -1628,7 +1628,261 @@
    "grades": "3-8",
    "closes": "Main idea and key details; text structure; inference and theme; summary; academic vocabulary (RL and RI.3-6, L.4-6)",
    "handsBackTo": "Grade 6 or 7 ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e3-w1s1",
+    "gap-e3-w1s2",
+    "gap-e3-w1s3",
+    "gap-e3-w2s1",
+    "gap-e3-w2s2",
+    "gap-e3-w2s3",
+    "gap-e3-w3s1",
+    "gap-e3-w3s2",
+    "gap-e3-w3s3",
+    "gap-e3-w4s1",
+    "gap-e3-w4s2",
+    "gap-e3-w4s3",
+    "gap-e3-w5s1",
+    "gap-e3-w5s2",
+    "gap-e3-w5s3",
+    "gap-e3-w6s1",
+    "gap-e3-w6s2",
+    "gap-e3-w6s3",
+    "gap-e3-w7s1",
+    "gap-e3-w7s2",
+    "gap-e3-w7s3",
+    "gap-e3-w8s1",
+    "gap-e3-w8s2",
+    "gap-e3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Main idea and key details in informational text",
+    "Summarizing informational and literary text",
+    "Text structure: sequence, compare and contrast, cause and effect, problem and solution",
+    "Making inferences and supporting them with evidence",
+    "Character, setting and plot in literature",
+    "Theme and author's purpose and point of view",
+    "Vocabulary: context clues, roots and affixes, reference tools",
+    "Academic and figurative language, and putting the strategies together"
+   ],
+   "olderReaders": "Grades 7 and 8 use the same lessons with longer passages (feature articles, short stories, speeches) and write answers as short constructed responses with a quoted line of evidence.",
+   "preCheck": [
+    {
+     "q": "Passage about bees pollinating crops. Its main idea is",
+     "c": [
+      "Bees help farmers grow food.",
+      "Bees have six legs.",
+      "Some people fear bees."
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w1s1"
+    },
+    {
+     "q": "Which is the best summary of a short article?",
+     "c": [
+      "Your opinion of it",
+      "Two sentences with the main idea and key points",
+      "Every detail in order"
+     ],
+     "a": 1,
+     "lesson": "gap-e3-w2s1"
+    },
+    {
+     "q": "'Because the river flooded, the town moved uphill.' This is",
+     "c": [
+      "cause and effect",
+      "compare and contrast",
+      "sequence"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w3s2"
+    },
+    {
+     "q": "Mia slammed the door and stomped upstairs. You can infer she is",
+     "c": [
+      "sleepy",
+      "proud",
+      "angry"
+     ],
+     "a": 2,
+     "lesson": "gap-e3-w4s1"
+    },
+    {
+     "q": "A theme is",
+     "c": [
+      "a lesson or message about life",
+      "where the story happens",
+      "the main character's name"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w6s1"
+    },
+    {
+     "q": "'The arid desert got no rain for months.' Arid means",
+     "c": [
+      "very dry",
+      "very cold",
+      "very large"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w7s1"
+    },
+    {
+     "q": "In 'unbreakable', the prefix un- means",
+     "c": [
+      "not",
+      "again",
+      "before"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w7s2"
+    }
+   ],
+   "preCheckRule": "Give the items with the short passages printed for the learner. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Key details should",
+      "c": [
+       "support the main idea",
+       "be the longest sentences",
+       "come from another text"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A summary leaves out",
+      "c": [
+       "minor details and opinions",
+       "the main idea",
+       "the topic"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Signal words 'first', 'next', 'finally' show",
+      "c": [
+       "problem and solution",
+       "sequence",
+       "comparison"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Signal words 'however', 'similarly', 'unlike' show",
+      "c": [
+       "compare and contrast",
+       "sequence",
+       "description"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An inference is",
+      "c": [
+       "a conclusion from clues plus what you know",
+       "a fact stated in the text",
+       "a guess with no evidence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The best evidence for an inference is",
+      "c": [
+       "a quote from the text",
+       "your favourite part",
+       "the title alone"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A character changes from selfish to generous. This is",
+      "c": [
+       "character development",
+       "setting",
+       "the climax"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The turning point of a story is the",
+      "c": [
+       "climax",
+       "exposition",
+       "resolution"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An author writes a flyer urging people to recycle. The purpose is to",
+      "c": [
+       "describe a person",
+       "persuade",
+       "entertain"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is a theme, not a topic?",
+      "c": [
+       "Honesty earns trust.",
+       "Friendship",
+       "Dogs"
+      ],
+      "a": 0
+     },
+     {
+      "q": "'The fragile vase, which could break at a touch, sat on the shelf.' The clue for 'fragile' is",
+      "c": [
+       "sat on the shelf",
+       "vase",
+       "could break at a touch"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The root 'port' means",
+      "c": [
+       "write",
+       "carry",
+       "see"
+      ],
+      "a": 1
+     },
+     {
+      "q": "'Her voice was music to my ears' is",
+      "c": [
+       "a metaphor",
+       "a simile",
+       "a fact"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word is academic vocabulary used across subjects?",
+      "c": [
+       "analyze",
+       "pizza",
+       "awesome"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A glossary is found",
+      "c": [
+       "in the table of contents",
+       "at the back of a book",
+       "on the cover"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e3.json"
   },
   {
    "id": "E4",
