@@ -89,11 +89,11 @@
    {
     "q": "How many syllables in 'rainbow'?",
     "c": [
+     "3",
      "1",
-     "2",
-     "3"
+     "2"
     ],
-    "a": 1
+    "a": 2
    },
    {
     "q": "Which word rhymes with 'bug'?",
@@ -205,29 +205,29 @@
    {
     "q": "First sound in 'moon'?",
     "c": [
-     "/m/",
      "/n/",
-     "/oo/"
+     "/oo/",
+     "/m/"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "c + an makes",
     "c": [
-     "can",
      "cap",
-     "nac"
+     "nac",
+     "can"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "Change /p/ in 'pig' to /w/.",
     "c": [
+     "big",
      "wig",
-     "pit",
-     "big"
+     "pit"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -323,29 +323,29 @@
    {
     "q": "Blend /m/ /o/ /p/.",
     "c": [
-     "mop",
      "map",
-     "top"
+     "top",
+     "mop"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "How many sounds in 'cat'?",
     "c": [
-     "2",
      "3",
-     "4"
+     "4",
+     "2"
     ],
-    "a": 1
+    "a": 0
    },
    {
     "q": "Middle sound in 'bed'?",
     "c": [
-     "/b/",
      "/e/",
-     "/d/"
+     "/d/",
+     "/b/"
     ],
-    "a": 1
+    "a": 0
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -439,20 +439,20 @@
    {
     "q": "Sound of m?",
     "c": [
-     "/m/ as in moon",
      "/n/ as in nut",
-     "'em'"
+     "'em'",
+     "/m/ as in moon"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "Which letter starts 'dog'?",
     "c": [
+     "g",
      "b",
-     "d",
-     "g"
+     "d"
     ],
-    "a": 1
+    "a": 2
    },
    {
     "q": "The c in 'cat' sounds like",
@@ -565,20 +565,20 @@
    {
     "q": "Which word has short o?",
     "c": [
+     "pat",
      "pot",
-     "pit",
-     "pat"
+     "pit"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Which word has short i?",
     "c": [
+     "fun",
      "fan",
-     "fin",
-     "fun"
+     "fin"
     ],
-    "a": 1
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -682,11 +682,11 @@
    {
     "q": "Which word has short u?",
     "c": [
-     "hut",
      "hat",
-     "hit"
+     "hit",
+     "hut"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "How many short vowels are there?",
@@ -790,11 +790,11 @@
    {
     "q": "Read: h-u-g",
     "c": [
-     "hug",
      "hog",
-     "hag"
+     "hag",
+     "hug"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "Read: b-e-d",
@@ -808,11 +808,11 @@
    {
     "q": "Which is a CVC word?",
     "c": [
-     "sit",
      "ship",
-     "stop"
+     "stop",
+     "sit"
     ],
-    "a": 0
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -916,20 +916,20 @@
    {
     "q": "In 'was', the a sounds like",
     "c": [
-     "/u/ as in up",
      "/a/ as in apple",
-     "long a"
+     "long a",
+     "/u/ as in up"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "The best way to learn a heart word is to",
     "c": [
+     "skip it",
      "mark the tricky part and practice",
-     "guess it",
-     "skip it"
+     "guess it"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1024,29 +1024,29 @@
    {
     "q": "Read: 'Sam has a hat.' Who has a hat?",
     "c": [
+     "the dog",
      "Sam",
-     "a cat",
-     "the dog"
+     "a cat"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "What do you do at a period?",
     "c": [
+     "Ask a question",
      "Stop briefly",
-     "Keep going",
-     "Ask a question"
+     "Keep going"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Read: 'The sun is hot.' What is hot?",
     "c": [
+     "the bed",
      "the sun",
-     "the cup",
-     "the bed"
+     "the cup"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1140,29 +1140,29 @@
    {
     "q": "How many sounds in 'chin'?",
     "c": [
+     "5",
      "3",
-     "4",
-     "5"
+     "4"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Which word has a digraph?",
     "c": [
+     "top",
      "that",
-     "tap",
-     "top"
+     "tap"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "ck usually comes",
     "c": [
+     "after a long vowel",
      "at the end after a short vowel",
-     "at the start",
-     "after a long vowel"
+     "at the start"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1257,29 +1257,29 @@
    {
     "q": "Read: drum",
     "c": [
+     "rum",
      "drum",
-     "dum",
-     "rum"
+     "dum"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Which starts with a blend?",
     "c": [
-     "spin",
      "shin",
-     "pin"
+     "pin",
+     "spin"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "How many sounds in 'flat'?",
     "c": [
+     "5",
      "3",
-     "4",
-     "5"
+     "4"
     ],
-    "a": 1
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1382,20 +1382,20 @@
    {
     "q": "Which word ends with a blend?",
     "c": [
-     "milk",
      "mill",
-     "miss"
+     "miss",
+     "milk"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "How many sounds in 'stamp'?",
     "c": [
+     "6",
      "4",
-     "5",
-     "6"
+     "5"
     ],
-    "a": 1
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1490,20 +1490,20 @@
    {
     "q": "Read: robe",
     "c": [
+     "rub",
      "rob",
-     "robe with a long o",
-     "rub"
+     "robe with a long o"
     ],
-    "a": 1
+    "a": 2
    },
    {
     "q": "Add e to 'tub'. New word?",
     "c": [
+     "tube with short u",
      "tube",
-     "tab",
-     "tube with short u"
+     "tab"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "In 'hike', the i is",
@@ -1615,20 +1615,20 @@
    {
     "q": "Which spells long a at the end of a word?",
     "c": [
+     "ea",
      "ay",
-     "ai",
-     "ea"
+     "ai"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "In 'bread', ea says",
     "c": [
-     "short e",
      "long e",
-     "long a"
+     "long a",
+     "short e"
     ],
-    "a": 0
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1731,20 +1731,20 @@
    {
     "q": "Which letters spell long i in 'high'?",
     "c": [
+     "gh",
      "igh",
-     "hi",
-     "gh"
+     "hi"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "'ow' in 'cow' sounds like",
     "c": [
-     "/ow/ as in ouch",
      "long o",
-     "short o"
+     "short o",
+     "/ow/ as in ouch"
     ],
-    "a": 0
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -1838,11 +1838,11 @@
    {
     "q": "Read: dark",
     "c": [
+     "dirk",
      "dark",
-     "dack",
-     "dirk"
+     "dack"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Which spellings make the same sound?",
@@ -1856,11 +1856,11 @@
    {
     "q": "Read: storm",
     "c": [
-     "stom",
      "storm",
-     "stem"
+     "stem",
+     "stom"
     ],
-    "a": 1
+    "a": 0
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -2079,20 +2079,20 @@
    {
     "q": "Base word of 'sitting'?",
     "c": [
+     "sitting",
      "sit",
-     "sitt",
-     "sitting"
+     "sitt"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Read: dishes",
     "c": [
-     "dishes",
      "dishs",
-     "dish"
+     "dish",
+     "dishes"
     ],
-    "a": 0
+    "a": 2
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -2188,29 +2188,29 @@
    {
     "q": "Split 'kitten'",
     "c": [
-     "kit-ten",
      "ki-tten",
-     "kitt-en"
+     "kitt-en",
+     "kit-ten"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "How many vowel sounds in 'sunset'?",
     "c": [
-     "1",
      "2",
-     "3"
+     "3",
+     "1"
     ],
-    "a": 1
+    "a": 0
    },
    {
     "q": "Read: contest",
     "c": [
+     "cont-est",
      "con-test",
-     "co-ntest",
-     "cont-est"
+     "co-ntest"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -2305,29 +2305,29 @@
    {
     "q": "'unkind' means",
     "c": [
-     "not kind",
      "kind again",
-     "very kind"
+     "very kind",
+     "not kind"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "'reread' means",
     "c": [
-     "read again",
      "not read",
-     "read before"
+     "read before",
+     "read again"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "Which prefix means before?",
     "c": [
+     "un-",
      "pre-",
-     "dis-",
-     "un-"
+     "dis-"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -2423,29 +2423,29 @@
    {
     "q": "'painless' means",
     "c": [
-     "without pain",
      "full of pain",
-     "pain again"
+     "pain again",
+     "without pain"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "A 'farmer' is",
     "c": [
-     "a person who farms",
      "a farm",
-     "farming again"
+     "farming again",
+     "a person who farms"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "'loudly' tells",
     "c": [
+     "when it happened",
      "how something was done",
-     "who did it",
-     "when it happened"
+     "who did it"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"
@@ -2539,11 +2539,11 @@
    {
     "q": "First step with a long word?",
     "c": [
-     "Circle the prefix and suffix",
      "Guess from the first letter",
-     "Skip it"
+     "Skip it",
+     "Circle the prefix and suffix"
     ],
-    "a": 0
+    "a": 2
    },
    {
     "q": "Split 'reporter'",
@@ -2666,11 +2666,11 @@
    {
     "q": "Which letter is silent in 'could'?",
     "c": [
+     "d",
      "l",
-     "c",
-     "d"
+     "c"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Read: friend",
@@ -2775,29 +2775,29 @@
    {
     "q": "A word you read doesn't make sense. You should",
     "c": [
+     "close the book",
      "go back and look again",
-     "keep going",
-     "close the book"
+     "keep going"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Why reread a passage?",
     "c": [
+     "To skip words",
      "To read more smoothly",
-     "To read slower each time",
-     "To skip words"
+     "To read slower each time"
     ],
-    "a": 0
+    "a": 1
    },
    {
     "q": "Reading smoothly with expression is called",
     "c": [
+     "rhyming",
      "fluency",
-     "spelling",
-     "rhyming"
+     "spelling"
     ],
-    "a": 0
+    "a": 1
    }
   ],
   "source": "homoleen-schoolwork gap"

@@ -7,12 +7,26 @@ Each module file defines MODULE (metadata) and L (lesson dicts).
 import importlib.util
 import json
 import sys
+import zlib
 from pathlib import Path
 
 repo = Path(sys.argv[1])
 gap_path = repo / "curriculum/gap-modules.json"
 gap = json.loads(gap_path.read_text())
 by_id = {m["id"]: m for m in gap["modules"]}
+
+
+def spread(q, c, a):
+    """Rotate 3+ choices by a stable amount so the right answer isn't always first."""
+    if len(c) < 3:
+        return c, a
+    r = zlib.crc32(q.encode()) % len(c)
+    return c[r:] + c[:r], (a - r) % len(c)
+
+
+def spread_items(items):
+    for it in items:
+        it["c"], it["a"] = spread(it["q"], it["c"], it["a"])
 
 
 def script_for(lesson, mod_id):
@@ -79,10 +93,12 @@ for path in sys.argv[2:]:
                 "pics": [],
                 "videos": [],
                 "script": script_for(r, mid),
-                "quiz": [{"q": q, "c": c, "a": a} for q, c, a in r["quiz"]],
+                "quiz": [dict(zip(("q", "c", "a"), (q, *spread(q, c, a)))) for q, c, a in r["quiz"]],
                 "source": "homoleen-schoolwork gap",
             }
         )
+    spread_items(meta["preCheck"])
+    spread_items(meta["checkpoint"]["items"])
     ids = [l["id"] for l in out]
     assert len(set(ids)) == len(ids), f"{mid}: duplicate ids"
     for item in meta["preCheck"]:
