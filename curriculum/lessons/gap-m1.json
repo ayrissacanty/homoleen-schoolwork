@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "gap-m1-w1s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "K.CC.1",
+   "1.NBT.1"
+  ],
+  "title": "Counting to 120",
+  "blurb": "Count on from any number, by ones and tens.",
+  "intro": "Let's count together. Where do we go after 29?",
+  "points": [
+   "Numbers go in order: after 9 comes a new ten",
+   "After 29 comes 30; after 99 comes 100",
+   "We can start counting from any number",
+   "We can count by tens: 10, 20, 30"
+  ],
+  "examples": [
+   "Count on from 46: 47, 48, 49, 50.",
+   "After 109 comes 110.",
+   "Tens: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100."
+  ],
+  "practice": "Hundred chart walk: start at a number your partner names and count on ten.",
+  "wrap": "Every time the ones reach 9, a new ten begins.",
+  "homework": "Count out loud from 85 to 105 for a grown-up.",
+  "glossary": {
+   "count on": "keep counting from a number",
+   "ten": "a group of 10",
+   "hundred chart": "a grid of numbers 1 to 100"
+  },
+  "whys": [
+   "Counting is the base of all math.",
+   "Counting by tens is fast and shows place value."
+  ],
+  "misconception": "If you said 50, remember after 9 ones we go to the next ten: 59, then 60.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's count together. Where do we go after 29?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Counting to 120",
+     "lines": [
+      "Numbers go in order: after 9 comes a new ten",
+      "After 29 comes 30; after 99 comes 100",
+      "We can start counting from any number",
+      "We can count by tens: 10, 20, 30"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Count on from 46: 47, 48, 49, 50.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What comes after 59?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 60.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 50, remember after 9 ones we go to the next ten: 59, then 60.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every time the ones reach 9, a new ten begins.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What comes after 39?",
+    "c": [
+     "30",
+     "40",
+     "310"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Count by tens: 30, 40, ?",
+    "c": [
+     "41",
+     "50",
+     "60"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What comes after 119?",
+    "c": [
+     "120",
+     "200",
+     "110"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w1s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "K.CC.4",
+   "K.CC.5"
+  ],
+  "title": "One-to-one counting",
+  "blurb": "Touch each thing once; the last number tells how many.",
+  "intro": "I have a pile of buttons. How can we count them without missing any?",
+  "points": [
+   "Say one number for each object",
+   "Touch or move each one as you count",
+   "The last number you say is how many",
+   "Lining things up makes counting easier"
+  ],
+  "examples": [
+   "Touch and count 6 blocks: 1, 2, 3, 4, 5, 6. There are 6.",
+   "Moving counters to the side stops double counting.",
+   "8 shells in a circle: start at a marked one."
+  ],
+  "practice": "Count mixed piles of objects up to 20 and record the number.",
+  "wrap": "One touch, one number; the last number is how many.",
+  "homework": "Count the spoons in your kitchen drawer.",
+  "glossary": {
+   "how many": "the number of things in a group",
+   "count": "say numbers in order for each thing",
+   "group": "a set of things"
+  },
+  "whys": [
+   "Careful counting stops easy mistakes.",
+   "Knowing the last number means 'how many' is the start of adding."
+  ],
+  "misconception": "If you got 10, you may have counted one star twice. Touch each one only once.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I have a pile of buttons. How can we count them without missing any?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "One-to-one counting",
+     "lines": [
+      "Say one number for each object",
+      "Touch or move each one as you count",
+      "The last number you say is how many",
+      "Lining things up makes counting easier"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Touch and count 6 blocks: 1, 2, 3, 4, 5, 6. There are 6.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Count: ★★★★★★★★★. How many?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 9.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 10, you may have counted one star twice. Touch each one only once.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One touch, one number; the last number is how many.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Count: ● ● ● ●",
+    "c": [
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 1
+   },
+   {
+    "q": "After counting 7 cars, how many cars are there?",
+    "c": [
+     "6",
+     "7",
+     "8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Is it okay to touch one block twice when counting?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w1s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "K.CC.3",
+   "1.NBT.1"
+  ],
+  "title": "Reading and writing numbers to 120",
+  "blurb": "Match numerals, words and amounts.",
+  "intro": "Here are 14 crayons. How do we write that number?",
+  "points": [
+   "Numerals are the symbols we write: 0 to 9",
+   "Two-digit numbers use tens and ones",
+   "The order of the digits matters: 14 is not 41",
+   "We can write numbers to 120"
+  ],
+  "examples": [
+   "14 is one ten and four ones.",
+   "41 is four tens and one one.",
+   "Twenty-three is written 23."
+  ],
+  "practice": "Match cards: number word, numeral and a picture of the amount.",
+  "wrap": "The digits and their order tell the number.",
+  "homework": "Write the numbers 1 to 20, then 100 to 110.",
+  "glossary": {
+   "numeral": "a written number like 7",
+   "digit": "one of 0 to 9",
+   "number word": "a number written in words"
+  },
+  "whys": [
+   "We write numbers every day: prices, dates, ages.",
+   "Order of digits matters for place value."
+  ],
+  "misconception": "If you wrote 91, that's ninety-one. Nineteen is one ten and nine ones: 19.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here are 14 crayons. How do we write that number?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading and writing numbers to 120",
+     "lines": [
+      "Numerals are the symbols we write: 0 to 9",
+      "Two-digit numbers use tens and ones",
+      "The order of the digits matters: 14 is not 41",
+      "We can write numbers to 120"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 14 is one ten and four ones.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write the number for nineteen.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 19.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 91, that's ninety-one. Nineteen is one ten and nine ones: 19.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The digits and their order tell the number.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Fifteen is written",
+    "c": [
+     "51",
+     "15",
+     "105"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is 'thirty-two'?",
+    "c": [
+     "32",
+     "23",
+     "302"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How do you write one hundred four?",
+    "c": [
+     "1004",
+     "104",
+     "140"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w2s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "K.CC.6",
+   "K.CC.7",
+   "1.NBT.3"
+  ],
+  "title": "Comparing numbers",
+  "blurb": "More, less, or the same.",
+  "intro": "You have 8 grapes and I have 5. Who has more?",
+  "points": [
+   "Match objects one to one to see who has more",
+   "The number later in the count is greater",
+   "Compare tens first, then ones",
+   "Symbols: > greater than, < less than, = equal"
+  ],
+  "examples": [
+   "8 > 5: 8 comes later when we count.",
+   "23 < 32: 2 tens is less than 3 tens.",
+   "17 = 17."
+  ],
+  "practice": "Number card war: flip two cards and say greater, less or equal.",
+  "wrap": "Later in the count means greater.",
+  "homework": "Compare the ages of two people at home using > or <.",
+  "glossary": {
+   "greater than": "more",
+   "less than": "fewer",
+   "equal": "the same amount"
+  },
+  "whys": [
+   "Comparing helps us decide who has more.",
+   "It prepares for place value."
+  ],
+  "misconception": "If you picked 46, look at the tens first: 6 tens is more than 4 tens.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have 8 grapes and I have 5. Who has more?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Comparing numbers",
+     "lines": [
+      "Match objects one to one to see who has more",
+      "The number later in the count is greater",
+      "Compare tens first, then ones",
+      "Symbols: > greater than, < less than, = equal"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 8 > 5: 8 comes later when we count.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which is greater, 46 or 64?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 64.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 46, look at the tens first: 6 tens is more than 4 tens.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Later in the count means greater.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is less, 9 or 12?",
+    "c": [
+     "9",
+     "12"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Pick the symbol: 31 ? 13",
+    "c": [
+     ">",
+     "<",
+     "="
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is greater, 70 or 69?",
+    "c": [
+     "70",
+     "69"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w2s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "K.OA.1",
+   "K.OA.2"
+  ],
+  "title": "Adding as putting together",
+  "blurb": "Join two groups and count all.",
+  "intro": "3 birds sit on a fence. 2 more land. How many birds now?",
+  "points": [
+   "Adding means putting groups together",
+   "Show it with fingers, counters or a drawing",
+   "Count all, or count on from the bigger number",
+   "The plus sign + means add"
+  ],
+  "examples": [
+   "3 birds + 2 birds = 5 birds.",
+   "Count on from 6: 6... 7, 8. So 6 + 2 = 8.",
+   "4 + 0 = 4: adding zero changes nothing."
+  ],
+  "practice": "Act out joining stories with counters and write the number sentence.",
+  "wrap": "Put together, then count all or count on.",
+  "homework": "Make up an adding story about toys and draw it.",
+  "glossary": {
+   "add": "put together",
+   "plus": "the + sign",
+   "sum": "the total after adding"
+  },
+  "whys": [
+   "Adding shows up in sharing, shopping and games.",
+   "Counting on is faster than counting all."
+  ],
+  "misconception": "If you got 7, start at 5 and count on three: 6, 7, 8. Don't count the 5 again.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "3 birds sit on a fence. 2 more land. How many birds now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding as putting together",
+     "lines": [
+      "Adding means putting groups together",
+      "Show it with fingers, counters or a drawing",
+      "Count all, or count on from the bigger number",
+      "The plus sign + means add"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 birds + 2 birds = 5 birds.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 5 + 3 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 8.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 7, start at 5 and count on three: 6, 7, 8. Don't count the 5 again.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Put together, then count all or count on.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2 + 2 =",
+    "c": [
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Count on from 7: 7 + 2 =",
+    "c": [
+     "8",
+     "9",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "6 + 0 =",
+    "c": [
+     "0",
+     "6",
+     "7"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w2s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "K.OA.1",
+   "K.OA.2"
+  ],
+  "title": "Subtracting as taking away",
+  "blurb": "Start with a group, take some away, count what's left.",
+  "intro": "There are 7 cookies on a plate. You eat 2. How many are left?",
+  "points": [
+   "Subtracting means taking away",
+   "Start with the whole group",
+   "Take away, then count what's left",
+   "The minus sign - means subtract"
+  ],
+  "examples": [
+   "7 - 2 = 5 cookies left.",
+   "Count back from 9: 8, 7. So 9 - 2 = 7.",
+   "5 - 5 = 0: nothing is left."
+  ],
+  "practice": "Act out take-away stories with counters and write the number sentence.",
+  "wrap": "Start with all, take away, count what's left.",
+  "homework": "Make up a take-away story about snacks.",
+  "glossary": {
+   "subtract": "take away",
+   "minus": "the - sign",
+   "difference": "what is left after subtracting"
+  },
+  "whys": [
+   "Take-away happens every day: eating, spending, giving.",
+   "Adding and subtracting are partners."
+  ],
+  "misconception": "If you got 6, count back three steps from 8: 7, 6, 5. Don't count the 8 itself.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "There are 7 cookies on a plate. You eat 2. How many are left?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Subtracting as taking away",
+     "lines": [
+      "Subtracting means taking away",
+      "Start with the whole group",
+      "Take away, then count what's left",
+      "The minus sign - means subtract"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 7 - 2 = 5 cookies left.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 8 - 3 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 6, count back three steps from 8: 7, 6, 5. Don't count the 8 itself.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Start with all, take away, count what's left.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "6 - 2 =",
+    "c": [
+     "3",
+     "4",
+     "8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "10 - 1 =",
+    "c": [
+     "9",
+     "11",
+     "0"
+    ],
+    "a": 0
+   },
+   {
+    "q": "4 - 4 =",
+    "c": [
+     "4",
+     "8",
+     "0"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w3s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "K.OA.4",
+   "1.OA.6"
+  ],
+  "title": "Making 10",
+  "blurb": "Pairs that make 10: the most useful facts.",
+  "intro": "How many fingers are down if 6 are up?",
+  "points": [
+   "Ten pairs: 1+9, 2+8, 3+7, 4+6, 5+5",
+   "A ten frame shows how many more make 10",
+   "Swapping the order gives the same sum",
+   "Ten pairs help with bigger facts"
+  ],
+  "examples": [
+   "6 + 4 = 10.",
+   "A ten frame with 7 dots has 3 empty: 7 + 3 = 10.",
+   "8 + 2 = 2 + 8 = 10."
+  ],
+  "practice": "Ten frame flash: see a frame, say how many more make 10.",
+  "wrap": "Know your ten pairs by heart.",
+  "homework": "Show your ten pairs with fingers for a grown-up.",
+  "glossary": {
+   "ten frame": "a grid of 10 boxes",
+   "ten pair": "two numbers that make 10",
+   "order": "which comes first"
+  },
+  "whys": [
+   "Making 10 is the key to adding within 20.",
+   "Ten pairs make mental math quick."
+  ],
+  "misconception": "If you said 6, count the empty boxes on a ten frame with 3 dots: 7 empty.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many fingers are down if 6 are up?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Making 10",
+     "lines": [
+      "Ten pairs: 1+9, 2+8, 3+7, 4+6, 5+5",
+      "A ten frame shows how many more make 10",
+      "Swapping the order gives the same sum",
+      "Ten pairs help with bigger facts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 6 + 4 = 10.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What goes with 3 to make 10?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 7.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 6, count the empty boxes on a ten frame with 3 dots: 7 empty.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know your ten pairs by heart.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4 + ? = 10",
+    "c": [
+     "5",
+     "6",
+     "7"
+    ],
+    "a": 1
+   },
+   {
+    "q": "9 + ? = 10",
+    "c": [
+     "1",
+     "2",
+     "0"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5 + 5 =",
+    "c": [
+     "9",
+     "10",
+     "11"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w3s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "K.OA.3",
+   "K.OA.5"
+  ],
+  "title": "Facts within 10",
+  "blurb": "Break numbers apart and know facts fast.",
+  "intro": "How many ways can 6 cubes go into two cups?",
+  "points": [
+   "Any number can be split into two parts",
+   "6 = 1 + 5 = 2 + 4 = 3 + 3",
+   "A number bond shows the whole and its parts",
+   "Practice until facts within 10 are quick"
+  ],
+  "examples": [
+   "Number bond: 8 is 3 and 5.",
+   "7 = 4 + 3 = 6 + 1.",
+   "If 3 + 5 = 8, then 8 - 5 = 3."
+  ],
+  "practice": "Shake and spill: drop 8 two-color counters, record the parts.",
+  "wrap": "Every number is made of smaller parts.",
+  "homework": "Find all the ways to split 5 into two parts.",
+  "glossary": {
+   "number bond": "a diagram of a whole and two parts",
+   "part": "a piece of the whole",
+   "whole": "the total"
+  },
+  "whys": [
+   "Fast facts free your brain for harder problems.",
+   "Parts and wholes link adding and subtracting."
+  ],
+  "misconception": "If you said 6, check: 4 + 6 is 10, one too many. 4 + 5 = 9.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many ways can 6 cubes go into two cups?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Facts within 10",
+     "lines": [
+      "Any number can be split into two parts",
+      "6 = 1 + 5 = 2 + 4 = 3 + 3",
+      "A number bond shows the whole and its parts",
+      "Practice until facts within 10 are quick"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Number bond: 8 is 3 and 5.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 9 is 4 and ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 6, check: 4 + 6 is 10, one too many. 4 + 5 = 9.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every number is made of smaller parts.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "7 is 2 and ?",
+    "c": [
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which pair makes 6?",
+    "c": [
+     "2 and 3",
+     "3 and 3",
+     "4 and 3"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If 4 + 4 = 8, then 8 - 4 =",
+    "c": [
+     "4",
+     "8",
+     "0"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w3s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "1.OA.3",
+   "1.OA.4"
+  ],
+  "title": "Turnaround facts and fact families",
+  "blurb": "3 + 5 and 5 + 3 are the same; subtraction is adding backwards.",
+  "intro": "If I know 2 + 7 = 9, what else do I know for free?",
+  "points": [
+   "Changing the order of adding gives the same sum",
+   "A fact family uses three numbers",
+   "Subtraction can be thought of as a missing part",
+   "Start with the bigger number when adding in your head"
+  ],
+  "examples": [
+   "2 + 7 = 7 + 2 = 9.",
+   "Family of 3, 5, 8: 3+5, 5+3, 8-3, 8-5.",
+   "9 - 4 = ? is the same as 4 + ? = 9. Answer: 5."
+  ],
+  "practice": "Write four facts for each of five triangle fact cards.",
+  "wrap": "One fact gives you three more.",
+  "homework": "Write the fact family for 2, 6 and 8.",
+  "glossary": {
+   "turnaround fact": "the same numbers added in the other order",
+   "fact family": "facts made of the same three numbers",
+   "missing part": "the unknown in a number bond"
+  },
+  "whys": [
+   "Fewer facts to memorize.",
+   "It shows how adding and subtracting connect."
+  ],
+  "misconception": "If you said 16, you added. Subtract: what goes with 6 to make 10? 4.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If I know 2 + 7 = 9, what else do I know for free?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Turnaround facts and fact families",
+     "lines": [
+      "Changing the order of adding gives the same sum",
+      "A fact family uses three numbers",
+      "Subtraction can be thought of as a missing part",
+      "Start with the bigger number when adding in your head"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2 + 7 = 7 + 2 = 9.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Use 4 + 6 = 10 to solve 10 - 6.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 4.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 16, you added. Subtract: what goes with 6 to make 10? 4.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One fact gives you three more.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "5 + 2 = 2 + ?",
+    "c": [
+     "5",
+     "7",
+     "3"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which belongs in the family 1, 8, 9?",
+    "c": [
+     "9 - 1 = 8",
+     "9 + 1 = 10",
+     "8 - 1 = 7"
+    ],
+    "a": 0
+   },
+   {
+    "q": "10 - 7 = ? because 7 + ? = 10",
+    "c": [
+     "2",
+     "3",
+     "17"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w4s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "1.OA.6",
+   "2.OA.2"
+  ],
+  "title": "Doubles and near doubles",
+  "blurb": "Use 6 + 6 to solve 6 + 7.",
+  "intro": "What's 7 + 7? So what's 7 + 8?",
+  "points": [
+   "Doubles: 1+1 to 10+10",
+   "Near doubles: one more than a double",
+   "6 + 7 = 6 + 6 + 1 = 13",
+   "Use the double you know"
+  ],
+  "examples": [
+   "8 + 8 = 16, so 8 + 9 = 17.",
+   "5 + 6 = 5 + 5 + 1 = 11.",
+   "9 + 9 = 18."
+  ],
+  "practice": "Doubles bingo, then solve near doubles using a double.",
+  "wrap": "Find the double, then add one.",
+  "homework": "Find doubles at home: eyes, shoes, egg cartons.",
+  "glossary": {
+   "double": "a number added to itself",
+   "near double": "one more or less than a double",
+   "strategy": "a smart way to solve"
+  },
+  "whys": [
+   "Doubles are easy to remember.",
+   "Near doubles turn hard facts into easy ones."
+  ],
+  "misconception": "If you got 12, that's 6 + 6. One more for 7: 13.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What's 7 + 7? So what's 7 + 8?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Doubles and near doubles",
+     "lines": [
+      "Doubles: 1+1 to 10+10",
+      "Near doubles: one more than a double",
+      "6 + 7 = 6 + 6 + 1 = 13",
+      "Use the double you know"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 8 + 8 = 16, so 8 + 9 = 17.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 6 + 7 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 13.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 12, that's 6 + 6. One more for 7: 13.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Find the double, then add one.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4 + 4 =",
+    "c": [
+     "8",
+     "9",
+     "16"
+    ],
+    "a": 0
+   },
+   {
+    "q": "7 + 8 =",
+    "c": [
+     "14",
+     "15",
+     "16"
+    ],
+    "a": 1
+   },
+   {
+    "q": "9 + 10 =",
+    "c": [
+     "18",
+     "19",
+     "20"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w4s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "1.OA.6"
+  ],
+  "title": "Make ten to add",
+  "blurb": "Break a number to make a ten first.",
+  "intro": "9 + 5 looks hard. What if 9 borrowed 1 from 5?",
+  "points": [
+   "Find how much the bigger number needs to make 10",
+   "Take that from the other number",
+   "Now add 10 + what's left",
+   "Works best with 7, 8 or 9"
+  ],
+  "examples": [
+   "9 + 5 = 10 + 4 = 14.",
+   "8 + 6 = 10 + 4 = 14.",
+   "7 + 5 = 10 + 2 = 12."
+  ],
+  "practice": "Ten frame pairs: fill the first frame, see what's left, write the sum.",
+  "wrap": "Make a ten, then add the rest.",
+  "homework": "Solve 8 + 7 and 9 + 6 by making ten. Show a grown-up how.",
+  "glossary": {
+   "make ten": "break a number to fill a ten",
+   "regroup": "trade ones for a ten",
+   "leftover": "what remains"
+  },
+  "whys": [
+   "Ten is the easiest number to add to.",
+   "This strategy works for bigger numbers too."
+  ],
+  "misconception": "If you got 12, check the split: 5 is 2 and 3, so 10 + 3 = 13.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "9 + 5 looks hard. What if 9 borrowed 1 from 5?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Make ten to add",
+     "lines": [
+      "Find how much the bigger number needs to make 10",
+      "Take that from the other number",
+      "Now add 10 + what's left",
+      "Works best with 7, 8 or 9"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 9 + 5 = 10 + 4 = 14.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 8 + 5 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 13: 8 + 2 = 10, plus 3 more.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 12, check the split: 5 is 2 and 3, so 10 + 3 = 13.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Make a ten, then add the rest.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "9 + 4 =",
+    "c": [
+     "12",
+     "13",
+     "14"
+    ],
+    "a": 1
+   },
+   {
+    "q": "8 + 8 =",
+    "c": [
+     "15",
+     "16",
+     "17"
+    ],
+    "a": 1
+   },
+   {
+    "q": "7 + 6 =",
+    "c": [
+     "12",
+     "13",
+     "14"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w4s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "1.OA.6",
+   "2.OA.2"
+  ],
+  "title": "Subtracting within 20",
+  "blurb": "Count up, or take back to 10.",
+  "intro": "15 - 7: think 7 + ? = 15.",
+  "points": [
+   "Think addition: what goes with the smaller number?",
+   "Back through 10: 15 - 5 = 10, then 10 - 2 = 8",
+   "Count up from the smaller number to the bigger",
+   "Check by adding"
+  ],
+  "examples": [
+   "15 - 7 = 8, because 7 + 8 = 15.",
+   "13 - 4: 13 - 3 = 10, 10 - 1 = 9.",
+   "Count up from 9 to 12: 3 steps, so 12 - 9 = 3."
+  ],
+  "practice": "Solve twelve facts and write which strategy you used.",
+  "wrap": "Think addition, or go back through 10.",
+  "homework": "Solve 14 - 6 and 17 - 9. Check by adding.",
+  "glossary": {
+   "count up": "count from the smaller to the bigger",
+   "check": "use adding to test your answer",
+   "back through ten": "subtract to 10 first"
+  },
+  "whys": [
+   "Subtraction facts are adding facts in disguise.",
+   "Fluent facts free you for bigger problems."
+  ],
+  "misconception": "If you got 6, check with adding: 9 + 6 = 15, not 16. 9 + 7 = 16.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "15 - 7: think 7 + ? = 15.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Subtracting within 20",
+     "lines": [
+      "Think addition: what goes with the smaller number?",
+      "Back through 10: 15 - 5 = 10, then 10 - 2 = 8",
+      "Count up from the smaller number to the bigger",
+      "Check by adding"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 15 - 7 = 8, because 7 + 8 = 15.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 16 - 9 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 7.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 6, check with adding: 9 + 6 = 15, not 16. 9 + 7 = 16.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Think addition, or go back through 10.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "12 - 5 =",
+    "c": [
+     "6",
+     "7",
+     "8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "18 - 9 =",
+    "c": [
+     "8",
+     "9",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "14 - 8 =",
+    "c": [
+     "5",
+     "6",
+     "7"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w5s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "1.OA.1",
+   "2.OA.1"
+  ],
+  "title": "Story problems: add to and take from",
+  "blurb": "Draw it, write it, solve it.",
+  "intro": "Ana had 9 marbles. She found 6 more. How do we figure out how many now?",
+  "points": [
+   "Read the story twice",
+   "Draw what happens",
+   "Write a number sentence",
+   "Answer with a word: 15 marbles"
+  ],
+  "examples": [
+   "9 marbles + 6 more = 15 marbles.",
+   "14 balloons, 5 pop: 14 - 5 = 9 balloons.",
+   "Some birds were on a tree. 4 flew away. 8 are left. 8 + 4 = 12 at first."
+  ],
+  "practice": "Solve six story problems with drawings and number sentences.",
+  "wrap": "Read, draw, write, solve, label.",
+  "homework": "Make up a story problem about your family and solve it.",
+  "glossary": {
+   "story problem": "math told as a story",
+   "label": "the word that goes with the number",
+   "number sentence": "math written with numbers and signs"
+  },
+  "whys": [
+   "Math is used to answer real questions.",
+   "Drawing makes the story clear."
+  ],
+  "misconception": "If you got 14, look at the action: he ate them, so they go away. Subtract.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Ana had 9 marbles. She found 6 more. How do we figure out how many now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Story problems: add to and take from",
+     "lines": [
+      "Read the story twice",
+      "Draw what happens",
+      "Write a number sentence",
+      "Answer with a word: 15 marbles"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 9 marbles + 6 more = 15 marbles.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Leo had 11 crackers and ate 3. How many are left?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 8 crackers.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 14, look at the action: he ate them, so they go away. Subtract.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read, draw, write, solve, label.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "5 kids are on a bus. 7 more get on. How many now?",
+    "c": [
+     "2",
+     "12",
+     "13"
+    ],
+    "a": 1
+   },
+   {
+    "q": "You have 16 stickers and give 8 away. Left?",
+    "c": [
+     "8",
+     "24",
+     "9"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Some ducks swim. 3 more come. Now 10. How many at first?",
+    "c": [
+     "7",
+     "13",
+     "3"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w5s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "1.OA.1",
+   "2.OA.1"
+  ],
+  "title": "Story problems: compare and missing parts",
+  "blurb": "How many more? How many fewer?",
+  "intro": "Mia has 12 shells. Jon has 8. How many more does Mia have?",
+  "points": [
+   "'How many more' means compare the two amounts",
+   "Line the groups up and count the extra",
+   "Write it as subtraction or a missing addend",
+   "A missing number can be anywhere in the sentence"
+  ],
+  "examples": [
+   "12 - 8 = 4 more shells.",
+   "8 + ? = 12, so ? = 4.",
+   "Red team 15 points, blue 9. Blue needs 6 more to tie."
+  ],
+  "practice": "Compare cube towers, then solve five compare problems.",
+  "wrap": "Compare by finding the difference.",
+  "homework": "Compare the number of letters in two names at home.",
+  "glossary": {
+   "compare": "find how much more or less",
+   "difference": "how far apart two numbers are",
+   "missing addend": "the unknown number in an addition"
+  },
+  "whys": [
+   "Comparing is how we see who is ahead.",
+   "Missing numbers prepare for algebra."
+  ],
+  "misconception": "If you got 20, 'how many more' doesn't mean add them. Find the difference: 13 - 7.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Mia has 12 shells. Jon has 8. How many more does Mia have?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Story problems: compare and missing parts",
+     "lines": [
+      "'How many more' means compare the two amounts",
+      "Line the groups up and count the extra",
+      "Write it as subtraction or a missing addend",
+      "A missing number can be anywhere in the sentence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 12 - 8 = 4 more shells.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Kai read 13 pages. Zoe read 7. How many more did Kai read?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 6 pages.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 20, 'how many more' doesn't mean add them. Find the difference: 13 - 7.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Compare by finding the difference.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "10 apples and 6 pears. How many more apples?",
+    "c": [
+     "4",
+     "16",
+     "6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "9 + ? = 14",
+    "c": [
+     "5",
+     "6",
+     "23"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Tom has 3 fewer cards than Sue. Sue has 11. Tom has",
+    "c": [
+     "14",
+     "8",
+     "3"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w5s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "1.OA.7",
+   "1.OA.8"
+  ],
+  "title": "The equal sign means the same as",
+  "blurb": "Both sides must balance.",
+  "intro": "Is 4 + 3 = 5 + 2 true? Let's put it on a balance.",
+  "points": [
+   "= means 'is the same amount as'",
+   "Both sides must have the same value",
+   "The answer does not always come right after =",
+   "Find the missing number that balances"
+  ],
+  "examples": [
+   "4 + 3 = 5 + 2 is true: 7 and 7.",
+   "8 = 3 + 5 is true.",
+   "6 + 2 = ? + 5, so ? = 3."
+  ],
+  "practice": "Balance scale cards: sort true and false equations, then fix the false ones.",
+  "wrap": "Equal means both sides are the same amount.",
+  "homework": "Write three true equations with 10 on one side.",
+  "glossary": {
+   "equal sign": "means the same as",
+   "equation": "a math sentence with =",
+   "balance": "the same on both sides"
+  },
+  "whys": [
+   "A wrong idea of = causes problems in algebra.",
+   "Balancing is how we solve for unknowns."
+  ],
+  "misconception": "If you said 9, you wrote the answer to 7 + 2. The other side must also make 9: 3 + 6.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is 4 + 3 = 5 + 2 true? Let's put it on a balance.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The equal sign means the same as",
+     "lines": [
+      "= means 'is the same amount as'",
+      "Both sides must have the same value",
+      "The answer does not always come right after =",
+      "Find the missing number that balances"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4 + 3 = 5 + 2 is true: 7 and 7.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 7 + 2 = ? + 6",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 3.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 9, you wrote the answer to 7 + 2. The other side must also make 9: 3 + 6.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Equal means both sides are the same amount.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Is 6 = 6 true?",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Is 5 + 1 = 6 + 1 true?",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 1
+   },
+   {
+    "q": "10 = 4 + ?",
+    "c": [
+     "6",
+     "14",
+     "4"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w6s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "1.NBT.2",
+   "2.NBT.1"
+  ],
+  "title": "Tens and ones",
+  "blurb": "Bundle ten ones into a ten.",
+  "intro": "I have 34 straws. How can we count them faster?",
+  "points": [
+   "Ten ones make one ten",
+   "A two-digit number has tens and ones",
+   "The left digit is tens; the right digit is ones",
+   "We can show numbers with bundles and singles"
+  ],
+  "examples": [
+   "34 = 3 tens and 4 ones.",
+   "50 = 5 tens and 0 ones.",
+   "16 = 1 ten and 6 ones."
+  ],
+  "practice": "Bundle straws into tens and write each number in a tens and ones chart.",
+  "wrap": "Tens on the left, ones on the right.",
+  "homework": "Bundle 10 spoons or pencils and count a big pile by tens.",
+  "glossary": {
+   "tens": "groups of ten",
+   "ones": "single units",
+   "place value": "what a digit is worth by its place"
+  },
+  "whys": [
+   "Place value makes big numbers easy to read.",
+   "It's the base of adding with regrouping."
+  ],
+  "misconception": "If you said 2, that's the ones. The tens digit is on the left: 7.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I have 34 straws. How can we count them faster?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Tens and ones",
+     "lines": [
+      "Ten ones make one ten",
+      "A two-digit number has tens and ones",
+      "The left digit is tens; the right digit is ones",
+      "We can show numbers with bundles and singles"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 34 = 3 tens and 4 ones.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many tens in 72?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 7 tens.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 2, that's the ones. The tens digit is on the left: 7.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Tens on the left, ones on the right.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "5 tens and 3 ones =",
+    "c": [
+     "35",
+     "53",
+     "8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In 61, the 6 means",
+    "c": [
+     "6 ones",
+     "6 tens",
+     "60 tens"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many ones in 40?",
+    "c": [
+     "4",
+     "0",
+     "40"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w6s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "1.NBT.5",
+   "2.NBT.8"
+  ],
+  "title": "Ten more, ten less",
+  "blurb": "Only the tens digit changes.",
+  "intro": "What's 10 more than 47? Look at the hundred chart.",
+  "points": [
+   "10 more: the tens digit goes up by one",
+   "10 less: the tens digit goes down by one",
+   "The ones digit stays the same",
+   "On a hundred chart, move down or up one row"
+  ],
+  "examples": [
+   "10 more than 47 is 57.",
+   "10 less than 83 is 73.",
+   "100 more than 245 is 345."
+  ],
+  "practice": "Hundred chart race: move up and down for 10 more and 10 less.",
+  "wrap": "Change the tens, keep the ones.",
+  "homework": "Say 10 more and 10 less than your age, and than 50.",
+  "glossary": {
+   "ten more": "add one ten",
+   "ten less": "take away one ten",
+   "row": "a line across the chart"
+  },
+  "whys": [
+   "Quick mental math for adding tens.",
+   "Shows how place value works."
+  ],
+  "misconception": "If you said 61, you took away one. Ten less changes the tens digit: 52.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What's 10 more than 47? Look at the hundred chart.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ten more, ten less",
+     "lines": [
+      "10 more: the tens digit goes up by one",
+      "10 less: the tens digit goes down by one",
+      "The ones digit stays the same",
+      "On a hundred chart, move down or up one row"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 10 more than 47 is 57.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is 10 less than 62?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 52.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 61, you took away one. Ten less changes the tens digit: 52.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Change the tens, keep the ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "10 more than 25",
+    "c": [
+     "26",
+     "35",
+     "125"
+    ],
+    "a": 1
+   },
+   {
+    "q": "10 less than 90",
+    "c": [
+     "80",
+     "89",
+     "91"
+    ],
+    "a": 0
+   },
+   {
+    "q": "10 more than 99",
+    "c": [
+     "100",
+     "109",
+     "199"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w6s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "1.NBT.6",
+   "2.NBT.5"
+  ],
+  "title": "Adding and subtracting tens",
+  "blurb": "40 + 30 is 4 tens + 3 tens.",
+  "intro": "If you have 40 cents and get 30 more, how much now?",
+  "points": [
+   "Add or subtract tens like ones: 4 tens + 3 tens = 7 tens",
+   "40 + 30 = 70",
+   "Add tens to a two-digit number: only the tens change",
+   "Check with a hundred chart"
+  ],
+  "examples": [
+   "40 + 30 = 70.",
+   "80 - 50 = 30.",
+   "36 + 20 = 56."
+  ],
+  "practice": "Use ten-sticks to solve eight tens problems.",
+  "wrap": "Count tens like ones.",
+  "homework": "Count dimes: how much are 4 dimes plus 3 dimes?",
+  "glossary": {
+   "ten-stick": "a bar of 10 cubes",
+   "multiple of ten": "10, 20, 30 and so on",
+   "add tens": "add groups of ten"
+  },
+  "whys": [
+   "Adding tens is fast mental math.",
+   "It sets up adding any two-digit numbers."
+  ],
+  "misconception": "If you got 58, you took away 2 ones. Twenty is 2 tens: 6 tens - 2 tens = 4 tens.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you have 40 cents and get 30 more, how much now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding and subtracting tens",
+     "lines": [
+      "Add or subtract tens like ones: 4 tens + 3 tens = 7 tens",
+      "40 + 30 = 70",
+      "Add tens to a two-digit number: only the tens change",
+      "Check with a hundred chart"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 40 + 30 = 70.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 60 - 20 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 40.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 58, you took away 2 ones. Twenty is 2 tens: 6 tens - 2 tens = 4 tens.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Count tens like ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "30 + 50 =",
+    "c": [
+     "35",
+     "80",
+     "53"
+    ],
+    "a": 1
+   },
+   {
+    "q": "90 - 40 =",
+    "c": [
+     "50",
+     "86",
+     "13"
+    ],
+    "a": 0
+   },
+   {
+    "q": "27 + 30 =",
+    "c": [
+     "30",
+     "57",
+     "60"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w7s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "2.NBT.5"
+  ],
+  "title": "Adding two-digit numbers",
+  "blurb": "Add tens, add ones, combine.",
+  "intro": "34 + 25: let's add the tens and the ones.",
+  "points": [
+   "Break each number into tens and ones",
+   "Add the tens; add the ones",
+   "Put the two parts together",
+   "Draw base-ten blocks to check"
+  ],
+  "examples": [
+   "34 + 25: 30 + 20 = 50, 4 + 5 = 9, total 59.",
+   "42 + 36 = 78.",
+   "51 + 18 = 69."
+  ],
+  "practice": "Solve six sums with base-ten blocks, then six without.",
+  "wrap": "Tens with tens, ones with ones.",
+  "homework": "Add the prices of two toys from a flyer under $100.",
+  "glossary": {
+   "base-ten blocks": "blocks for ones, tens and hundreds",
+   "expanded form": "tens plus ones",
+   "total": "the sum"
+  },
+  "whys": [
+   "Bigger numbers follow the same rules.",
+   "Prices and scores need it."
+  ],
+  "misconception": "If you got 6 7 as separate numbers, put the tens and ones together into one number: 67.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "34 + 25: let's add the tens and the ones.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding two-digit numbers",
+     "lines": [
+      "Break each number into tens and ones",
+      "Add the tens; add the ones",
+      "Put the two parts together",
+      "Draw base-ten blocks to check"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 34 + 25: 30 + 20 = 50, 4 + 5 = 9, total 59.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 43 + 24 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 67.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 6 7 as separate numbers, put the tens and ones together into one number: 67.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Tens with tens, ones with ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "21 + 35 =",
+    "c": [
+     "56",
+     "46",
+     "65"
+    ],
+    "a": 0
+   },
+   {
+    "q": "40 + 18 =",
+    "c": [
+     "22",
+     "58",
+     "48"
+    ],
+    "a": 1
+   },
+   {
+    "q": "63 + 26 =",
+    "c": [
+     "89",
+     "98",
+     "37"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w7s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "2.NBT.5",
+   "2.NBT.9"
+  ],
+  "title": "Adding with regrouping",
+  "blurb": "Ten ones become a new ten.",
+  "intro": "35 + 27: we get 12 ones. What do we do with them?",
+  "points": [
+   "Add the ones first",
+   "If there are 10 or more ones, trade 10 ones for 1 ten",
+   "Add the tens, including the new one",
+   "Check with an estimate"
+  ],
+  "examples": [
+   "35 + 27: 5 + 7 = 12 ones = 1 ten 2 ones; 3 + 2 + 1 = 6 tens; 62.",
+   "48 + 36 = 84.",
+   "19 + 19 = 38."
+  ],
+  "practice": "Solve six regrouping sums with blocks, trading ten ones each time.",
+  "wrap": "Ten ones make a new ten.",
+  "homework": "Solve 57 + 25 and explain the trade.",
+  "glossary": {
+   "regroup": "trade 10 ones for 1 ten",
+   "estimate": "a close guess",
+   "carry": "another word for regroup"
+  },
+  "whys": [
+   "Many sums need regrouping.",
+   "Trading tens keeps place value right."
+  ],
+  "misconception": "If you got 714, you wrote 14 ones without trading. Trade 10 ones for a ten: 8 tens and 4 ones.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "35 + 27: we get 12 ones. What do we do with them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding with regrouping",
+     "lines": [
+      "Add the ones first",
+      "If there are 10 or more ones, trade 10 ones for 1 ten",
+      "Add the tens, including the new one",
+      "Check with an estimate"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 35 + 27: 5 + 7 = 12 ones = 1 ten 2 ones; 3 + 2 + 1 = 6 tens; 62.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 46 + 38 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 84.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 714, you wrote 14 ones without trading. Trade 10 ones for a ten: 8 tens and 4 ones.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ten ones make a new ten.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "27 + 15 =",
+    "c": [
+     "42",
+     "32",
+     "312"
+    ],
+    "a": 0
+   },
+   {
+    "q": "38 + 38 =",
+    "c": [
+     "66",
+     "76",
+     "616"
+    ],
+    "a": 1
+   },
+   {
+    "q": "59 + 24 =",
+    "c": [
+     "83",
+     "73",
+     "713"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w7s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "2.NBT.5",
+   "2.NBT.9"
+  ],
+  "title": "Subtracting with regrouping",
+  "blurb": "Not enough ones? Break a ten.",
+  "intro": "52 - 17: I can't take 7 ones from 2 ones. What now?",
+  "points": [
+   "Look at the ones first",
+   "If there aren't enough ones, break a ten into 10 ones",
+   "Subtract the ones, then the tens",
+   "Check by adding"
+  ],
+  "examples": [
+   "52 - 17: 4 tens 12 ones - 1 ten 7 ones = 3 tens 5 ones = 35.",
+   "70 - 23 = 47.",
+   "Check: 35 + 17 = 52."
+  ],
+  "practice": "Solve six differences with blocks, breaking a ten when needed.",
+  "wrap": "Break a ten when the ones run short.",
+  "homework": "Solve 81 - 36 and check by adding.",
+  "glossary": {
+   "break a ten": "trade 1 ten for 10 ones",
+   "borrow": "another word for breaking a ten",
+   "check": "test with the opposite operation"
+  },
+  "whys": [
+   "Real subtraction often needs regrouping.",
+   "The check catches mistakes."
+  ],
+  "misconception": "If you got 45, you subtracted 3 from 8 instead. Break a ten: 13 - 8 = 5, then 5 - 2 = 3 tens.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "52 - 17: I can't take 7 ones from 2 ones. What now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Subtracting with regrouping",
+     "lines": [
+      "Look at the ones first",
+      "If there aren't enough ones, break a ten into 10 ones",
+      "Subtract the ones, then the tens",
+      "Check by adding"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 52 - 17: 4 tens 12 ones - 1 ten 7 ones = 3 tens 5 ones = 35.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 63 - 28 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 35.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 45, you subtracted 3 from 8 instead. Break a ten: 13 - 8 = 5, then 5 - 2 = 3 tens.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Break a ten when the ones run short.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "42 - 15 =",
+    "c": [
+     "27",
+     "33",
+     "37"
+    ],
+    "a": 0
+   },
+   {
+    "q": "80 - 34 =",
+    "c": [
+     "46",
+     "54",
+     "56"
+    ],
+    "a": 0
+   },
+   {
+    "q": "71 - 49 =",
+    "c": [
+     "22",
+     "38",
+     "32"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w8s1",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "2.NBT.1",
+   "2.NBT.3"
+  ],
+  "title": "Hundreds, tens and ones",
+  "blurb": "Ten tens make a hundred.",
+  "intro": "How many tens make one hundred? Let's build it.",
+  "points": [
+   "Ten tens make one hundred",
+   "Three-digit numbers have hundreds, tens and ones",
+   "A zero holds a place: 305 has no tens",
+   "Read and write numbers to 1,000"
+  ],
+  "examples": [
+   "245 = 2 hundreds, 4 tens, 5 ones.",
+   "305 = 3 hundreds, 0 tens, 5 ones.",
+   "Six hundred twelve is 612."
+  ],
+  "practice": "Build five numbers with base-ten blocks and write them three ways.",
+  "wrap": "Hundreds, tens, ones: each place is ten of the one to its right.",
+  "homework": "Write three house numbers or page numbers in hundreds, tens and ones.",
+  "glossary": {
+   "hundred": "ten tens",
+   "zero": "holds a place with nothing in it",
+   "three-digit": "a number from 100 to 999"
+  },
+  "whys": [
+   "Bigger numbers show up in money and measuring.",
+   "Zero as a placeholder is a big idea."
+  ],
+  "misconception": "If you wrote 47, the zero is missing. Without it, the 4 slides into the tens place.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many tens make one hundred? Let's build it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Hundreds, tens and ones",
+     "lines": [
+      "Ten tens make one hundred",
+      "Three-digit numbers have hundreds, tens and ones",
+      "A zero holds a place: 305 has no tens",
+      "Read and write numbers to 1,000"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 245 = 2 hundreds, 4 tens, 5 ones.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write 4 hundreds, 0 tens, 7 ones.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 407.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 47, the zero is missing. Without it, the 4 slides into the tens place.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Hundreds, tens, ones: each place is ten of the one to its right.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3 hundreds, 2 tens, 9 ones =",
+    "c": [
+     "329",
+     "392",
+     "932"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In 718, the 1 means",
+    "c": [
+     "1 one",
+     "1 ten",
+     "1 hundred"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Five hundred six is",
+    "c": [
+     "56",
+     "506",
+     "560"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w8s2",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "2.NBT.2",
+   "2.NBT.8"
+  ],
+  "title": "Skip counting by 5s, 10s and 100s",
+  "blurb": "Count in jumps to 1,000.",
+  "intro": "How could we count 300 pennies fast?",
+  "points": [
+   "Count by 5s: 5, 10, 15, 20",
+   "Count by 10s from any number: 23, 33, 43",
+   "Count by 100s: 100, 200, 300",
+   "Skip counting is fast counting"
+  ],
+  "examples": [
+   "By 5s: 35, 40, 45, 50.",
+   "By 10s from 128: 138, 148, 158.",
+   "By 100s from 260: 360, 460, 560."
+  ],
+  "practice": "Skip-count relays along a number line taped to the floor.",
+  "wrap": "Jump by the same amount each time.",
+  "homework": "Count nickels at home by 5s.",
+  "glossary": {
+   "skip count": "count by jumps of the same size",
+   "nickel": "a coin worth 5 cents",
+   "pattern": "something that repeats"
+  },
+  "whys": [
+   "Skip counting is the base of multiplication.",
+   "Money counting uses it."
+  ],
+  "misconception": "If you said 260, you jumped by 10. Jump by 100: the hundreds digit goes up by 1.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How could we count 300 pennies fast?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Skip counting by 5s, 10s and 100s",
+     "lines": [
+      "Count by 5s: 5, 10, 15, 20",
+      "Count by 10s from any number: 23, 33, 43",
+      "Count by 100s: 100, 200, 300",
+      "Skip counting is fast counting"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. By 5s: 35, 40, 45, 50.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Count by 100s from 150: 150, 250, ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 350.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 260, you jumped by 10. Jump by 100: the hundreds digit goes up by 1.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Jump by the same amount each time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "By 5s: 20, 25, ?",
+    "c": [
+     "26",
+     "30",
+     "35"
+    ],
+    "a": 1
+   },
+   {
+    "q": "By 10s: 77, 87, ?",
+    "c": [
+     "88",
+     "97",
+     "107"
+    ],
+    "a": 1
+   },
+   {
+    "q": "By 100s: 400, 500, ?",
+    "c": [
+     "501",
+     "510",
+     "600"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m1-w8s3",
+  "subject": "math",
+  "grades": "K-2",
+  "band": 0,
+  "module": "M1",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "2.NBT.4"
+  ],
+  "title": "Comparing three-digit numbers",
+  "blurb": "Compare hundreds first, then tens, then ones.",
+  "intro": "Which is greater, 409 or 490?",
+  "points": [
+   "Compare the hundreds first",
+   "If the hundreds match, compare the tens",
+   "If those match, compare the ones",
+   "Use >, < and ="
+  ],
+  "examples": [
+   "409 < 490: same hundreds, 0 tens < 9 tens.",
+   "562 > 526.",
+   "731 > 699: 7 hundreds > 6 hundreds."
+  ],
+  "practice": "Order five three-digit numbers from least to greatest.",
+  "wrap": "Start at the biggest place.",
+  "homework": "Compare the page counts of two books at home.",
+  "glossary": {
+   "compare": "decide which is greater",
+   "greatest": "the biggest",
+   "least": "the smallest"
+  },
+  "whys": [
+   "Comparing bigger numbers matters for money and scores.",
+   "It completes the place value you need for grade 3."
+  ],
+  "misconception": "If you picked 358, the hundreds match, so look at the tens: 8 tens beats 5 tens.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Which is greater, 409 or 490?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Comparing three-digit numbers",
+     "lines": [
+      "Compare the hundreds first",
+      "If the hundreds match, compare the tens",
+      "If those match, compare the ones",
+      "Use >, < and ="
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 409 < 490: same hundreds, 0 tens < 9 tens.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which is greater, 358 or 385?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 385.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 358, the hundreds match, so look at the tens: 8 tens beats 5 tens.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Start at the biggest place.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is less, 612 or 621?",
+    "c": [
+     "612",
+     "621"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Pick: 900 ? 899",
+    "c": [
+     ">",
+     "<",
+     "="
+    ],
+    "a": 0
+   },
+   {
+    "q": "Greatest: 245, 254, 425",
+    "c": [
+     "245",
+     "254",
+     "425"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

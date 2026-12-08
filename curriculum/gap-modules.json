@@ -17,7 +17,265 @@
    "grades": "K-2",
    "closes": "Counting and cardinality (K.CC); adding and subtracting within 20 fluently (1.OA, 2.OA.2); place value to 1,000 (1.NBT, 2.NBT)",
    "handsBackTo": "Grade 3, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m1-w1s1",
+    "gap-m1-w1s2",
+    "gap-m1-w1s3",
+    "gap-m1-w2s1",
+    "gap-m1-w2s2",
+    "gap-m1-w2s3",
+    "gap-m1-w3s1",
+    "gap-m1-w3s2",
+    "gap-m1-w3s3",
+    "gap-m1-w4s1",
+    "gap-m1-w4s2",
+    "gap-m1-w4s3",
+    "gap-m1-w5s1",
+    "gap-m1-w5s2",
+    "gap-m1-w5s3",
+    "gap-m1-w6s1",
+    "gap-m1-w6s2",
+    "gap-m1-w6s3",
+    "gap-m1-w7s1",
+    "gap-m1-w7s2",
+    "gap-m1-w7s3",
+    "gap-m1-w8s1",
+    "gap-m1-w8s2",
+    "gap-m1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Counting to 120, one-to-one counting and how many",
+    "Comparing numbers and the meaning of adding and taking away",
+    "Making 10 and facts within 10",
+    "Addition and subtraction strategies within 20",
+    "Story problems and the equal sign",
+    "Place value: tens and ones",
+    "Adding and subtracting within 100",
+    "Place value to 1,000 and comparing three-digit numbers"
+   ],
+   "preCheck": [
+    {
+     "q": "Count the dots: 7 dots in a row. How many?",
+     "c": [
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w1s2"
+    },
+    {
+     "q": "Which is more, 8 or 5?",
+     "c": [
+      "8",
+      "5"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w2s1"
+    },
+    {
+     "q": "6 + 4 =",
+     "c": [
+      "10",
+      "9",
+      "11"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w3s1"
+    },
+    {
+     "q": "8 + 7 =",
+     "c": [
+      "14",
+      "15",
+      "16"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w4s1"
+    },
+    {
+     "q": "Is 5 + 2 = 7 true or false?",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w5s3"
+    },
+    {
+     "q": "In 46, what does the 4 mean?",
+     "c": [
+      "4 ones",
+      "4 tens",
+      "4 hundreds"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w6s1"
+    },
+    {
+     "q": "35 + 27 =",
+     "c": [
+      "52",
+      "62",
+      "512"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w7s2"
+    },
+    {
+     "q": "Which is greater, 409 or 490?",
+     "c": [
+      "409",
+      "490"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w8s3"
+    }
+   ],
+   "preCheckRule": "Give items one to one with counters on the table. A learner starts at the first lesson whose item they missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "What number comes after 109?",
+      "c": [
+       "100",
+       "110",
+       "200"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Count: 5 cubes, then 3 more. How many in all?",
+      "c": [
+       "7",
+       "8",
+       "9"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is less, 13 or 31?",
+      "c": [
+       "13",
+       "31"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many more to make 10 from 7?",
+      "c": [
+       "2",
+       "3",
+       "4"
+      ],
+      "a": 1
+     },
+     {
+      "q": "9 + 6 =",
+      "c": [
+       "14",
+       "15",
+       "16"
+      ],
+      "a": 1
+     },
+     {
+      "q": "13 - 5 =",
+      "c": [
+       "7",
+       "8",
+       "9"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sam had 12 stickers and gave away 4. How many are left?",
+      "c": [
+       "8",
+       "16",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "8 + ? = 15",
+      "c": [
+       "6",
+       "7",
+       "23"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which makes the equation true? 6 + 3 = ? + 5",
+      "c": [
+       "4",
+       "9",
+       "14"
+      ],
+      "a": 0
+     },
+     {
+      "q": "4 tens and 7 ones is",
+      "c": [
+       "47",
+       "74",
+       "11"
+      ],
+      "a": 0
+     },
+     {
+      "q": "58 + 10 =",
+      "c": [
+       "59",
+       "68",
+       "158"
+      ],
+      "a": 1
+     },
+     {
+      "q": "73 - 28 =",
+      "c": [
+       "45",
+       "55",
+       "51"
+      ],
+      "a": 0
+     },
+     {
+      "q": "3 hundreds, 0 tens, 6 ones is",
+      "c": [
+       "36",
+       "306",
+       "360"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is greater, 562 or 526?",
+      "c": [
+       "562",
+       "526"
+      ],
+      "a": 0
+     },
+     {
+      "q": "100 more than 245 is",
+      "c": [
+       "255",
+       "345",
+       "246"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m1.json"
   },
   {
    "id": "M2",
