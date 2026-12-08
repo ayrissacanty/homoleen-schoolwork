@@ -72,6 +72,14 @@ export interface UnitDef {
   title: string; standards: string[]; objectives: string[]; weekPlan: string[];
   assessments: { preCheck?: string; midUnit?: string; endOfUnit?: string };
   lessons: string[];
+  /** The unit's 40 class days: 36 daily lessons plus pre-check, mid-unit check, review and end-of-unit assessment. */
+  days?: UnitDay[];
+}
+export interface UnitDay {
+  week: number; day: number;
+  kind: "lesson" | "pre-check" | "mid-unit" | "review" | "end-of-unit";
+  /** Daily lesson id (only on lesson days), found in curriculum/lessons/daily/g<grade>-<subject>.json. */
+  lesson?: string;
 }
 export interface GradePlan { grade: Grade; band: string; endOfYear: string; courses: Record<string, string>; units: UnitDef[]; }
 
@@ -338,3 +346,40 @@ export function unitForWeek(grade: Grade, subject: Subject, week: number): UnitD
   const q = Math.min(4, Math.floor((week - 1) / 9) + 1);
   return unitsFor(grade, subject).find((u) => u.quarter === q) ?? null;
 }
+
+// ---------------- daily lessons (fetched, not bundled: 7,488 lessons) ----------------
+export interface DailyLessonDef extends LessonDef { week: number; day: number; practice?: string; }
+
+const DAILY_CACHE = new Map<string, Promise<DailyLessonDef[]>>();
+const dailyFile = (grade: Grade, subject: Subject) => `g${grade.toLowerCase()}-${subject}.json`;
+
+/** The class day of a calendar week (1-36) and weekday (1-5): which unit day it is, or null in a review/benchmark week. */
+export function classDay(grade: Grade, subject: Subject, week: number, day: number): UnitDay | null {
+  const unit = unitForWeek(grade, subject, week);
+  if (!unit?.days) return null;
+  const unitWeek = ((week - 1) % 9) + 1;
+  return unit.days.find((d) => d.week === unitWeek && d.day === day) ?? null;
+}
+
+export const DailyLessons = {
+  /** Load one grade and subject's 144 daily lessons from `base` (defaults to the repo layout). Cached per file. */
+  load(grade: Grade, subject: Subject, base = "curriculum/lessons/daily/"): Promise<DailyLessonDef[]> {
+    const url = base + dailyFile(grade, subject);
+    let p = DAILY_CACHE.get(url);
+    if (!p) {
+      p = fetch(url).then((r) => {
+        if (!r.ok) throw new Error(`daily lessons ${url}: ${r.status}`);
+        return r.json() as Promise<DailyLessonDef[]>;
+      });
+      p.catch(() => DAILY_CACHE.delete(url));
+      DAILY_CACHE.set(url, p);
+    }
+    return p;
+  },
+  /** The daily lesson taught on a calendar week (1-36) and weekday (1-5), or null on a check, review or benchmark day. */
+  async forDay(grade: Grade, subject: Subject, week: number, day: number, base?: string): Promise<DailyLessonDef | null> {
+    const d = classDay(grade, subject, week, day);
+    if (!d?.lesson) return null;
+    return (await DailyLessons.load(grade, subject, base)).find((l) => l.id === d.lesson) ?? null;
+  },
+};
