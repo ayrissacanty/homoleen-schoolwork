@@ -2657,7 +2657,270 @@
    "grades": "8-9",
    "closes": "Short refreshers on the grade 6 to 8 strands: Earth and space, life science, physical science (MS-ESS, MS-LS, MS-PS)",
    "handsBackTo": "Biology, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s2-w1s1",
+    "gap-s2-w1s2",
+    "gap-s2-w1s3",
+    "gap-s2-w2s1",
+    "gap-s2-w2s2",
+    "gap-s2-w2s3",
+    "gap-s2-w3s1",
+    "gap-s2-w3s2",
+    "gap-s2-w3s3",
+    "gap-s2-w4s1",
+    "gap-s2-w4s2",
+    "gap-s2-w4s3",
+    "gap-s2-w5s1",
+    "gap-s2-w5s2",
+    "gap-s2-w5s3",
+    "gap-s2-w6s1",
+    "gap-s2-w6s2",
+    "gap-s2-w6s3",
+    "gap-s2-w7s1",
+    "gap-s2-w7s2",
+    "gap-s2-w7s3",
+    "gap-s2-w8s1",
+    "gap-s2-w8s2",
+    "gap-s2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Earth and space: the solar system, gravity, and seasons and moon phases",
+    "Earth's systems: rock cycle, plate tectonics and the water cycle",
+    "Weather, climate and human impacts",
+    "Life: cells, body systems and organisms' needs",
+    "Ecosystems: food webs, energy flow and cycling matter",
+    "Heredity, variation and natural selection",
+    "Matter: particles, states, properties and chemical change",
+    "Forces, motion, energy and waves"
+   ],
+   "preCheck": [
+    {
+     "q": "Earth has seasons mainly because",
+     "c": [
+      "its axis is tilted",
+      "it moves closer to the sun in summer",
+      "the moon blocks sunlight"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w1s3"
+    },
+    {
+     "q": "Mountains like the Himalayas form where",
+     "c": [
+      "rivers meet",
+      "deserts spread",
+      "tectonic plates collide"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w2s2"
+    },
+    {
+     "q": "Weather is",
+     "c": [
+      "the average over 30 years",
+      "the same as climate",
+      "short-term conditions"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w3s1"
+    },
+    {
+     "q": "The basic unit of life is the",
+     "c": [
+      "atom",
+      "cell",
+      "organ"
+     ],
+     "a": 1,
+     "lesson": "gap-s2-w4s1"
+    },
+    {
+     "q": "In a food chain, energy flows from",
+     "c": [
+      "producers to consumers",
+      "consumers to producers",
+      "decomposers to the sun"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w5s1"
+    },
+    {
+     "q": "Traits are passed from parents to offspring through",
+     "c": [
+      "genes",
+      "habits",
+      "food"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w6s1"
+    },
+    {
+     "q": "Which is a chemical change?",
+     "c": [
+      "burning wood",
+      "melting ice",
+      "cutting paper"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w7s3"
+    },
+    {
+     "q": "Pushing harder on a cart with the same mass makes it",
+     "c": [
+      "speed up less",
+      "stop",
+      "speed up more"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give all eight items. A learner reviews only the weeks whose item they missed and joins the rest of the group for the checkpoint; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Gravity keeps the planets",
+      "c": [
+       "spinning faster",
+       "the same size",
+       "orbiting the sun"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A lunar eclipse happens when",
+      "c": [
+       "the sun is between Earth and moon",
+       "Earth is between the sun and moon",
+       "the moon is between Earth and sun"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sedimentary rock forms from",
+      "c": [
+       "cooled lava",
+       "heat and pressure on rock",
+       "layers of pressed sediment"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Water vapour turning into clouds is",
+      "c": [
+       "evaporation",
+       "precipitation",
+       "condensation"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Burning fossil fuels adds which gas linked to warming?",
+      "c": [
+       "nitrogen",
+       "carbon dioxide",
+       "oxygen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plant cells have, but animal cells lack,",
+      "c": [
+       "cell walls and chloroplasts",
+       "nuclei",
+       "cell membranes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The system that carries oxygen to cells is the",
+      "c": [
+       "circulatory system",
+       "digestive system",
+       "skeletal system"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Decomposers",
+      "c": [
+       "make food from sunlight",
+       "only eat plants",
+       "break down dead matter"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Only about what share of energy passes to the next level of a food chain?",
+      "c": [
+       "50%",
+       "10%",
+       "90%"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A helpful trait that becomes more common over generations shows",
+      "c": [
+       "weather",
+       "a chemical change",
+       "natural selection"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a solid, particles",
+      "c": [
+       "don't move at all",
+       "vibrate in fixed positions",
+       "move freely far apart"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Density = ",
+      "c": [
+       "mass x volume",
+       "mass / volume",
+       "volume / mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a chemical reaction, mass is",
+      "c": [
+       "conserved",
+       "created",
+       "destroyed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A ball at the top of a hill has the most",
+      "c": [
+       "sound energy",
+       "potential energy",
+       "kinetic energy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sound waves need",
+      "c": [
+       "empty space",
+       "light",
+       "a medium like air or water"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s2.json"
   },
   {
    "id": "S3",

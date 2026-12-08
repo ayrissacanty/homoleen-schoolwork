@@ -1,0 +1,2798 @@
+[
+ {
+  "id": "gap-s2-w1s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "MS-ESS1-3"
+  ],
+  "title": "The solar system and scale",
+  "blurb": "Sun, planets and huge distances.",
+  "intro": "If the sun were a beach ball, how far away would Earth be? About 25 meters.",
+  "points": [
+   "The sun is a star at the centre of our solar system",
+   "Eight planets: four rocky inner, four gas and ice giants outer",
+   "Moons, asteroids and comets also orbit",
+   "Distances are enormous compared with sizes"
+  ],
+  "examples": [
+   "Inner: Mercury, Venus, Earth, Mars.",
+   "Outer: Jupiter, Saturn, Uranus, Neptune.",
+   "The asteroid belt lies between Mars and Jupiter."
+  ],
+  "practice": "Build a pocket scale model of the solar system on a strip of paper.",
+  "wrap": "Rocky inside, giants outside, lots of space.",
+  "homework": "Look up one planet and write three facts.",
+  "glossary": {
+   "solar system": "the sun and everything that orbits it",
+   "orbit": "a curved path around an object",
+   "asteroid": "a rocky object orbiting the sun"
+  },
+  "whys": [
+   "Scale shows why space travel is hard.",
+   "It sets up gravity and orbits."
+  ],
+  "misconception": "If you said outer, Mars is the fourth planet, before the asteroid belt.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If the sun were a beach ball, how far away would Earth be? About 25 meters.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The solar system and scale",
+     "lines": [
+      "The sun is a star at the centre of our solar system",
+      "Eight planets: four rocky inner, four gas and ice giants outer",
+      "Moons, asteroids and comets also orbit",
+      "Distances are enormous compared with sizes"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Inner: Mercury, Venus, Earth, Mars.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is Mars an inner or outer planet?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Inner.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said outer, Mars is the fourth planet, before the asteroid belt.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rocky inside, giants outside, lots of space.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The largest planet is",
+    "c": [
+     "Mars",
+     "Jupiter",
+     "Earth"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The sun is a",
+    "c": [
+     "star",
+     "planet",
+     "moon"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a gas giant?",
+    "c": [
+     "Venus",
+     "Mercury",
+     "Saturn"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w1s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "MS-ESS1-2",
+   "MS-PS2-4"
+  ],
+  "title": "Gravity and orbits",
+  "blurb": "Why planets don't fly away.",
+  "intro": "Swing a ball on a string. What happens if you let go?",
+  "points": [
+   "Gravity pulls all masses toward each other",
+   "More mass means stronger gravity",
+   "Closer objects pull harder",
+   "Gravity plus forward motion makes an orbit"
+  ],
+  "examples": [
+   "The sun's gravity holds Earth in orbit.",
+   "The moon's gravity causes tides.",
+   "Without gravity, Earth would move in a straight line."
+  ],
+  "practice": "Model an orbit with a ball on a string; explain each part.",
+  "wrap": "Gravity pulls, motion keeps it going around.",
+  "homework": "Explain to someone why the moon doesn't fall to Earth.",
+  "glossary": {
+   "gravity": "a force of attraction between masses",
+   "mass": "amount of matter",
+   "tide": "rise and fall of sea level"
+  },
+  "whys": [
+   "Gravity shapes the whole universe.",
+   "It returns in physics."
+  ],
+  "misconception": "If you said weaker, more mass means a stronger pull.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Swing a ball on a string. What happens if you let go?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Gravity and orbits",
+     "lines": [
+      "Gravity pulls all masses toward each other",
+      "More mass means stronger gravity",
+      "Closer objects pull harder",
+      "Gravity plus forward motion makes an orbit"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The sun's gravity holds Earth in orbit.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Would a heavier planet have stronger or weaker gravity?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Stronger.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said weaker, more mass means a stronger pull.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Gravity pulls, motion keeps it going around.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Gravity depends on",
+    "c": [
+     "colour",
+     "temperature only",
+     "mass and distance"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Tides are caused mainly by",
+    "c": [
+     "earthquakes",
+     "the moon's gravity",
+     "wind"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If gravity vanished, Earth would",
+    "c": [
+     "orbit faster",
+     "stop",
+     "move off in a straight line"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w1s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "MS-ESS1-1"
+  ],
+  "title": "Seasons, moon phases and eclipses",
+  "blurb": "Tilt and position.",
+  "intro": "It's summer here and winter in Australia. Same sun. How?",
+  "points": [
+   "Earth's axis is tilted about 23.5 degrees",
+   "The hemisphere tilted toward the sun gets more direct light: summer",
+   "Moon phases come from seeing different parts of the lit half",
+   "Eclipses happen when one body blocks another's light"
+  ],
+  "examples": [
+   "June: north tilted toward sun, northern summer.",
+   "Full moon: Earth between sun and moon.",
+   "Solar eclipse: moon between sun and Earth."
+  ],
+  "practice": "Model seasons and phases with a lamp, a globe and a ball.",
+  "wrap": "Tilt makes seasons; position makes phases.",
+  "homework": "Observe the moon for three nights and sketch it.",
+  "glossary": {
+   "axis": "an imaginary line Earth spins around",
+   "phase": "the shape of the lit moon we see",
+   "eclipse": "when one body blocks light to another"
+  },
+  "whys": [
+   "The tilt myth (closer in summer) is very common.",
+   "Models make 3D ideas clear."
+  ],
+  "misconception": "If you said Earth, that's a lunar eclipse.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "It's summer here and winter in Australia. Same sun. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Seasons, moon phases and eclipses",
+     "lines": [
+      "Earth's axis is tilted about 23.5 degrees",
+      "The hemisphere tilted toward the sun gets more direct light: summer",
+      "Moon phases come from seeing different parts of the lit half",
+      "Eclipses happen when one body blocks another's light"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. June: north tilted toward sun, northern summer.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. During a solar eclipse, what is in the middle?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The moon.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said Earth, that's a lunar eclipse.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Tilt makes seasons; position makes phases.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Seasons are caused by",
+    "c": [
+     "the moon",
+     "Earth's tilt",
+     "distance from the sun"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A full moon happens when",
+    "c": [
+     "the moon is hidden",
+     "Earth is between sun and moon",
+     "the moon is between Earth and sun"
+    ],
+    "a": 1
+   },
+   {
+    "q": "When it's summer in the north, the south has",
+    "c": [
+     "summer",
+     "spring",
+     "winter"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w2s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "MS-ESS2-1"
+  ],
+  "title": "The rock cycle",
+  "blurb": "Rocks change form over time.",
+  "intro": "This rock was once lava. That one was once sand. How?",
+  "points": [
+   "Igneous: cooled magma or lava",
+   "Sedimentary: pressed layers of sediment",
+   "Metamorphic: changed by heat and pressure",
+   "Any rock can become any other type"
+  ],
+  "examples": [
+   "Granite and basalt: igneous.",
+   "Sandstone and limestone: sedimentary.",
+   "Marble from limestone: metamorphic."
+  ],
+  "practice": "Rock sorting lab and a rock-cycle diagram.",
+  "wrap": "Cool, press or squeeze.",
+  "homework": "Find a rock outside and guess its type with reasons.",
+  "glossary": {
+   "igneous": "rock from cooled molten rock",
+   "sedimentary": "rock from pressed layers",
+   "metamorphic": "rock changed by heat and pressure"
+  },
+  "whys": [
+   "Rocks record Earth's history.",
+   "The cycle shows matter is recycled."
+  ],
+  "misconception": "If you said igneous, it didn't melt; heat and pressure changed it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This rock was once lava. That one was once sand. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The rock cycle",
+     "lines": [
+      "Igneous: cooled magma or lava",
+      "Sedimentary: pressed layers of sediment",
+      "Metamorphic: changed by heat and pressure",
+      "Any rock can become any other type"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Granite and basalt: igneous.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Limestone heated and squeezed deep underground becomes",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Marble (metamorphic).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said igneous, it didn't melt; heat and pressure changed it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Cool, press or squeeze.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Fossils are usually found in",
+    "c": [
+     "igneous rock",
+     "lava",
+     "sedimentary rock"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Cooled lava forms",
+    "c": [
+     "sedimentary rock",
+     "soil only",
+     "igneous rock"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Heat and pressure make",
+    "c": [
+     "sediment",
+     "magma only",
+     "metamorphic rock"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w2s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "MS-ESS2-2",
+   "MS-ESS2-3"
+  ],
+  "title": "Plate tectonics",
+  "blurb": "Earth's moving puzzle pieces.",
+  "intro": "Africa and South America fit like puzzle pieces. Coincidence?",
+  "points": [
+   "Earth's crust is broken into plates",
+   "Plates move a few centimeters a year",
+   "Collide: mountains; pull apart: rift or new ocean floor; slide: earthquakes",
+   "Evidence: fitting coastlines, matching fossils, sea-floor ages"
+  ],
+  "examples": [
+   "Himalayas: India colliding with Asia.",
+   "Mid-Atlantic Ridge: plates pulling apart.",
+   "San Andreas Fault: plates sliding past."
+  ],
+  "practice": "Map earthquakes and volcanoes and find the plate edges.",
+  "wrap": "Plates move; edges are where the action is.",
+  "homework": "Find the nearest plate boundary to where you live.",
+  "glossary": {
+   "tectonic plate": "a large piece of Earth's crust",
+   "boundary": "where plates meet",
+   "fault": "a crack where rocks move"
+  },
+  "whys": [
+   "It explains earthquakes and volcanoes.",
+   "It shows how evidence builds a theory."
+  ],
+  "misconception": "If you said mountains, those form where plates collide.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Africa and South America fit like puzzle pieces. Coincidence?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Plate tectonics",
+     "lines": [
+      "Earth's crust is broken into plates",
+      "Plates move a few centimeters a year",
+      "Collide: mountains; pull apart: rift or new ocean floor; slide: earthquakes",
+      "Evidence: fitting coastlines, matching fossils, sea-floor ages"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Himalayas: India colliding with Asia.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What happens where two plates pull apart under the ocean?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: New sea floor forms (a ridge).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said mountains, those form where plates collide.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Plates move; edges are where the action is.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Plates move about",
+    "c": [
+     "not at all",
+     "a few cm a year",
+     "a mile a day"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Most earthquakes happen",
+    "c": [
+     "at plate boundaries",
+     "in the middle of plates",
+     "in space"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Matching fossils on two continents is evidence of",
+    "c": [
+     "plate movement",
+     "weather",
+     "erosion only"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w2s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "MS-ESS2-4"
+  ],
+  "title": "The water cycle",
+  "blurb": "Water on the move.",
+  "intro": "The water you drink may once have been in a dinosaur. How?",
+  "points": [
+   "Evaporation: liquid to vapour, driven by the sun",
+   "Condensation: vapour to droplets (clouds)",
+   "Precipitation: rain, snow, hail",
+   "Runoff and groundwater return water to oceans"
+  ],
+  "examples": [
+   "Puddle drying: evaporation.",
+   "Cold glass sweating: condensation.",
+   "Snow melting into a river: runoff."
+  ],
+  "practice": "Build a water cycle in a bag and label each process.",
+  "wrap": "Sun powers it; gravity brings it down.",
+  "homework": "Spot three water cycle processes at home.",
+  "glossary": {
+   "evaporation": "liquid turning to gas",
+   "condensation": "gas turning to liquid",
+   "precipitation": "water falling from clouds"
+  },
+  "whys": [
+   "Water is recycled, never used up.",
+   "It drives weather."
+  ],
+  "misconception": "If you said evaporation, water is turning from gas to liquid, not the reverse.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The water you drink may once have been in a dinosaur. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The water cycle",
+     "lines": [
+      "Evaporation: liquid to vapour, driven by the sun",
+      "Condensation: vapour to droplets (clouds)",
+      "Precipitation: rain, snow, hail",
+      "Runoff and groundwater return water to oceans"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Puddle drying: evaporation.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Drops forming on a cold can are",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Condensation.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said evaporation, water is turning from gas to liquid, not the reverse.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Sun powers it; gravity brings it down.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What powers evaporation?",
+    "c": [
+     "gravity",
+     "the sun",
+     "the moon"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Clouds form by",
+    "c": [
+     "condensation",
+     "evaporation",
+     "runoff"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Snow is",
+    "c": [
+     "evaporation",
+     "groundwater",
+     "precipitation"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w3s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "MS-ESS2-5",
+   "MS-ESS2-6"
+  ],
+  "title": "Weather versus climate",
+  "blurb": "Today versus the long run.",
+  "intro": "'It's cold today, so global warming isn't real.' What's wrong with that?",
+  "points": [
+   "Weather: conditions over hours or days",
+   "Climate: average conditions over 30+ years",
+   "Air masses and fronts change weather",
+   "Latitude, oceans and altitude shape climate"
+  ],
+  "examples": [
+   "Weather: rain this afternoon.",
+   "Climate: the Southeast is warm and humid.",
+   "A cold front brings storms, then cooler air."
+  ],
+  "practice": "Sort twenty statements into weather and climate.",
+  "wrap": "Weather is your mood; climate is your personality.",
+  "homework": "Track weather for a week and compare with your area's climate averages.",
+  "glossary": {
+   "weather": "short-term atmospheric conditions",
+   "climate": "long-term average weather",
+   "front": "a boundary between air masses"
+  },
+  "whys": [
+   "Confusing them leads to bad conclusions.",
+   "Climate change is about long-term averages."
+  ],
+  "misconception": "If you said weather, an average over years describes climate.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'It's cold today, so global warming isn't real.' What's wrong with that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weather versus climate",
+     "lines": [
+      "Weather: conditions over hours or days",
+      "Climate: average conditions over 30+ years",
+      "Air masses and fronts change weather",
+      "Latitude, oceans and altitude shape climate"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Weather: rain this afternoon.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Phoenix averages 2 inches of summer rain.' Weather or climate?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Climate.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said weather, an average over years describes climate.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Weather is your mood; climate is your personality.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Climate is measured over about",
+    "c": [
+     "30 years",
+     "a week",
+     "a day"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'A storm tomorrow' is",
+    "c": [
+     "weather",
+     "climate"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A cold front often brings",
+    "c": [
+     "storms then cooler air",
+     "nothing",
+     "heat waves"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w3s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "MS-ESS3-5"
+  ],
+  "title": "Climate change",
+  "blurb": "Greenhouse gases and evidence.",
+  "intro": "A car in the sun gets hot inside. How is Earth like that?",
+  "points": [
+   "Greenhouse gases trap heat in the atmosphere",
+   "Burning fossil fuels adds carbon dioxide",
+   "Evidence: rising temperatures, melting ice, rising seas",
+   "Reducing emissions slows warming"
+  ],
+  "examples": [
+   "CO2 has risen from about 280 to over 420 parts per million since 1800.",
+   "Glaciers shrinking worldwide.",
+   "Solutions: renewable energy, efficiency."
+  ],
+  "practice": "Analyze a temperature-and-CO2 graph and write a CER.",
+  "wrap": "More greenhouse gas, more trapped heat.",
+  "homework": "List three ways your household uses fossil fuels.",
+  "glossary": {
+   "greenhouse effect": "warming from gases trapping heat",
+   "carbon dioxide": "a greenhouse gas from burning fuels",
+   "fossil fuel": "coal, oil or gas"
+  },
+  "whys": [
+   "It's a major issue of your lifetime.",
+   "Reading data graphs builds science literacy."
+  ],
+  "misconception": "If you said breathing, people breathe out CO2 but burning fuels adds far more.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A car in the sun gets hot inside. How is Earth like that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Climate change",
+     "lines": [
+      "Greenhouse gases trap heat in the atmosphere",
+      "Burning fossil fuels adds carbon dioxide",
+      "Evidence: rising temperatures, melting ice, rising seas",
+      "Reducing emissions slows warming"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. CO2 has risen from about 280 to over 420 parts per million since 1800.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which human activity adds the most CO2?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Burning fossil fuels.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said breathing, people breathe out CO2 but burning fuels adds far more.",
+    "mood": "thinking"
+   },
+   {
+    "say": "More greenhouse gas, more trapped heat.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Greenhouse gases",
+    "c": [
+     "block all sunlight",
+     "cool Earth",
+     "trap heat"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is evidence of warming?",
+    "c": [
+     "a snowy winter",
+     "shrinking glaciers",
+     "a cold day"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which reduces emissions?",
+    "c": [
+     "longer car trips",
+     "solar power",
+     "more coal"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w3s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "MS-ESS3-3",
+   "MS-ESS3-4"
+  ],
+  "title": "Human impact and resources",
+  "blurb": "Using Earth wisely.",
+  "intro": "Where does your water, power and trash come from and go?",
+  "points": [
+   "Renewable: replaced naturally (sun, wind, water)",
+   "Nonrenewable: limited (oil, coal, minerals)",
+   "Population growth increases resource use",
+   "Engineering solutions reduce impact"
+  ],
+  "examples": [
+   "Recycling aluminium saves 95% of the energy.",
+   "Overfishing reduces fish populations.",
+   "Rain gardens reduce runoff pollution."
+  ],
+  "practice": "Design a plan to reduce one school impact.",
+  "wrap": "Use less, use renewable, design better.",
+  "homework": "Do a one-day trash audit at home.",
+  "glossary": {
+   "renewable": "naturally replaced",
+   "nonrenewable": "limited supply",
+   "sustainable": "able to continue long-term"
+  },
+  "whys": [
+   "Resource choices affect the future.",
+   "It links science and civic action."
+  ],
+  "misconception": "If you said nonrenewable, wind keeps blowing; it isn't used up.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Where does your water, power and trash come from and go?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Human impact and resources",
+     "lines": [
+      "Renewable: replaced naturally (sun, wind, water)",
+      "Nonrenewable: limited (oil, coal, minerals)",
+      "Population growth increases resource use",
+      "Engineering solutions reduce impact"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Recycling aluminium saves 95% of the energy.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is wind renewable or nonrenewable?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Renewable.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said nonrenewable, wind keeps blowing; it isn't used up.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Use less, use renewable, design better.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Coal is",
+    "c": [
+     "nonrenewable",
+     "renewable"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which reduces impact?",
+    "c": [
+     "reusing bottles",
+     "littering",
+     "leaving lights on"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Growing population usually",
+    "c": [
+     "increases resource use",
+     "decreases resource use",
+     "has no effect"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w4s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "MS-LS1-1",
+   "MS-LS1-2"
+  ],
+  "title": "Cells",
+  "blurb": "The units of life.",
+  "intro": "Every living thing, from a bacterium to you, is made of cells.",
+  "points": [
+   "All living things are made of one or more cells",
+   "Nucleus: holds DNA",
+   "Cell membrane: controls what enters and leaves",
+   "Plant cells add a cell wall and chloroplasts"
+  ],
+  "examples": [
+   "Mitochondria release energy from food.",
+   "Chloroplasts make food using light.",
+   "Bacteria have no nucleus."
+  ],
+  "practice": "Microscope or image lab: compare onion and cheek cells.",
+  "wrap": "Same basic parts, plants add a wall and chloroplasts.",
+  "homework": "Make an analogy: a cell is like a city. Match five parts.",
+  "glossary": {
+   "cell": "the basic unit of life",
+   "nucleus": "control centre holding DNA",
+   "organelle": "a part of a cell with a job"
+  },
+  "whys": [
+   "Biology starts with cells.",
+   "Cell parts explain health and disease."
+  ],
+  "misconception": "If you said mitochondria, those release energy from food; chloroplasts make it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every living thing, from a bacterium to you, is made of cells.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Cells",
+     "lines": [
+      "All living things are made of one or more cells",
+      "Nucleus: holds DNA",
+      "Cell membrane: controls what enters and leaves",
+      "Plant cells add a cell wall and chloroplasts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Mitochondria release energy from food.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which organelle makes food in plants?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Chloroplast.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said mitochondria, those release energy from food; chloroplasts make it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Same basic parts, plants add a wall and chloroplasts.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Holds DNA",
+    "c": [
+     "membrane",
+     "wall",
+     "nucleus"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Plant cells have, animal cells don't:",
+    "c": [
+     "nucleus",
+     "membrane",
+     "cell wall"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Releases energy from food",
+    "c": [
+     "mitochondria",
+     "chloroplast",
+     "cell wall"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w4s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "MS-LS1-3"
+  ],
+  "title": "Body systems",
+  "blurb": "Cells to tissues to organs to systems.",
+  "intro": "When you run, which systems are working together?",
+  "points": [
+   "Cells form tissues; tissues form organs; organs form systems",
+   "Circulatory: carries oxygen and nutrients",
+   "Respiratory: takes in oxygen, removes CO2",
+   "Digestive, nervous, muscular and skeletal work together"
+  ],
+  "examples": [
+   "Running: muscles, heart, lungs, nerves all working.",
+   "Heart is an organ; cardiac muscle is a tissue.",
+   "Digestive system breaks food into nutrients for cells."
+  ],
+  "practice": "Map how three systems work together during exercise.",
+  "wrap": "Systems team up.",
+  "homework": "Measure your pulse before and after jumping jacks and explain the change.",
+  "glossary": {
+   "tissue": "a group of similar cells",
+   "organ": "a structure made of tissues",
+   "system": "organs working together"
+  },
+  "whys": [
+   "Health depends on systems cooperating.",
+   "It's core to biology and health classes."
+  ],
+  "misconception": "If you put organ before tissue, organs are made of tissues.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When you run, which systems are working together?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Body systems",
+     "lines": [
+      "Cells form tissues; tissues form organs; organs form systems",
+      "Circulatory: carries oxygen and nutrients",
+      "Respiratory: takes in oxygen, removes CO2",
+      "Digestive, nervous, muscular and skeletal work together"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Running: muscles, heart, lungs, nerves all working.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Order from smallest: organ, cell, system, tissue.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: cell, tissue, organ, system.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you put organ before tissue, organs are made of tissues.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Systems team up.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Carries oxygen to cells",
+    "c": [
+     "skeletal system",
+     "digestive system",
+     "circulatory system"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The lungs belong to the",
+    "c": [
+     "respiratory system",
+     "nervous system",
+     "muscular system"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A group of similar cells is a",
+    "c": [
+     "organ",
+     "tissue",
+     "system"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w4s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "MS-LS1-6",
+   "MS-LS1-7"
+  ],
+  "title": "Photosynthesis and respiration",
+  "blurb": "Making and using food.",
+  "intro": "Plants make food. You eat food. Where does the energy come from first?",
+  "points": [
+   "Photosynthesis: plants use light, water and CO2 to make sugar and oxygen",
+   "Cellular respiration: cells use sugar and oxygen to release energy",
+   "They are opposite processes",
+   "Energy flows from the sun through living things"
+  ],
+  "examples": [
+   "6CO2 + 6H2O + light energy gives sugar + 6O2.",
+   "Respiration releases CO2 and water.",
+   "A leaf in light gives off oxygen."
+  ],
+  "practice": "Compare the two processes in a T-chart; analyze an elodea bubble experiment.",
+  "wrap": "Plants make it; all cells use it.",
+  "homework": "Explain why forests matter for the air.",
+  "glossary": {
+   "photosynthesis": "making sugar using light",
+   "cellular respiration": "releasing energy from sugar",
+   "glucose": "a sugar made by plants"
+  },
+  "whys": [
+   "It explains where all food energy comes from.",
+   "It links to the carbon cycle."
+  ],
+  "misconception": "If you said carbon dioxide, that's taken in; oxygen is given off.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Plants make food. You eat food. Where does the energy come from first?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Photosynthesis and respiration",
+     "lines": [
+      "Photosynthesis: plants use light, water and CO2 to make sugar and oxygen",
+      "Cellular respiration: cells use sugar and oxygen to release energy",
+      "They are opposite processes",
+      "Energy flows from the sun through living things"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 6CO2 + 6H2O + light energy gives sugar + 6O2.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What gas do plants release in photosynthesis?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Oxygen.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said carbon dioxide, that's taken in; oxygen is given off.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Plants make it; all cells use it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Photosynthesis needs",
+    "c": [
+     "only oxygen",
+     "light, water and carbon dioxide",
+     "only soil"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Respiration happens in",
+    "c": [
+     "only animals",
+     "all living cells",
+     "only plants"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Respiration releases",
+    "c": [
+     "sunlight",
+     "chlorophyll",
+     "energy"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w5s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "MS-LS2-3"
+  ],
+  "title": "Food chains and webs",
+  "blurb": "Who eats whom.",
+  "intro": "Grass, rabbit, fox. Where does the fox's energy start?",
+  "points": [
+   "Producers make their own food",
+   "Consumers eat other organisms",
+   "Decomposers break down dead matter",
+   "Food webs show many connected chains"
+  ],
+  "examples": [
+   "Grass (producer) to rabbit (primary consumer) to fox (secondary consumer).",
+   "Fungi decompose fallen leaves.",
+   "Removing one species affects the web."
+  ],
+  "practice": "Build a food web from organism cards and predict effects of removing one.",
+  "wrap": "Arrows show energy moving.",
+  "homework": "Draw a food web for a backyard or park.",
+  "glossary": {
+   "producer": "makes its own food",
+   "consumer": "eats other organisms",
+   "decomposer": "breaks down dead matter"
+  },
+  "whys": [
+   "Ecosystems depend on connections.",
+   "It explains why species loss matters."
+  ],
+  "misconception": "If you pointed them from fox to rabbit, arrows show energy going into the fox.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Grass, rabbit, fox. Where does the fox's energy start?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Food chains and webs",
+     "lines": [
+      "Producers make their own food",
+      "Consumers eat other organisms",
+      "Decomposers break down dead matter",
+      "Food webs show many connected chains"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Grass (producer) to rabbit (primary consumer) to fox (secondary consumer).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. In a food chain, which way do arrows point?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: From the eaten to the eater.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you pointed them from fox to rabbit, arrows show energy going into the fox.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Arrows show energy moving.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Plants are",
+    "c": [
+     "consumers",
+     "decomposers",
+     "producers"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Mushrooms are usually",
+    "c": [
+     "producers",
+     "carnivores",
+     "decomposers"
+    ],
+    "a": 2
+   },
+   {
+    "q": "If rabbits disappear, foxes",
+    "c": [
+     "aren't affected",
+     "have less food",
+     "have more food"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w5s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "MS-LS2-3"
+  ],
+  "title": "Energy pyramids",
+  "blurb": "Most energy is lost at each step.",
+  "intro": "Why are there fewer lions than zebras?",
+  "points": [
+   "Only about 10% of energy passes to the next level",
+   "The rest is used for life or lost as heat",
+   "So there are fewer organisms at higher levels",
+   "Pyramids show this shape"
+  ],
+  "examples": [
+   "10,000 units in grass, 1,000 in rabbits, 100 in foxes.",
+   "Top predators are rare.",
+   "Eating lower on the chain uses energy more efficiently."
+  ],
+  "practice": "Calculate energy at each level for three pyramids.",
+  "wrap": "About 10% moves up.",
+  "homework": "Explain why a field supports more mice than hawks.",
+  "glossary": {
+   "energy pyramid": "a diagram of energy at each level",
+   "trophic level": "a step in a food chain",
+   "10% rule": "about a tenth of energy passes up"
+  },
+  "whys": [
+   "It explains population sizes.",
+   "It uses ratio skills from math."
+  ],
+  "misconception": "If you said 500, that's primary consumers; take 10% again.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why are there fewer lions than zebras?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Energy pyramids",
+     "lines": [
+      "Only about 10% of energy passes to the next level",
+      "The rest is used for life or lost as heat",
+      "So there are fewer organisms at higher levels",
+      "Pyramids show this shape"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 10,000 units in grass, 1,000 in rabbits, 100 in foxes.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Producers have 5,000 units. How much reaches secondary consumers?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 50 units.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 500, that's primary consumers; take 10% again.",
+    "mood": "thinking"
+   },
+   {
+    "say": "About 10% moves up.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "About what share of energy moves up a level?",
+    "c": [
+     "100%",
+     "10%",
+     "90%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Most energy at each level is",
+    "c": [
+     "stored forever",
+     "passed up",
+     "used or lost as heat"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which level has the most energy?",
+    "c": [
+     "secondary consumers",
+     "producers",
+     "top predators"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w5s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "MS-LS2-1",
+   "MS-LS2-4"
+  ],
+  "title": "Cycling matter and ecosystem change",
+  "blurb": "Matter recycles; populations shift.",
+  "intro": "Energy flows through, but atoms get reused. How?",
+  "points": [
+   "Carbon cycles through photosynthesis, respiration and decomposition",
+   "Nutrients return to soil through decomposers",
+   "Limited resources limit populations",
+   "Changes like drought or invasive species shift ecosystems"
+  ],
+  "examples": [
+   "A carbon atom: air, leaf, rabbit, air.",
+   "Drought reduces plants, then herbivores.",
+   "Invasive species outcompete natives."
+  ],
+  "practice": "Trace a carbon atom through a diagram; analyze a population graph.",
+  "wrap": "Energy flows, matter cycles.",
+  "homework": "Find an example of an invasive species in your state.",
+  "glossary": {
+   "carbon cycle": "the path of carbon through living and non-living things",
+   "limiting factor": "something that limits a population",
+   "invasive species": "a non-native species that spreads harmfully"
+  },
+  "whys": [
+   "It connects living and non-living parts.",
+   "It explains ecosystem disruptions."
+  ],
+  "misconception": "If you said producers, they take nutrients from soil; decomposers return them.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Energy flows through, but atoms get reused. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Cycling matter and ecosystem change",
+     "lines": [
+      "Carbon cycles through photosynthesis, respiration and decomposition",
+      "Nutrients return to soil through decomposers",
+      "Limited resources limit populations",
+      "Changes like drought or invasive species shift ecosystems"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A carbon atom: air, leaf, rabbit, air.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What returns nutrients to the soil?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Decomposers.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said producers, they take nutrients from soil; decomposers return them.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Energy flows, matter cycles.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Matter in ecosystems is",
+    "c": [
+     "used up forever",
+     "created",
+     "recycled"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is a limiting factor?",
+    "c": [
+     "food supply",
+     "the colour of the sky",
+     "the name of the species"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Plants take carbon from",
+    "c": [
+     "sunlight",
+     "the air",
+     "rocks only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w6s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "MS-LS3-1",
+   "MS-LS3-2"
+  ],
+  "title": "Genes and inheritance",
+  "blurb": "Why you look like your family.",
+  "intro": "You have your mom's eyes and your dad's smile. How?",
+  "points": [
+   "DNA carries genes; genes carry instructions for traits",
+   "You get one copy of each gene from each parent",
+   "Dominant alleles show when present; recessive need two copies",
+   "Punnett squares predict probabilities"
+  ],
+  "examples": [
+   "Brown eyes (B) dominant over blue (b).",
+   "Bb x Bb: 3/4 chance of brown, 1/4 blue.",
+   "Sexual reproduction mixes genes."
+  ],
+  "practice": "Complete Punnett squares for four crosses.",
+  "wrap": "One from each parent; dominant shows.",
+  "homework": "List traits you share with family members.",
+  "glossary": {
+   "gene": "a section of DNA for a trait",
+   "allele": "a version of a gene",
+   "dominant": "an allele that shows when present"
+  },
+  "whys": [
+   "Genetics explains variation.",
+   "Punnett squares preview probability."
+  ],
+  "misconception": "If you said 1/4, draw the square: two of four boxes are bb.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have your mom's eyes and your dad's smile. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Genes and inheritance",
+     "lines": [
+      "DNA carries genes; genes carry instructions for traits",
+      "You get one copy of each gene from each parent",
+      "Dominant alleles show when present; recessive need two copies",
+      "Punnett squares predict probabilities"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Brown eyes (B) dominant over blue (b).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Bb x bb. Chance of bb?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 1/2 (50%).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 1/4, draw the square: two of four boxes are bb.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One from each parent; dominant shows.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "You get genes from",
+    "c": [
+     "both parents",
+     "only your mother",
+     "only your father"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A recessive trait shows when an organism has",
+    "c": [
+     "two recessive alleles",
+     "one recessive allele",
+     "one dominant allele"
+    ],
+    "a": 0
+   },
+   {
+    "q": "BB x bb offspring are all",
+    "c": [
+     "bb",
+     "Bb",
+     "BB"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w6s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "MS-LS3-1",
+   "MS-LS4-5"
+  ],
+  "title": "Mutations and variation",
+  "blurb": "Changes in DNA.",
+  "intro": "Why aren't siblings identical, unless they're twins?",
+  "points": [
+   "Mutations are changes in DNA",
+   "They can be harmful, helpful or neutral",
+   "Sexual reproduction shuffles genes, creating variation",
+   "Variation is the raw material for evolution"
+  ],
+  "examples": [
+   "Sickle cell: harmful but protects against malaria.",
+   "Lactose tolerance in adults: a helpful mutation in some populations.",
+   "Many mutations have no effect."
+  ],
+  "practice": "Classify mutation examples and discuss environment effects.",
+  "wrap": "Variation comes from shuffling and mutation.",
+  "homework": "Find two variations among family members or pets.",
+  "glossary": {
+   "mutation": "a change in DNA",
+   "variation": "differences among individuals",
+   "neutral": "neither helpful nor harmful"
+  },
+  "whys": [
+   "Variation is why populations survive change.",
+   "It links genetics to evolution."
+  ],
+  "misconception": "If you said yes, consider lactose tolerance, a helpful mutation.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why aren't siblings identical, unless they're twins?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Mutations and variation",
+     "lines": [
+      "Mutations are changes in DNA",
+      "They can be harmful, helpful or neutral",
+      "Sexual reproduction shuffles genes, creating variation",
+      "Variation is the raw material for evolution"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Sickle cell: harmful but protects against malaria.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is every mutation harmful?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No; many are neutral and some are helpful.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, consider lactose tolerance, a helpful mutation.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Variation comes from shuffling and mutation.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A mutation is",
+    "c": [
+     "a body system",
+     "a change in DNA",
+     "a type of cell"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Sexual reproduction increases",
+    "c": [
+     "identical offspring",
+     "mutations only",
+     "variation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Variation helps populations",
+    "c": [
+     "adapt to change",
+     "stay the same",
+     "disappear"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w6s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "MS-LS4-2",
+   "MS-LS4-4"
+  ],
+  "title": "Natural selection",
+  "blurb": "Survival of the best fit.",
+  "intro": "In a snowy forest, which mouse survives better: brown or white?",
+  "points": [
+   "Individuals vary",
+   "Some traits help survival and reproduction",
+   "Those individuals have more offspring",
+   "Over generations, helpful traits become common"
+  ],
+  "examples": [
+   "White mice in snow are hidden from hawks.",
+   "Antibiotic-resistant bacteria survive and multiply.",
+   "Peppered moths darkened in sooty cities."
+  ],
+  "practice": "Run a bead predator simulation and graph the results.",
+  "wrap": "Variation, selection, inheritance, time.",
+  "homework": "Explain how a trait of a local animal helps it survive.",
+  "glossary": {
+   "natural selection": "better-suited individuals reproduce more",
+   "adaptation": "a trait that helps survival",
+   "evolution": "change in a population over generations"
+  },
+  "whys": [
+   "It explains the diversity of life.",
+   "It's central to high school biology."
+  ],
+  "misconception": "If you said moths changed colour on purpose, individuals don't change; the population does.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "In a snowy forest, which mouse survives better: brown or white?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Natural selection",
+     "lines": [
+      "Individuals vary",
+      "Some traits help survival and reproduction",
+      "Those individuals have more offspring",
+      "Over generations, helpful traits become common"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. White mice in snow are hidden from hawks.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why did dark moths become common in sooty cities?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Birds saw light moths more easily on dark trees, so dark moths survived and reproduced.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said moths changed colour on purpose, individuals don't change; the population does.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Variation, selection, inheritance, time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Natural selection acts on",
+    "c": [
+     "variation",
+     "wishes",
+     "only one individual"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Helpful traits become",
+    "c": [
+     "more common",
+     "less common",
+     "the same"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Antibiotic resistance is an example of",
+    "c": [
+     "natural selection",
+     "photosynthesis",
+     "weather"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w7s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "MS-PS1-1",
+   "MS-PS1-4"
+  ],
+  "title": "Atoms, molecules and states",
+  "blurb": "Particles in motion.",
+  "intro": "Ice, water and steam are the same stuff. What's different?",
+  "points": [
+   "Matter is made of atoms; atoms join into molecules",
+   "Solids: particles vibrate in place",
+   "Liquids: particles slide past each other",
+   "Gases: particles move fast and far apart"
+  ],
+  "examples": [
+   "H2O: two hydrogen, one oxygen.",
+   "Heating adds energy so particles move faster.",
+   "Melting point of ice: 0 degrees C."
+  ],
+  "practice": "Particle model drawings for each state; act out the states.",
+  "wrap": "Add energy, particles speed up.",
+  "homework": "Observe ice melting and explain it with particles.",
+  "glossary": {
+   "atom": "the smallest unit of an element",
+   "molecule": "atoms bonded together",
+   "state of matter": "solid, liquid or gas"
+  },
+  "whys": [
+   "Particle models explain most of chemistry.",
+   "They return in high school."
+  ],
+  "misconception": "If you said they speed up, freezing removes energy.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Ice, water and steam are the same stuff. What's different?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Atoms, molecules and states",
+     "lines": [
+      "Matter is made of atoms; atoms join into molecules",
+      "Solids: particles vibrate in place",
+      "Liquids: particles slide past each other",
+      "Gases: particles move fast and far apart"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. H2O: two hydrogen, one oxygen.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What happens to particles when a liquid freezes?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: They slow down and lock into fixed positions.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said they speed up, freezing removes energy.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Add energy, particles speed up.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In a gas, particles are",
+    "c": [
+     "far apart and fast",
+     "fixed in place",
+     "touching and slow"
+    ],
+    "a": 0
+   },
+   {
+    "q": "H2O has how many atoms?",
+    "c": [
+     "1",
+     "3",
+     "2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Adding heat makes particles",
+    "c": [
+     "move slower",
+     "disappear",
+     "move faster"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w7s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "MS-PS1-2"
+  ],
+  "title": "Properties and density",
+  "blurb": "How to identify a substance.",
+  "intro": "Why does a log float but a pebble sinks?",
+  "points": [
+   "Physical properties: colour, hardness, melting point, density",
+   "Density = mass / volume",
+   "Less dense than water (1 g/mL) floats",
+   "Properties identify substances"
+  ],
+  "examples": [
+   "Wood about 0.6 g/mL floats.",
+   "Iron about 7.9 g/mL sinks.",
+   "50 g / 25 mL = 2 g/mL."
+  ],
+  "practice": "Measure mass and volume of objects and calculate densities.",
+  "wrap": "Density is mass per volume.",
+  "homework": "Test five objects for float or sink and explain with density.",
+  "glossary": {
+   "density": "mass per unit volume",
+   "physical property": "a trait observed without changing the substance",
+   "buoyancy": "the upward push of a fluid"
+  },
+  "whys": [
+   "Density explains floating, layers and weather.",
+   "It uses ratio skills."
+  ],
+  "misconception": "If you said 1,200, divide mass by volume, don't multiply.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why does a log float but a pebble sinks?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Properties and density",
+     "lines": [
+      "Physical properties: colour, hardness, melting point, density",
+      "Density = mass / volume",
+      "Less dense than water (1 g/mL) floats",
+      "Properties identify substances"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Wood about 0.6 g/mL floats.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Mass 60 g, volume 20 mL. Density?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 3 g/mL.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 1,200, divide mass by volume, don't multiply.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Density is mass per volume.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Density =",
+    "c": [
+     "mass x volume",
+     "volume / mass",
+     "mass / volume"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An object with density 0.8 g/mL in water will",
+    "c": [
+     "float",
+     "sink"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a physical property?",
+    "c": [
+     "boiling point",
+     "ability to burn",
+     "rusting"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w7s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "MS-PS1-2",
+   "MS-PS1-5"
+  ],
+  "title": "Physical and chemical changes",
+  "blurb": "New substance or not?",
+  "intro": "Tearing paper and burning paper. Which makes something new?",
+  "points": [
+   "Physical change: form changes, substance stays",
+   "Chemical change: new substances form",
+   "Signs: gas, colour change, temperature change, light, precipitate",
+   "Mass is conserved in both"
+  ],
+  "examples": [
+   "Melting, dissolving, cutting: physical.",
+   "Rusting, baking, burning: chemical.",
+   "Vinegar plus baking soda: gas bubbles, chemical."
+  ],
+  "practice": "Lab stations: classify six changes and record evidence.",
+  "wrap": "New substance means chemical.",
+  "homework": "Find three chemical changes in a kitchen.",
+  "glossary": {
+   "physical change": "a change without a new substance",
+   "chemical change": "a change forming a new substance",
+   "conservation of mass": "mass stays the same in a reaction"
+  },
+  "whys": [
+   "Chemistry is the study of chemical changes.",
+   "Signs of change help you identify reactions."
+  ],
+  "misconception": "If you said chemical, the sugar is still sugar; evaporating the water gets it back.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Tearing paper and burning paper. Which makes something new?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Physical and chemical changes",
+     "lines": [
+      "Physical change: form changes, substance stays",
+      "Chemical change: new substances form",
+      "Signs: gas, colour change, temperature change, light, precipitate",
+      "Mass is conserved in both"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Melting, dissolving, cutting: physical.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is dissolving sugar in water physical or chemical?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Physical.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said chemical, the sugar is still sugar; evaporating the water gets it back.",
+    "mood": "thinking"
+   },
+   {
+    "say": "New substance means chemical.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a chemical change?",
+    "c": [
+     "rusting iron",
+     "melting butter",
+     "breaking glass"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A sign of a chemical change is",
+    "c": [
+     "changing shape",
+     "being cut",
+     "gas bubbles forming"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In a reaction, total mass",
+    "c": [
+     "stays the same",
+     "increases",
+     "disappears"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w8s1",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "MS-PS2-2"
+  ],
+  "title": "Forces and Newton's laws",
+  "blurb": "Pushes, pulls and motion.",
+  "intro": "Why does a soccer ball keep rolling, then stop?",
+  "points": [
+   "Objects keep moving or stay still unless a force acts (inertia)",
+   "More force means more acceleration; more mass means less (F = ma)",
+   "Every action has an equal and opposite reaction",
+   "Friction slows motion"
+  ],
+  "examples": [
+   "A ball stops because of friction.",
+   "Pushing an empty cart vs a full cart.",
+   "A rocket pushes gas down; gas pushes rocket up."
+  ],
+  "practice": "Cart lab: change force and mass and measure motion.",
+  "wrap": "Unbalanced forces change motion.",
+  "homework": "Find examples of each law in sports.",
+  "glossary": {
+   "force": "a push or pull",
+   "inertia": "resistance to change in motion",
+   "friction": "a force that resists sliding"
+  },
+  "whys": [
+   "Forces explain all motion.",
+   "These laws are the base of physics."
+  ],
+  "misconception": "If you said more, more mass resists change in motion.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why does a soccer ball keep rolling, then stop?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Forces and Newton's laws",
+     "lines": [
+      "Objects keep moving or stay still unless a force acts (inertia)",
+      "More force means more acceleration; more mass means less (F = ma)",
+      "Every action has an equal and opposite reaction",
+      "Friction slows motion"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A ball stops because of friction.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Same push, heavier cart. More or less acceleration?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Less.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said more, more mass resists change in motion.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Unbalanced forces change motion.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A ball rolling to a stop is slowed by",
+    "c": [
+     "inertia",
+     "gravity only",
+     "friction"
+    ],
+    "a": 2
+   },
+   {
+    "q": "F = ma means more force gives",
+    "c": [
+     "no change",
+     "more acceleration",
+     "less acceleration"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Jumping off a boat pushes the boat",
+    "c": [
+     "forward",
+     "nowhere",
+     "backward"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w8s2",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "MS-PS3-1",
+   "MS-PS3-2",
+   "MS-PS3-5"
+  ],
+  "title": "Kinetic and potential energy",
+  "blurb": "Stored and moving energy.",
+  "intro": "A roller coaster climbs, then drops. Where's the energy?",
+  "points": [
+   "Kinetic energy: energy of motion, more with speed and mass",
+   "Potential energy: stored energy, more with height",
+   "Energy changes form but is conserved",
+   "Some energy turns into heat from friction"
+  ],
+  "examples": [
+   "Top of the hill: most potential energy.",
+   "Bottom: most kinetic energy.",
+   "Brakes turn kinetic energy to heat."
+  ],
+  "practice": "Ramp-and-ball lab: track energy changes at each point.",
+  "wrap": "Height stores it, motion spends it.",
+  "homework": "Find three energy transformations at home.",
+  "glossary": {
+   "kinetic energy": "energy of motion",
+   "potential energy": "stored energy",
+   "conservation of energy": "energy isn't created or destroyed"
+  },
+  "whys": [
+   "Energy is the core idea of physics and chemistry.",
+   "It explains machines and power plants."
+  ],
+  "misconception": "If you said the top, it pauses there; it's fastest at the bottom.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A roller coaster climbs, then drops. Where's the energy?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Kinetic and potential energy",
+     "lines": [
+      "Kinetic energy: energy of motion, more with speed and mass",
+      "Potential energy: stored energy, more with height",
+      "Energy changes form but is conserved",
+      "Some energy turns into heat from friction"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Top of the hill: most potential energy.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Where does a pendulum have the most kinetic energy?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: At the bottom of its swing.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the top, it pauses there; it's fastest at the bottom.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Height stores it, motion spends it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A stretched rubber band has",
+    "c": [
+     "only sound energy",
+     "potential energy",
+     "no energy"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Faster objects have more",
+    "c": [
+     "potential energy",
+     "mass",
+     "kinetic energy"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Energy can be",
+    "c": [
+     "changed in form",
+     "destroyed",
+     "created from nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s2-w8s3",
+  "subject": "science",
+  "grades": "8-9",
+  "band": 2,
+  "module": "S2",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "MS-PS4-1",
+   "MS-PS4-2"
+  ],
+  "title": "Waves: sound and light",
+  "blurb": "Energy that travels.",
+  "intro": "You see lightning before you hear thunder. Why?",
+  "points": [
+   "Waves carry energy, not matter",
+   "Amplitude relates to loudness or brightness; frequency to pitch or colour",
+   "Sound needs a medium; light can travel through space",
+   "Light reflects, refracts and is absorbed"
+  ],
+  "examples": [
+   "Light: about 300,000 km per second; sound in air about 343 m per second.",
+   "Higher frequency: higher pitch.",
+   "A straw looks bent in water: refraction."
+  ],
+  "practice": "Slinky wave lab, then light reflection and refraction stations.",
+  "wrap": "Waves carry energy; light is faster than sound.",
+  "homework": "Count seconds between lightning and thunder; divide by 3 for km away.",
+  "glossary": {
+   "wave": "a disturbance carrying energy",
+   "frequency": "waves per second",
+   "amplitude": "the height of a wave"
+  },
+  "whys": [
+   "Waves explain hearing, seeing and communication.",
+   "This hands you back ready for high school science."
+  ],
+  "misconception": "If you said yes, space is nearly empty, so there's nothing to vibrate.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You see lightning before you hear thunder. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Waves: sound and light",
+     "lines": [
+      "Waves carry energy, not matter",
+      "Amplitude relates to loudness or brightness; frequency to pitch or colour",
+      "Sound needs a medium; light can travel through space",
+      "Light reflects, refracts and is absorbed"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Light: about 300,000 km per second; sound in air about 343 m per second.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Can sound travel through space?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No, it needs a medium.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, space is nearly empty, so there's nothing to vibrate.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Waves carry energy; light is faster than sound.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Higher frequency sound has",
+    "c": [
+     "higher pitch",
+     "lower pitch",
+     "no pitch"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Light bending as it enters water is",
+    "c": [
+     "refraction",
+     "reflection",
+     "absorption"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Waves carry",
+    "c": [
+     "nothing",
+     "energy",
+     "matter"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]
