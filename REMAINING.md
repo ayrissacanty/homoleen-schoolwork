@@ -4,7 +4,7 @@ The four core subjects are complete for every grade K-12 (`npm run check` passes
 
 | Item | What's missing | Size |
 | --- | --- | --- |
-| Gap module lessons | `curriculum/gap-modules.json` lists the 18 modules and placement rules; only the existing catch-up lessons and the middle school math gap course have content. M3 and E1 are next in the gap map. | Medium per module |
+| Gap module lessons | M3 (fractions and decimals) and E1 (phonics and decoding) are written: 24 lessons each, with a pre-check and checkpoint (`curriculum/lessons/gap-m3.json`, `gap-e1.json`). M4 is the existing middle school math gap course, which still needs converting to this format. The other 15 modules have no lessons yet. | Medium per module |
 | Placement probes | Science and social studies need a 15-item probe each (gap map section 8). | Small |
 | Electives by grade | Art, music, computer science, life skills and careers exist as lesson sets (`curriculum/electives.json`), not as grade-by-grade courses. The K-12 plan's choice 10 (arts, health and PE, world languages, computer science) is still open. | Medium |
 | Teacher scripts in Drive | The 97 K-12 class scripts (PDFs in Google Drive, Homeschool AlleyWay channel) were not read into this repo. | Medium |

@@ -35,7 +35,270 @@
    "grades": "3-5",
    "closes": "Fractions on a number line and equivalence (3.NF, 4.NF.1-2); all four operations with fractions (4.NF.3-4, 5.NF); decimal place value and operations (4.NF.5-7, 5.NBT)",
    "handsBackTo": "Grade 6, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m3-w1s1",
+    "gap-m3-w1s2",
+    "gap-m3-w1s3",
+    "gap-m3-w2s1",
+    "gap-m3-w2s2",
+    "gap-m3-w2s3",
+    "gap-m3-w3s1",
+    "gap-m3-w3s2",
+    "gap-m3-w3s3",
+    "gap-m3-w4s1",
+    "gap-m3-w4s2",
+    "gap-m3-w4s3",
+    "gap-m3-w5s1",
+    "gap-m3-w5s2",
+    "gap-m3-w5s3",
+    "gap-m3-w6s1",
+    "gap-m3-w6s2",
+    "gap-m3-w6s3",
+    "gap-m3-w7s1",
+    "gap-m3-w7s2",
+    "gap-m3-w7s3",
+    "gap-m3-w8s1",
+    "gap-m3-w8s2",
+    "gap-m3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Fractions as equal parts, unit fractions and fractions on a number line",
+    "Equivalent fractions and comparing fractions",
+    "Adding and subtracting fractions and mixed numbers with like denominators",
+    "Multiplying a fraction by a whole number; adding and subtracting with unlike denominators",
+    "Fraction word problems, fractions as division, multiplying fractions",
+    "Multiplication as scaling, mixed-number products, dividing with unit fractions",
+    "Decimal fractions: tenths, hundredths, thousandths and comparing decimals",
+    "Rounding, adding, subtracting, multiplying and dividing decimals"
+   ],
+   "preCheck": [
+    {
+     "q": "Which fraction shows 3 of 8 equal parts shaded?",
+     "c": [
+      "8/3",
+      "3/8",
+      "3/5"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w1s2"
+    },
+    {
+     "q": "Which fraction is equal to 1/2?",
+     "c": [
+      "2/3",
+      "3/6",
+      "2/5"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w2s1"
+    },
+    {
+     "q": "Which is greater, 3/4 or 5/8?",
+     "c": [
+      "3/4",
+      "5/8",
+      "They are equal"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w2s3"
+    },
+    {
+     "q": "2/5 + 1/5 =",
+     "c": [
+      "3/10",
+      "3/5",
+      "2/25"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w3s2"
+    },
+    {
+     "q": "1/2 + 1/3 =",
+     "c": [
+      "2/5",
+      "5/6",
+      "1/6"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w4s3"
+    },
+    {
+     "q": "2/3 x 3/4 =",
+     "c": [
+      "6/12, which is 1/2",
+      "5/7",
+      "8/9"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w5s3"
+    },
+    {
+     "q": "Which decimal is greater, 0.4 or 0.35?",
+     "c": [
+      "0.35",
+      "0.4",
+      "They are equal"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w7s2"
+    },
+    {
+     "q": "2.5 + 1.75 =",
+     "c": [
+      "3.80",
+      "4.25",
+      "1.00"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w8s2"
+    }
+   ],
+   "preCheckRule": "Each item points to the lesson that teaches it. A learner starts at the first lesson whose item they missed and skips any later lesson whose item they got right, unless the checkpoint shows the gap again.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Where does 2/3 go on a number line from 0 to 1 cut into thirds?",
+      "c": [
+       "At the first mark",
+       "At the second mark",
+       "At 1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which fraction equals 4/6?",
+      "c": [
+       "2/3",
+       "4/12",
+       "6/4"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Put in order from least to greatest: 1/2, 3/8, 5/6",
+      "c": [
+       "3/8, 1/2, 5/6",
+       "1/2, 3/8, 5/6",
+       "5/6, 1/2, 3/8"
+      ],
+      "a": 0
+     },
+     {
+      "q": "3 1/4 - 1 3/4 =",
+      "c": [
+       "2 2/4",
+       "1 2/4",
+       "1 1/4"
+      ],
+      "a": 1
+     },
+     {
+      "q": "5 x 2/3 =",
+      "c": [
+       "10/15",
+       "10/3, which is 3 1/3",
+       "7/3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "3/4 - 1/6 =",
+      "c": [
+       "2/2",
+       "7/12",
+       "1/2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Four friends share 3 pizzas equally. How much does each get?",
+      "c": [
+       "4/3 pizza",
+       "3/4 pizza",
+       "1/7 pizza"
+      ],
+      "a": 1
+     },
+     {
+      "q": "2/5 x 3/4 =",
+      "c": [
+       "6/20, which is 3/10",
+       "5/9",
+       "8/15"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Without multiplying, is 3/4 x 12 more or less than 12?",
+      "c": [
+       "More",
+       "Less",
+       "The same"
+      ],
+      "a": 1
+     },
+     {
+      "q": "1/3 divided by 4 =",
+      "c": [
+       "4/3",
+       "1/12",
+       "3/4"
+      ],
+      "a": 1
+     },
+     {
+      "q": "6 divided by 1/2 =",
+      "c": [
+       "3",
+       "12",
+       "1/12"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which decimal is 47/100?",
+      "c": [
+       "4.7",
+       "0.47",
+       "0.047"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is greatest: 0.6, 0.58, 0.605?",
+      "c": [
+       "0.6",
+       "0.58",
+       "0.605"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Round 3.468 to the nearest hundredth.",
+      "c": [
+       "3.46",
+       "3.47",
+       "3.5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "4.2 - 1.75 =",
+      "c": [
+       "2.45",
+       "3.53",
+       "2.55"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m3.json"
   },
   {
    "id": "M4",
@@ -62,7 +325,270 @@
    "grades": "K-3, and any older non-decoder",
    "closes": "Phonemic awareness; letter sounds; CVC words, blends and digraphs; vowel teams; multisyllable words (RF.K.2-3 to RF.3.3)",
    "handsBackTo": "Grade 2 or Grade 3 ELA, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-e1-w1s1",
+    "gap-e1-w1s2",
+    "gap-e1-w1s3",
+    "gap-e1-w2s1",
+    "gap-e1-w2s2",
+    "gap-e1-w2s3",
+    "gap-e1-w3s1",
+    "gap-e1-w3s2",
+    "gap-e1-w3s3",
+    "gap-e1-w4s1",
+    "gap-e1-w4s2",
+    "gap-e1-w4s3",
+    "gap-e1-w5s1",
+    "gap-e1-w5s2",
+    "gap-e1-w5s3",
+    "gap-e1-w6s1",
+    "gap-e1-w6s2",
+    "gap-e1-w6s3",
+    "gap-e1-w7s1",
+    "gap-e1-w7s2",
+    "gap-e1-w7s3",
+    "gap-e1-w8s1",
+    "gap-e1-w8s2",
+    "gap-e1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Phonemic awareness: syllables, rhyme, first sounds, blending and segmenting",
+    "Letter sounds: consonants and the five short vowels",
+    "CVC words, high-frequency words and first decodable sentences",
+    "Digraphs and consonant blends",
+    "Long vowels: silent e and vowel teams",
+    "R-controlled vowels, diphthongs and inflected endings",
+    "Syllables, prefixes and suffixes",
+    "Multisyllable words, irregular words and reading connected text"
+   ],
+   "olderReaders": "Learners in grades 4 to 12 take the same lessons in the intervention block with age-appropriate word lists and passages (sports, jobs, news, science) in place of picture-book words. The teacher swaps the example words; the skill order stays the same.",
+   "preCheck": [
+    {
+     "q": "Which word rhymes with 'cap'? (said aloud)",
+     "c": [
+      "map",
+      "cup",
+      "cat"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w1s1"
+    },
+    {
+     "q": "Blend the sounds /s/ /u/ /n/. What word?",
+     "c": [
+      "sun",
+      "sin",
+      "nut"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w1s3"
+    },
+    {
+     "q": "What sound does the letter i make in 'pig'?",
+     "c": [
+      "the short i in 'it'",
+      "the long i in 'ice'",
+      "the e in 'egg'"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w2s2"
+    },
+    {
+     "q": "Read: ship. Which picture?",
+     "c": [
+      "a boat",
+      "a sheep",
+      "a chip"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w4s1"
+    },
+    {
+     "q": "Read: stamp. How many sounds?",
+     "c": [
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "lesson": "gap-e1-w4s3"
+    },
+    {
+     "q": "Read: cake. Is the a long or short?",
+     "c": [
+      "Long",
+      "Short"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w5s1"
+    },
+    {
+     "q": "Read: boat. Which sound does 'oa' make?",
+     "c": [
+      "the o in 'go'",
+      "the o in 'hot'",
+      "the oo in 'moon'"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w5s3"
+    },
+    {
+     "q": "Read: unhelpful. What does it mean?",
+     "c": [
+      "not helpful",
+      "helpful again",
+      "very helpful"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w7s2"
+    }
+   ],
+   "preCheckRule": "Give items aloud one to one. A learner starts at the first lesson whose item they missed. Older learners who read the week 5 to 8 items correctly skip weeks 1 to 4.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "How many syllables in 'basketball'?",
+      "c": [
+       "2",
+       "3",
+       "4"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Change the /m/ in 'mat' to /s/. New word?",
+      "c": [
+       "sat",
+       "mast",
+       "tam"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: chop. First sound?",
+      "c": [
+       "/ch/",
+       "/k/",
+       "/sh/"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: frog. Which letters make a blend?",
+      "c": [
+       "fr",
+       "og",
+       "ro"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: kite. Why is the i long?",
+      "c": [
+       "The silent e at the end",
+       "The t",
+       "It is always long"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word has the same vowel sound as 'rain'?",
+      "c": [
+       "play",
+       "ran",
+       "read"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: night. Which letters spell the long i?",
+      "c": [
+       "igh",
+       "ni",
+       "ht"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: farm. The 'ar' sounds like",
+      "c": [
+       "the ar in 'car'",
+       "the a in 'cat'",
+       "the a in 'make'"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: coin. Which word has the same vowel sound?",
+      "c": [
+       "boy",
+       "cone",
+       "can"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: jumped. The -ed sounds like",
+      "c": [
+       "/t/",
+       "/d/",
+       "/ed/"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Split 'rabbit' into syllables.",
+      "c": [
+       "rab-bit",
+       "ra-bbit",
+       "rabb-it"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: replay. What does it mean?",
+      "c": [
+       "play again",
+       "not play",
+       "a good player"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: careless. What does it mean?",
+      "c": [
+       "without care",
+       "full of care",
+       "care again"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a word you have to know by sight because it breaks the rules?",
+      "c": [
+       "said",
+       "sad",
+       "sat"
+      ],
+      "a": 0
+     },
+     {
+      "q": "You read 'The dog barked at the cat' as 'The dog barked at the car'. What should you do?",
+      "c": [
+       "Go back and fix it because 'car' doesn't fit the picture or sentence",
+       "Keep going",
+       "Skip the sentence"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e1.json"
   },
   {
    "id": "E2",

@@ -13,6 +13,7 @@ The educational layer for Homoleen World: a full K-12 curriculum, lessons with t
 | `curriculum/lessons/imported.json` | 211 lessons brought in from your other projects, converted to the same format (see Sources). 170 of them are placed in grade units. |
 | `curriculum/electives.json` | Life Skills, Careers, Art, Music, Computer Science, Geography and extra lessons that sit outside the four core subjects. |
 | `curriculum/gap-modules.json` | The 18 K-12 gap modules (M1-M5, E1-E5, S1-S4, SS1-SS4) with placement rules and the unit each hands learners back to. |
+| `curriculum/lessons/gap-<module>.json` | Gap module lessons: three 40-minute sessions a week for 8 weeks, 24 per module, each with a teacher script, the common mistake to listen for, practice and an exit ticket. The module entry in `gap-modules.json` holds its week plan, pre-check and checkpoint. Load them with `GapLessons.load("M3")` or `GapLessons.forSession("M3", week, session)`. Written so far: M3 (fractions and decimals) and E1 (phonics and decoding). Spec: `tools/GAP_LESSONS.md`. |
 | `curriculum/packs/` | Curriculum packs that ship with the app (`index.json` lists them). |
 | `homoleen-curriculum.ts` | Core module: types, the whole curriculum, `lessonsForGrade`, `unitsFor`, `unitForWeek`, profiles, progress, `explainLesson`. |
 | `homoleen-packs.ts` | Import packs (JSON or Markdown), electives, `gradeBook()` textbooks. |
