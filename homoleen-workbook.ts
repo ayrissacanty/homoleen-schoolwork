@@ -3,7 +3,7 @@
 // "try it" problems built from the worked examples (with the same picture), the day's practice, the exit ticket,
 // homework and a reflection. Learners write in it like a real workbook: type on the lines, or write and draw
 // with a finger, stylus or mouse in the work boxes. Everything saves per learner (family profile).
-import type { LessonDef } from "./homoleen-curriculum";
+import { unitsFor, type Grade, type LessonDef, type UnitDef } from "./homoleen-curriculum";
 import { esc, loadSave, writeSave, openPanel, isElementary } from "./homoleen-study-ui";
 import { createInkPad, inkToolbar, type InkPad, type InkStroke } from "./homoleen-ink";
 import { visualsFor, mountVisual } from "./homoleen-visuals";
@@ -28,7 +28,22 @@ export interface WorkbookItem {
   /** try: which lesson example this comes from (for its picture). */
   example?: number;
 }
-export interface Workbook { lessonId: string; title: string; grade?: string; subject: string; big: boolean; items: WorkbookItem[] }
+export interface Workbook {
+  lessonId: string; title: string; grade?: string; subject: string; big: boolean; items: WorkbookItem[];
+  /** Workbook id (workbook-g3-math) and page number (1-144 through the year), the same numbers homework points to. */
+  book?: string; page?: number;
+}
+
+/** Where a lesson sits in the grade's books: workbook page 1-144, textbook chapter (the unit's quarter), section 1-36 and its two pages. */
+export interface BookPlace { workbook: string; page: number; textbook: string; chapter: number; section: number; pages: [number, number] }
+export function bookPlace(lesson: LessonDef): BookPlace | null {
+  if (!lesson.grade) return null;
+  const u: UnitDef | undefined = unitsFor(lesson.grade as Grade, lesson.subject).find((x) => x.id === lesson.unit || x.lessons.includes(lesson.id));
+  if (!u) return null;
+  const section = (u.days ?? []).filter((d) => d.kind === "lesson").findIndex((d) => d.lesson === lesson.id) + 1;
+  const key = `g${u.grade.toLowerCase()}-${u.subject}`, first = (u.quarter - 1) * 37 * 2 + section * 2 + 1;
+  return { workbook: `workbook-${key}`, page: (u.quarter - 1) * 36 + Math.max(1, section), textbook: `textbook-${key}`, chapter: u.quarter, section, pages: [first, first + 1] };
+}
 
 export interface WorkbookAnswer { text?: string; ink?: InkStroke[]; choice?: number; match?: Record<string, string>; done?: boolean }
 export interface WorkbookSave { answers: Record<string, WorkbookAnswer>; updated?: number; checked?: boolean }
@@ -61,7 +76,8 @@ export function workbookFor(lesson: LessonDef & { practice?: string }): Workbook
   (lesson.quiz ?? []).forEach((q, i) => items.push({ id: `check-${i + 1}`, kind: "check", prompt: q.q, choices: q.c, answer: q.a, paper: "plain", lines: 0 }));
   items.push({ id: "homework", kind: "homework", prompt: `Homework: ${lesson.homework}`, paper: big ? "plain" : "lined", lines: big ? 2 : 4 });
   items.push({ id: "reflect", kind: "reflect", prompt: big ? "How do you feel about today's lesson? Circle a face, then draw one thing you learned." : "One thing I learned today, and one thing I still wonder about:", paper: big ? "plain" : "lined", lines: big ? 0 : 3 });
-  return { lessonId: lesson.id, title: lesson.title, grade, subject: lesson.subject, big, items };
+  const place = bookPlace(lesson);
+  return { lessonId: lesson.id, title: lesson.title, grade, subject: lesson.subject, big, items, book: place?.workbook, page: place?.page };
 }
 
 /* ---------------- saving ---------------- */
@@ -91,7 +107,7 @@ export function openWorkbook(host: HTMLElement, lesson: LessonDef & { practice?:
   root.innerHTML = `<div class="hs-bar"><strong>📒 Workbook</strong><span class="hs-tip">Type on the lines or write with your finger, pen or mouse. It saves as you go.</span>
     <button class="hs-btn" data-check>✔ Check my answers</button><button class="hs-btn" data-print>🖨 Print</button></div>
     <div data-tools></div>
-    <div class="hs-page"><header><span>${esc(wb.title)}</span><span>Name: <u>${esc(opts.learnerName ?? "")}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> Date: ${esc(new Date().toLocaleDateString())}</span></header><div data-items></div></div>`;
+    <div class="hs-page"><header><span>${wb.page ? `Page ${wb.page} · ` : ""}${esc(wb.title)}</span><span>Name: <u>${esc(opts.learnerName ?? "")}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> Date: ${esc(new Date().toLocaleDateString())}</span></header><div data-items></div></div>`;
   const list = root.querySelector<HTMLElement>("[data-items]")!;
   const persist = () => Workbooks.save(wb.lessonId, save);
 

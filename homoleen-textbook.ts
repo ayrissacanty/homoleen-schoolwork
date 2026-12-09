@@ -7,6 +7,7 @@ import { DailyLessons, unitsFor, type Book, type BookChapter, type Grade, type S
 import { esc, loadSave, writeSave, openPanel, uid } from "./homoleen-study-ui";
 import { createInkPad, inkToolbar, type InkPad, type InkStroke } from "./homoleen-ink";
 import { visualsFor, mountVisual, type Visual } from "./homoleen-visuals";
+import { bookPlace } from "./homoleen-workbook";
 
 export type HighlightColor = "yellow" | "green" | "pink" | "blue";
 export interface Mark {
@@ -67,7 +68,7 @@ export const plainSection = (body: string) => body.replace(/\*\*(.+?)\*\*/g, "$1
 /** A textbook for a grade and subject with one chapter per daily lesson, grouped by unit, pictures included. */
 export async function dailyBook(grade: Grade, subject: Subject, base?: string): Promise<StudyBook> {
   const units = unitsFor(grade, subject), lessons = await DailyLessons.load(grade, subject, base);
-  const unitTitle = new Map(units.map((u) => [u.id, `Unit ${u.quarter}: ${u.title}`]));
+  const unitTitle = new Map(units.map((u) => [u.id, `Chapter ${u.quarter}: ${u.title}`]));
   const chapters: StudyBookChapter[] = lessons.map((l) => {
     const vis = visualsFor(l);
     const sections: StudyBookSection[] = [
@@ -78,10 +79,12 @@ export async function dailyBook(grade: Grade, subject: Subject, base?: string): 
       ...(l.practice ? [{ heading: "Practice", body: l.practice }] : []),
       { heading: "Homework", body: l.homework },
     ];
-    return { id: l.id, title: `Week ${l.week}, day ${l.day}: ${l.title}`, part: unitTitle.get(l.unit ?? "") ?? "", sections };
+    const at = bookPlace(l);
+    const where = at ? `Section ${at.chapter}.${at.section} (pages ${at.pages[0]}-${at.pages[1]})` : `Week ${l.week}, day ${l.day}`;
+    return { id: l.id, title: `${where}: ${l.title}`, part: unitTitle.get(l.unit ?? "") ?? "", sections };
   });
   const course = units[0]?.course ?? subject;
-  return { id: `book-g${grade.toLowerCase()}-${subject}-daily`, subject, title: `${course}, grade ${grade}`, chapters };
+  return { id: `textbook-g${grade.toLowerCase()}-${subject}`, subject, title: `${course}, grade ${grade}: textbook`, chapters };
 }
 
 /* ---------------- the reader ---------------- */
