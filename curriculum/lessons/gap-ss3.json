@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "gap-ss3-w1s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "D2.His.2.6-8",
+   "D2.Geo.5.6-8"
+  ],
+  "title": "First peoples and first contact",
+  "blurb": "Americas before and after 1492.",
+  "intro": "Millions of people lived in the Americas before Europeans arrived. What were their societies like?",
+  "points": [
+   "Diverse Native nations with their own governments, trade and cultures",
+   "Europeans arrived for trade, wealth, land and religion",
+   "The Columbian Exchange moved crops, animals and diseases both ways",
+   "Disease and conflict devastated Native populations"
+  ],
+  "examples": [
+   "The Haudenosaunee (Iroquois) Confederacy had a shared council.",
+   "Corn and potatoes went to Europe; horses and wheat came to the Americas.",
+   "Smallpox killed huge numbers of Native people."
+  ],
+  "practice": "Map the Columbian Exchange and compare two Native nations.",
+  "wrap": "Many nations, then a world-changing exchange.",
+  "homework": "Find out which Native nations lived where you live now.",
+  "glossary": {
+   "Columbian Exchange": "the transfer of goods, people and diseases between hemispheres",
+   "confederacy": "a union of nations or states",
+   "colonization": "settling and controlling another land"
+  },
+  "whys": [
+   "US history starts long before 1607.",
+   "The Exchange shaped what the whole world eats."
+  ],
+  "misconception": "If you named two items going the same direction, check which hemisphere each came from.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Millions of people lived in the Americas before Europeans arrived. What were their societies like?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "First peoples and first contact",
+     "lines": [
+      "Diverse Native nations with their own governments, trade and cultures",
+      "Europeans arrived for trade, wealth, land and religion",
+      "The Columbian Exchange moved crops, animals and diseases both ways",
+      "Disease and conflict devastated Native populations"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The Haudenosaunee (Iroquois) Confederacy had a shared council.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one item that went from the Americas to Europe and one that came the other way.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: corn to Europe; horses to the Americas.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named two items going the same direction, check which hemisphere each came from.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Many nations, then a world-changing exchange.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Smallpox came to the Americas from",
+    "c": [
+     "the Americas",
+     "nowhere",
+     "Europe"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The Haudenosaunee formed a",
+    "c": [
+     "colony",
+     "kingdom ruled by Spain",
+     "confederacy"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The Columbian Exchange moved goods",
+    "c": [
+     "only to Europe",
+     "only to the Americas",
+     "both ways"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w1s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "D2.His.1.6-8",
+   "D2.Geo.7.6-8"
+  ],
+  "title": "The thirteen colonies",
+  "blurb": "Three regions, three economies.",
+  "intro": "Why did New England, the Middle Colonies and the South develop so differently?",
+  "points": [
+   "New England: rocky soil, fishing, shipbuilding, town meetings",
+   "Middle: fertile farms, trade, religious variety",
+   "Southern: plantations, cash crops, enslaved labour",
+   "Geography and climate shaped each region"
+  ],
+  "examples": [
+   "Jamestown, Virginia, 1607: first lasting English colony.",
+   "Plymouth, 1620: Pilgrims and the Mayflower Compact.",
+   "South Carolina rice and indigo relied on enslaved Africans' skill and labour."
+  ],
+  "practice": "Build a regions chart: geography, economy, government, labour.",
+  "wrap": "Land and climate shaped the colonies.",
+  "homework": "Write how South Carolina's Lowcountry geography shaped its colonial economy.",
+  "glossary": {
+   "cash crop": "a crop grown to sell",
+   "plantation": "a large farm worked by many labourers",
+   "Mayflower Compact": "an early agreement for self-government"
+  },
+  "whys": [
+   "Regional differences lead to later conflict.",
+   "It's the start of every US history course."
+  ],
+  "misconception": "If you said New Englanders didn't want money, check the soil and climate.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why did New England, the Middle Colonies and the South develop so differently?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The thirteen colonies",
+     "lines": [
+      "New England: rocky soil, fishing, shipbuilding, town meetings",
+      "Middle: fertile farms, trade, religious variety",
+      "Southern: plantations, cash crops, enslaved labour",
+      "Geography and climate shaped each region"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Jamestown, Virginia, 1607: first lasting English colony.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why did plantations grow in the South but not New England?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The South's warm climate and long growing season suited cash crops.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said New Englanders didn't want money, check the soil and climate.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Land and climate shaped the colonies.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Jamestown was founded in",
+    "c": [
+     "1776",
+     "1492",
+     "1607"
+    ],
+    "a": 2
+   },
+   {
+    "q": "New England's economy relied on",
+    "c": [
+     "fishing and shipbuilding",
+     "rice plantations",
+     "cotton"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Mayflower Compact showed",
+    "c": [
+     "self-government",
+     "royal control",
+     "a trade law"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w1s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "D2.Civ.14.6-8",
+   "D2.His.14.6-8"
+  ],
+  "title": "Colonial self-government and slavery",
+  "blurb": "Freedom for some, bondage for others.",
+  "intro": "Colonists elected assemblies. Who was left out?",
+  "points": [
+   "Colonial assemblies like the Virginia House of Burgesses (1619)",
+   "Town meetings in New England",
+   "Voting was limited to white male property owners",
+   "Slavery grew through all colonies, especially the South"
+  ],
+  "examples": [
+   "1619: first elected assembly and first recorded enslaved Africans in Virginia.",
+   "Women, enslaved people and Native Americans could not vote.",
+   "The Stono Rebellion in South Carolina, 1739."
+  ],
+  "practice": "Analyze who could participate in colonial government.",
+  "wrap": "Self-government, but not for everyone.",
+  "homework": "Research one act of resistance by enslaved people.",
+  "glossary": {
+   "House of Burgesses": "Virginia's elected assembly",
+   "town meeting": "local direct democracy",
+   "enslaved": "held in slavery against one's will"
+  },
+  "whys": [
+   "Both traditions shaped the nation.",
+   "It sets up later struggles for rights."
+  ],
+  "misconception": "If you said all colonists could vote, voting was tied to sex, race and property.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Colonists elected assemblies. Who was left out?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Colonial self-government and slavery",
+     "lines": [
+      "Colonial assemblies like the Virginia House of Burgesses (1619)",
+      "Town meetings in New England",
+      "Voting was limited to white male property owners",
+      "Slavery grew through all colonies, especially the South"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1619: first elected assembly and first recorded enslaved Africans in Virginia.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name a group excluded from colonial voting.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Women (or enslaved people, Native Americans, men without property).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said all colonists could vote, voting was tied to sex, race and property.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Self-government, but not for everyone.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The House of Burgesses was in",
+    "c": [
+     "Virginia",
+     "Massachusetts",
+     "New York"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Colonial voters were mostly",
+    "c": [
+     "everyone over 18",
+     "women",
+     "white male property owners"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The Stono Rebellion happened in",
+    "c": [
+     "Ohio",
+     "South Carolina",
+     "Maine"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w2s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "D2.His.14.6-8"
+  ],
+  "title": "After the French and Indian War",
+  "blurb": "Debt, taxes and tension.",
+  "intro": "Britain won a war but went deep into debt. Who should pay?",
+  "points": [
+   "French and Indian War (1754-1763) left Britain in debt",
+   "Proclamation of 1763 limited western settlement",
+   "New taxes: Sugar Act, Stamp Act, Townshend Acts",
+   "'No taxation without representation'"
+  ],
+  "examples": [
+   "Stamp Act 1765 taxed printed paper.",
+   "Colonists boycotted British goods.",
+   "Stamp Act repealed in 1766."
+  ],
+  "practice": "Cause-and-effect chain from the war to the boycotts.",
+  "wrap": "War debt, new taxes, colonial anger.",
+  "homework": "Explain 'no taxation without representation' in your own words.",
+  "glossary": {
+   "boycott": "refusing to buy as protest",
+   "repeal": "cancel a law",
+   "Parliament": "Britain's lawmaking body"
+  },
+  "whys": [
+   "It begins the road to revolution.",
+   "Cause and effect in action."
+  ],
+  "misconception": "If you said to punish them, the first reason was debt.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Britain won a war but went deep into debt. Who should pay?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "After the French and Indian War",
+     "lines": [
+      "French and Indian War (1754-1763) left Britain in debt",
+      "Proclamation of 1763 limited western settlement",
+      "New taxes: Sugar Act, Stamp Act, Townshend Acts",
+      "'No taxation without representation'"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Stamp Act 1765 taxed printed paper.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why did Britain tax the colonies after 1763?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: To pay its war debt and the cost of protecting the colonies.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said to punish them, the first reason was debt.",
+    "mood": "thinking"
+   },
+   {
+    "say": "War debt, new taxes, colonial anger.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Stamp Act taxed",
+    "c": [
+     "tea only",
+     "land",
+     "printed paper"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Colonists protested by",
+    "c": [
+     "boycotting goods",
+     "joining Parliament",
+     "moving to France"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Proclamation of 1763 limited",
+    "c": [
+     "trade with Africa",
+     "western settlement",
+     "voting"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w2s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "D2.His.14.6-8",
+   "D2.His.16.6-8"
+  ],
+  "title": "Toward revolution",
+  "blurb": "From protest to war.",
+  "intro": "How did protests turn into shooting?",
+  "points": [
+   "Boston Massacre, 1770",
+   "Boston Tea Party, 1773",
+   "Intolerable Acts punished Massachusetts, 1774",
+   "Lexington and Concord, April 1775: fighting begins"
+  ],
+  "examples": [
+   "Five colonists killed in the Boston Massacre.",
+   "Tea dumped into Boston Harbor.",
+   "First Continental Congress met in 1774."
+  ],
+  "practice": "Build a timeline 1763-1775 and mark escalation points.",
+  "wrap": "Each step raised the stakes.",
+  "homework": "Pick one event and write it from a British and a colonial view.",
+  "glossary": {
+   "Intolerable Acts": "British laws punishing Boston",
+   "Continental Congress": "meeting of colonial delegates",
+   "militia": "citizen soldiers"
+  },
+  "whys": [
+   "Escalation explains how wars start.",
+   "It practises perspective and causation."
+  ],
+  "misconception": "If you said Lexington, that was 1775.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How did protests turn into shooting?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Toward revolution",
+     "lines": [
+      "Boston Massacre, 1770",
+      "Boston Tea Party, 1773",
+      "Intolerable Acts punished Massachusetts, 1774",
+      "Lexington and Concord, April 1775: fighting begins"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Five colonists killed in the Boston Massacre.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which came first: the Tea Party or Lexington and Concord?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The Boston Tea Party (1773).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said Lexington, that was 1775.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each step raised the stakes.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Boston Tea Party was in",
+    "c": [
+     "1776",
+     "1781",
+     "1773"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The first battles were at",
+    "c": [
+     "Yorktown",
+     "Gettysburg",
+     "Lexington and Concord"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The Intolerable Acts targeted",
+    "c": [
+     "Massachusetts",
+     "Georgia",
+     "Virginia"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w2s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "D2.Civ.8.6-8",
+   "D2.His.10.6-8"
+  ],
+  "title": "The Declaration of Independence",
+  "blurb": "Ideas that broke an empire.",
+  "intro": "'All men are created equal.' What did that mean in 1776, and to whom?",
+  "points": [
+   "Adopted July 4, 1776; written mainly by Thomas Jefferson",
+   "Natural rights: life, liberty, pursuit of happiness",
+   "Government gets power from the consent of the governed",
+   "A list of grievances against King George III"
+  ],
+  "examples": [
+   "Influenced by John Locke.",
+   "Grievance: taxes without consent.",
+   "Its ideals were later used by abolitionists and women's rights activists."
+  ],
+  "practice": "Close-read the preamble and sort grievances by type.",
+  "wrap": "Rights come first; government serves the people.",
+  "homework": "Explain one Declaration idea that matters today.",
+  "glossary": {
+   "natural rights": "rights people have by being human",
+   "consent of the governed": "government's power comes from the people",
+   "grievance": "a complaint"
+  },
+  "whys": [
+   "It's the founding statement of US ideals.",
+   "It's tested in history and civics."
+  ],
+  "misconception": "If you said the king or God alone, the Declaration says from the people.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'All men are created equal.' What did that mean in 1776, and to whom?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Declaration of Independence",
+     "lines": [
+      "Adopted July 4, 1776; written mainly by Thomas Jefferson",
+      "Natural rights: life, liberty, pursuit of happiness",
+      "Government gets power from the consent of the governed",
+      "A list of grievances against King George III"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Influenced by John Locke.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. According to the Declaration, where does government's power come from?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The consent of the governed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the king or God alone, the Declaration says from the people.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rights come first; government serves the people.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The main author was",
+    "c": [
+     "George Washington",
+     "Abraham Lincoln",
+     "Thomas Jefferson"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Adopted on",
+    "c": [
+     "July 4, 1776",
+     "July 4, 1787",
+     "January 1, 1800"
+    ],
+    "a": 0
+   },
+   {
+    "q": "It listed complaints against",
+    "c": [
+     "Congress",
+     "King George III",
+     "France"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w3s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "D2.His.1.6-8",
+   "D2.His.14.6-8"
+  ],
+  "title": "Winning independence",
+  "blurb": "How the underdog won.",
+  "intro": "How did a new nation beat the strongest empire on Earth?",
+  "points": [
+   "Washington kept the Continental Army together",
+   "Saratoga (1777) brought France in as an ally",
+   "Help from Spain and the Netherlands",
+   "Victory at Yorktown (1781); Treaty of Paris (1783)"
+  ],
+  "examples": [
+   "Valley Forge winter 1777-1778.",
+   "French navy trapped the British at Yorktown.",
+   "Thousands of Black soldiers fought, many for promised freedom."
+  ],
+  "practice": "Map major battles and explain why each mattered.",
+  "wrap": "Allies, persistence and home-field advantage.",
+  "homework": "Research one person who served in the Revolution.",
+  "glossary": {
+   "ally": "a partner in war",
+   "Treaty of Paris": "1783 treaty ending the war",
+   "Continental Army": "the colonies' army"
+  },
+  "whys": [
+   "Independence created the nation.",
+   "Turning points help explain outcomes."
+  ],
+  "misconception": "If you said it ended the war, the war ended at Yorktown years later.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How did a new nation beat the strongest empire on Earth?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Winning independence",
+     "lines": [
+      "Washington kept the Continental Army together",
+      "Saratoga (1777) brought France in as an ally",
+      "Help from Spain and the Netherlands",
+      "Victory at Yorktown (1781); Treaty of Paris (1783)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Valley Forge winter 1777-1778.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why was Saratoga important?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It convinced France to ally with the Americans.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it ended the war, the war ended at Yorktown years later.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Allies, persistence and home-field advantage.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The war ended with the",
+    "c": [
+     "Constitution",
+     "Treaty of Paris",
+     "Declaration"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The last major battle was",
+    "c": [
+     "Bunker Hill",
+     "Yorktown",
+     "Saratoga"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A key ally was",
+    "c": [
+     "France",
+     "Britain",
+     "Russia"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w3s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "D2.Civ.4.6-8"
+  ],
+  "title": "The Articles of Confederation",
+  "blurb": "Too weak to work.",
+  "intro": "The first US government couldn't tax or keep an army. What could go wrong?",
+  "points": [
+   "Ratified 1781: a 'league of friendship' among states",
+   "Congress could not tax, regulate trade or enforce laws",
+   "No executive or national courts",
+   "Shays' Rebellion (1786) showed the weakness"
+  ],
+  "examples": [
+   "Congress begged states for money.",
+   "States printed their own money.",
+   "Northwest Ordinance (1787) was a success: rules for new states."
+  ],
+  "practice": "List weaknesses and match each to a problem it caused.",
+  "wrap": "Strong states, weak center.",
+  "homework": "Explain why Shays' Rebellion scared leaders.",
+  "glossary": {
+   "Articles of Confederation": "first US plan of government",
+   "Shays' Rebellion": "farmers' uprising in Massachusetts",
+   "ordinance": "a law"
+  },
+  "whys": [
+   "Its failures shaped the Constitution.",
+   "It shows why balance matters."
+  ],
+  "misconception": "If you said declare war, it could do that; it couldn't tax.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The first US government couldn't tax or keep an army. What could go wrong?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Articles of Confederation",
+     "lines": [
+      "Ratified 1781: a 'league of friendship' among states",
+      "Congress could not tax, regulate trade or enforce laws",
+      "No executive or national courts",
+      "Shays' Rebellion (1786) showed the weakness"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Congress begged states for money.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one power Congress lacked under the Articles.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The power to tax (or to regulate trade, or enforce laws).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said declare war, it could do that; it couldn't tax.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Strong states, weak center.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Under the Articles, Congress could not",
+    "c": [
+     "declare war",
+     "tax",
+     "make treaties"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Shays' Rebellion showed the government was",
+    "c": [
+     "perfect",
+     "weak",
+     "too strong"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A success under the Articles was the",
+    "c": [
+     "Bill of Rights",
+     "Northwest Ordinance",
+     "Stamp Act"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w3s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "D2.Civ.3.6-8",
+   "D2.His.4.6-8"
+  ],
+  "title": "The Constitutional Convention",
+  "blurb": "Compromise in Philadelphia.",
+  "intro": "Big states and small states wanted different things. How did they agree?",
+  "points": [
+   "1787 convention in Philadelphia",
+   "Great Compromise: House by population, Senate equal",
+   "Three-Fifths Compromise counted enslaved people as 3/5 for representation",
+   "Federalists vs Anti-Federalists debated ratification"
+  ],
+  "examples": [
+   "Virginia Plan vs New Jersey Plan.",
+   "The Federalist Papers argued for ratification.",
+   "Anti-Federalists demanded a bill of rights."
+  ],
+  "practice": "Role-play convention delegates and reach a compromise.",
+  "wrap": "Compromise built the Constitution, including painful ones.",
+  "homework": "Explain why the Three-Fifths Compromise matters to US history.",
+  "glossary": {
+   "Great Compromise": "two-house Congress plan",
+   "ratify": "formally approve",
+   "Federalist": "supporter of the Constitution"
+  },
+  "whys": [
+   "Compromise is how the system was built.",
+   "It explains the structure of Congress."
+  ],
+  "misconception": "If you said both depend on population, the Senate is equal per state.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Big states and small states wanted different things. How did they agree?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Constitutional Convention",
+     "lines": [
+      "1787 convention in Philadelphia",
+      "Great Compromise: House by population, Senate equal",
+      "Three-Fifths Compromise counted enslaved people as 3/5 for representation",
+      "Federalists vs Anti-Federalists debated ratification"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Virginia Plan vs New Jersey Plan.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How is the Senate different from the House in representation?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Each state gets two senators; House seats depend on population.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said both depend on population, the Senate is equal per state.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Compromise built the Constitution, including painful ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Great Compromise created",
+    "c": [
+     "the courts",
+     "a two-house Congress",
+     "the presidency"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Anti-Federalists wanted",
+    "c": [
+     "a bill of rights",
+     "a king",
+     "no states"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The convention met in",
+    "c": [
+     "Washington, D.C.",
+     "Philadelphia",
+     "Boston"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w4s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "D2.Civ.8.6-8"
+  ],
+  "title": "Principles of the Constitution",
+  "blurb": "The big ideas.",
+  "intro": "Six ideas hold the whole Constitution together.",
+  "points": [
+   "Popular sovereignty: people hold power",
+   "Limited government and rule of law",
+   "Separation of powers and checks and balances",
+   "Federalism and individual rights"
+  ],
+  "examples": [
+   "'We the People' in the Preamble.",
+   "No one is above the law.",
+   "Power divided among branches and levels."
+  ],
+  "practice": "Match Constitution clauses to principles.",
+  "wrap": "People rule, power is limited and divided.",
+  "homework": "Find one principle at work in a news story.",
+  "glossary": {
+   "popular sovereignty": "people hold the power",
+   "rule of law": "everyone must follow the law",
+   "limited government": "government has only the powers given to it"
+  },
+  "whys": [
+   "These ideas explain how government works.",
+   "Civics tests focus on them."
+  ],
+  "misconception": "If you said federalism, that's about national and state power.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Six ideas hold the whole Constitution together.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Principles of the Constitution",
+     "lines": [
+      "Popular sovereignty: people hold power",
+      "Limited government and rule of law",
+      "Separation of powers and checks and balances",
+      "Federalism and individual rights"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'We the People' in the Preamble.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which principle is 'We the People'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Popular sovereignty.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said federalism, that's about national and state power.",
+    "mood": "thinking"
+   },
+   {
+    "say": "People rule, power is limited and divided.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Rule of law means",
+    "c": [
+     "no one is above the law",
+     "the president makes all laws",
+     "laws are optional"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Power shared between national and state governments is",
+    "c": [
+     "federalism",
+     "judicial review",
+     "popular sovereignty"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Limited government means",
+    "c": [
+     "unlimited power",
+     "government has only given powers",
+     "no government"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w4s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "D2.Civ.1.6-8",
+   "D2.Civ.5.9-12"
+  ],
+  "title": "The three branches",
+  "blurb": "Make, carry out, interpret.",
+  "intro": "Who does what in the federal government?",
+  "points": [
+   "Legislative (Article I): Congress makes laws",
+   "Executive (Article II): the president enforces laws",
+   "Judicial (Article III): courts interpret laws",
+   "Each branch has its own powers"
+  ],
+  "examples": [
+   "Congress: 100 senators, 435 representatives.",
+   "President: commander in chief, signs treaties.",
+   "Supreme Court: nine justices."
+  ],
+  "practice": "Sort twenty powers into branches.",
+  "wrap": "Congress makes, president enforces, courts interpret.",
+  "homework": "Name your two senators and your representative.",
+  "glossary": {
+   "Congress": "the Senate and House of Representatives",
+   "executive": "branch that carries out laws",
+   "judicial": "branch that interprets laws"
+  },
+  "whys": [
+   "You'll vote for people in two of the branches.",
+   "It's core civics."
+  ],
+  "misconception": "If you said the president, the president commands the military but Congress declares war.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who does what in the federal government?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The three branches",
+     "lines": [
+      "Legislative (Article I): Congress makes laws",
+      "Executive (Article II): the president enforces laws",
+      "Judicial (Article III): courts interpret laws",
+      "Each branch has its own powers"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Congress: 100 senators, 435 representatives.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which branch declares war?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Legislative (Congress).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the president, the president commands the military but Congress declares war.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Congress makes, president enforces, courts interpret.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Supreme Court has how many justices?",
+    "c": [
+     "100",
+     "9",
+     "12"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Laws are made by",
+    "c": [
+     "Congress",
+     "the president",
+     "the courts"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Article II describes",
+    "c": [
+     "the legislature",
+     "the courts",
+     "the executive"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w4s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "D2.Civ.5.9-12"
+  ],
+  "title": "Checks and balances",
+  "blurb": "No branch too powerful.",
+  "intro": "Congress passes a law. Can anyone stop it?",
+  "points": [
+   "The president can veto bills",
+   "Congress can override a veto with two-thirds in each house",
+   "Courts can strike down laws (judicial review)",
+   "Senate confirms judges and appointees; Congress can impeach"
+  ],
+  "examples": [
+   "Marbury v. Madison (1803) established judicial review.",
+   "Senate confirmation of Supreme Court justices.",
+   "Impeachment by the House, trial in the Senate."
+  ],
+  "practice": "Map checks between all three branches on a diagram.",
+  "wrap": "Each branch can check the others.",
+  "homework": "Find a recent example of one branch checking another.",
+  "glossary": {
+   "veto": "the president rejecting a bill",
+   "judicial review": "courts deciding if laws are constitutional",
+   "impeachment": "charging an official with wrongdoing"
+  },
+  "whys": [
+   "Checks protect against abuse of power.",
+   "It's tested on every civics exam."
+  ],
+  "misconception": "If you said a simple majority, overriding needs two-thirds in each house.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Congress passes a law. Can anyone stop it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Checks and balances",
+     "lines": [
+      "The president can veto bills",
+      "Congress can override a veto with two-thirds in each house",
+      "Courts can strike down laws (judicial review)",
+      "Senate confirms judges and appointees; Congress can impeach"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Marbury v. Madison (1803) established judicial review.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How can Congress override a veto?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: With a two-thirds vote in both the House and Senate.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a simple majority, overriding needs two-thirds in each house.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each branch can check the others.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Judicial review came from",
+    "c": [
+     "Marbury v. Madison",
+     "the Declaration",
+     "the Articles"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Federal judges are confirmed by the",
+    "c": [
+     "president",
+     "Senate",
+     "House"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The House can",
+    "c": [
+     "impeach",
+     "veto",
+     "appoint judges"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w5s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "D2.Civ.10.6-8"
+  ],
+  "title": "The Bill of Rights",
+  "blurb": "The first ten amendments.",
+  "intro": "What rights do you have that the government can't take away?",
+  "points": [
+   "Ratified 1791 to protect individual rights",
+   "1st: speech, religion, press, assembly, petition",
+   "4th-8th: rights of the accused",
+   "9th and 10th: other rights and powers kept by people and states"
+  ],
+  "examples": [
+   "1st: you can criticize the government.",
+   "4th: protection from unreasonable searches.",
+   "5th: right to remain silent."
+  ],
+  "practice": "Match scenarios to amendments.",
+  "wrap": "Rights limit government.",
+  "homework": "Write which Bill of Rights freedom matters most to you and why.",
+  "glossary": {
+   "amendment": "a change to the Constitution",
+   "due process": "fair legal procedures",
+   "Bill of Rights": "first ten amendments"
+  },
+  "whys": [
+   "Knowing your rights protects you.",
+   "It's central to civics."
+  ],
+  "misconception": "If you said the Second, that's about bearing arms.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What rights do you have that the government can't take away?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Bill of Rights",
+     "lines": [
+      "Ratified 1791 to protect individual rights",
+      "1st: speech, religion, press, assembly, petition",
+      "4th-8th: rights of the accused",
+      "9th and 10th: other rights and powers kept by people and states"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1st: you can criticize the government.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which amendment protects freedom of religion?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The First Amendment.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the Second, that's about bearing arms.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rights limit government.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Bill of Rights was ratified in",
+    "c": [
+     "1776",
+     "1865",
+     "1791"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Protection from unreasonable searches is in the",
+    "c": [
+     "1st Amendment",
+     "10th Amendment",
+     "4th Amendment"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The 10th Amendment reserves powers to",
+    "c": [
+     "the president",
+     "Congress only",
+     "states and people"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w5s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "D2.Civ.10.9-12"
+  ],
+  "title": "Later amendments",
+  "blurb": "Expanding rights.",
+  "intro": "Who could vote in 1790? Who can vote now? What changed it?",
+  "points": [
+   "13th (1865): abolished slavery",
+   "14th (1868): citizenship and equal protection",
+   "15th (1870): voting regardless of race",
+   "19th (1920) women's suffrage; 26th (1971) voting age 18"
+  ],
+  "examples": [
+   "14th Amendment used in Brown v. Board (1954).",
+   "Voting Rights Act of 1965 enforced the 15th.",
+   "The 26th came during the Vietnam War."
+  ],
+  "practice": "Build a timeline of voting rights amendments.",
+  "wrap": "Amendments widened who is included.",
+  "homework": "Interview someone about when they first voted.",
+  "glossary": {
+   "suffrage": "the right to vote",
+   "equal protection": "laws must treat people equally",
+   "ratification": "formal approval"
+  },
+  "whys": [
+   "The Constitution changes over time.",
+   "It shows how rights expanded."
+  ],
+  "misconception": "If you said the 19th, that gave women the vote.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who could vote in 1790? Who can vote now? What changed it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Later amendments",
+     "lines": [
+      "13th (1865): abolished slavery",
+      "14th (1868): citizenship and equal protection",
+      "15th (1870): voting regardless of race",
+      "19th (1920) women's suffrage; 26th (1971) voting age 18"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 14th Amendment used in Brown v. Board (1954).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which amendment lowered the voting age to 18?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The 26th.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the 19th, that gave women the vote.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Amendments widened who is included.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Women's suffrage was the",
+    "c": [
+     "13th Amendment",
+     "26th Amendment",
+     "19th Amendment"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Equal protection is in the",
+    "c": [
+     "1st Amendment",
+     "2nd Amendment",
+     "14th Amendment"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The 15th Amendment addressed",
+    "c": [
+     "taxes",
+     "prohibition",
+     "voting regardless of race"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w5s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "D2.Civ.2.9-12",
+   "D2.Civ.10.9-12"
+  ],
+  "title": "Citizens' rights and responsibilities",
+  "blurb": "Duties that keep democracy working.",
+  "intro": "What does a citizen owe the country, and what does the country owe a citizen?",
+  "points": [
+   "Duties: obey laws, pay taxes, serve on juries",
+   "Responsibilities: vote, stay informed, take part",
+   "Becoming a citizen: birth or naturalization",
+   "Civic participation keeps rights strong"
+  ],
+  "examples": [
+   "Jury duty is required when called.",
+   "Voting is a right and a responsibility.",
+   "Naturalized citizens take an oath."
+  ],
+  "practice": "Sort actions into duties and responsibilities; plan one civic action.",
+  "wrap": "Rights need active citizens.",
+  "homework": "Find out how to register to vote in your state.",
+  "glossary": {
+   "naturalization": "becoming a citizen",
+   "jury duty": "serving on a jury",
+   "civic": "relating to citizens"
+  },
+  "whys": [
+   "Democracy depends on participation.",
+   "It prepares you for adult citizenship."
+  ],
+  "misconception": "If you said a legal duty, US law doesn't require voting, though it's important.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What does a citizen owe the country, and what does the country owe a citizen?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Citizens' rights and responsibilities",
+     "lines": [
+      "Duties: obey laws, pay taxes, serve on juries",
+      "Responsibilities: vote, stay informed, take part",
+      "Becoming a citizen: birth or naturalization",
+      "Civic participation keeps rights strong"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Jury duty is required when called.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is voting a legal duty or a responsibility in the US?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A responsibility (it is not required by law).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a legal duty, US law doesn't require voting, though it's important.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rights need active citizens.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A legal duty of citizens is",
+    "c": [
+     "joining a party",
+     "attending rallies",
+     "serving on a jury when called"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Becoming a citizen through a legal process is",
+    "c": [
+     "ratification",
+     "impeachment",
+     "naturalization"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Staying informed is a",
+    "c": [
+     "tax",
+     "responsibility",
+     "law"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w6s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "D2.Civ.3.9-12",
+   "D2.Civ.4.9-12"
+  ],
+  "title": "How a bill becomes law",
+  "blurb": "From idea to law.",
+  "intro": "A student has an idea for a law. What path does it take?",
+  "points": [
+   "A member of Congress introduces a bill",
+   "Committees study and change it",
+   "Both houses must pass the same version",
+   "The president signs or vetoes; Congress can override"
+  ],
+  "examples": [
+   "Bill introduced in the House, sent to committee.",
+   "Conference committee settles differences.",
+   "Pocket veto when Congress adjourns."
+  ],
+  "practice": "Simulate a bill moving through a mock Congress.",
+  "wrap": "Introduce, committee, both houses, president.",
+  "homework": "Track a real bill on congress.gov and note its stage.",
+  "glossary": {
+   "bill": "a proposed law",
+   "committee": "a small group that studies bills",
+   "override": "overrule a veto"
+  },
+  "whys": [
+   "It's how policy actually changes.",
+   "A standard civics test question."
+  ],
+  "misconception": "If you said it becomes law immediately, the president acts first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A student has an idea for a law. What path does it take?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "How a bill becomes law",
+     "lines": [
+      "A member of Congress introduces a bill",
+      "Committees study and change it",
+      "Both houses must pass the same version",
+      "The president signs or vetoes; Congress can override"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Bill introduced in the House, sent to committee.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. After both houses pass a bill, what happens next?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It goes to the president to sign or veto.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it becomes law immediately, the president acts first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Introduce, committee, both houses, president.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bills are studied first in",
+    "c": [
+     "committees",
+     "the Supreme Court",
+     "state legislatures"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Both houses must pass",
+    "c": [
+     "only a summary",
+     "the same version",
+     "any version"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The president can",
+    "c": [
+     "rewrite",
+     "ignore with no result",
+     "sign or veto"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w6s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "D2.Civ.12.9-12"
+  ],
+  "title": "Elections and political parties",
+  "blurb": "How leaders are chosen.",
+  "intro": "How does a president actually get elected?",
+  "points": [
+   "Primaries choose party candidates",
+   "Political parties organize ideas and candidates",
+   "The Electoral College elects the president",
+   "House every 2 years; Senate 6; president 4"
+  ],
+  "examples": [
+   "270 electoral votes to win.",
+   "Electors per state = House seats + 2 senators.",
+   "Midterm elections in between presidential ones."
+  ],
+  "practice": "Calculate electoral votes for sample states and map a mock election.",
+  "wrap": "Primaries, general, Electoral College.",
+  "homework": "Find your state's number of electoral votes.",
+  "glossary": {
+   "Electoral College": "the system that elects the president",
+   "primary": "election to choose a party's candidate",
+   "midterm": "election halfway through a president's term"
+  },
+  "whys": [
+   "Knowing the system makes your vote count.",
+   "It's core civics."
+  ],
+  "misconception": "If you said 538, that's the total; a majority is 270.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How does a president actually get elected?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Elections and political parties",
+     "lines": [
+      "Primaries choose party candidates",
+      "Political parties organize ideas and candidates",
+      "The Electoral College elects the president",
+      "House every 2 years; Senate 6; president 4"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 270 electoral votes to win.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many electoral votes are needed to win?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 270.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 538, that's the total; a majority is 270.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Primaries, general, Electoral College.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Senators serve",
+    "c": [
+     "2 years",
+     "4 years",
+     "6 years"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Representatives serve",
+    "c": [
+     "2 years",
+     "6 years",
+     "life"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A state's electors equal its House seats plus",
+    "c": [
+     "10",
+     "2",
+     "1"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w6s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "D2.Civ.4.9-12",
+   "D2.Civ.6.9-12"
+  ],
+  "title": "Federalism in practice",
+  "blurb": "Who does what: nation or state.",
+  "intro": "Why can driving ages and school rules differ by state?",
+  "points": [
+   "Delegated powers belong to the national government",
+   "Reserved powers belong to states",
+   "Concurrent powers are shared",
+   "The Supremacy Clause: federal law wins in conflicts"
+  ],
+  "examples": [
+   "Federal: print money, declare war.",
+   "State: run schools, issue licences.",
+   "Shared: tax, build roads."
+  ],
+  "practice": "Sort powers into a federalism Venn diagram.",
+  "wrap": "Some national, some state, some both.",
+  "homework": "List three state laws that differ from a neighbouring state.",
+  "glossary": {
+   "delegated powers": "powers given to the national government",
+   "reserved powers": "powers kept by states",
+   "concurrent powers": "powers shared"
+  },
+  "whys": [
+   "Federalism explains why states differ.",
+   "It ties to the 10th Amendment."
+  ],
+  "misconception": "If you said delegated, education is mainly run by states.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why can driving ages and school rules differ by state?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Federalism in practice",
+     "lines": [
+      "Delegated powers belong to the national government",
+      "Reserved powers belong to states",
+      "Concurrent powers are shared",
+      "The Supremacy Clause: federal law wins in conflicts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Federal: print money, declare war.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is running public schools a delegated, reserved or concurrent power?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Reserved (state).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said delegated, education is mainly run by states.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Some national, some state, some both.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Printing money is",
+    "c": [
+     "reserved",
+     "concurrent",
+     "delegated"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Collecting taxes is",
+    "c": [
+     "concurrent",
+     "only state",
+     "only national"
+    ],
+    "a": 0
+   },
+   {
+    "q": "In a conflict, federal law wins because of the",
+    "c": [
+     "Bill of Rights",
+     "Articles",
+     "Supremacy Clause"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w7s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "D2.His.1.6-8",
+   "D2.Geo.6.6-8"
+  ],
+  "title": "Expansion westward",
+  "blurb": "Land, promise and cost.",
+  "intro": "The US doubled in size in 1803. How, and at whose expense?",
+  "points": [
+   "Louisiana Purchase (1803) doubled the country",
+   "Manifest Destiny drove expansion to the Pacific",
+   "Indian Removal Act (1830) and the Trail of Tears",
+   "Mexican-American War (1846-1848) added the Southwest"
+  ],
+  "examples": [
+   "Lewis and Clark explored with help from Sacagawea.",
+   "Cherokee forced from Georgia.",
+   "Gold Rush 1849 brought thousands to California."
+  ],
+  "practice": "Map territorial growth and note who lived on each land first.",
+  "wrap": "Growth for some, loss for others.",
+  "homework": "Research the Native nation removed from your region.",
+  "glossary": {
+   "Manifest Destiny": "belief the US should expand across the continent",
+   "Louisiana Purchase": "1803 land purchase from France",
+   "Indian Removal Act": "1830 law forcing Native nations west"
+  },
+  "whys": [
+   "Expansion shaped the map and conflicts.",
+   "Perspective matters for this period."
+  ],
+  "misconception": "If you said Spain, Spain had given it back to France before 1803.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The US doubled in size in 1803. How, and at whose expense?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Expansion westward",
+     "lines": [
+      "Louisiana Purchase (1803) doubled the country",
+      "Manifest Destiny drove expansion to the Pacific",
+      "Indian Removal Act (1830) and the Trail of Tears",
+      "Mexican-American War (1846-1848) added the Southwest"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Lewis and Clark explored with help from Sacagawea.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. From whom did the US buy the Louisiana Territory?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: France.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said Spain, Spain had given it back to France before 1803.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Growth for some, loss for others.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Trail of Tears forced the removal of",
+    "c": [
+     "the Spanish",
+     "the Cherokee",
+     "the British"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The Mexican-American War added",
+    "c": [
+     "Florida",
+     "Alaska",
+     "the Southwest"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Manifest Destiny was a belief in",
+    "c": [
+     "monarchy",
+     "expansion",
+     "isolation"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w7s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "D2.His.3.6-8",
+   "D2.Civ.14.6-8"
+  ],
+  "title": "Reform movements",
+  "blurb": "Changing society from within.",
+  "intro": "In the 1830s-1850s, people organized to change slavery, women's rights and schools.",
+  "points": [
+   "Abolitionism: ending slavery (Frederick Douglass, Harriet Tubman)",
+   "Women's rights: Seneca Falls Convention (1848)",
+   "Education reform: public schools (Horace Mann)",
+   "Reformers used speeches, newspapers and petitions"
+  ],
+  "examples": [
+   "Douglass's newspaper The North Star.",
+   "Declaration of Sentiments echoed the Declaration of Independence.",
+   "Underground Railroad helped people escape slavery."
+  ],
+  "practice": "Profile a reformer and their methods.",
+  "wrap": "Ordinary people pushed for change.",
+  "homework": "Compare a 1840s reform method with a modern one.",
+  "glossary": {
+   "abolitionist": "a person working to end slavery",
+   "Seneca Falls Convention": "1848 women's rights meeting",
+   "Underground Railroad": "network helping enslaved people escape"
+  },
+  "whys": [
+   "Reform shows civic action works.",
+   "It connects to amendments later."
+  ],
+  "misconception": "If you said the 19th Amendment, that came in 1920.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "In the 1830s-1850s, people organized to change slavery, women's rights and schools.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reform movements",
+     "lines": [
+      "Abolitionism: ending slavery (Frederick Douglass, Harriet Tubman)",
+      "Women's rights: Seneca Falls Convention (1848)",
+      "Education reform: public schools (Horace Mann)",
+      "Reformers used speeches, newspapers and petitions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Douglass's newspaper The North Star.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which 1848 event launched the women's rights movement?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The Seneca Falls Convention.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the 19th Amendment, that came in 1920.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ordinary people pushed for change.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Frederick Douglass was an",
+    "c": [
+     "abolitionist",
+     "explorer",
+     "president"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Harriet Tubman is known for",
+    "c": [
+     "the Underground Railroad",
+     "the Louisiana Purchase",
+     "the Bill of Rights"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Horace Mann worked for",
+    "c": [
+     "a monarchy",
+     "public education",
+     "westward war"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w7s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "D2.His.14.6-8"
+  ],
+  "title": "Sectional conflict",
+  "blurb": "A nation dividing.",
+  "intro": "Every new state raised one question: slave or free?",
+  "points": [
+   "Missouri Compromise (1820) drew a line",
+   "Compromise of 1850 included a harsh Fugitive Slave Act",
+   "Kansas-Nebraska Act (1854) led to violence",
+   "Dred Scott decision (1857) and Lincoln's election (1860)"
+  ],
+  "examples": [
+   "'Bleeding Kansas' fighting.",
+   "Dred Scott: Court said Black Americans weren't citizens.",
+   "South Carolina seceded first, December 1860."
+  ],
+  "practice": "Timeline 1820-1861 with rising tension marked.",
+  "wrap": "Each compromise bought time, then failed.",
+  "homework": "Explain why South Carolina seceded first.",
+  "glossary": {
+   "sectionalism": "loyalty to a region over the nation",
+   "secede": "formally leave",
+   "popular sovereignty (1850s)": "letting settlers vote on slavery"
+  },
+  "whys": [
+   "It explains the Civil War's causes.",
+   "Causation practice."
+  ],
+  "misconception": "If you said where to build railroads, the main issue was slavery.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every new state raised one question: slave or free?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sectional conflict",
+     "lines": [
+      "Missouri Compromise (1820) drew a line",
+      "Compromise of 1850 included a harsh Fugitive Slave Act",
+      "Kansas-Nebraska Act (1854) led to violence",
+      "Dred Scott decision (1857) and Lincoln's election (1860)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Bleeding Kansas' fighting.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What did the Kansas-Nebraska Act let settlers decide?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Whether their territory would allow slavery.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said where to build railroads, the main issue was slavery.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each compromise bought time, then failed.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The first state to secede was",
+    "c": [
+     "Virginia",
+     "Texas",
+     "South Carolina"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The Dred Scott decision was in",
+    "c": [
+     "1776",
+     "1865",
+     "1857"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Bleeding Kansas was violence over",
+    "c": [
+     "taxes",
+     "religion",
+     "slavery"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w8s1",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "D2.His.14.6-8",
+   "D2.His.1.6-8"
+  ],
+  "title": "The Civil War",
+  "blurb": "Union versus Confederacy.",
+  "intro": "How did each side expect to win, and what turned the war?",
+  "points": [
+   "Fort Sumter (1861) began the war",
+   "Union: more people, factories and railroads; Confederacy: defensive war and skilled officers",
+   "Gettysburg and Vicksburg (1863) were turning points",
+   "Lee surrendered at Appomattox (1865)"
+  ],
+  "examples": [
+   "About 620,000 to 750,000 soldiers died.",
+   "Black soldiers served in the Union army after 1863.",
+   "Sherman's March to the Sea."
+  ],
+  "practice": "Compare Union and Confederate advantages; map turning points.",
+  "wrap": "Resources and turning points decided it.",
+  "homework": "Research one soldier's or civilian's experience.",
+  "glossary": {
+   "Union": "the Northern states",
+   "Confederacy": "the Southern states that seceded",
+   "Appomattox": "where Lee surrendered"
+  },
+  "whys": [
+   "The war decided the nation's future.",
+   "It's central to US History."
+  ],
+  "misconception": "If you said better generals, the South had strong commanders; the North had more resources.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How did each side expect to win, and what turned the war?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The Civil War",
+     "lines": [
+      "Fort Sumter (1861) began the war",
+      "Union: more people, factories and railroads; Confederacy: defensive war and skilled officers",
+      "Gettysburg and Vicksburg (1863) were turning points",
+      "Lee surrendered at Appomattox (1865)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. About 620,000 to 750,000 soldiers died.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one Union advantage.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: More factories (or population, railroads).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said better generals, the South had strong commanders; the North had more resources.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Resources and turning points decided it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The war began at",
+    "c": [
+     "Yorktown",
+     "Fort Sumter",
+     "Gettysburg"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A major 1863 turning point was",
+    "c": [
+     "Gettysburg",
+     "Fort Sumter",
+     "Saratoga"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Lee surrendered at",
+    "c": [
+     "Appomattox",
+     "Boston",
+     "Richmond Harbor"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w8s2",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "D2.His.16.6-8",
+   "D2.Civ.10.6-8"
+  ],
+  "title": "Emancipation",
+  "blurb": "From war to freedom.",
+  "intro": "Did the Emancipation Proclamation free every enslaved person?",
+  "points": [
+   "Issued January 1, 1863, by Lincoln",
+   "Declared enslaved people in Confederate-held areas free",
+   "Did not apply to loyal border states",
+   "Made ending slavery a war aim; 13th Amendment (1865) finished it"
+  ],
+  "examples": [
+   "Juneteenth: June 19, 1865, news reached Texas.",
+   "Many enslaved people freed themselves by escaping to Union lines.",
+   "The 13th Amendment applied everywhere."
+  ],
+  "practice": "Close-read the Proclamation and compare with the 13th Amendment.",
+  "wrap": "A war measure, then a constitutional promise.",
+  "homework": "Find out how Juneteenth is celebrated.",
+  "glossary": {
+   "emancipation": "freeing from slavery",
+   "border states": "slave states that stayed in the Union",
+   "Juneteenth": "June 19, celebration of emancipation"
+  },
+  "whys": [
+   "It's a turning point in American freedom.",
+   "Precise reading prevents myths."
+  ],
+  "misconception": "If you said Kentucky had no slavery, it did; the Proclamation only covered rebel areas.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Did the Emancipation Proclamation free every enslaved person?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Emancipation",
+     "lines": [
+      "Issued January 1, 1863, by Lincoln",
+      "Declared enslaved people in Confederate-held areas free",
+      "Did not apply to loyal border states",
+      "Made ending slavery a war aim; 13th Amendment (1865) finished it"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Juneteenth: June 19, 1865, news reached Texas.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why didn't the Proclamation free enslaved people in Kentucky?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Kentucky was a border state loyal to the Union, so it wasn't covered.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said Kentucky had no slavery, it did; the Proclamation only covered rebel areas.",
+    "mood": "thinking"
+   },
+   {
+    "say": "A war measure, then a constitutional promise.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Emancipation Proclamation was issued in",
+    "c": [
+     "1776",
+     "1870",
+     "1863"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Slavery was abolished everywhere by the",
+    "c": [
+     "13th Amendment",
+     "Proclamation alone",
+     "Declaration"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Juneteenth marks",
+    "c": [
+     "Independence Day",
+     "the war's start",
+     "news of freedom reaching Texas"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss3-w8s3",
+  "subject": "history",
+  "grades": "8-12",
+  "band": 3,
+  "module": "SS3",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "D2.His.14.9-12",
+   "D2.Civ.10.9-12"
+  ],
+  "title": "Reconstruction and handing back",
+  "blurb": "Rebuilding the nation, 1865-1877.",
+  "intro": "The war ended. How would the country rejoin, and what would freedom mean?",
+  "points": [
+   "13th, 14th and 15th Amendments",
+   "Freedmen's Bureau built schools and helped families",
+   "Black Americans voted and held office, including in South Carolina",
+   "Reconstruction ended in 1877; Jim Crow laws and violence rolled back rights"
+  ],
+  "examples": [
+   "Robert Smalls of Beaufort served in Congress.",
+   "South Carolina's legislature had a Black majority for a time.",
+   "Compromise of 1877 withdrew federal troops."
+  ],
+  "practice": "Analyze gains and losses of Reconstruction in a two-column chart.",
+  "wrap": "Real gains, then a long setback.",
+  "homework": "Research Robert Smalls's story.",
+  "glossary": {
+   "Reconstruction": "rebuilding the South after the Civil War, 1865-1877",
+   "Freedmen's Bureau": "federal agency helping freed people",
+   "Jim Crow": "laws enforcing segregation"
+  },
+  "whys": [
+   "It explains the long civil rights struggle.",
+   "This hands you back ready for US History or Government."
+  ],
+  "misconception": "If you named the 19th, that came in 1920.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The war ended. How would the country rejoin, and what would freedom mean?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reconstruction and handing back",
+     "lines": [
+      "13th, 14th and 15th Amendments",
+      "Freedmen's Bureau built schools and helped families",
+      "Black Americans voted and held office, including in South Carolina",
+      "Reconstruction ended in 1877; Jim Crow laws and violence rolled back rights"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Robert Smalls of Beaufort served in Congress.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one Reconstruction amendment and what it did.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: the 15th protected voting rights regardless of race.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named the 19th, that came in 1920.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Real gains, then a long setback.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Reconstruction ended in",
+    "c": [
+     "1877",
+     "1865",
+     "1900"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The Freedmen's Bureau",
+    "c": [
+     "helped formerly enslaved people",
+     "ran the army",
+     "collected taxes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Robert Smalls was from",
+    "c": [
+     "Chicago",
+     "Beaufort, South Carolina",
+     "Boston"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

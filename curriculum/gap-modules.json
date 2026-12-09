@@ -3987,7 +3987,270 @@
    "grades": "8-12",
    "closes": "The core story to 1877; the Constitution, the three branches and rights; how a bill becomes law (D2.His and D2.Civ.6-8)",
    "handsBackTo": "US History or Government and Economics",
-   "lessons": []
+   "lessons": [
+    "gap-ss3-w1s1",
+    "gap-ss3-w1s2",
+    "gap-ss3-w1s3",
+    "gap-ss3-w2s1",
+    "gap-ss3-w2s2",
+    "gap-ss3-w2s3",
+    "gap-ss3-w3s1",
+    "gap-ss3-w3s2",
+    "gap-ss3-w3s3",
+    "gap-ss3-w4s1",
+    "gap-ss3-w4s2",
+    "gap-ss3-w4s3",
+    "gap-ss3-w5s1",
+    "gap-ss3-w5s2",
+    "gap-ss3-w5s3",
+    "gap-ss3-w6s1",
+    "gap-ss3-w6s2",
+    "gap-ss3-w6s3",
+    "gap-ss3-w7s1",
+    "gap-ss3-w7s2",
+    "gap-ss3-w7s3",
+    "gap-ss3-w8s1",
+    "gap-ss3-w8s2",
+    "gap-ss3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "First peoples, European colonization and the thirteen colonies",
+    "Roots of revolution and the Declaration of Independence",
+    "The Revolutionary War, the Articles of Confederation and the Constitutional Convention",
+    "The Constitution: principles, the three branches and checks and balances",
+    "The Bill of Rights, later amendments and citizens' rights and duties",
+    "How a bill becomes law, elections and federalism",
+    "A growing nation: expansion, reform and sectional conflict to 1860",
+    "The Civil War and Reconstruction to 1877"
+   ],
+   "preCheck": [
+    {
+     "q": "The colony founded at Jamestown in 1607 was in",
+     "c": [
+      "Georgia",
+      "Virginia",
+      "Massachusetts"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w1s2"
+    },
+    {
+     "q": "The Declaration of Independence was adopted in",
+     "c": [
+      "1776",
+      "1787",
+      "1791"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w2s3"
+    },
+    {
+     "q": "The first US plan of government, which proved too weak, was the",
+     "c": [
+      "Mayflower Compact",
+      "Articles of Confederation",
+      "Bill of Rights"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w3s2"
+    },
+    {
+     "q": "Which branch makes federal laws?",
+     "c": [
+      "legislative",
+      "executive",
+      "judicial"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w4s2"
+    },
+    {
+     "q": "Freedom of speech is protected by the",
+     "c": [
+      "First Amendment",
+      "Fifth Amendment",
+      "Tenth Amendment"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w5s1"
+    },
+    {
+     "q": "A bill becomes law after both houses pass it and the president",
+     "c": [
+      "reads it aloud",
+      "takes it to court",
+      "signs it"
+     ],
+     "a": 2,
+     "lesson": "gap-ss3-w6s1"
+    },
+    {
+     "q": "The Missouri Compromise and Kansas-Nebraska Act were mainly about",
+     "c": [
+      "taxes on tea",
+      "voting age",
+      "the spread of slavery"
+     ],
+     "a": 2,
+     "lesson": "gap-ss3-w7s3"
+    },
+    {
+     "q": "The amendment that abolished slavery is the",
+     "c": [
+      "19th",
+      "13th",
+      "1st"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w8s3"
+    }
+   ],
+   "preCheckRule": "Give all eight items. A learner bound for US History reviews the weeks whose items they missed among 1-3 and 7-8; a learner bound for Government and Economics reviews missed weeks among 4-6. All right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "The Columbian Exchange was",
+      "c": [
+       "a 1700s stock market",
+       "a peace treaty",
+       "the transfer of plants, animals and diseases between hemispheres"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Mayflower Compact was an early example of",
+      "c": [
+       "a royal law",
+       "a tax",
+       "self-government"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Stamp Act angered colonists because it",
+      "c": [
+       "freed enslaved people",
+       "taxed them without representation in Parliament",
+       "banned newspapers"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Natural rights in the Declaration include",
+      "c": [
+       "life, liberty and the pursuit of happiness",
+       "free land and free food",
+       "the right to a king"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Great Compromise created",
+      "c": [
+       "the Bill of Rights",
+       "a two-house Congress",
+       "the Supreme Court"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Federalists supported",
+      "c": [
+       "a monarchy",
+       "ratifying the Constitution",
+       "keeping the Articles"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Separation of powers divides government into",
+      "c": [
+       "fifty states",
+       "two parties",
+       "three branches"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Supreme Court declaring a law unconstitutional is",
+      "c": [
+       "impeachment",
+       "judicial review",
+       "a veto"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The power to tax and declare war belongs to",
+      "c": [
+       "the Supreme Court",
+       "governors",
+       "Congress"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The 19th Amendment",
+      "c": [
+       "gave women the right to vote",
+       "ended slavery",
+       "lowered the voting age to 18"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Federalism means power is shared between",
+      "c": [
+       "national and state governments",
+       "the president and the courts",
+       "two political parties"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The number of House seats a state gets depends on its",
+      "c": [
+       "age",
+       "population",
+       "land area"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Manifest Destiny was the belief that the US should",
+      "c": [
+       "expand across the continent",
+       "stay east of the Appalachians",
+       "return to Britain"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Emancipation Proclamation (1863)",
+      "c": [
+       "gave women the vote",
+       "declared enslaved people in Confederate states free",
+       "ended the Civil War"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The 14th Amendment guarantees",
+      "c": [
+       "freedom of religion",
+       "a two-term limit",
+       "citizenship and equal protection of the laws"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss3.json"
   },
   {
    "id": "SS4",
