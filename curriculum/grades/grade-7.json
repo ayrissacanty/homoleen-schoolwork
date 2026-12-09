@@ -5,7 +5,7 @@
  "courses": {
   "math": "Math",
   "ela": "ELA",
-  "science": "Science (Life science)",
+  "science": "Science (integrated: Earth and space, life, physical)",
   "history": "Social studies (Medieval to early modern world)",
   "language": "Spanish I, part 1"
  },
@@ -549,282 +549,6 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g7-ela-q1-w8d3"
-    },
-    {
-     "week": 8,
-     "day": 4,
-     "kind": "review"
-    },
-    {
-     "week": 8,
-     "day": 5,
-     "kind": "end-of-unit assessment"
-    }
-   ]
-  },
-  {
-   "id": "g7-science-q1",
-   "grade": "7",
-   "subject": "science",
-   "course": "Science (Life science)",
-   "quarter": 1,
-   "weeks": "1-8",
-   "title": "Cells and body systems",
-   "standards": [
-    "MS-LS1-1 to MS-LS1-3"
-   ],
-   "objectives": [
-    "I can explain that all living things are made of one or more cells.",
-    "I can describe the parts of a cell and what each part does.",
-    "I can explain how cells form tissues, organs and organ systems.",
-    "I can describe how body systems work together."
-   ],
-   "weekPlan": [
-    "Week 1: The cell theory - using microscopes",
-    "Week 2: Plant and animal cells - organelles",
-    "Week 3: Cell membrane and how materials move",
-    "Week 4: Unicellular and multicellular organisms",
-    "Week 5: Levels of organization - cells, tissues, organs, systems",
-    "Week 6: Body systems - digestive, circulatory and respiratory",
-    "Week 7: How systems work together - exercise investigation",
-    "Week 8: End-of-unit assessment and review - cell model presentation"
-   ],
-   "assessments": {
-    "preCheck": "Six questions on living things and cells.",
-    "midUnit": "Students label plant and animal cells; errors go to reteach.",
-    "endOfUnit": "A unit test on cells, organization and body systems, at the 80% bar."
-   },
-   "lessons": [
-    "g7-science-q1-l1",
-    "seed-g6-science",
-    "campus-m_sci_2"
-   ],
-   "days": [
-    {
-     "week": 1,
-     "day": 1,
-     "kind": "pre-check"
-    },
-    {
-     "week": 1,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w1d2"
-    },
-    {
-     "week": 1,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w1d3"
-    },
-    {
-     "week": 1,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w1d4"
-    },
-    {
-     "week": 1,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w1d5"
-    },
-    {
-     "week": 2,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w2d1"
-    },
-    {
-     "week": 2,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w2d2"
-    },
-    {
-     "week": 2,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w2d3"
-    },
-    {
-     "week": 2,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w2d4"
-    },
-    {
-     "week": 2,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w2d5"
-    },
-    {
-     "week": 3,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w3d1"
-    },
-    {
-     "week": 3,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w3d2"
-    },
-    {
-     "week": 3,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w3d3"
-    },
-    {
-     "week": 3,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w3d4"
-    },
-    {
-     "week": 3,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w3d5"
-    },
-    {
-     "week": 4,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w4d1"
-    },
-    {
-     "week": 4,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w4d2"
-    },
-    {
-     "week": 4,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w4d3"
-    },
-    {
-     "week": 4,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w4d4"
-    },
-    {
-     "week": 4,
-     "day": 5,
-     "kind": "mid-unit check"
-    },
-    {
-     "week": 5,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w5d1"
-    },
-    {
-     "week": 5,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w5d2"
-    },
-    {
-     "week": 5,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w5d3"
-    },
-    {
-     "week": 5,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w5d4"
-    },
-    {
-     "week": 5,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w5d5"
-    },
-    {
-     "week": 6,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w6d1"
-    },
-    {
-     "week": 6,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w6d2"
-    },
-    {
-     "week": 6,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w6d3"
-    },
-    {
-     "week": 6,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w6d4"
-    },
-    {
-     "week": 6,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w6d5"
-    },
-    {
-     "week": 7,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w7d1"
-    },
-    {
-     "week": 7,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w7d2"
-    },
-    {
-     "week": 7,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w7d3"
-    },
-    {
-     "week": 7,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w7d4"
-    },
-    {
-     "week": 7,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w7d5"
-    },
-    {
-     "week": 8,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w8d1"
-    },
-    {
-     "week": 8,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w8d2"
-    },
-    {
-     "week": 8,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q1-w8d3"
     },
     {
      "week": 8,
@@ -1649,283 +1373,6 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g7-ela-q2-w8d3"
-    },
-    {
-     "week": 8,
-     "day": 4,
-     "kind": "review"
-    },
-    {
-     "week": 8,
-     "day": 5,
-     "kind": "end-of-unit assessment"
-    }
-   ]
-  },
-  {
-   "id": "g7-science-q2",
-   "grade": "7",
-   "subject": "science",
-   "course": "Science (Life science)",
-   "quarter": 2,
-   "weeks": "10-17",
-   "title": "Photosynthesis, food and energy flow",
-   "standards": [
-    "MS-LS1-6",
-    "MS-LS1-7",
-    "MS-LS2-3"
-   ],
-   "objectives": [
-    "I can explain how plants use light energy to make food through photosynthesis.",
-    "I can explain how cells release energy from food through cellular respiration.",
-    "I can describe how matter cycles and energy flows through a food web.",
-    "I can model a food chain and food web."
-   ],
-   "weekPlan": [
-    "Week 1: Producers and consumers",
-    "Week 2: Photosynthesis - inputs and outputs",
-    "Week 3: Cellular respiration - getting energy from food",
-    "Week 4: Food chains and food webs",
-    "Week 5: Energy pyramids - the 10 percent rule",
-    "Week 6: Decomposers and the cycling of matter",
-    "Week 7: Modeling a local ecosystem food web",
-    "Week 8: End-of-unit assessment and review - energy flow model"
-   ],
-   "assessments": {
-    "preCheck": "Six questions on what plants and animals need.",
-    "midUnit": "Students draw a food web; missing arrows or roles send them to reteach.",
-    "endOfUnit": "A unit test on photosynthesis, respiration and energy flow, at the 80% bar."
-   },
-   "lessons": [
-    "g7-science-q2-l1",
-    "photosynthesis"
-   ],
-   "days": [
-    {
-     "week": 1,
-     "day": 1,
-     "kind": "pre-check"
-    },
-    {
-     "week": 1,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w1d2"
-    },
-    {
-     "week": 1,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w1d3"
-    },
-    {
-     "week": 1,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w1d4"
-    },
-    {
-     "week": 1,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w1d5"
-    },
-    {
-     "week": 2,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w2d1"
-    },
-    {
-     "week": 2,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w2d2"
-    },
-    {
-     "week": 2,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w2d3"
-    },
-    {
-     "week": 2,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w2d4"
-    },
-    {
-     "week": 2,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w2d5"
-    },
-    {
-     "week": 3,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w3d1"
-    },
-    {
-     "week": 3,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w3d2"
-    },
-    {
-     "week": 3,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w3d3"
-    },
-    {
-     "week": 3,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w3d4"
-    },
-    {
-     "week": 3,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w3d5"
-    },
-    {
-     "week": 4,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w4d1"
-    },
-    {
-     "week": 4,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w4d2"
-    },
-    {
-     "week": 4,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w4d3"
-    },
-    {
-     "week": 4,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w4d4"
-    },
-    {
-     "week": 4,
-     "day": 5,
-     "kind": "mid-unit check"
-    },
-    {
-     "week": 5,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w5d1"
-    },
-    {
-     "week": 5,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w5d2"
-    },
-    {
-     "week": 5,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w5d3"
-    },
-    {
-     "week": 5,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w5d4"
-    },
-    {
-     "week": 5,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w5d5"
-    },
-    {
-     "week": 6,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w6d1"
-    },
-    {
-     "week": 6,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w6d2"
-    },
-    {
-     "week": 6,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w6d3"
-    },
-    {
-     "week": 6,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w6d4"
-    },
-    {
-     "week": 6,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w6d5"
-    },
-    {
-     "week": 7,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w7d1"
-    },
-    {
-     "week": 7,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w7d2"
-    },
-    {
-     "week": 7,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w7d3"
-    },
-    {
-     "week": 7,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w7d4"
-    },
-    {
-     "week": 7,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w7d5"
-    },
-    {
-     "week": 8,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w8d1"
-    },
-    {
-     "week": 8,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w8d2"
-    },
-    {
-     "week": 8,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q2-w8d3"
     },
     {
      "week": 8,
@@ -2768,284 +2215,6 @@
    ]
   },
   {
-   "id": "g7-science-q3",
-   "grade": "7",
-   "subject": "science",
-   "course": "Science (Life science)",
-   "quarter": 3,
-   "weeks": "19-26",
-   "title": "Ecosystems and interactions",
-   "standards": [
-    "MS-LS2-1",
-    "MS-LS2-2",
-    "MS-LS2-4",
-    "MS-LS2-5"
-   ],
-   "objectives": [
-    "I can explain how resources affect populations in an ecosystem.",
-    "I can describe predation, competition and mutualism.",
-    "I can explain how changes to one part of an ecosystem affect the others.",
-    "I can evaluate solutions for protecting biodiversity."
-   ],
-   "weekPlan": [
-    "Week 1: Ecosystems - biotic and abiotic factors",
-    "Week 2: Populations and limiting factors",
-    "Week 3: Interactions - predation, competition and symbiosis",
-    "Week 4: Patterns across ecosystems",
-    "Week 5: Disruptions - invasive species and natural events",
-    "Week 6: Biodiversity and why it matters",
-    "Week 7: Designing a solution to protect an ecosystem",
-    "Week 8: End-of-unit assessment and review - ecosystem case study"
-   ],
-   "assessments": {
-    "preCheck": "Six questions on living and nonliving parts of ecosystems.",
-    "midUnit": "Students explain a predator-prey graph; errors go to reteach.",
-    "endOfUnit": "A unit test plus the ecosystem case study, at the 80% bar."
-   },
-   "lessons": [
-    "g7-science-q3-l1",
-    "seed-g7-science"
-   ],
-   "days": [
-    {
-     "week": 1,
-     "day": 1,
-     "kind": "pre-check"
-    },
-    {
-     "week": 1,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w1d2"
-    },
-    {
-     "week": 1,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w1d3"
-    },
-    {
-     "week": 1,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w1d4"
-    },
-    {
-     "week": 1,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w1d5"
-    },
-    {
-     "week": 2,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w2d1"
-    },
-    {
-     "week": 2,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w2d2"
-    },
-    {
-     "week": 2,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w2d3"
-    },
-    {
-     "week": 2,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w2d4"
-    },
-    {
-     "week": 2,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w2d5"
-    },
-    {
-     "week": 3,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w3d1"
-    },
-    {
-     "week": 3,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w3d2"
-    },
-    {
-     "week": 3,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w3d3"
-    },
-    {
-     "week": 3,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w3d4"
-    },
-    {
-     "week": 3,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w3d5"
-    },
-    {
-     "week": 4,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w4d1"
-    },
-    {
-     "week": 4,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w4d2"
-    },
-    {
-     "week": 4,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w4d3"
-    },
-    {
-     "week": 4,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w4d4"
-    },
-    {
-     "week": 4,
-     "day": 5,
-     "kind": "mid-unit check"
-    },
-    {
-     "week": 5,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w5d1"
-    },
-    {
-     "week": 5,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w5d2"
-    },
-    {
-     "week": 5,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w5d3"
-    },
-    {
-     "week": 5,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w5d4"
-    },
-    {
-     "week": 5,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w5d5"
-    },
-    {
-     "week": 6,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w6d1"
-    },
-    {
-     "week": 6,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w6d2"
-    },
-    {
-     "week": 6,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w6d3"
-    },
-    {
-     "week": 6,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w6d4"
-    },
-    {
-     "week": 6,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w6d5"
-    },
-    {
-     "week": 7,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w7d1"
-    },
-    {
-     "week": 7,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w7d2"
-    },
-    {
-     "week": 7,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w7d3"
-    },
-    {
-     "week": 7,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w7d4"
-    },
-    {
-     "week": 7,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w7d5"
-    },
-    {
-     "week": 8,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w8d1"
-    },
-    {
-     "week": 8,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w8d2"
-    },
-    {
-     "week": 8,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q3-w8d3"
-    },
-    {
-     "week": 8,
-     "day": 4,
-     "kind": "review"
-    },
-    {
-     "week": 8,
-     "day": 5,
-     "kind": "end-of-unit assessment"
-    }
-   ]
-  },
-  {
    "id": "g7-history-q3",
    "grade": "7",
    "subject": "history",
@@ -3859,285 +3028,6 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g7-ela-q4-w8d3"
-    },
-    {
-     "week": 8,
-     "day": 4,
-     "kind": "review"
-    },
-    {
-     "week": 8,
-     "day": 5,
-     "kind": "end-of-unit assessment"
-    }
-   ]
-  },
-  {
-   "id": "g7-science-q4",
-   "grade": "7",
-   "subject": "science",
-   "course": "Science (Life science)",
-   "quarter": 4,
-   "weeks": "28-35",
-   "title": "Growth, heredity and natural selection",
-   "standards": [
-    "MS-LS1-4",
-    "MS-LS1-5",
-    "MS-LS3-1",
-    "MS-LS3-2",
-    "MS-LS4-1 to MS-LS4-6"
-   ],
-   "objectives": [
-    "I can explain how traits are passed from parents to offspring.",
-    "I can compare sexual and asexual reproduction.",
-    "I can use a Punnett square to predict inheritance.",
-    "I can explain natural selection with evidence from fossils and anatomy."
-   ],
-   "weekPlan": [
-    "Week 1: How organisms grow and reproduce",
-    "Week 2: Plant and animal reproduction behaviors",
-    "Week 3: Genes, chromosomes and traits",
-    "Week 4: Dominant and recessive traits; Punnett squares",
-    "Week 5: Mutations",
-    "Week 6: Natural selection - variation, competition, survival",
-    "Week 7: Evidence of change - fossils and similar structures",
-    "Week 8: End-of-unit assessment and review - adaptation case study"
-   ],
-   "assessments": {
-    "preCheck": "Six questions on traits and families.",
-    "midUnit": "A short Punnett square quiz sorts students into reteach or extend groups.",
-    "endOfUnit": "A unit test on heredity and natural selection, at the 80% bar."
-   },
-   "lessons": [
-    "g7-science-q4-l1",
-    "seed-g8-science"
-   ],
-   "days": [
-    {
-     "week": 1,
-     "day": 1,
-     "kind": "pre-check"
-    },
-    {
-     "week": 1,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w1d2"
-    },
-    {
-     "week": 1,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w1d3"
-    },
-    {
-     "week": 1,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w1d4"
-    },
-    {
-     "week": 1,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w1d5"
-    },
-    {
-     "week": 2,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w2d1"
-    },
-    {
-     "week": 2,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w2d2"
-    },
-    {
-     "week": 2,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w2d3"
-    },
-    {
-     "week": 2,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w2d4"
-    },
-    {
-     "week": 2,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w2d5"
-    },
-    {
-     "week": 3,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w3d1"
-    },
-    {
-     "week": 3,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w3d2"
-    },
-    {
-     "week": 3,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w3d3"
-    },
-    {
-     "week": 3,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w3d4"
-    },
-    {
-     "week": 3,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w3d5"
-    },
-    {
-     "week": 4,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w4d1"
-    },
-    {
-     "week": 4,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w4d2"
-    },
-    {
-     "week": 4,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w4d3"
-    },
-    {
-     "week": 4,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w4d4"
-    },
-    {
-     "week": 4,
-     "day": 5,
-     "kind": "mid-unit check"
-    },
-    {
-     "week": 5,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w5d1"
-    },
-    {
-     "week": 5,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w5d2"
-    },
-    {
-     "week": 5,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w5d3"
-    },
-    {
-     "week": 5,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w5d4"
-    },
-    {
-     "week": 5,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w5d5"
-    },
-    {
-     "week": 6,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w6d1"
-    },
-    {
-     "week": 6,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w6d2"
-    },
-    {
-     "week": 6,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w6d3"
-    },
-    {
-     "week": 6,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w6d4"
-    },
-    {
-     "week": 6,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w6d5"
-    },
-    {
-     "week": 7,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w7d1"
-    },
-    {
-     "week": 7,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w7d2"
-    },
-    {
-     "week": 7,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w7d3"
-    },
-    {
-     "week": 7,
-     "day": 4,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w7d4"
-    },
-    {
-     "week": 7,
-     "day": 5,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w7d5"
-    },
-    {
-     "week": 8,
-     "day": 1,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w8d1"
-    },
-    {
-     "week": 8,
-     "day": 2,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w8d2"
-    },
-    {
-     "week": 8,
-     "day": 3,
-     "kind": "lesson",
-     "lesson": "g7-science-q4-w8d3"
     },
     {
      "week": 8,
@@ -5532,6 +4422,1112 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g7-language-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g7-science-q1",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (integrated: Earth and space, life, physical)",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Matter and chemical reactions",
+   "standards": [
+    "MS-PS1-1 to MS-PS1-6"
+   ],
+   "objectives": [
+    "I can describe atoms and how they form molecules.",
+    "I can tell physical changes from chemical changes.",
+    "I can explain that mass is conserved in a chemical reaction.",
+    "I can analyze data to decide if a chemical reaction happened."
+   ],
+   "weekPlan": [
+    "Week 1: Atoms, elements and the periodic table",
+    "Week 2: Molecules and compounds - building models",
+    "Week 3: Properties of substances",
+    "Week 4: Physical vs. chemical changes",
+    "Week 5: Signs of a chemical reaction - lab stations",
+    "Week 6: Conservation of mass - a closed-system lab",
+    "Week 7: Synthetic materials and thermal energy in reactions",
+    "Week 8: End-of-unit assessment and review - reaction investigation report"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on matter, solids, liquids and gases.",
+    "midUnit": "Students classify lab observations as physical or chemical changes; errors go to reteach.",
+    "endOfUnit": "A unit test plus the reaction investigation report, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q1-l1",
+    "seed-68-science-29"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g7-science-q2",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (integrated: Earth and space, life, physical)",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Photosynthesis, food and energy flow",
+   "standards": [
+    "MS-LS1-6",
+    "MS-LS1-7",
+    "MS-LS2-3"
+   ],
+   "objectives": [
+    "I can explain how plants use light energy to make food through photosynthesis.",
+    "I can explain how cells release energy from food through cellular respiration.",
+    "I can describe how matter cycles and energy flows through a food web.",
+    "I can model a food chain and food web."
+   ],
+   "weekPlan": [
+    "Week 1: Producers and consumers",
+    "Week 2: Photosynthesis - inputs and outputs",
+    "Week 3: Cellular respiration - getting energy from food",
+    "Week 4: Food chains and food webs",
+    "Week 5: Energy pyramids - the 10 percent rule",
+    "Week 6: Decomposers and the cycling of matter",
+    "Week 7: Modeling a local ecosystem food web",
+    "Week 8: End-of-unit assessment and review - energy flow model"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on what plants and animals need.",
+    "midUnit": "Students draw a food web; missing arrows or roles send them to reteach.",
+    "endOfUnit": "A unit test on photosynthesis, respiration and energy flow, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q2-l1",
+    "photosynthesis"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g7-science-q3",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (integrated: Earth and space, life, physical)",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Rocks, plate tectonics and Earth's history",
+   "standards": [
+    "MS-ESS1-4",
+    "MS-ESS2-1 to MS-ESS2-3"
+   ],
+   "objectives": [
+    "I can describe the rock cycle and how each type of rock forms.",
+    "I can explain how plate movements build mountains and cause earthquakes and volcanoes.",
+    "I can use fossils and rock layers to explain Earth's history.",
+    "I can explain that most geologic changes are slow, with some fast events."
+   ],
+   "weekPlan": [
+    "Week 1: Minerals and rocks - observing samples",
+    "Week 2: The rock cycle - igneous, sedimentary and metamorphic",
+    "Week 3: Earth's layers - crust, mantle and core",
+    "Week 4: Plate tectonics - evidence from fossils and continents",
+    "Week 5: Plate boundaries - mountains, earthquakes and volcanoes",
+    "Week 6: Rock layers - the law of superposition",
+    "Week 7: Fossils and the geologic time scale",
+    "Week 8: End-of-unit assessment and review - Earth's story model"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on rock types and Earth's layers.",
+    "midUnit": "Students use rock layer diagrams to order events; errors go to reteach.",
+    "endOfUnit": "A unit test on the rock cycle, plate tectonics and Earth's history, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q3-l1",
+    "seed-68-science-30"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g7-science-q4",
+   "grade": "7",
+   "subject": "science",
+   "course": "Science (integrated: Earth and space, life, physical)",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Ecosystems and interactions",
+   "standards": [
+    "MS-LS2-1",
+    "MS-LS2-2",
+    "MS-LS2-4",
+    "MS-LS2-5"
+   ],
+   "objectives": [
+    "I can explain how resources affect populations in an ecosystem.",
+    "I can describe predation, competition and mutualism.",
+    "I can explain how changes to one part of an ecosystem affect the others.",
+    "I can evaluate solutions for protecting biodiversity."
+   ],
+   "weekPlan": [
+    "Week 1: Ecosystems - biotic and abiotic factors",
+    "Week 2: Populations and limiting factors",
+    "Week 3: Interactions - predation, competition and symbiosis",
+    "Week 4: Patterns across ecosystems",
+    "Week 5: Disruptions - invasive species and natural events",
+    "Week 6: Biodiversity and why it matters",
+    "Week 7: Designing a solution to protect an ecosystem",
+    "Week 8: End-of-unit assessment and review - ecosystem case study"
+   ],
+   "assessments": {
+    "preCheck": "Six questions on living and nonliving parts of ecosystems.",
+    "midUnit": "Students explain a predator-prey graph; errors go to reteach.",
+    "endOfUnit": "A unit test plus the ecosystem case study, at the 80% bar."
+   },
+   "lessons": [
+    "g7-science-q4-l1",
+    "seed-g7-science"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g7-science-q4-w8d3"
     },
     {
      "week": 8,

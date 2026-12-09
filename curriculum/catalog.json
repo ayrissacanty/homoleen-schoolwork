@@ -1493,15 +1493,15 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Earth and space)",
+    "science": "Science (integrated: Earth and space, life, physical)",
     "history": "Social studies (Ancient world)"
    },
    "endOfYear": "reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g6-math.json",
     "ela": "curriculum/lessons/daily/g6-ela.json",
-    "science": "curriculum/lessons/daily/g6-science.json",
-    "history": "curriculum/lessons/daily/g6-history.json"
+    "history": "curriculum/lessons/daily/g6-history.json",
+    "science": "curriculum/lessons/daily/g6-science.json"
    },
    "units": [
     {
@@ -1529,19 +1529,6 @@
      ],
      "lessons": [
       "g6-ela-q1-l1"
-     ]
-    },
-    {
-     "id": "g6-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Earth, sun, moon and gravity",
-     "standards": [
-      "MS-ESS1-1 to MS-ESS1-3"
-     ],
-     "lessons": [
-      "g6-science-q1-l1",
-      "campus-m_sci_1"
      ]
     },
     {
@@ -1584,20 +1571,6 @@
      ],
      "lessons": [
       "g6-ela-q2-l1"
-     ]
-    },
-    {
-     "id": "g6-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Weather and climate",
-     "standards": [
-      "MS-ESS2-4 to MS-ESS2-6",
-      "MS-ESS3-5"
-     ],
-     "lessons": [
-      "g6-science-q2-l1",
-      "campus-m_sci_3"
      ]
     },
     {
@@ -1644,20 +1617,6 @@
      ]
     },
     {
-     "id": "g6-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Rocks, plate tectonics and Earth's history",
-     "standards": [
-      "MS-ESS1-4",
-      "MS-ESS2-1 to MS-ESS2-3"
-     ],
-     "lessons": [
-      "g6-science-q3-l1",
-      "seed-68-science-30"
-     ]
-    },
-    {
      "id": "g6-history-q3",
      "subject": "history",
      "quarter": 3,
@@ -1700,19 +1659,6 @@
      ]
     },
     {
-     "id": "g6-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Resources, human impact and engineering",
-     "standards": [
-      "MS-ESS3-1 to MS-ESS3-4",
-      "MS-ETS1-1 to MS-ETS1-4"
-     ],
-     "lessons": [
-      "g6-science-q4-l1"
-     ]
-    },
-    {
      "id": "g6-history-q4",
      "subject": "history",
      "quarter": 4,
@@ -1725,6 +1671,60 @@
       "g6-history-q4-l1",
       "seed-g6-geography"
      ]
+    },
+    {
+     "id": "g6-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Earth, sun, moon and gravity",
+     "standards": [
+      "MS-ESS1-1 to MS-ESS1-3"
+     ],
+     "lessons": [
+      "g6-science-q1-l1",
+      "campus-m_sci_1"
+     ]
+    },
+    {
+     "id": "g6-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Cells and body systems",
+     "standards": [
+      "MS-LS1-1 to MS-LS1-3"
+     ],
+     "lessons": [
+      "g6-science-q2-l1",
+      "seed-g6-science",
+      "campus-m_sci_2"
+     ]
+    },
+    {
+     "id": "g6-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Forces and motion",
+     "standards": [
+      "MS-PS2-1 to MS-PS2-5"
+     ],
+     "lessons": [
+      "g6-science-q3-l1",
+      "s2a"
+     ]
+    },
+    {
+     "id": "g6-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Weather and climate",
+     "standards": [
+      "MS-ESS2-4 to MS-ESS2-6",
+      "MS-ESS3-5"
+     ],
+     "lessons": [
+      "g6-science-q4-l1",
+      "campus-m_sci_3"
+     ]
     }
    ]
   },
@@ -1735,7 +1735,7 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Life science)",
+    "science": "Science (integrated: Earth and space, life, physical)",
     "history": "Social studies (Medieval to early modern world)",
     "language": "Spanish I, part 1"
    },
@@ -1743,9 +1743,9 @@
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g7-math.json",
     "ela": "curriculum/lessons/daily/g7-ela.json",
-    "science": "curriculum/lessons/daily/g7-science.json",
     "history": "curriculum/lessons/daily/g7-history.json",
-    "language": "curriculum/lessons/daily/g7-language.json"
+    "language": "curriculum/lessons/daily/g7-language.json",
+    "science": "curriculum/lessons/daily/g7-science.json"
    },
    "units": [
     {
@@ -1774,20 +1774,6 @@
       "g7-ela-q1-l1",
       "seed-g7-english",
       "campus-m_ela_1"
-     ]
-    },
-    {
-     "id": "g7-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Cells and body systems",
-     "standards": [
-      "MS-LS1-1 to MS-LS1-3"
-     ],
-     "lessons": [
-      "g7-science-q1-l1",
-      "seed-g6-science",
-      "campus-m_sci_2"
      ]
     },
     {
@@ -1826,21 +1812,6 @@
      ],
      "lessons": [
       "g7-ela-q2-l1"
-     ]
-    },
-    {
-     "id": "g7-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Photosynthesis, food and energy flow",
-     "standards": [
-      "MS-LS1-6",
-      "MS-LS1-7",
-      "MS-LS2-3"
-     ],
-     "lessons": [
-      "g7-science-q2-l1",
-      "photosynthesis"
      ]
     },
     {
@@ -1886,22 +1857,6 @@
      ]
     },
     {
-     "id": "g7-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Ecosystems and interactions",
-     "standards": [
-      "MS-LS2-1",
-      "MS-LS2-2",
-      "MS-LS2-4",
-      "MS-LS2-5"
-     ],
-     "lessons": [
-      "g7-science-q3-l1",
-      "seed-g7-science"
-     ]
-    },
-    {
      "id": "g7-history-q3",
      "subject": "history",
      "quarter": 3,
@@ -1939,23 +1894,6 @@
      ],
      "lessons": [
       "g7-ela-q4-l1"
-     ]
-    },
-    {
-     "id": "g7-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Growth, heredity and natural selection",
-     "standards": [
-      "MS-LS1-4",
-      "MS-LS1-5",
-      "MS-LS3-1",
-      "MS-LS3-2",
-      "MS-LS4-1 to MS-LS4-6"
-     ],
-     "lessons": [
-      "g7-science-q4-l1",
-      "seed-g8-science"
      ]
     },
     {
@@ -2041,6 +1979,64 @@
      "lessons": [
       "g7-language-q4-l1"
      ]
+    },
+    {
+     "id": "g7-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Matter and chemical reactions",
+     "standards": [
+      "MS-PS1-1 to MS-PS1-6"
+     ],
+     "lessons": [
+      "g7-science-q1-l1",
+      "seed-68-science-29"
+     ]
+    },
+    {
+     "id": "g7-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Photosynthesis, food and energy flow",
+     "standards": [
+      "MS-LS1-6",
+      "MS-LS1-7",
+      "MS-LS2-3"
+     ],
+     "lessons": [
+      "g7-science-q2-l1",
+      "photosynthesis"
+     ]
+    },
+    {
+     "id": "g7-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Rocks, plate tectonics and Earth's history",
+     "standards": [
+      "MS-ESS1-4",
+      "MS-ESS2-1 to MS-ESS2-3"
+     ],
+     "lessons": [
+      "g7-science-q3-l1",
+      "seed-68-science-30"
+     ]
+    },
+    {
+     "id": "g7-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Ecosystems and interactions",
+     "standards": [
+      "MS-LS2-1",
+      "MS-LS2-2",
+      "MS-LS2-4",
+      "MS-LS2-5"
+     ],
+     "lessons": [
+      "g7-science-q4-l1",
+      "seed-g7-science"
+     ]
     }
    ]
   },
@@ -2051,7 +2047,7 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Physical science)",
+    "science": "Science (integrated: Earth and space, life, physical)",
     "history": "Social studies (US History to 1877)",
     "language": "Spanish I, part 2"
    },
@@ -2059,9 +2055,9 @@
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g8-math.json",
     "ela": "curriculum/lessons/daily/g8-ela.json",
-    "science": "curriculum/lessons/daily/g8-science.json",
     "history": "curriculum/lessons/daily/g8-history.json",
-    "language": "curriculum/lessons/daily/g8-language.json"
+    "language": "curriculum/lessons/daily/g8-language.json",
+    "science": "curriculum/lessons/daily/g8-science.json"
    },
    "units": [
     {
@@ -2088,19 +2084,6 @@
      ],
      "lessons": [
       "g8-ela-q1-l1"
-     ]
-    },
-    {
-     "id": "g8-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Matter and chemical reactions",
-     "standards": [
-      "MS-PS1-1 to MS-PS1-6"
-     ],
-     "lessons": [
-      "g8-science-q1-l1",
-      "seed-68-science-29"
      ]
     },
     {
@@ -2147,19 +2130,6 @@
      ]
     },
     {
-     "id": "g8-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Forces and motion",
-     "standards": [
-      "MS-PS2-1 to MS-PS2-5"
-     ],
-     "lessons": [
-      "g8-science-q2-l1",
-      "s2a"
-     ]
-    },
-    {
      "id": "g8-history-q2",
      "subject": "history",
      "quarter": 2,
@@ -2200,18 +2170,6 @@
      ]
     },
     {
-     "id": "g8-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Energy",
-     "standards": [
-      "MS-PS3-1 to MS-PS3-5"
-     ],
-     "lessons": [
-      "g8-science-q3-l1"
-     ]
-    },
-    {
      "id": "g8-history-q3",
      "subject": "history",
      "quarter": 3,
@@ -2249,18 +2207,6 @@
      ],
      "lessons": [
       "g8-ela-q4-l1"
-     ]
-    },
-    {
-     "id": "g8-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Waves and light",
-     "standards": [
-      "MS-PS4-1 to MS-PS4-3"
-     ],
-     "lessons": [
-      "g8-science-q4-l1"
      ]
     },
     {
@@ -2352,6 +2298,60 @@
      ],
      "lessons": [
       "g8-language-q4-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Energy",
+     "standards": [
+      "MS-PS3-1 to MS-PS3-5"
+     ],
+     "lessons": [
+      "g8-science-q1-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Growth, heredity and natural selection",
+     "standards": [
+      "MS-LS1-4",
+      "MS-LS1-5",
+      "MS-LS3-1",
+      "MS-LS3-2",
+      "MS-LS4-1 to MS-LS4-6"
+     ],
+     "lessons": [
+      "g8-science-q2-l1",
+      "seed-g8-science"
+     ]
+    },
+    {
+     "id": "g8-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Waves and light",
+     "standards": [
+      "MS-PS4-1 to MS-PS4-3"
+     ],
+     "lessons": [
+      "g8-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Resources, human impact and engineering",
+     "standards": [
+      "MS-ESS3-1 to MS-ESS3-4",
+      "MS-ETS1-1 to MS-ETS1-4"
+     ],
+     "lessons": [
+      "g8-science-q4-l1"
      ]
     }
    ]
