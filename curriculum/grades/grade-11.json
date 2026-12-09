@@ -4422,12 +4422,40 @@
    "course": "Spanish IV",
    "quarter": 1,
    "weeks": "1-8",
-   "title": "",
-   "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": [],
+   "title": "Wishes and advice: the present subjunctive",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.3.1",
+    "WL.4.1",
+    "WL.5.1"
+   ],
+   "objectives": [
+    "I can form the present subjunctive of regular, stem-changing, spelling-change and irregular verbs (Intermediate Mid).",
+    "I can make requests and give advice with querer que, pedir que, recomendar que and impersonal expressions, in connected sentences (Intermediate Mid).",
+    "I can express hopes with ojalá and esperar que and choose between the infinitive and que + subjunctive.",
+    "I can compare wishing traditions, school life and healthy habits in Spanish-speaking countries with my own."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and review - indicative tenses and commands",
+    "Week 2: The present subjunctive - regular and stem-changing forms",
+    "Week 3: Irregular subjunctive - DISHES verbs, spelling changes and irregular yo forms",
+    "Week 4: Wishes and requests - querer, pedir and recomendar que, ojalá; mid-unit check",
+    "Week 5: Impersonal expressions - es importante que, es posible que, advice columns",
+    "Week 6: Advice for school and family life - ojalá and esperar que",
+    "Week 7: Health and well-being in the Spanish-speaking world - giving advice",
+    "Week 8: Review and end-of-unit assessment - an advice column"
+   ],
+   "assessments": {
+    "preCheck": "Five questions on present-tense yo forms and commands, and three sentences about your goals for the year.",
+    "midUnit": "A mid-unit check on subjunctive forms and wishes with querer que, pedir que and ojalá.",
+    "endOfUnit": "An end-of-unit test and a written advice column answering two reader letters; 80% to move on."
+   },
+   "lessons": [
+    "g11-language-q1-l1"
+   ],
    "days": [
     {
      "week": 1,
@@ -4674,12 +4702,40 @@
    "course": "Spanish IV",
    "quarter": 2,
    "weeks": "10-17",
-   "title": "",
-   "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": [],
+   "title": "Emotions and doubts: the subjunctive of feeling and uncertainty",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.2",
+    "WL.3.2",
+    "WL.4.1",
+    "WL.5.1"
+   ],
+   "objectives": [
+    "I can react to other people's news with expressions of emotion and the subjunctive (Intermediate Mid).",
+    "I can express doubt, denial and possibility, and choose between the subjunctive and the indicative for certainty.",
+    "I can describe the lives and themes of Gabriela Mistral and Rubén Darío and react to their ideas.",
+    "I can read everyday news critically, check sources and write an opinion blog post."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and review - subjunctive forms and emotion vocabulary",
+    "Week 2: Emotion - me alegra que, siento que, me molesta que",
+    "Week 3: Doubt and denial - dudo que, no creo que, quizás and es posible que",
+    "Week 4: Certainty or doubt? - indicative versus subjunctive; mid-unit check",
+    "Week 5: Gabriela Mistral - teacher and Nobel Prize poet of Chile",
+    "Week 6: Rubén Darío - modernismo from Nicaragua",
+    "Week 7: Reacting to the news - sources, rumors and opinion blogs",
+    "Week 8: Review and end-of-unit assessment - a reaction blog post"
+   ],
+   "assessments": {
+    "preCheck": "Five subjunctive forms to complete and five feelings to name in Spanish.",
+    "midUnit": "A mid-unit check choosing the subjunctive or indicative after emotion, doubt and certainty.",
+    "endOfUnit": "An end-of-unit test and a reaction blog post with a reference to Mistral or Darío; 80% to move on."
+   },
+   "lessons": [
+    "g11-language-q2-l1"
+   ],
    "days": [
     {
      "week": 1,
@@ -4926,12 +4982,40 @@
    "course": "Spanish IV",
    "quarter": 3,
    "weeks": "19-26",
-   "title": "",
-   "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": [],
+   "title": "What we have done: the perfect tenses, media and technology",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.2",
+    "WL.3.1",
+    "WL.4.1",
+    "WL.5.1"
+   ],
+   "objectives": [
+    "I can form and use the present perfect with regular and irregular participles to talk about experiences (Intermediate Mid).",
+    "I can use the pluperfect to say what had happened before another past event, in stories with three past tenses.",
+    "I can react to recent events with the present perfect subjunctive (me alegra que hayas...).",
+    "I can discuss how technology and Spanish-language media have changed daily life and give supported opinions."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and review - past tenses and participles",
+    "Week 2: The present perfect - haber plus participle, ya and todavía no",
+    "Week 3: Irregular participles - hecho, dicho, escrito, roto and more",
+    "Week 4: Life experiences - alguna vez and nunca; mid-unit check",
+    "Week 5: The pluperfect - what had happened before, in stories",
+    "Week 6: Media and technology - social media, apps and Spanish-language media",
+    "Week 7: The present perfect subjunctive - reacting to what has happened",
+    "Week 8: Review and end-of-unit assessment - a technology timeline report"
+   ],
+   "assessments": {
+    "preCheck": "Ten past participles to form and three sentences about what you did last week.",
+    "midUnit": "A mid-unit check on the present perfect, irregular participles and life experiences.",
+    "endOfUnit": "An end-of-unit test and a timeline report on technology in your life with three perfect forms; 80% to move on."
+   },
+   "lessons": [
+    "g11-language-q3-l1"
+   ],
    "days": [
     {
      "week": 1,
@@ -5178,12 +5262,43 @@
    "course": "Spanish IV",
    "quarter": 4,
    "weeks": "28-35",
-   "title": "",
-   "standards": [],
-   "objectives": [],
-   "weekPlan": [],
-   "assessments": {},
-   "lessons": [],
+   "title": "Art and identity: Martí, Kahlo, music and murals",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.2.2",
+    "WL.3.1",
+    "WL.3.2",
+    "WL.4.2",
+    "WL.5.1",
+    "WL.5.2"
+   ],
+   "objectives": [
+    "I can describe the lives and works of José Martí, Frida Kahlo and Diego Rivera using three past tenses (Intermediate Mid).",
+    "I can describe and analyze a work of art with art vocabulary and give supported opinions with the subjunctive.",
+    "I can explain the origins of tango, flamenco, salsa and cumbia and how music expresses identity.",
+    "I can plan and present an art showcase and a presentation about an artist for a real audience."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and review - the subjunctive and perfect tenses",
+    "Week 2: José Martí - poet and patriot of Cuba",
+    "Week 3: Frida Kahlo - self-portraits, the Casa Azul and Mexican identity",
+    "Week 4: Describing art - vocabulary and supported opinions; mid-unit check",
+    "Week 5: Music and dance - tango, flamenco, salsa and cumbia",
+    "Week 6: Murals and public art - Mexican muralism, Diego Rivera and US community murals",
+    "Week 7: Our art showcase - planning, invitations, labels and guiding visitors",
+    "Week 8: Review and end-of-unit assessment - a presentation about an artist"
+   ],
+   "assessments": {
+    "preCheck": "Describe a painting in five sentences and write three opinions with the subjunctive.",
+    "midUnit": "A mid-unit check on Martí, Kahlo and art vocabulary with opinions.",
+    "endOfUnit": "An end-of-unit test and a three-minute presentation about an artist from the Spanish-speaking world; 80% to move on."
+   },
+   "lessons": [
+    "g11-language-q4-l1"
+   ],
    "days": [
     {
      "week": 1,

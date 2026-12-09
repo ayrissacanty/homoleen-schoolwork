@@ -1975,33 +1975,72 @@
      "id": "g7-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "¡Hola! Greetings, introductions and the sounds of Spanish",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g7-language-q1-l1"
+     ]
     },
     {
      "id": "g7-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Numbers, dates, time and weather",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g7-language-q2-l1"
+     ]
     },
     {
      "id": "g7-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "En la escuela: school and the classroom",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g7-language-q3-l1"
+     ]
     },
     {
      "id": "g7-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Mi familia y mis amigos: describing people, likes and -ar verbs",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g7-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2242,33 +2281,78 @@
      "id": "g8-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "La comida: -er and -ir verbs, meals and restaurants",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g8-language-q1-l1"
+     ]
     },
     {
      "id": "g8-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Mi casa: rooms, estar, tener and chores",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g8-language-q2-l1"
+     ]
     },
     {
      "id": "g8-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "En la ciudad: places, ir and making plans",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g8-language-q3-l1"
+     ]
     },
     {
      "id": "g8-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "De compras y repaso: clothing, shopping and Spanish I review",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g8-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2526,33 +2610,77 @@
      "id": "g9-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Mi rutina diaria: daily routines and reflexive verbs",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g9-language-q1-l1"
+     ]
     },
     {
      "id": "g9-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "¿Qué pasó? Talking about the past with the preterite",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g9-language-q2-l1"
+     ]
     },
     {
      "id": "g9-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "De viaje: travel and places in the Spanish-speaking world",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g9-language-q3-l1"
+     ]
     },
     {
      "id": "g9-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "La salud: the body, the doctor and healthy habits",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g9-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2796,33 +2924,70 @@
      "id": "g10-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Telling stories: the imperfect and the preterite",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.4.1"
+     ],
+     "lessons": [
+      "g10-language-q1-l1"
+     ]
     },
     {
      "id": "g10-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Commands and community: getting things done",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g10-language-q2-l1"
+     ]
     },
     {
      "id": "g10-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "The future, the conditional and the environment",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g10-language-q3-l1"
+     ]
     },
     {
      "id": "g10-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Cultures and histories of the Spanish-speaking world",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g10-language-q4-l1"
+     ]
     }
    ]
   },
@@ -3063,33 +3228,76 @@
      "id": "g11-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Wishes and advice: the present subjunctive",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q1-l1"
+     ]
     },
     {
      "id": "g11-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Emotions and doubts: the subjunctive of feeling and uncertainty",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q2-l1"
+     ]
     },
     {
      "id": "g11-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "What we have done: the perfect tenses, media and technology",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q3-l1"
+     ]
     },
     {
      "id": "g11-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Art and identity: Martí, Kahlo, music and murals",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.3.2",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g11-language-q4-l1"
+     ]
     }
    ]
   },
@@ -3320,33 +3528,76 @@
      "id": "g12-language-q1",
      "subject": "language",
      "quarter": 1,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Familias y comunidades: el imperfecto de subjuntivo",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g12-language-q1-l1"
+     ]
     },
     {
      "id": "g12-language-q2",
      "subject": "language",
      "quarter": 2,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Desafíos mundiales: oraciones con si y argumentación",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g12-language-q2-l1"
+     ]
     },
     {
      "id": "g12-language-q3",
      "subject": "language",
      "quarter": 3,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Ciencia, tecnología y belleza: concordancia de tiempos y literatura",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g12-language-q3-l1"
+     ]
     },
     {
      "id": "g12-language-q4",
      "subject": "language",
      "quarter": 4,
-     "title": "",
-     "standards": [],
-     "lessons": []
+     "title": "Proyecto final: investigación y presentación en español",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g12-language-q4-l1"
+     ]
     }
    ]
   }
