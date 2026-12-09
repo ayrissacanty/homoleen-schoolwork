@@ -1,0 +1,2794 @@
+[
+ {
+  "id": "gap-ss1-w1s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "D2.Geo.1.3-5"
+  ],
+  "title": "Directions and the compass rose",
+  "blurb": "North, south, east, west and in between.",
+  "intro": "If you face the sunrise, which direction are you facing?",
+  "points": [
+   "Cardinal directions: north, south, east, west",
+   "Intermediate directions: northeast, northwest, southeast, southwest",
+   "A compass rose shows directions on a map",
+   "North is usually at the top"
+  ],
+  "examples": [
+   "The sun rises in the east.",
+   "Northeast is between north and east.",
+   "On most maps, up is north."
+  ],
+  "practice": "Treasure hunt using compass directions on a classroom map.",
+  "wrap": "Never Eat Soggy Waffles: N, E, S, W clockwise.",
+  "homework": "Draw a map of your room with a compass rose.",
+  "glossary": {
+   "cardinal directions": "north, south, east and west",
+   "intermediate directions": "directions between cardinal ones",
+   "compass rose": "a symbol showing directions"
+  },
+  "whys": [
+   "Directions help you navigate and read any map.",
+   "They're used in every geography lesson."
+  ],
+  "misconception": "If you said northwest, check: south is down and west is left.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you face the sunrise, which direction are you facing?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Directions and the compass rose",
+     "lines": [
+      "Cardinal directions: north, south, east, west",
+      "Intermediate directions: northeast, northwest, southeast, southwest",
+      "A compass rose shows directions on a map",
+      "North is usually at the top"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The sun rises in the east.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What direction is between south and west?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Southwest.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said northwest, check: south is down and west is left.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Never Eat Soggy Waffles: N, E, S, W clockwise.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Opposite of north",
+    "c": [
+     "east",
+     "west",
+     "south"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The sun sets in the",
+    "c": [
+     "east",
+     "north",
+     "west"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Between north and west is",
+    "c": [
+     "northeast",
+     "northwest",
+     "southeast"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w1s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "D2.Geo.1.3-5"
+  ],
+  "title": "Map titles, keys and symbols",
+  "blurb": "What the map is about and what its symbols mean.",
+  "intro": "This map has stars, blue lines and little trees. What do they mean?",
+  "points": [
+   "The title tells what the map shows",
+   "The key (legend) explains symbols and colours",
+   "Symbols stand for real things",
+   "Always read the title and key first"
+  ],
+  "examples": [
+   "Star: state capital.",
+   "Blue line: river.",
+   "Green area: park."
+  ],
+  "practice": "Read three maps and answer questions using their keys.",
+  "wrap": "Title first, then the key.",
+  "homework": "Make a map of your neighborhood with a key of five symbols.",
+  "glossary": {
+   "map key": "a box explaining map symbols",
+   "symbol": "a picture standing for something",
+   "title": "the name of a map"
+  },
+  "whys": [
+   "Maps are useless without the key.",
+   "Reading keys works on any map."
+  ],
+  "misconception": "If you said a house, check the key; tents usually mark camping.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This map has stars, blue lines and little trees. What do they mean?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Map titles, keys and symbols",
+     "lines": [
+      "The title tells what the map shows",
+      "The key (legend) explains symbols and colours",
+      "Symbols stand for real things",
+      "Always read the title and key first"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Star: state capital.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. On a map key, a tent symbol most likely means",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A campground.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a house, check the key; tents usually mark camping.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Title first, then the key.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A map key explains",
+    "c": [
+     "the date only",
+     "symbols",
+     "the author"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A star with a circle usually means",
+    "c": [
+     "a mountain",
+     "a capital city",
+     "a lake"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read first on a map",
+    "c": [
+     "the smallest town",
+     "the edges",
+     "title and key"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w1s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "D2.Geo.1.3-5",
+   "3.MD.4"
+  ],
+  "title": "Map scale",
+  "blurb": "Measuring real distances.",
+  "intro": "On this map, 1 inch equals 10 miles. How far is it between these two towns?",
+  "points": [
+   "A scale shows how map distance matches real distance",
+   "Measure with a ruler or a strip of paper",
+   "Multiply by the scale",
+   "Larger-scale maps show more detail"
+  ],
+  "examples": [
+   "3 inches x 10 miles = 30 miles.",
+   "1 cm = 5 km: 4 cm is 20 km.",
+   "A city map shows streets; a world map doesn't."
+  ],
+  "practice": "Measure distances between places on two maps using scales.",
+  "wrap": "Measure, then multiply.",
+  "homework": "Find the distance between two cities on a state map using its scale.",
+  "glossary": {
+   "scale": "the ratio of map distance to real distance",
+   "distance": "how far apart places are",
+   "ruler": "a measuring tool"
+  },
+  "whys": [
+   "Scale helps plan trips.",
+   "It uses multiplication and measurement."
+  ],
+  "misconception": "If you said 29, multiply, don't add.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "On this map, 1 inch equals 10 miles. How far is it between these two towns?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Map scale",
+     "lines": [
+      "A scale shows how map distance matches real distance",
+      "Measure with a ruler or a strip of paper",
+      "Multiply by the scale",
+      "Larger-scale maps show more detail"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 inches x 10 miles = 30 miles.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Scale: 1 inch = 25 miles. Towns are 4 inches apart. Real distance?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 100 miles.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 29, multiply, don't add.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Measure, then multiply.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "1 cm = 2 km; 5 cm =",
+    "c": [
+     "10 km",
+     "7 km",
+     "2.5 km"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A scale bar tells",
+    "c": [
+     "real distance",
+     "direction",
+     "the title"
+    ],
+    "a": 0
+   },
+   {
+    "q": "1 in = 50 mi; 2 in =",
+    "c": [
+     "25 mi",
+     "100 mi",
+     "52 mi"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w2s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "D2.Geo.2.3-5"
+  ],
+  "title": "Continents and oceans",
+  "blurb": "The big pieces of Earth.",
+  "intro": "How many continents can you name? How about oceans?",
+  "points": [
+   "Seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, South America",
+   "Five oceans: Pacific, Atlantic, Indian, Southern, Arctic",
+   "We live in North America",
+   "The Pacific is the largest ocean"
+  ],
+  "examples": [
+   "Asia is the largest continent.",
+   "The Atlantic lies between the Americas and Europe and Africa.",
+   "Antarctica is covered in ice."
+  ],
+  "practice": "Label a blank world map; play continent and ocean bingo.",
+  "wrap": "Seven continents, five oceans.",
+  "homework": "Find something in your house made on another continent.",
+  "glossary": {
+   "continent": "a large land mass",
+   "ocean": "a very large body of salt water",
+   "hemisphere": "half of Earth"
+  },
+  "whys": [
+   "Knowing continents places world events.",
+   "It's the base of all world geography."
+  ],
+  "misconception": "If you said Pacific, that's west of North America.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many continents can you name? How about oceans?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Continents and oceans",
+     "lines": [
+      "Seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, South America",
+      "Five oceans: Pacific, Atlantic, Indian, Southern, Arctic",
+      "We live in North America",
+      "The Pacific is the largest ocean"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Asia is the largest continent.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which ocean lies between North America and Europe?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Atlantic.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said Pacific, that's west of North America.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Seven continents, five oceans.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Largest continent",
+    "c": [
+     "Asia",
+     "Africa",
+     "Europe"
+    ],
+    "a": 0
+   },
+   {
+    "q": "We live on",
+    "c": [
+     "South America",
+     "Europe",
+     "North America"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Coldest continent",
+    "c": [
+     "Antarctica",
+     "Australia",
+     "Africa"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w2s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "D2.Geo.1.3-5"
+  ],
+  "title": "Globes, the equator and hemispheres",
+  "blurb": "Earth's imaginary lines.",
+  "intro": "Why do we cut Earth in half on maps?",
+  "points": [
+   "A globe is a model of Earth",
+   "The equator divides north and south",
+   "The prime meridian divides east and west",
+   "Hemispheres: northern, southern, eastern, western"
+  ],
+  "examples": [
+   "The United States is in the northern and western hemispheres.",
+   "Brazil is mostly in the southern hemisphere.",
+   "The equator passes through Ecuador."
+  ],
+  "practice": "Find hemispheres for ten countries on a globe.",
+  "wrap": "Equator for north-south; prime meridian for east-west.",
+  "homework": "Find your home's two hemispheres.",
+  "glossary": {
+   "globe": "a round model of Earth",
+   "equator": "imaginary line around Earth's middle",
+   "prime meridian": "imaginary line through Greenwich, England"
+  },
+  "whys": [
+   "Hemispheres explain seasons and time zones.",
+   "They prepare you for latitude and longitude."
+  ],
+  "misconception": "If you said northern, Australia is below the equator.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why do we cut Earth in half on maps?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Globes, the equator and hemispheres",
+     "lines": [
+      "A globe is a model of Earth",
+      "The equator divides north and south",
+      "The prime meridian divides east and west",
+      "Hemispheres: northern, southern, eastern, western"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The United States is in the northern and western hemispheres.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which hemispheres is Australia in?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Southern and eastern.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said northern, Australia is below the equator.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Equator for north-south; prime meridian for east-west.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The equator divides",
+    "c": [
+     "north and south",
+     "east and west"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The US is in the",
+    "c": [
+     "northern hemisphere",
+     "southern hemisphere"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A globe is",
+    "c": [
+     "a model of Earth",
+     "a flat map",
+     "a compass"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w2s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "D2.Geo.1.3-5"
+  ],
+  "title": "Latitude and longitude",
+  "blurb": "Earth's address grid.",
+  "intro": "Every place on Earth has an address made of two numbers.",
+  "points": [
+   "Latitude lines run east-west and measure north or south of the equator",
+   "Longitude lines run north-south and measure east or west of the prime meridian",
+   "Measured in degrees",
+   "Latitude first, then longitude"
+  ],
+  "examples": [
+   "Equator: 0 degrees latitude.",
+   "North Pole: 90 degrees N.",
+   "Washington, D.C.: about 39 N, 77 W."
+  ],
+  "practice": "Find places from coordinates and coordinates for places.",
+  "wrap": "Latitude is like ladder rungs; longitude runs long top to bottom.",
+  "homework": "Look up your town's coordinates.",
+  "glossary": {
+   "latitude": "distance north or south of the equator",
+   "longitude": "distance east or west of the prime meridian",
+   "coordinates": "a pair of numbers giving a location"
+  },
+  "whys": [
+   "GPS and maps apps use coordinates.",
+   "It's an exact way to locate places."
+  ],
+  "misconception": "If you said prime meridian, that's 0 degrees longitude.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every place on Earth has an address made of two numbers.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Latitude and longitude",
+     "lines": [
+      "Latitude lines run east-west and measure north or south of the equator",
+      "Longitude lines run north-south and measure east or west of the prime meridian",
+      "Measured in degrees",
+      "Latitude first, then longitude"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Equator: 0 degrees latitude.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A place at 0 degrees latitude is on the",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Equator.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said prime meridian, that's 0 degrees longitude.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Latitude is like ladder rungs; longitude runs long top to bottom.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Lines of latitude run",
+    "c": [
+     "east and west",
+     "north and south"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The North Pole is at",
+    "c": [
+     "180 degrees",
+     "90 degrees N",
+     "0 degrees"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Coordinates list",
+    "c": [
+     "only latitude",
+     "latitude then longitude",
+     "longitude then latitude"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w3s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "D2.Geo.2.3-5"
+  ],
+  "title": "Physical and political maps",
+  "blurb": "Land features versus borders.",
+  "intro": "Two maps of the same state look totally different. Why?",
+  "points": [
+   "Physical maps show landforms and water",
+   "Political maps show borders, states, capitals and cities",
+   "Special maps show one theme: climate, population, roads",
+   "Choose the map that fits your question"
+  ],
+  "examples": [
+   "Physical: Appalachian Mountains.",
+   "Political: state lines and capitals.",
+   "Thematic: rainfall by region."
+  ],
+  "practice": "Answer questions by choosing the right map type.",
+  "wrap": "Pick the map that matches the question.",
+  "homework": "Find one physical and one political map of your state.",
+  "glossary": {
+   "physical map": "shows landforms and water",
+   "political map": "shows borders and places",
+   "thematic map": "shows one topic"
+  },
+  "whys": [
+   "Different questions need different maps.",
+   "Map choice is a real research skill."
+  ],
+  "misconception": "If you said physical, that shows mountains and rivers, not capitals.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two maps of the same state look totally different. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Physical and political maps",
+     "lines": [
+      "Physical maps show landforms and water",
+      "Political maps show borders, states, capitals and cities",
+      "Special maps show one theme: climate, population, roads",
+      "Choose the map that fits your question"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Physical: Appalachian Mountains.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. To find your state capital, use which map?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A political map.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said physical, that shows mountains and rivers, not capitals.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Pick the map that matches the question.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mountains show best on a",
+    "c": [
+     "road map",
+     "physical map",
+     "political map"
+    ],
+    "a": 1
+   },
+   {
+    "q": "State borders show on a",
+    "c": [
+     "weather map",
+     "political map",
+     "physical map"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A map of rainfall is a",
+    "c": [
+     "physical map only",
+     "thematic map",
+     "political map"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w3s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "D2.Geo.2.3-5",
+   "D2.Geo.4.3-5"
+  ],
+  "title": "Landforms and bodies of water",
+  "blurb": "Mountains, plains, rivers and more.",
+  "intro": "Where would you rather build a town: a mountain top, a river valley or a desert? Why?",
+  "points": [
+   "Landforms: mountains, hills, plains, plateaus, valleys",
+   "Water: rivers, lakes, oceans, gulfs, bays",
+   "People settle near water and flat land",
+   "Landforms affect how people live"
+  ],
+  "examples": [
+   "Plains are good for farming.",
+   "Rivers provide water and transport.",
+   "Mountains are harder to travel through."
+  ],
+  "practice": "Build a clay landform model and label it.",
+  "wrap": "Land shapes life.",
+  "homework": "Name three landforms or bodies of water near where you live.",
+  "glossary": {
+   "plain": "a large flat area",
+   "plateau": "high flat land",
+   "valley": "low land between hills"
+  },
+  "whys": [
+   "Geography explains where cities grow.",
+   "It connects to history and economics."
+  ],
+  "misconception": "If you said for the view, think about what people need to survive and trade.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Where would you rather build a town: a mountain top, a river valley or a desert? Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Landforms and bodies of water",
+     "lines": [
+      "Landforms: mountains, hills, plains, plateaus, valleys",
+      "Water: rivers, lakes, oceans, gulfs, bays",
+      "People settle near water and flat land",
+      "Landforms affect how people live"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Plains are good for farming.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why did many early towns grow along rivers?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Rivers gave water, food and transport.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said for the view, think about what people need to survive and trade.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Land shapes life.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "High, flat land is a",
+    "c": [
+     "valley",
+     "plain",
+     "plateau"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Water partly surrounded by land is a",
+    "c": [
+     "bay",
+     "mountain",
+     "plateau"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Good farmland is often on",
+    "c": [
+     "plains",
+     "mountain peaks",
+     "glaciers"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w3s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "D2.Geo.6.3-5",
+   "D2.Geo.7.3-5"
+  ],
+  "title": "Regions of the United States",
+  "blurb": "Areas with shared features.",
+  "intro": "The US is often split into regions. Which region do you live in?",
+  "points": [
+   "A region shares features: climate, land, culture or economy",
+   "Common regions: Northeast, Southeast, Midwest, Southwest, West",
+   "Regions have different resources and jobs",
+   "Regions connect through trade"
+  ],
+  "examples": [
+   "Southeast: warm, coastal, farming and tourism.",
+   "Midwest: plains, corn and wheat.",
+   "West: mountains, deserts, Pacific coast."
+  ],
+  "practice": "Create a region fact card for each US region.",
+  "wrap": "Shared features make a region.",
+  "homework": "Write three ways your region is different from another.",
+  "glossary": {
+   "region": "an area with shared features",
+   "climate": "usual weather over a long time",
+   "resource": "something useful from nature"
+  },
+  "whys": [
+   "Regions explain differences across the country.",
+   "They're used in grade 4 and 5 social studies."
+  ],
+  "misconception": "If you said the Southwest, it's dry; the Midwest's plains grow corn.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The US is often split into regions. Which region do you live in?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Regions of the United States",
+     "lines": [
+      "A region shares features: climate, land, culture or economy",
+      "Common regions: Northeast, Southeast, Midwest, Southwest, West",
+      "Regions have different resources and jobs",
+      "Regions connect through trade"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Southeast: warm, coastal, farming and tourism.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which region is known for growing much of the nation's corn?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The Midwest.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the Southwest, it's dry; the Midwest's plains grow corn.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Shared features make a region.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A region shares",
+    "c": [
+     "the same name for every town",
+     "one city only",
+     "features like climate or land"
+    ],
+    "a": 2
+   },
+   {
+    "q": "South Carolina is in the",
+    "c": [
+     "West",
+     "Southeast",
+     "Midwest"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Regions trade because they have",
+    "c": [
+     "no resources",
+     "different resources",
+     "the same resources"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w4s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "D2.His.1.3-5"
+  ],
+  "title": "Timelines",
+  "blurb": "Putting events in order.",
+  "intro": "Let's put your life on a timeline: born, first steps, first day of school.",
+  "points": [
+   "Timelines show events in order",
+   "Earlier on the left, later on the right",
+   "Equal spaces for equal time",
+   "Label dates and events"
+  ],
+  "examples": [
+   "1776 before 1865 before 1969.",
+   "Each tick is 10 years.",
+   "Your timeline: birth year to now."
+  ],
+  "practice": "Build a personal timeline and a class history timeline.",
+  "wrap": "Earlier left, later right.",
+  "homework": "Make a timeline of five events in a family member's life.",
+  "glossary": {
+   "timeline": "a line showing events in order",
+   "chronological order": "time order",
+   "event": "something that happened"
+  },
+  "whys": [
+   "History makes sense in order.",
+   "Timelines show cause and effect."
+  ],
+  "misconception": "If you started with 2001, the earliest year goes first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's put your life on a timeline: born, first steps, first day of school.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Timelines",
+     "lines": [
+      "Timelines show events in order",
+      "Earlier on the left, later on the right",
+      "Equal spaces for equal time",
+      "Label dates and events"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1776 before 1865 before 1969.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Order: 2001, 1945, 1989.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 1945, 1989, 2001.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you started with 2001, the earliest year goes first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Earlier left, later right.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "On a timeline, earlier events go",
+    "c": [
+     "anywhere",
+     "left",
+     "right"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which came first?",
+    "c": [
+     "1620",
+     "1776",
+     "1865"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Chronological order means",
+    "c": [
+     "time order",
+     "alphabetical order",
+     "size order"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w4s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "D2.His.1.3-5"
+  ],
+  "title": "Decades, centuries and eras",
+  "blurb": "Grouping time.",
+  "intro": "If 2026 is in the 21st century, why isn't it the 20th?",
+  "points": [
+   "A decade is 10 years: the 1990s",
+   "A century is 100 years",
+   "The 1800s are the 19th century: add one to the first two digits",
+   "BCE and CE count years before and after year 1"
+  ],
+  "examples": [
+   "1950s: a decade.",
+   "1776 is in the 18th century.",
+   "The 2000s are the 21st century."
+  ],
+  "practice": "Sort twenty dates into decades and centuries.",
+  "wrap": "Hundreds plus one gives the century.",
+  "homework": "Find the century each grandparent was born in.",
+  "glossary": {
+   "decade": "10 years",
+   "century": "100 years",
+   "era": "a long period with shared features"
+  },
+  "whys": [
+   "Historians talk in centuries.",
+   "It avoids confusion reading history."
+  ],
+  "misconception": "If you said 18th, add one: 18 + 1 = 19.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If 2026 is in the 21st century, why isn't it the 20th?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Decades, centuries and eras",
+     "lines": [
+      "A decade is 10 years: the 1990s",
+      "A century is 100 years",
+      "The 1800s are the 19th century: add one to the first two digits",
+      "BCE and CE count years before and after year 1"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1950s: a decade.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which century is 1865 in?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 19th century.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 18th, add one: 18 + 1 = 19.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Hundreds plus one gives the century.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A decade is",
+    "c": [
+     "100 years",
+     "1,000 years",
+     "10 years"
+    ],
+    "a": 2
+   },
+   {
+    "q": "1492 is in the",
+    "c": [
+     "14th century",
+     "16th century",
+     "15th century"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The 1960s are a",
+    "c": [
+     "millennium",
+     "decade",
+     "century"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w4s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "D2.His.10.3-5",
+   "D2.His.11.3-5"
+  ],
+  "title": "Primary and secondary sources",
+  "blurb": "Clues from the past.",
+  "intro": "How do we know what life was like 100 years ago?",
+  "points": [
+   "Primary sources come from the time: letters, photos, objects",
+   "Secondary sources are written later about the time: textbooks",
+   "Ask: who made it, when and why?",
+   "Use both to learn history"
+  ],
+  "examples": [
+   "A 1920 photo: primary.",
+   "A biography written in 2010: secondary.",
+   "A diary from the Civil War: primary."
+  ],
+  "practice": "Sort sources and analyze one old photograph.",
+  "wrap": "Made then or written later?",
+  "homework": "Find a primary source in your family: an old photo or letter.",
+  "glossary": {
+   "primary source": "made at the time of an event",
+   "secondary source": "made later about an event",
+   "artifact": "an object from the past"
+  },
+  "whys": [
+   "Historians build stories from sources.",
+   "It leads to historical thinking (SS2)."
+  ],
+  "misconception": "If you said secondary, it was made at the time.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do we know what life was like 100 years ago?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Primary and secondary sources",
+     "lines": [
+      "Primary sources come from the time: letters, photos, objects",
+      "Secondary sources are written later about the time: textbooks",
+      "Ask: who made it, when and why?",
+      "Use both to learn history"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A 1920 photo: primary.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is your grandmother's 1970 school report card primary or secondary?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Primary.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said secondary, it was made at the time.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Made then or written later?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A textbook is usually",
+    "c": [
+     "secondary",
+     "primary"
+    ],
+    "a": 0
+   },
+   {
+    "q": "An old tool from a farm is",
+    "c": [
+     "an artifact",
+     "a secondary source",
+     "a map"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ask about a source: who made it and",
+    "c": [
+     "why",
+     "how heavy",
+     "what colour"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w5s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "D2.His.2.3-5"
+  ],
+  "title": "Change over time in a community",
+  "blurb": "Then and now.",
+  "intro": "Here's a photo of our town's main street in 1920 and today. What changed?",
+  "points": [
+   "Communities change: buildings, jobs, transport, technology",
+   "Some things stay the same",
+   "Compare then and now with evidence",
+   "Ask why things changed"
+  ],
+  "examples": [
+   "Horses to cars.",
+   "General store to supermarket.",
+   "The same church still stands."
+  ],
+  "practice": "Compare then-and-now photos and fill a change chart.",
+  "wrap": "Look for change and continuity.",
+  "homework": "Ask an older relative what has changed in their town.",
+  "glossary": {
+   "change": "something that is different",
+   "continuity": "something that stays the same",
+   "community": "a place where people live, work and play"
+  },
+  "whys": [
+   "Change over time is the heart of history.",
+   "It connects past to present."
+  ],
+  "misconception": "If you only named changes, look for continuity too.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here's a photo of our town's main street in 1920 and today. What changed?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Change over time in a community",
+     "lines": [
+      "Communities change: buildings, jobs, transport, technology",
+      "Some things stay the same",
+      "Compare then and now with evidence",
+      "Ask why things changed"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Horses to cars.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one thing that changes in towns over time and one that may stay the same.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Changes: transport or shops; stays: a landmark or the river.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you only named changes, look for continuity too.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look for change and continuity.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Continuity means",
+    "c": [
+     "changing a lot",
+     "ending",
+     "staying the same"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Horse to car is a change in",
+    "c": [
+     "weather",
+     "language",
+     "transportation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Then-and-now photos show",
+    "c": [
+     "the future",
+     "nothing",
+     "change over time"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w5s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "D2.His.3.3-5"
+  ],
+  "title": "People who shaped a community",
+  "blurb": "Founders, builders and helpers.",
+  "intro": "Who founded our town? Who made a difference here?",
+  "points": [
+   "Communities are shaped by people",
+   "Some are famous; many are everyday people",
+   "Ask what they did and why it mattered",
+   "Different groups contributed in different ways"
+  ],
+  "examples": [
+   "A founder chose the town site.",
+   "A teacher started the first school.",
+   "Immigrant families opened businesses."
+  ],
+  "practice": "Research one local person and make a profile card.",
+  "wrap": "People make places.",
+  "homework": "Interview someone about a person who helped your community.",
+  "glossary": {
+   "founder": "a person who starts something",
+   "contribution": "something given or done to help",
+   "immigrant": "a person who moves to a new country"
+  },
+  "whys": [
+   "History is about people.",
+   "Many voices tell a fuller story."
+  ],
+  "misconception": "If you said they aren't important, think of who built the roads and ran the shops.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who founded our town? Who made a difference here?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "People who shaped a community",
+     "lines": [
+      "Communities are shaped by people",
+      "Some are famous; many are everyday people",
+      "Ask what they did and why it mattered",
+      "Different groups contributed in different ways"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A founder chose the town site.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why study everyday people, not only famous ones?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Most of a community's story was made by ordinary people.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said they aren't important, think of who built the roads and ran the shops.",
+    "mood": "thinking"
+   },
+   {
+    "say": "People make places.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A founder",
+    "c": [
+     "starts a town or group",
+     "ends a war",
+     "draws maps"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Contributions come from",
+    "c": [
+     "only leaders",
+     "no one",
+     "many groups"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A good profile includes",
+    "c": [
+     "only their name",
+     "their favourite colour",
+     "what the person did and why it mattered"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w5s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "D2.His.14.3-5"
+  ],
+  "title": "Causes of change",
+  "blurb": "Why communities change.",
+  "intro": "Why did the railroad make some towns grow and others shrink?",
+  "points": [
+   "Causes: new technology, jobs, transport, disasters, decisions",
+   "One cause can have many effects",
+   "Effects can be good for some, hard for others",
+   "Use 'because' and 'as a result'"
+  ],
+  "examples": [
+   "Railroad arrived, so the town grew.",
+   "Factory closed; as a result, people moved away.",
+   "Flood led to new levees."
+  ],
+  "practice": "Build cause-and-effect chains for three local changes.",
+  "wrap": "Ask what caused it and what happened next.",
+  "homework": "Find one change in your community and its cause.",
+  "glossary": {
+   "cause": "why something happened",
+   "effect": "what happened as a result",
+   "technology": "tools and inventions"
+  },
+  "whys": [
+   "Cause and effect explains history.",
+   "It's practice for historical thinking."
+  ],
+  "misconception": "If you said the town grows, consider that traffic now goes around it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why did the railroad make some towns grow and others shrink?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Causes of change",
+     "lines": [
+      "Causes: new technology, jobs, transport, disasters, decisions",
+      "One cause can have many effects",
+      "Effects can be good for some, hard for others",
+      "Use 'because' and 'as a result'"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Railroad arrived, so the town grew.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A new highway bypasses a small town. Likely effect?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Fewer travellers stop, so some shops lose business.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the town grows, consider that traffic now goes around it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ask what caused it and what happened next.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'As a result' signals",
+    "c": [
+     "a date",
+     "an effect",
+     "a cause"
+    ],
+    "a": 1
+   },
+   {
+    "q": "New technology can",
+    "c": [
+     "change how people live",
+     "stop all change",
+     "only affect cities"
+    ],
+    "a": 0
+   },
+   {
+    "q": "One cause can have",
+    "c": [
+     "many effects",
+     "no effects",
+     "only one effect always"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w6s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "D2.Civ.3.3-5",
+   "D2.Civ.8.3-5"
+  ],
+  "title": "Rules and laws",
+  "blurb": "Why we have them.",
+  "intro": "What would recess be like with no rules at all?",
+  "points": [
+   "Rules guide behaviour in groups",
+   "Laws are rules made by governments",
+   "Laws protect rights and safety",
+   "Breaking laws has consequences"
+  ],
+  "examples": [
+   "School rule: walk in the halls.",
+   "Law: stop at red lights.",
+   "Consequence: a ticket or fine."
+  ],
+  "practice": "Design classroom rules and explain the reason for each.",
+  "wrap": "Rules keep people safe and fair.",
+  "homework": "List three rules at home and the reasons behind them.",
+  "glossary": {
+   "rule": "a guide for behaviour",
+   "law": "a rule made by government",
+   "consequence": "what happens after an action"
+  },
+  "whys": [
+   "Rules make communities work.",
+   "It leads to understanding government."
+  ],
+  "misconception": "If you said to slow people down for no reason, think about what could happen at high speeds.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What would recess be like with no rules at all?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Rules and laws",
+     "lines": [
+      "Rules guide behaviour in groups",
+      "Laws are rules made by governments",
+      "Laws protect rights and safety",
+      "Breaking laws has consequences"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. School rule: walk in the halls.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why do we have speed limit laws?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: To keep drivers and walkers safe.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said to slow people down for no reason, think about what could happen at high speeds.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rules keep people safe and fair.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Laws are made by",
+    "c": [
+     "governments",
+     "teachers only",
+     "stores"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A consequence is",
+    "c": [
+     "what happens after an action",
+     "a rule",
+     "a map"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Rules help groups be",
+    "c": [
+     "safe and fair",
+     "noisy",
+     "confusing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w6s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "D2.Civ.2.3-5",
+   "D2.Civ.7.3-5"
+  ],
+  "title": "Rights and responsibilities",
+  "blurb": "Freedoms and duties.",
+  "intro": "You have the right to speak. Do you also have a responsibility?",
+  "points": [
+   "Rights are freedoms people have",
+   "Responsibilities are duties citizens should do",
+   "Rights come with responsibilities",
+   "Examples: voting, obeying laws, helping the community"
+  ],
+  "examples": [
+   "Right: free speech. Responsibility: speak respectfully.",
+   "Right: education. Responsibility: do your best.",
+   "Adults have the right and responsibility to vote."
+  ],
+  "practice": "Match rights to responsibilities and act out scenarios.",
+  "wrap": "Every right comes with a responsibility.",
+  "homework": "Do one act of community responsibility this week.",
+  "glossary": {
+   "right": "a freedom or protection",
+   "responsibility": "a duty",
+   "citizen": "a member of a community or country"
+  },
+  "whys": [
+   "Good citizens know both.",
+   "It's central to civics."
+  ],
+  "misconception": "If you said playing there, that's using the right; the duty is caring for it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have the right to speak. Do you also have a responsibility?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Rights and responsibilities",
+     "lines": [
+      "Rights are freedoms people have",
+      "Responsibilities are duties citizens should do",
+      "Rights come with responsibilities",
+      "Examples: voting, obeying laws, helping the community"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Right: free speech. Responsibility: speak respectfully.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name a responsibility that goes with the right to a clean park.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Not littering, or helping clean it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said playing there, that's using the right; the duty is caring for it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every right comes with a responsibility.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Voting is a",
+    "c": [
+     "right and a responsibility",
+     "rule at school",
+     "type of map"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Obeying laws is a",
+    "c": [
+     "right only",
+     "landform",
+     "responsibility"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Free speech is a",
+    "c": [
+     "law against talking",
+     "right",
+     "responsibility only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w6s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "D2.Civ.10.3-5",
+   "D2.Civ.14.3-5"
+  ],
+  "title": "Making a difference",
+  "blurb": "Citizens solving problems.",
+  "intro": "The park near school has no recycling bins. What could kids do?",
+  "points": [
+   "Identify a community problem",
+   "Research and propose solutions",
+   "Contact leaders: letters, petitions, meetings",
+   "Work together and follow up"
+  ],
+  "examples": [
+   "Students wrote letters and got crosswalk signs.",
+   "A petition for a new library.",
+   "Volunteers cleaned a creek."
+  ],
+  "practice": "Plan a small civic action project for the school.",
+  "wrap": "Notice, plan, speak up, act.",
+  "homework": "Write a short letter about a problem you care about.",
+  "glossary": {
+   "civic action": "working to improve a community",
+   "petition": "a request signed by many people",
+   "volunteer": "someone who helps without pay"
+  },
+  "whys": [
+   "Kids can make real change.",
+   "It builds active citizenship."
+  ],
+  "misconception": "If you said complain on social media, start by researching and contacting the right leaders.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The park near school has no recycling bins. What could kids do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Making a difference",
+     "lines": [
+      "Identify a community problem",
+      "Research and propose solutions",
+      "Contact leaders: letters, petitions, meetings",
+      "Work together and follow up"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Students wrote letters and got crosswalk signs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What's a good first step to fix a community problem?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Learn about the problem and who can fix it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said complain on social media, start by researching and contacting the right leaders.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Notice, plan, speak up, act.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A petition is",
+    "c": [
+     "a law",
+     "a map",
+     "a request signed by many"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Volunteers work",
+    "c": [
+     "for high pay",
+     "never",
+     "without pay"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Civic action means",
+    "c": [
+     "helping improve a community",
+     "ignoring problems",
+     "playing games"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w7s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "D2.Civ.1.3-5",
+   "D2.Civ.4.3-5"
+  ],
+  "title": "Local government",
+  "blurb": "Who runs the town.",
+  "intro": "Who decides where a new stop sign goes?",
+  "points": [
+   "Local government runs cities and counties",
+   "Mayor or city manager leads",
+   "City or county council makes local laws",
+   "Citizens elect local leaders"
+  ],
+  "examples": [
+   "Council votes on a new park.",
+   "Mayor signs a budget.",
+   "County commissioners maintain roads."
+  ],
+  "practice": "Role-play a council meeting about a new skate park.",
+  "wrap": "Local government handles local needs.",
+  "homework": "Find out who your mayor is.",
+  "glossary": {
+   "mayor": "leader of a city",
+   "council": "a group that makes local laws",
+   "county": "a section of a state with its own government"
+  },
+  "whys": [
+   "Local government affects daily life most.",
+   "It's the easiest to reach."
+  ],
+  "misconception": "If you said the governor, that's state government.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who decides where a new stop sign goes?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Local government",
+     "lines": [
+      "Local government runs cities and counties",
+      "Mayor or city manager leads",
+      "City or county council makes local laws",
+      "Citizens elect local leaders"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Council votes on a new park.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Who makes local laws in most cities?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The city council.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the governor, that's state government.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Local government handles local needs.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Leader of a city",
+    "c": [
+     "president",
+     "governor",
+     "mayor"
+    ],
+    "a": 2
+   },
+   {
+    "q": "City councils",
+    "c": [
+     "make local laws",
+     "run the army",
+     "print money"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Local leaders are chosen by",
+    "c": [
+     "lottery",
+     "the president",
+     "voters"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w7s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "D2.Eco.1.3-5",
+   "D2.Civ.6.3-5"
+  ],
+  "title": "Community services and taxes",
+  "blurb": "What government provides.",
+  "intro": "Who pays the firefighters and fixes the potholes?",
+  "points": [
+   "Governments provide services: police, fire, schools, parks, roads",
+   "Taxes pay for services",
+   "Communities decide how to spend money",
+   "Some services come from volunteers or businesses"
+  ],
+  "examples": [
+   "Sales tax helps fund roads.",
+   "Property tax helps fund schools.",
+   "Library: a public service."
+  ],
+  "practice": "Budget game: decide how to spend a town's money.",
+  "wrap": "Taxes pay for things we share.",
+  "homework": "List five public services your family used this week.",
+  "glossary": {
+   "tax": "money paid to government",
+   "public service": "a service provided for everyone",
+   "budget": "a plan for spending money"
+  },
+  "whys": [
+   "Knowing where taxes go builds informed citizens.",
+   "It links civics and economics."
+  ],
+  "misconception": "If you named a movie theatre, that's a private business.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who pays the firefighters and fixes the potholes?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Community services and taxes",
+     "lines": [
+      "Governments provide services: police, fire, schools, parks, roads",
+      "Taxes pay for services",
+      "Communities decide how to spend money",
+      "Some services come from volunteers or businesses"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Sales tax helps fund roads.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name two services paid for by taxes.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: public schools and fire departments.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named a movie theatre, that's a private business.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Taxes pay for things we share.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Taxes pay for",
+    "c": [
+     "private toys",
+     "nothing",
+     "public services"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is a public service?",
+    "c": [
+     "a toy store",
+     "a private gym",
+     "a public library"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A budget is",
+    "c": [
+     "a map",
+     "a law",
+     "a spending plan"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w7s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "D2.Civ.12.3-5"
+  ],
+  "title": "Elections and voting",
+  "blurb": "Choosing leaders.",
+  "intro": "How does a class choose a class president fairly?",
+  "points": [
+   "In a democracy, citizens vote for leaders",
+   "Candidates share ideas; voters decide",
+   "Secret ballots keep votes private",
+   "Majority usually wins"
+  ],
+  "examples": [
+   "Class vote: 14 to 10, the winner has the majority.",
+   "Citizens 18 and older can vote.",
+   "Voting at a polling place or by mail."
+  ],
+  "practice": "Hold a mock election with candidates, speeches and secret ballots.",
+  "wrap": "One person, one vote.",
+  "homework": "Ask an adult why voting matters to them.",
+  "glossary": {
+   "democracy": "government by the people",
+   "ballot": "a way to cast a vote",
+   "majority": "more than half"
+  },
+  "whys": [
+   "Voting is how citizens choose leaders.",
+   "It's the core of US government."
+  ],
+  "misconception": "If you said a tie, 13 is more than half of 25.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How does a class choose a class president fairly?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Elections and voting",
+     "lines": [
+      "In a democracy, citizens vote for leaders",
+      "Candidates share ideas; voters decide",
+      "Secret ballots keep votes private",
+      "Majority usually wins"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Class vote: 14 to 10, the winner has the majority.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 25 students vote: 13 for Ana, 12 for Ben. Who has the majority?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Ana.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a tie, 13 is more than half of 25.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One person, one vote.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A secret ballot keeps votes",
+    "c": [
+     "lost",
+     "private",
+     "public"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In the US, voting age is",
+    "c": [
+     "30",
+     "18",
+     "12"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Majority means",
+    "c": [
+     "less than half",
+     "more than half",
+     "exactly half"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w8s1",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "D2.Civ.1.3-5",
+   "D2.Civ.4.3-5"
+  ],
+  "title": "State government",
+  "blurb": "Three branches at the state level.",
+  "intro": "Who makes laws for the whole state? Who enforces them?",
+  "points": [
+   "Legislative branch makes laws (state legislature)",
+   "Executive branch carries out laws (governor)",
+   "Judicial branch interprets laws (state courts)",
+   "The state capital is where they meet"
+  ],
+  "examples": [
+   "South Carolina's capital: Columbia.",
+   "Governor signs or vetoes bills.",
+   "State supreme court decides hard cases."
+  ],
+  "practice": "Sort state jobs into the three branches.",
+  "wrap": "Make, carry out, interpret.",
+  "homework": "Find your state's capital, governor and legislature name.",
+  "glossary": {
+   "legislative": "law-making",
+   "executive": "law-enforcing",
+   "judicial": "law-interpreting"
+  },
+  "whys": [
+   "States make many laws that affect you.",
+   "It previews federal government in SS3."
+  ],
+  "misconception": "If you said legislative, that's the lawmakers.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who makes laws for the whole state? Who enforces them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "State government",
+     "lines": [
+      "Legislative branch makes laws (state legislature)",
+      "Executive branch carries out laws (governor)",
+      "Judicial branch interprets laws (state courts)",
+      "The state capital is where they meet"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. South Carolina's capital: Columbia.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which branch does the governor lead?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Executive.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said legislative, that's the lawmakers.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Make, carry out, interpret.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Courts are the",
+    "c": [
+     "judicial branch",
+     "executive branch",
+     "legislative branch"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The legislature",
+    "c": [
+     "enforces laws",
+     "judges laws",
+     "makes laws"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A state's capital is where",
+    "c": [
+     "its government meets",
+     "its biggest stadium is",
+     "it was first settled always"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w8s2",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "D2.Civ.5.3-5"
+  ],
+  "title": "Local, state and national",
+  "blurb": "Who handles what.",
+  "intro": "Mail delivery, driver's licences, stop signs: which level of government handles each?",
+  "points": [
+   "Local: streets, parks, trash, police",
+   "State: driver's licences, state roads, state parks",
+   "National: mail, military, money, foreign relations",
+   "Levels work together"
+  ],
+  "examples": [
+   "Trash pickup: local.",
+   "Driver's licence: state.",
+   "Passport: national."
+  ],
+  "practice": "Sort twenty services into local, state and national.",
+  "wrap": "The bigger the reach, the higher the level.",
+  "homework": "Find one example of each level in your life.",
+  "glossary": {
+   "federal": "national government",
+   "state": "one of 50 governments",
+   "local": "city or county government"
+  },
+  "whys": [
+   "Knowing who's responsible tells you who to contact.",
+   "It builds civics understanding."
+  ],
+  "misconception": "If you said state, only the national government prints money.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Mail delivery, driver's licences, stop signs: which level of government handles each?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Local, state and national",
+     "lines": [
+      "Local: streets, parks, trash, police",
+      "State: driver's licences, state roads, state parks",
+      "National: mail, military, money, foreign relations",
+      "Levels work together"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Trash pickup: local.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which level prints money?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: National (federal).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said state, only the national government prints money.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The bigger the reach, the higher the level.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Driver's licences come from",
+    "c": [
+     "the city",
+     "the nation",
+     "the state"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The military is run by the",
+    "c": [
+     "county",
+     "national government",
+     "city"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Trash pickup is usually",
+    "c": [
+     "national",
+     "international",
+     "local"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss1-w8s3",
+  "subject": "history",
+  "grades": "3-5",
+  "band": 1,
+  "module": "SS1",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "D2.Geo.2.3-5",
+   "D2.His.1.3-5",
+   "D2.Civ.4.3-5"
+  ],
+  "title": "Putting it all together",
+  "blurb": "Map, time and government project.",
+  "intro": "Let's make a guidebook for our state: a map, a timeline and how it's governed.",
+  "points": [
+   "Map: capital, regions, landforms, key and scale",
+   "Timeline: five events in state history",
+   "Government: three branches and local leaders",
+   "Present with sources"
+  ],
+  "examples": [
+   "Map shows Columbia with a star.",
+   "Timeline from statehood to today.",
+   "Government page: governor, legislature, courts."
+  ],
+  "practice": "Complete and present a state guidebook.",
+  "wrap": "Maps, time and government together.",
+  "homework": "Share your guidebook with your family.",
+  "glossary": {
+   "guidebook": "a book that informs visitors",
+   "present": "share with an audience",
+   "source": "where information comes from"
+  },
+  "whys": [
+   "Pulling skills together shows understanding.",
+   "This hands you back ready for grade 4 or 5 social studies."
+  ],
+  "misconception": "If you left out the timeline, the guide needs history too.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's make a guidebook for our state: a map, a timeline and how it's governed.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Putting it all together",
+     "lines": [
+      "Map: capital, regions, landforms, key and scale",
+      "Timeline: five events in state history",
+      "Government: three branches and local leaders",
+      "Present with sources"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Map shows Columbia with a star.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What three parts go in your state guidebook?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A map, a timeline and how the state is governed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you left out the timeline, the guide needs history too.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Maps, time and government together.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A good map includes",
+    "c": [
+     "a key and scale",
+     "no labels",
+     "only pictures"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A timeline shows",
+    "c": [
+     "events in order",
+     "the state flag",
+     "the weather"
+    ],
+    "a": 0
+   },
+   {
+    "q": "State government has",
+    "c": [
+     "one branch",
+     "no branches",
+     "three branches"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

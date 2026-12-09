@@ -1,0 +1,2813 @@
+[
+ {
+  "id": "gap-e3-w1s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "RI.3.2",
+   "RI.4.2"
+  ],
+  "title": "Topic versus main idea",
+  "blurb": "The topic is one word; the main idea is the point.",
+  "intro": "This article is about sea turtles. Is 'sea turtles' the main idea?",
+  "points": [
+   "The topic is what the text is about, in a word or two",
+   "The main idea is the point the author makes about the topic",
+   "Ask: what does the author want me to know?",
+   "Main ideas are full sentences"
+  ],
+  "examples": [
+   "Topic: sea turtles. Main idea: plastic in the ocean harms sea turtles.",
+   "Topic: recess. Main idea: recess helps students focus.",
+   "A title can hint at the main idea."
+  ],
+  "practice": "Sort cards into topics and main ideas, then match them.",
+  "wrap": "Topic is a word; main idea is a sentence.",
+  "homework": "Read a news article and write its topic and its main idea.",
+  "glossary": {
+   "topic": "what a text is about",
+   "main idea": "the most important point about the topic",
+   "author": "the person who wrote the text"
+  },
+  "whys": [
+   "Main ideas are what you remember and use.",
+   "Tests and classes ask for them constantly."
+  ],
+  "misconception": "If you wrote 'volcanoes', that's still the topic. Say what the author says about them.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This article is about sea turtles. Is 'sea turtles' the main idea?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Topic versus main idea",
+     "lines": [
+      "The topic is what the text is about, in a word or two",
+      "The main idea is the point the author makes about the topic",
+      "Ask: what does the author want me to know?",
+      "Main ideas are full sentences"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Topic: sea turtles. Main idea: plastic in the ocean harms sea turtles.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Topic: volcanoes. Write a main idea a writer might make.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: Volcanoes can both destroy and create land.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'volcanoes', that's still the topic. Say what the author says about them.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Topic is a word; main idea is a sentence.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a main idea?",
+    "c": [
+     "Sleep",
+     "Exercise improves sleep.",
+     "Exercise"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A topic is usually",
+    "c": [
+     "a word or phrase",
+     "a paragraph",
+     "a question"
+    ],
+    "a": 0
+   },
+   {
+    "q": "To find the main idea ask",
+    "c": [
+     "What does the author want me to know?",
+     "How long is it?",
+     "Who drew the pictures?"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w1s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "RI.3.2",
+   "RI.5.2"
+  ],
+  "title": "Key details",
+  "blurb": "The facts that hold up the main idea.",
+  "intro": "If the main idea is a table top, the key details are the legs.",
+  "points": [
+   "Key details support or explain the main idea",
+   "They include facts, examples and reasons",
+   "Interesting details aren't always key",
+   "Ask: does this help prove the main idea?"
+  ],
+  "examples": [
+   "Main idea: recess helps focus. Key detail: students scored higher after recess.",
+   "Not key: the playground is blue.",
+   "Key: doctors recommend breaks every hour."
+  ],
+  "practice": "Highlight key details in one colour and extra details in another.",
+  "wrap": "Key details hold up the main idea.",
+  "homework": "Find two key details in a short article and explain how they support the main idea.",
+  "glossary": {
+   "key detail": "a fact that supports the main idea",
+   "support": "help prove",
+   "example": "a specific case"
+  },
+  "whys": [
+   "Evidence makes points believable.",
+   "Separating key from extra sharpens understanding."
+  ],
+  "misconception": "If you picked 'my dog is brown', it's true but doesn't show why dogs are good pets.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If the main idea is a table top, the key details are the legs.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Key details",
+     "lines": [
+      "Key details support or explain the main idea",
+      "They include facts, examples and reasons",
+      "Interesting details aren't always key",
+      "Ask: does this help prove the main idea?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Main idea: recess helps focus. Key detail: students scored higher after recess.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Main idea: dogs make good pets. Which detail is key: 'Dogs are loyal' or 'My dog is brown'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Dogs are loyal.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 'my dog is brown', it's true but doesn't show why dogs are good pets.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Key details hold up the main idea.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Key details",
+    "c": [
+     "are always the first sentence",
+     "are opinions",
+     "support the main idea"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Main idea: bikes save money. Key detail?",
+    "c": [
+     "My bike is old.",
+     "Bikes need no gas.",
+     "Bikes come in red."
+    ],
+    "a": 1
+   },
+   {
+    "q": "An interesting detail is always key.",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w1s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "RI.4.2",
+   "RI.6.2"
+  ],
+  "title": "Main idea when it's not stated",
+  "blurb": "Put the details together yourself.",
+  "intro": "This paragraph never says its point. How can we figure it out?",
+  "points": [
+   "List the key details",
+   "Ask what they have in common",
+   "Write one sentence that covers them all",
+   "Check it against every detail"
+  ],
+  "examples": [
+   "Details: owls see in the dark, hear tiny sounds, fly silently. Main idea: owls are built to hunt at night.",
+   "Details about rising seas, hotter summers, melting ice: the climate is warming.",
+   "Check that no detail is left out."
+  ],
+  "practice": "Write unstated main ideas for four paragraphs.",
+  "wrap": "Details add up to the point.",
+  "homework": "Write the unstated main idea of a paragraph from a textbook.",
+  "glossary": {
+   "implied": "suggested but not stated",
+   "common thread": "what details share",
+   "infer": "figure out from clues"
+  },
+  "whys": [
+   "Many texts never state their main idea.",
+   "This builds toward inference."
+  ],
+  "misconception": "If you wrote 'cheetahs have long legs', that's one detail. Cover all of them.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This paragraph never says its point. How can we figure it out?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Main idea when it's not stated",
+     "lines": [
+      "List the key details",
+      "Ask what they have in common",
+      "Write one sentence that covers them all",
+      "Check it against every detail"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Details: owls see in the dark, hear tiny sounds, fly silently. Main idea: owls are built to hunt at night.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Details: cheetahs run 70 mph, have light bodies, long legs. Main idea?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Cheetahs are built for speed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'cheetahs have long legs', that's one detail. Cover all of them.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Details add up to the point.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First step for an unstated main idea",
+    "c": [
+     "list key details",
+     "read the title only",
+     "guess"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Implied means",
+    "c": [
+     "suggested, not stated",
+     "said directly",
+     "untrue"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A good main idea covers",
+    "c": [
+     "all the key details",
+     "one detail",
+     "no details"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w2s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "RI.4.2",
+   "RI.5.2"
+  ],
+  "title": "Summarizing informational text",
+  "blurb": "Short, in your own words, no opinions.",
+  "intro": "Tell me about this article in two sentences.",
+  "points": [
+   "Start with the main idea",
+   "Add the most important key details",
+   "Use your own words",
+   "Leave out small details and opinions"
+  ],
+  "examples": [
+   "Summary: 'Honeybees pollinate about a third of our food crops. Their numbers are falling because of pesticides and disease.'",
+   "Not a summary: every fact in order.",
+   "Not a summary: 'I think bees are cool.'"
+  ],
+  "practice": "Write two-sentence summaries of three articles, then trade and check.",
+  "wrap": "Main idea plus key details, in your words.",
+  "homework": "Summarize a news story for someone at home in two sentences.",
+  "glossary": {
+   "summary": "a short retelling of the most important ideas",
+   "paraphrase": "say in your own words",
+   "opinion": "what someone thinks or feels"
+  },
+  "whys": [
+   "Summaries prove understanding.",
+   "They're used in every subject."
+  ],
+  "misconception": "If you included tiny details, keep only what's needed to understand the text.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Tell me about this article in two sentences.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Summarizing informational text",
+     "lines": [
+      "Start with the main idea",
+      "Add the most important key details",
+      "Use your own words",
+      "Leave out small details and opinions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Summary: 'Honeybees pollinate about a third of our food crops. Their numbers are falling because of pesticides and disease.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which belongs in a summary: the main idea or the author's middle name?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The main idea.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you included tiny details, keep only what's needed to understand the text.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Main idea plus key details, in your words.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A summary includes",
+    "c": [
+     "your opinion",
+     "every detail",
+     "the main idea"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A summary should be",
+    "c": [
+     "longer than the text",
+     "copied word for word",
+     "short"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'I loved this article' belongs in a summary.",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w2s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "RL.3.2",
+   "RL.5.2"
+  ],
+  "title": "Summarizing a story",
+  "blurb": "Somebody wanted, but, so, then.",
+  "intro": "Let's summarize Cinderella in one sentence using five words.",
+  "points": [
+   "Somebody: the main character",
+   "Wanted: their goal",
+   "But: the problem",
+   "So: what they did",
+   "Then: how it ended"
+  ],
+  "examples": [
+   "Cinderella wanted to go to the ball, but her stepmother forbade it, so her fairy godmother helped, then she married the prince.",
+   "Use it for any story or chapter.",
+   "Keep it to one or two sentences."
+  ],
+  "practice": "Write SWBST summaries for two stories read in class.",
+  "wrap": "Somebody wanted, but, so, then.",
+  "homework": "Write a SWBST summary of a movie you've seen.",
+  "glossary": {
+   "SWBST": "somebody, wanted, but, so, then",
+   "plot": "the events of a story",
+   "goal": "what a character wants"
+  },
+  "whys": [
+   "It gives every story summary a shape.",
+   "It shows you understand the plot."
+  ],
+  "misconception": "If you listed every house in detail, keep it to the five parts.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's summarize Cinderella in one sentence using five words.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Summarizing a story",
+     "lines": [
+      "Somebody: the main character",
+      "Wanted: their goal",
+      "But: the problem",
+      "So: what they did",
+      "Then: how it ended"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Cinderella wanted to go to the ball, but her stepmother forbade it, so her fairy godmother helped, then she married the prince.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write SWBST for 'The Three Little Pigs'.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The pigs wanted safe houses, but the wolf blew two down, so they hid in the brick house, then the wolf gave up.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you listed every house in detail, keep it to the five parts.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Somebody wanted, but, so, then.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In SWBST, 'But' is",
+    "c": [
+     "the setting",
+     "the problem",
+     "the ending"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Somebody' is",
+    "c": [
+     "the main character",
+     "the author",
+     "the reader"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Then' tells",
+    "c": [
+     "the title",
+     "how it ended",
+     "the goal"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w2s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "RI.6.2",
+   "RL.6.2"
+  ],
+  "title": "Objective summaries",
+  "blurb": "Leave yourself out.",
+  "intro": "Compare: 'The boring article says...' and 'The article explains...'",
+  "points": [
+   "Objective means without your feelings",
+   "Use neutral verbs: explains, describes, argues",
+   "Name the title and author",
+   "Keep the text's order and emphasis"
+  ],
+  "examples": [
+   "'In \"Saving the Monarchs,\" Ana Lee explains why monarch numbers are falling.'",
+   "Avoid: 'amazing', 'dumb', 'I think'.",
+   "Order: main idea, then key points."
+  ],
+  "practice": "Rewrite three biased summaries to make them objective.",
+  "wrap": "Report the text, not your feelings.",
+  "homework": "Write an objective summary of an opinion article.",
+  "glossary": {
+   "objective": "without personal feelings",
+   "neutral": "not taking sides",
+   "bias": "a leaning toward one side"
+  },
+  "whys": [
+   "Middle school writing requires objective summaries.",
+   "It shows you can represent others' ideas fairly."
+  ],
+  "misconception": "If you kept 'silly', that's your opinion. Remove judging words.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Compare: 'The boring article says...' and 'The article explains...'",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Objective summaries",
+     "lines": [
+      "Objective means without your feelings",
+      "Use neutral verbs: explains, describes, argues",
+      "Name the title and author",
+      "Keep the text's order and emphasis"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'In \"Saving the Monarchs,\" Ana Lee explains why monarch numbers are falling.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Make objective: 'This silly story is about a lazy fox.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: This story is about a fox who avoids work.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept 'silly', that's your opinion. Remove judging words.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Report the text, not your feelings.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Objective means",
+    "c": [
+     "without your feelings",
+     "with lots of opinions",
+     "very short"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which verb is neutral?",
+    "c": [
+     "rambles",
+     "brags",
+     "explains"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An objective summary includes",
+    "c": [
+     "a star rating",
+     "your favourite part",
+     "the title and author"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w3s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "RI.3.8",
+   "RI.4.5"
+  ],
+  "title": "Sequence and description",
+  "blurb": "Order and features.",
+  "intro": "A recipe and a description of a planet are organized differently. How?",
+  "points": [
+   "Sequence: events or steps in order",
+   "Signal words: first, next, then, finally, after",
+   "Description: features or details about one thing",
+   "Signal words: for example, such as, also"
+  ],
+  "examples": [
+   "Sequence: how a caterpillar becomes a butterfly.",
+   "Description: what makes Jupiter unique.",
+   "Timelines show sequence."
+  ],
+  "practice": "Sort six paragraphs by structure and highlight signal words.",
+  "wrap": "Look for the signal words.",
+  "homework": "Find a sequence text at home (instructions, recipes).",
+  "glossary": {
+   "text structure": "how information is organized",
+   "sequence": "order of events or steps",
+   "signal words": "words that hint at the structure"
+  },
+  "whys": [
+   "Knowing the structure helps you take notes.",
+   "Writers choose structure on purpose."
+  ],
+  "misconception": "If you said description, the words first, next, finally show order.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A recipe and a description of a planet are organized differently. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sequence and description",
+     "lines": [
+      "Sequence: events or steps in order",
+      "Signal words: first, next, then, finally, after",
+      "Description: features or details about one thing",
+      "Signal words: for example, such as, also"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Sequence: how a caterpillar becomes a butterfly.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'First, soak the beans. Next, boil them. Finally, mash them.' Structure?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Sequence.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said description, the words first, next, finally show order.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look for the signal words.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'For example' and 'such as' often signal",
+    "c": [
+     "sequence",
+     "cause and effect",
+     "description"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A timeline shows",
+    "c": [
+     "sequence",
+     "comparison",
+     "opinion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Instructions are usually",
+    "c": [
+     "sequence",
+     "compare and contrast",
+     "problem and solution"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w3s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "RI.4.5",
+   "RI.5.5"
+  ],
+  "title": "Compare and contrast; cause and effect",
+  "blurb": "Alike and different; why and what happened.",
+  "intro": "Frogs and toads: how are they alike, how are they different?",
+  "points": [
+   "Compare/contrast: similarities and differences",
+   "Signals: both, similarly, however, unlike",
+   "Cause/effect: why something happened and the result",
+   "Signals: because, so, as a result, therefore"
+  ],
+  "examples": [
+   "Frogs have smooth skin; however, toads have bumpy skin.",
+   "Because the dam broke, the valley flooded.",
+   "A Venn diagram shows compare/contrast."
+  ],
+  "practice": "Fill a Venn diagram and a cause-effect chain from two articles.",
+  "wrap": "Alike and different, or why and what happened.",
+  "homework": "Compare two of your favourite foods in a Venn diagram.",
+  "glossary": {
+   "compare": "show how things are alike",
+   "contrast": "show how they differ",
+   "effect": "what happens as a result"
+  },
+  "whys": [
+   "Science and history texts use these constantly.",
+   "They help organise notes."
+  ],
+  "misconception": "If you said compare and contrast, 'as a result' shows a cause leading to an effect.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Frogs and toads: how are they alike, how are they different?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Compare and contrast; cause and effect",
+     "lines": [
+      "Compare/contrast: similarities and differences",
+      "Signals: both, similarly, however, unlike",
+      "Cause/effect: why something happened and the result",
+      "Signals: because, so, as a result, therefore"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Frogs have smooth skin; however, toads have bumpy skin.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'As a result of the drought, crops failed.' Structure?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Cause and effect.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said compare and contrast, 'as a result' shows a cause leading to an effect.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Alike and different, or why and what happened.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Unlike' signals",
+    "c": [
+     "sequence",
+     "cause",
+     "contrast"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'Because' signals",
+    "c": [
+     "sequence",
+     "cause and effect",
+     "description"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A Venn diagram is best for",
+    "c": [
+     "compare and contrast",
+     "sequence",
+     "description"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w3s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "RI.5.5",
+   "RI.6.5"
+  ],
+  "title": "Problem and solution",
+  "blurb": "What's wrong, and how it's fixed.",
+  "intro": "Too much traffic downtown. What could a city do?",
+  "points": [
+   "The text names a problem",
+   "Then gives one or more solutions",
+   "Signals: the problem is, one solution, to fix this",
+   "Some texts judge which solution is best"
+  ],
+  "examples": [
+   "Problem: litter on beaches. Solutions: more bins, clean-up days, fines.",
+   "Problem: low reading scores. Solution: tutoring.",
+   "Weighing solutions: cost and effect."
+  ],
+  "practice": "Fill a problem-solution chart for two articles and choose the best solution.",
+  "wrap": "Problem first, then the fixes.",
+  "homework": "Write a short problem-solution paragraph about something at school.",
+  "glossary": {
+   "problem": "something that needs fixing",
+   "solution": "a way to fix it",
+   "evaluate": "judge how good something is"
+  },
+  "whys": [
+   "Persuasive and science writing use this.",
+   "It builds toward argument writing."
+  ],
+  "misconception": "If you said 'bees are disappearing', that's the problem.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Too much traffic downtown. What could a city do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Problem and solution",
+     "lines": [
+      "The text names a problem",
+      "Then gives one or more solutions",
+      "Signals: the problem is, one solution, to fix this",
+      "Some texts judge which solution is best"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Problem: litter on beaches. Solutions: more bins, clean-up days, fines.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Bees are disappearing. Planting wildflowers can help.' Which part is the solution?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Planting wildflowers.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'bees are disappearing', that's the problem.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Problem first, then the fixes.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'One way to fix this is...' signals",
+    "c": [
+     "a solution",
+     "a cause",
+     "a sequence"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Problem-solution texts often",
+    "c": [
+     "describe a person",
+     "suggest fixes",
+     "list steps to bake"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a problem?",
+    "c": [
+     "Serve faster.",
+     "Lunch lines are too long.",
+     "Add a second line."
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w4s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "RL.3.1",
+   "RI.4.1"
+  ],
+  "title": "Making inferences",
+  "blurb": "Clues plus what you know.",
+  "intro": "Jamal grabbed an umbrella and frowned at the window. What's the weather?",
+  "points": [
+   "Authors don't say everything",
+   "Use text clues plus your own knowledge",
+   "Clues + knowledge = inference",
+   "Inferences must fit the clues"
+  ],
+  "examples": [
+   "Umbrella + frown: it's raining.",
+   "Yawning, rubbing eyes: tired.",
+   "Empty plates and smiles: the meal was good."
+  ],
+  "practice": "Inference detective cards: read clues, make and justify inferences.",
+  "wrap": "Clues plus what you know.",
+  "homework": "Make three inferences about people in a TV show and note the clues.",
+  "glossary": {
+   "inference": "a conclusion from clues and knowledge",
+   "clue": "a hint in the text",
+   "background knowledge": "what you already know"
+  },
+  "whys": [
+   "Most meaning in stories is implied.",
+   "Inference is the most tested reading skill."
+  ],
+  "misconception": "If you said excited, shaking hands on stage usually signal nerves; check the clue.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Jamal grabbed an umbrella and frowned at the window. What's the weather?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Making inferences",
+     "lines": [
+      "Authors don't say everything",
+      "Use text clues plus your own knowledge",
+      "Clues + knowledge = inference",
+      "Inferences must fit the clues"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Umbrella + frown: it's raining.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Lena's hands shook as she walked onto the stage.' Infer how she feels.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Nervous.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said excited, shaking hands on stage usually signal nerves; check the clue.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Clues plus what you know.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An inference uses",
+    "c": [
+     "clues and what you know",
+     "only the title",
+     "nothing from the text"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'He wiped sweat and gulped water.' He is probably",
+    "c": [
+     "hot or tired",
+     "cold",
+     "asleep"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Inferences must",
+    "c": [
+     "be stated in the text",
+     "fit the clues",
+     "be wild guesses"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w4s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "RL.4.1",
+   "RI.5.1"
+  ],
+  "title": "Supporting inferences with evidence",
+  "blurb": "Show where you got it.",
+  "intro": "You say the character is lonely. Prove it.",
+  "points": [
+   "State your inference",
+   "Quote or point to the text",
+   "Explain how the evidence shows it",
+   "Use 'The text says... This shows...'"
+  ],
+  "examples": [
+   "'Sam ate lunch alone every day.' This shows Sam is lonely.",
+   "Quote exact words in quotation marks.",
+   "Use the strongest, most direct evidence."
+  ],
+  "practice": "Answer four inference questions with a quote and an explanation.",
+  "wrap": "Claim, quote, explain.",
+  "homework": "Write one inference about a character with a quote.",
+  "glossary": {
+   "evidence": "proof from the text",
+   "quote": "the author's exact words",
+   "cite": "point to where you found it"
+  },
+  "whys": [
+   "Teachers ask 'how do you know?'",
+   "Evidence turns opinions into arguments."
+  ],
+  "misconception": "If you picked 'Tom is tall', height doesn't show generosity.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You say the character is lonely. Prove it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Supporting inferences with evidence",
+     "lines": [
+      "State your inference",
+      "Quote or point to the text",
+      "Explain how the evidence shows it",
+      "Use 'The text says... This shows...'"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Sam ate lunch alone every day.' This shows Sam is lonely.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Inference: Tom is generous. Pick evidence: 'Tom gave his coat to a stranger' or 'Tom is tall'.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Tom gave his coat to a stranger.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 'Tom is tall', height doesn't show generosity.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, quote, explain.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Strong evidence is",
+    "c": [
+     "a summary of the whole book",
+     "your opinion",
+     "a direct quote that proves the point"
+    ],
+    "a": 2
+   },
+   {
+    "q": "After the quote you should",
+    "c": [
+     "explain how it supports you",
+     "end the answer",
+     "add another opinion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Quotation marks show",
+    "c": [
+     "the author's exact words",
+     "your words",
+     "a question"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w4s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "RL.6.1",
+   "RI.6.1"
+  ],
+  "title": "Drawing conclusions across a text",
+  "blurb": "Connect clues from different places.",
+  "intro": "Clues on page 1 and page 4 point to the same idea. Let's connect them.",
+  "points": [
+   "Collect clues as you read",
+   "Look for patterns",
+   "Draw a conclusion that explains them",
+   "Revise if new clues disagree"
+  ],
+  "examples": [
+   "The house is quiet, letters pile up, plants wilt: the owner has been away.",
+   "A character avoids water in three scenes: they fear it.",
+   "A new clue can change your conclusion."
+  ],
+  "practice": "Track clues in a chart across a short story and write a conclusion.",
+  "wrap": "Many clues, one conclusion.",
+  "homework": "Keep a clue log while reading a chapter tonight.",
+  "glossary": {
+   "conclusion": "a decision based on evidence",
+   "pattern": "something that repeats",
+   "revise": "change based on new information"
+  },
+  "whys": [
+   "Longer texts need connected thinking.",
+   "Good readers stay flexible."
+  ],
+  "misconception": "If you said 'it's night', the clues point to weather, not time.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Clues on page 1 and page 4 point to the same idea. Let's connect them.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Drawing conclusions across a text",
+     "lines": [
+      "Collect clues as you read",
+      "Look for patterns",
+      "Draw a conclusion that explains them",
+      "Revise if new clues disagree"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The house is quiet, letters pile up, plants wilt: the owner has been away.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Clues: dark clouds, wind picking up, birds flying low. Conclusion?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A storm is coming.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'it's night', the clues point to weather, not time.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Many clues, one conclusion.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Conclusions come from",
+    "c": [
+     "the cover",
+     "several clues",
+     "one random word"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If a new clue disagrees you should",
+    "c": [
+     "stop reading",
+     "revise",
+     "ignore it"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A clue log helps",
+    "c": [
+     "track evidence",
+     "count pages",
+     "spell words"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w5s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "RL.3.3",
+   "RL.4.3"
+  ],
+  "title": "Character traits and motives",
+  "blurb": "What they're like and why they act.",
+  "intro": "The character steals bread. Are they bad? Why did they do it?",
+  "points": [
+   "Traits describe what a character is like",
+   "Find traits through actions, words, thoughts, others' reactions",
+   "Motives are reasons for actions",
+   "Actions plus motives tell the full story"
+  ],
+  "examples": [
+   "Trait: brave. Evidence: she ran into the fire to save the dog.",
+   "Motive: he stole bread to feed his sister.",
+   "Others' reactions: everyone laughed when he spoke."
+  ],
+  "practice": "Make a trait chart with evidence for two characters.",
+  "wrap": "Traits from evidence; motives explain actions.",
+  "homework": "Pick a character from a show and list three traits with evidence.",
+  "glossary": {
+   "trait": "a quality of a character",
+   "motive": "the reason for an action",
+   "characterization": "how an author shows a character"
+  },
+  "whys": [
+   "Understanding characters is the heart of literature.",
+   "Motives explain plot."
+  ],
+  "misconception": "If you said happy, practising nightly shows effort, not mood.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The character steals bread. Are they bad? Why did they do it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Character traits and motives",
+     "lines": [
+      "Traits describe what a character is like",
+      "Find traits through actions, words, thoughts, others' reactions",
+      "Motives are reasons for actions",
+      "Actions plus motives tell the full story"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Trait: brave. Evidence: she ran into the fire to save the dog.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Rosa practised every night for the contest.' Trait?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Determined or hard-working.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said happy, practising nightly shows effort, not mood.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Traits from evidence; motives explain actions.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A motive is",
+    "c": [
+     "how they look",
+     "where they live",
+     "why a character acts"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which reveals a trait best?",
+    "c": [
+     "the page number",
+     "actions",
+     "the font"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'He shared his last cookie.' Trait?",
+    "c": [
+     "lazy",
+     "angry",
+     "generous"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w5s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "RL.3.5",
+   "RL.5.5"
+  ],
+  "title": "Plot structure",
+  "blurb": "Beginning, rising action, climax, falling action, resolution.",
+  "intro": "Every story is a hill. Where's the top?",
+  "points": [
+   "Exposition: characters and setting",
+   "Rising action: the conflict builds",
+   "Climax: the turning point",
+   "Falling action and resolution: things settle"
+  ],
+  "examples": [
+   "Climax in 'Jack and the Beanstalk': chopping down the beanstalk.",
+   "Rising action: Jack's three trips up.",
+   "Resolution: Jack and his mother are rich."
+  ],
+  "practice": "Map a short story on a plot mountain.",
+  "wrap": "Find the turning point.",
+  "homework": "Draw a plot mountain for a movie you know.",
+  "glossary": {
+   "conflict": "the main problem",
+   "climax": "the turning point",
+   "resolution": "how the problem is solved"
+  },
+  "whys": [
+   "Plot structure helps you predict and summarize.",
+   "Writers use it to build tension."
+  ],
+  "misconception": "If you said she ate the porridge, that's rising action; the turning point is when she's discovered.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Every story is a hill. Where's the top?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Plot structure",
+     "lines": [
+      "Exposition: characters and setting",
+      "Rising action: the conflict builds",
+      "Climax: the turning point",
+      "Falling action and resolution: things settle"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Climax in 'Jack and the Beanstalk': chopping down the beanstalk.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. In 'Goldilocks', what's the climax?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The bears find Goldilocks in the bed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said she ate the porridge, that's rising action; the turning point is when she's discovered.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Find the turning point.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The turning point is the",
+    "c": [
+     "resolution",
+     "climax",
+     "exposition"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Rising action is where",
+    "c": [
+     "characters are introduced only",
+     "the conflict builds",
+     "the story ends"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Exposition introduces",
+    "c": [
+     "characters and setting",
+     "the climax",
+     "the ending"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w5s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "RL.5.3",
+   "RL.6.3"
+  ],
+  "title": "Setting and conflict",
+  "blurb": "How the where and when shape the problem.",
+  "intro": "Would this story work in a big city instead of the desert?",
+  "points": [
+   "Setting is where and when",
+   "Setting can create or worsen the conflict",
+   "Conflict types: character vs character, self, nature, society",
+   "Characters respond and change"
+  ],
+  "examples": [
+   "A blizzard (nature) traps a family.",
+   "A girl breaks a rule her town follows (society).",
+   "A boy fights his fear (self)."
+  ],
+  "practice": "Identify setting and conflict type in four excerpts and explain the link.",
+  "wrap": "Setting shapes the struggle.",
+  "homework": "Identify the conflict type in a book you're reading.",
+  "glossary": {
+   "setting": "where and when a story happens",
+   "conflict": "the struggle in a story",
+   "internal conflict": "a struggle inside a character"
+  },
+  "whys": [
+   "Setting is more than background.",
+   "Conflict drives every story."
+  ],
+  "misconception": "If you said character vs self, the main struggle is against the sea.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Would this story work in a big city instead of the desert?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Setting and conflict",
+     "lines": [
+      "Setting is where and when",
+      "Setting can create or worsen the conflict",
+      "Conflict types: character vs character, self, nature, society",
+      "Characters respond and change"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A blizzard (nature) traps a family.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Lost at sea in a small boat, Kai rationed his water.' Conflict type?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Character vs nature.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said character vs self, the main struggle is against the sea.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Setting shapes the struggle.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A character struggling with fear is",
+    "c": [
+     "character vs self",
+     "character vs nature",
+     "character vs society"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Setting includes",
+    "c": [
+     "the author",
+     "time and place",
+     "the theme"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Two rivals competing is",
+    "c": [
+     "no conflict",
+     "character vs character",
+     "character vs nature"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w6s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "RL.3.2",
+   "RL.4.2"
+  ],
+  "title": "Finding theme",
+  "blurb": "The lesson the story teaches.",
+  "intro": "What does 'The Tortoise and the Hare' teach us?",
+  "points": [
+   "Theme is a message about life",
+   "It applies beyond the story",
+   "Write it as a full sentence, not one word",
+   "Look at how characters change and what they learn"
+  ],
+  "examples": [
+   "Topic: perseverance. Theme: slow and steady effort wins.",
+   "Topic: honesty. Theme: telling the truth builds trust.",
+   "One story can have several themes."
+  ],
+  "practice": "Write theme statements for three fables and support each.",
+  "wrap": "Theme is a lesson, in a sentence.",
+  "homework": "Write the theme of your favourite movie as a sentence.",
+  "glossary": {
+   "theme": "a message about life",
+   "fable": "a short story that teaches a lesson",
+   "moral": "a stated lesson"
+  },
+  "whys": [
+   "Themes connect stories to real life.",
+   "They're central to literary analysis."
+  ],
+  "misconception": "If you wrote just 'kindness', make it a sentence that says what the story teaches about it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What does 'The Tortoise and the Hare' teach us?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding theme",
+     "lines": [
+      "Theme is a message about life",
+      "It applies beyond the story",
+      "Write it as a full sentence, not one word",
+      "Look at how characters change and what they learn"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Topic: perseverance. Theme: slow and steady effort wins.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Turn the topic 'kindness' into a theme.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: small acts of kindness can change someone's day.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote just 'kindness', make it a sentence that says what the story teaches about it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Theme is a lesson, in a sentence.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a theme?",
+    "c": [
+     "Hard work",
+     "A rabbit",
+     "Hard work pays off."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Themes apply",
+    "c": [
+     "only in fables",
+     "beyond the story",
+     "only to the main character"
+    ],
+    "a": 1
+   },
+   {
+    "q": "To find theme, look at",
+    "c": [
+     "the cover",
+     "what characters learn",
+     "the page count"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w6s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "RI.3.8",
+   "RI.4.8",
+   "RI.6.6"
+  ],
+  "title": "Author's purpose",
+  "blurb": "Persuade, inform or entertain.",
+  "intro": "Why would someone write an ad, a recipe and a comic?",
+  "points": [
+   "Persuade: convince you",
+   "Inform: teach facts",
+   "Entertain: amuse or tell a story",
+   "Look at word choice and features for clues"
+  ],
+  "examples": [
+   "Ad for sneakers: persuade.",
+   "Article on volcanoes: inform.",
+   "Funny poem: entertain."
+  ],
+  "practice": "Sort ten texts by purpose and highlight the clues.",
+  "wrap": "Ask why the author wrote it.",
+  "homework": "Find one text of each purpose at home.",
+  "glossary": {
+   "purpose": "the reason for writing",
+   "persuade": "convince",
+   "inform": "teach facts"
+  },
+  "whys": [
+   "Knowing purpose helps you read critically.",
+   "Persuasive texts need extra questioning."
+  ],
+  "misconception": "If you said inform, the letter wants you to do something: vote.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why would someone write an ad, a recipe and a comic?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Author's purpose",
+     "lines": [
+      "Persuade: convince you",
+      "Inform: teach facts",
+      "Entertain: amuse or tell a story",
+      "Look at word choice and features for clues"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ad for sneakers: persuade.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A letter says 'Vote for longer recess because it helps us learn.' Purpose?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Persuade.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said inform, the letter wants you to do something: vote.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ask why the author wrote it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A textbook chapter mostly",
+    "c": [
+     "persuades",
+     "informs",
+     "entertains"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Buy now and save!' aims to",
+    "c": [
+     "persuade",
+     "inform",
+     "entertain"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A joke book mostly",
+    "c": [
+     "entertains",
+     "informs",
+     "persuades"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w6s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "RL.6.6",
+   "RI.6.6"
+  ],
+  "title": "Point of view",
+  "blurb": "Who tells it, and how they see it.",
+  "intro": "How would the wolf tell 'Little Red Riding Hood'?",
+  "points": [
+   "First person: I, me, we",
+   "Third person: he, she, they",
+   "Narrator's view shapes what we know",
+   "Authors' views show in word choice"
+  ],
+  "examples": [
+   "'I opened the door' is first person.",
+   "'She opened the door' is third person.",
+   "The wolf's version makes him sympathetic."
+  ],
+  "practice": "Rewrite a paragraph from another character's point of view.",
+  "wrap": "Who's telling changes the story.",
+  "homework": "Retell a family event from someone else's point of view.",
+  "glossary": {
+   "point of view": "who tells the story",
+   "narrator": "the teller",
+   "perspective": "how someone sees things"
+  },
+  "whys": [
+   "Readers must notice whose view they're getting.",
+   "It builds critical thinking."
+  ],
+  "misconception": "If you said third person, 'we' is a first-person word.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How would the wolf tell 'Little Red Riding Hood'?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Point of view",
+     "lines": [
+      "First person: I, me, we",
+      "Third person: he, she, they",
+      "Narrator's view shapes what we know",
+      "Authors' views show in word choice"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'I opened the door' is first person.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'We ran to the bus, laughing.' Point of view?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: First person.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said third person, 'we' is a first-person word.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Who's telling changes the story.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'He felt cold' is",
+    "c": [
+     "third person",
+     "first person"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Changing the narrator can change",
+    "c": [
+     "what readers know",
+     "nothing",
+     "the title only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Word choice can show the author's",
+    "c": [
+     "address",
+     "view",
+     "age"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w7s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "L.3.4a",
+   "L.4.4a",
+   "L.5.4a"
+  ],
+  "title": "Context clues",
+  "blurb": "The sentence helps define the word.",
+  "intro": "'The arid land had not seen rain for months.' What does arid mean?",
+  "points": [
+   "Definition clues: the meaning is given",
+   "Synonym or antonym clues: a similar or opposite word nearby",
+   "Example clues: examples show the meaning",
+   "General sense: what fits?"
+  ],
+  "examples": [
+   "Definition: 'a herbivore, an animal that eats plants'.",
+   "Antonym: 'Unlike his timid sister, Max was bold.'",
+   "Example: 'Citrus fruits, such as lemons and oranges'."
+  ],
+  "practice": "Find and label clue types for ten unknown words.",
+  "wrap": "Look around the word for help.",
+  "homework": "Find two new words in a book and use context to define them.",
+  "glossary": {
+   "context clue": "a hint near an unknown word",
+   "synonym": "a word with a similar meaning",
+   "antonym": "a word with an opposite meaning"
+  },
+  "whys": [
+   "You'll meet unknown words every day.",
+   "Context is the fastest way to learn them."
+  ],
+  "misconception": "If you said tired, 'devoured every crumb' points to hunger.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'The arid land had not seen rain for months.' What does arid mean?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Context clues",
+     "lines": [
+      "Definition clues: the meaning is given",
+      "Synonym or antonym clues: a similar or opposite word nearby",
+      "Example clues: examples show the meaning",
+      "General sense: what fits?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Definition: 'a herbivore, an animal that eats plants'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'The famished hikers devoured every crumb.' Famished means",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Very hungry.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said tired, 'devoured every crumb' points to hunger.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look around the word for help.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Unlike' often signals",
+    "c": [
+     "an antonym clue",
+     "a definition clue",
+     "no clue"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Such as' often signals",
+    "c": [
+     "an antonym clue",
+     "a question",
+     "an example clue"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'She was elated, overjoyed.' Elated means",
+    "c": [
+     "very tired",
+     "very happy",
+     "very sad"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w7s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "L.3.4b",
+   "L.4.4b",
+   "L.5.4b"
+  ],
+  "title": "Roots and affixes",
+  "blurb": "Word parts unlock meanings.",
+  "intro": "If 'tele' means far and 'scope' means see, what's a telescope?",
+  "points": [
+   "Prefixes come before the root: un-, re-, pre-, dis-",
+   "Suffixes come after: -ful, -less, -able, -tion",
+   "Roots carry the core meaning: port, rupt, graph, dict",
+   "Break the word, then combine meanings"
+  ],
+  "examples": [
+   "re + view = look again.",
+   "port (carry): transport, portable.",
+   "rupt (break): erupt, interrupt."
+  ],
+  "practice": "Build words from part cards and define them.",
+  "wrap": "Break it, define each part, combine.",
+  "homework": "Make a list of five words with the root 'graph'.",
+  "glossary": {
+   "root": "the core part of a word",
+   "prefix": "a part added before",
+   "suffix": "a part added after"
+  },
+  "whys": [
+   "One root unlocks many words.",
+   "Science vocabulary uses Greek and Latin parts."
+  ],
+  "misconception": "If you said 'to say again', 'pre' means before, not again.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If 'tele' means far and 'scope' means see, what's a telescope?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Roots and affixes",
+     "lines": [
+      "Prefixes come before the root: un-, re-, pre-, dis-",
+      "Suffixes come after: -ful, -less, -able, -tion",
+      "Roots carry the core meaning: port, rupt, graph, dict",
+      "Break the word, then combine meanings"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. re + view = look again.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What does 'predict' mean? pre (before) + dict (say)",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: To say before it happens.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'to say again', 'pre' means before, not again.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Break it, define each part, combine.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'dis-' in 'disagree' means",
+    "c": [
+     "not",
+     "again",
+     "before"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'-less' in 'fearless' means",
+    "c": [
+     "again",
+     "without",
+     "full of"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'port' means",
+    "c": [
+     "write",
+     "break",
+     "carry"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w7s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "L.4.4c",
+   "L.5.4c"
+  ],
+  "title": "Reference tools",
+  "blurb": "Dictionary, glossary, thesaurus.",
+  "intro": "Context didn't help. Where else can we look?",
+  "points": [
+   "Dictionary: meanings, pronunciation, part of speech",
+   "Glossary: meanings for one book's terms, at the back",
+   "Thesaurus: synonyms and antonyms",
+   "Choose the meaning that fits the sentence"
+  ],
+  "examples": [
+   "'bank' has several meanings; pick the one for 'river bank'.",
+   "Glossary in a science book defines 'photosynthesis'.",
+   "Thesaurus for 'happy': cheerful, glad."
+  ],
+  "practice": "Use each tool to answer five word questions.",
+  "wrap": "Pick the meaning that fits the sentence.",
+  "homework": "Look up three words in a dictionary and note the part of speech.",
+  "glossary": {
+   "dictionary": "a book or site of word meanings",
+   "glossary": "a list of terms at the back of a book",
+   "thesaurus": "a book of synonyms"
+  },
+  "whys": [
+   "Tools confirm or correct guesses.",
+   "Multiple-meaning words need checking."
+  ],
+  "misconception": "If you said glossary, it only covers that book's special terms.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Context didn't help. Where else can we look?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reference tools",
+     "lines": [
+      "Dictionary: meanings, pronunciation, part of speech",
+      "Glossary: meanings for one book's terms, at the back",
+      "Thesaurus: synonyms and antonyms",
+      "Choose the meaning that fits the sentence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'bank' has several meanings; pick the one for 'river bank'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which tool finds a synonym for 'big'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A thesaurus.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said glossary, it only covers that book's special terms.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Pick the meaning that fits the sentence.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A glossary is found",
+    "c": [
+     "in the middle",
+     "at the back of a book",
+     "on the cover"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Pronunciation is in",
+    "c": [
+     "a thesaurus",
+     "a table of contents",
+     "a dictionary"
+    ],
+    "a": 2
+   },
+   {
+    "q": "With multiple meanings, choose the one that",
+    "c": [
+     "is listed first",
+     "is longest",
+     "fits the sentence"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w8s1",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "L.4.5",
+   "L.5.5"
+  ],
+  "title": "Figurative language",
+  "blurb": "Words that mean more than they say.",
+  "intro": "'It's raining cats and dogs.' Are animals falling?",
+  "points": [
+   "Simile: compares using like or as",
+   "Metaphor: compares without like or as",
+   "Personification: gives human traits to things",
+   "Idiom: a saying that isn't literal"
+  ],
+  "examples": [
+   "Simile: 'as brave as a lion'.",
+   "Metaphor: 'The classroom was a zoo.'",
+   "Personification: 'The wind whispered.'"
+  ],
+  "practice": "Find and explain figurative language in a poem and a story.",
+  "wrap": "Ask what it really means.",
+  "homework": "Find two idioms people say at home and explain them.",
+  "glossary": {
+   "simile": "a comparison using like or as",
+   "metaphor": "a direct comparison",
+   "idiom": "a phrase with a non-literal meaning"
+  },
+  "whys": [
+   "Authors use it to create pictures.",
+   "Misreading it causes confusion."
+  ],
+  "misconception": "If you said simile, there's no like or as.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'It's raining cats and dogs.' Are animals falling?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Figurative language",
+     "lines": [
+      "Simile: compares using like or as",
+      "Metaphor: compares without like or as",
+      "Personification: gives human traits to things",
+      "Idiom: a saying that isn't literal"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Simile: 'as brave as a lion'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 'Time is a thief.' What kind and what does it mean?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Metaphor: time takes things away from us.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said simile, there's no like or as.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ask what it really means.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Her smile was like sunshine' is a",
+    "c": [
+     "metaphor",
+     "idiom",
+     "simile"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'The leaves danced' is",
+    "c": [
+     "personification",
+     "a simile",
+     "a fact"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Break a leg' means",
+    "c": [
+     "run fast",
+     "good luck",
+     "get hurt"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w8s2",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "L.5.6",
+   "L.6.6"
+  ],
+  "title": "Academic vocabulary",
+  "blurb": "Words every subject uses.",
+  "intro": "'Analyze', 'compare', 'evidence'. You see these in math, science and history.",
+  "points": [
+   "Academic words appear across subjects",
+   "They often tell you what to do: analyze, describe, explain",
+   "Learn their exact meaning",
+   "Use them in your own writing"
+  ],
+  "examples": [
+   "Analyze: break into parts to understand.",
+   "Evaluate: judge the quality.",
+   "Infer: figure out from evidence."
+  ],
+  "practice": "Match academic verbs to tasks from different subjects.",
+  "wrap": "Know what the question asks you to do.",
+  "homework": "Find three academic words in your homework and define them.",
+  "glossary": {
+   "academic vocabulary": "words used across school subjects",
+   "analyze": "examine the parts",
+   "evaluate": "judge the value"
+  },
+  "whys": [
+   "Misreading the task word loses points.",
+   "These words help you write clearly."
+  ],
+  "misconception": "If you only described one thing, 'compare' needs at least two.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Analyze', 'compare', 'evidence'. You see these in math, science and history.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Academic vocabulary",
+     "lines": [
+      "Academic words appear across subjects",
+      "They often tell you what to do: analyze, describe, explain",
+      "Learn their exact meaning",
+      "Use them in your own writing"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Analyze: break into parts to understand.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A question says 'compare'. What must you do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Show how things are alike (and often different).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you only described one thing, 'compare' needs at least two.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know what the question asks you to do.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Explain' means",
+    "c": [
+     "draw",
+     "tell how or why",
+     "list only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Evaluate' means",
+    "c": [
+     "judge",
+     "copy",
+     "count"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is an academic word?",
+    "c": [
+     "dude",
+     "evidence",
+     "yummy"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e3-w8s3",
+  "subject": "ela",
+  "grades": "3-8",
+  "band": 2,
+  "module": "E3",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "RI.6.1",
+   "RL.6.2",
+   "L.6.4"
+  ],
+  "title": "Putting the strategies together",
+  "blurb": "A full read of a new text.",
+  "intro": "Here's a new article. Let's use everything from this module.",
+  "points": [
+   "Preview: title, headings, purpose",
+   "Read: track structure and key details",
+   "Stop to infer and to check new words",
+   "Finish: summary, main idea, theme or purpose"
+  ],
+  "examples": [
+   "Preview shows a problem-solution structure.",
+   "Context clue defines a new term.",
+   "Final summary in two sentences."
+  ],
+  "practice": "Read a new text with a strategy checklist and answer five questions with evidence.",
+  "wrap": "All the tools, one text.",
+  "homework": "Use the checklist on a chapter from another class.",
+  "glossary": {
+   "strategy": "a plan for reading",
+   "checklist": "a list of steps",
+   "independent": "on your own"
+  },
+  "whys": [
+   "Strategies work best together.",
+   "This is how you'll read in your regular class."
+  ],
+  "misconception": "If you said summary, you summarize after reading, not before.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here's a new article. Let's use everything from this module.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Putting the strategies together",
+     "lines": [
+      "Preview: title, headings, purpose",
+      "Read: track structure and key details",
+      "Stop to infer and to check new words",
+      "Finish: summary, main idea, theme or purpose"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Preview shows a problem-solution structure.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which comes first: preview or summary?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Preview.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said summary, you summarize after reading, not before.",
+    "mood": "thinking"
+   },
+   {
+    "say": "All the tools, one text.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Previewing includes",
+    "c": [
+     "nothing",
+     "title and headings",
+     "the last word"
+    ],
+    "a": 1
+   },
+   {
+    "q": "After reading you should",
+    "c": [
+     "summarize",
+     "skip the end",
+     "close the book"
+    ],
+    "a": 0
+   },
+   {
+    "q": "When you meet a new word, try",
+    "c": [
+     "context clues",
+     "skipping the page",
+     "stopping for good"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

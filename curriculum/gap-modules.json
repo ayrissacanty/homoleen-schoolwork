@@ -828,7 +828,271 @@
    "grades": "6-8",
    "closes": "The existing seven-unit course: rational numbers, ratios and percent, integers, equations, linear functions, geometry, data",
    "handsBackTo": "Grade 8 or Algebra I",
-   "lessons": []
+   "lessons": [
+    "gap-m4-w1s1",
+    "gap-m4-w1s2",
+    "gap-m4-w1s3",
+    "gap-m4-w2s1",
+    "gap-m4-w2s2",
+    "gap-m4-w2s3",
+    "gap-m4-w3s1",
+    "gap-m4-w3s2",
+    "gap-m4-w3s3",
+    "gap-m4-w4s1",
+    "gap-m4-w4s2",
+    "gap-m4-w4s3",
+    "gap-m4-w5s1",
+    "gap-m4-w5s2",
+    "gap-m4-w5s3",
+    "gap-m4-w6s1",
+    "gap-m4-w6s2",
+    "gap-m4-w6s3",
+    "gap-m4-w7s1",
+    "gap-m4-w7s2",
+    "gap-m4-w7s3",
+    "gap-m4-w8s1",
+    "gap-m4-w8s2",
+    "gap-m4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Rational numbers: fraction and decimal operations",
+    "Ratios, rates and proportional relationships",
+    "Percent and its real-life uses",
+    "Integers and operations with signed numbers",
+    "Expressions, equations and inequalities",
+    "Slope and linear functions",
+    "Geometry: area, volume, angles and the Pythagorean theorem",
+    "Data, probability and handing back"
+   ],
+   "olderReaders": "Grade 8 learners can move fast through weeks 1-3 and spend the saved sessions on weeks 6-7.",
+   "preCheck": [
+    {
+     "q": "3/4 ÷ 1/2 =",
+     "c": [
+      "3/8",
+      "2/3",
+      "1 1/2"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w1s2"
+    },
+    {
+     "q": "5.6 ÷ 0.7 =",
+     "c": [
+      "8",
+      "0.8",
+      "80"
+     ],
+     "a": 0,
+     "lesson": "gap-m4-w1s3"
+    },
+    {
+     "q": "A reader reads 180 words in 3 minutes. Words per minute?",
+     "c": [
+      "60",
+      "540",
+      "183"
+     ],
+     "a": 0,
+     "lesson": "gap-m4-w2s2"
+    },
+    {
+     "q": "30% of 90 =",
+     "c": [
+      "30",
+      "3",
+      "27"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w3s1"
+    },
+    {
+     "q": "-8 - (-3) =",
+     "c": [
+      "-11",
+      "5",
+      "-5"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w4s2"
+    },
+    {
+     "q": "Solve 3x + 4 = 19",
+     "c": [
+      "x = 7.67",
+      "x = 15",
+      "x = 5"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w5s2"
+    },
+    {
+     "q": "Slope of the line through (0, 1) and (2, 7)",
+     "c": [
+      "1/3",
+      "3",
+      "4"
+     ],
+     "a": 1,
+     "lesson": "gap-m4-w6s1"
+    },
+    {
+     "q": "Volume of a box 2 by 5 by 6 units",
+     "c": [
+      "62 cubic units",
+      "60 cubic units",
+      "13 cubic units"
+     ],
+     "a": 1,
+     "lesson": "gap-m4-w7s2"
+    }
+   ],
+   "preCheckRule": "Give all eight items. Teach the weeks whose items were missed, in order; a learner bound for Algebra I always takes weeks 5 and 6. All right goes back to grade 8 or Algebra I.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "2/3 + 1/6 =",
+      "c": [
+       "3/9",
+       "1/2",
+       "5/6"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1 1/2 ÷ 3/4 =",
+      "c": [
+       "1 1/8",
+       "1/2",
+       "2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "0.8 × 0.5 =",
+      "c": [
+       "0.4",
+       "4",
+       "0.04"
+      ],
+      "a": 0
+     },
+     {
+      "q": "12 is to 20 as 3 is to",
+      "c": [
+       "11",
+       "8",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Shrimp costs $7.50 for 3 pounds. Price per pound?",
+      "c": [
+       "$2.50",
+       "$22.50",
+       "$4.50"
+      ],
+      "a": 0
+     },
+     {
+      "q": "40% of 65 =",
+      "c": [
+       "26",
+       "25",
+       "39"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A $60 jacket is 15% off. Sale price?",
+      "c": [
+       "$45",
+       "$9",
+       "$51"
+      ],
+      "a": 2
+     },
+     {
+      "q": "-9 + 4 =",
+      "c": [
+       "-5",
+       "-13",
+       "5"
+      ],
+      "a": 0
+     },
+     {
+      "q": "-5 × -3 × -2 =",
+      "c": [
+       "30",
+       "-10",
+       "-30"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Solve 4x + 6 = 30",
+      "c": [
+       "x = 24",
+       "x = 6",
+       "x = 9"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve 2(x - 3) = 10",
+      "c": [
+       "x = 8",
+       "x = 6.5",
+       "x = 2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Slope of y = -2x + 7",
+      "c": [
+       "-2",
+       "7",
+       "2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Area of a circle with radius 3 (use 3.14)",
+      "c": [
+       "about 9.4",
+       "about 28.3",
+       "about 18.8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A right triangle has legs 5 and 12. Hypotenuse?",
+      "c": [
+       "13",
+       "17",
+       "11"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Median of 3, 9, 4, 7, 12, 5",
+      "c": [
+       "6",
+       "7",
+       "5"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m4.json"
   },
   {
    "id": "M5",
@@ -1381,7 +1645,245 @@
    "grades": "2-6",
    "closes": "Accuracy, rate and expression up to the plan's fluency targets (RF.2.4 to RF.5.4)",
    "handsBackTo": "Current grade ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e2-w1s1",
+    "gap-e2-w1s2",
+    "gap-e2-w1s3",
+    "gap-e2-w2s1",
+    "gap-e2-w2s2",
+    "gap-e2-w2s3",
+    "gap-e2-w3s1",
+    "gap-e2-w3s2",
+    "gap-e2-w3s3",
+    "gap-e2-w4s1",
+    "gap-e2-w4s2",
+    "gap-e2-w4s3",
+    "gap-e2-w5s1",
+    "gap-e2-w5s2",
+    "gap-e2-w5s3",
+    "gap-e2-w6s1",
+    "gap-e2-w6s2",
+    "gap-e2-w6s3",
+    "gap-e2-w7s1",
+    "gap-e2-w7s2",
+    "gap-e2-w7s3",
+    "gap-e2-w8s1",
+    "gap-e2-w8s2",
+    "gap-e2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 30,
+   "weekPlan": [
+    "What fluent reading sounds like; taking a baseline words-correct-per-minute",
+    "Accuracy: phrase-level decoding, high-frequency words and self-correction",
+    "Rate: repeated reading, timed rereads and graphing progress",
+    "Phrasing: reading in meaningful chunks and using punctuation",
+    "Expression: voice, emphasis and dialogue",
+    "Fluency with informational text: headings, numbers and new terms",
+    "Reader's theater and poetry for performance",
+    "Putting it together: cold reads, a final timing and setting next goals"
+   ],
+   "olderReaders": "Grades 5 and 6 use passages at or slightly below their instructional level (news briefs, sports write-ups, science explainers) and set targets from the grade-level fluency norms rather than the grade 2 to 3 ones.",
+   "preCheck": [
+    {
+     "q": "Teacher times a one-minute cold read. Did the learner read at least 90% of words correctly?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w2s1"
+    },
+    {
+     "q": "Did the learner reach the grade's spring words-correct-per-minute target on the cold read?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w3s1"
+    },
+    {
+     "q": "Did the learner pause at periods and commas on the cold read?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w4s2"
+    },
+    {
+     "q": "Did the learner read in phrases rather than word by word?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w4s1"
+    },
+    {
+     "q": "Did the learner's voice change for questions and dialogue?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w5s1"
+    },
+    {
+     "q": "On a short informational passage, did the learner read numbers and headings smoothly?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e2-w6s1"
+    }
+   ],
+   "preCheckRule": "Run a one-minute cold read of a grade-level passage, then answer each item from what you heard. A learner starts at the first lesson whose item was answered No. A learner with all Yes skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "What does WCPM stand for?",
+      "c": [
+       "words correct per minute",
+       "words copied per minute",
+       "writing checks per month"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fluent reading is",
+      "c": [
+       "accurate, at a good pace, with expression",
+       "as fast as possible",
+       "slow and careful on every word"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What should you do at a period?",
+      "c": [
+       "Stop briefly",
+       "Keep going without a break",
+       "Raise your voice"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A question mark tells your voice to",
+      "c": [
+       "go up at the end",
+       "go down and stop",
+       "whisper"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is read in good phrases?",
+      "c": [
+       "The / big / dog / ran / across",
+       "The big / dog ran across the / yard.",
+       "The big dog / ran across / the yard."
+      ],
+      "a": 2
+     },
+     {
+      "q": "When you misread a word and it doesn't make sense, you should",
+      "c": [
+       "skip it",
+       "read faster",
+       "go back and fix it"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Repeated reading means",
+      "c": [
+       "reading the same passage several times",
+       "reading many books once",
+       "reading only in your head"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Words in italics or bold usually get",
+      "c": [
+       "skipped",
+       "a whisper",
+       "extra emphasis"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How should you read 1,250?",
+      "c": [
+       "twelve fifty only",
+       "one thousand two hundred fifty",
+       "one two five zero"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Quotation marks show",
+      "c": [
+       "someone speaking",
+       "a title of a book",
+       "the end of a paragraph"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An exclamation point tells your voice to show",
+      "c": [
+       "a question",
+       "nothing",
+       "strong feeling"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Why do readers graph their timings?",
+      "c": [
+       "to make it harder",
+       "to skip passages",
+       "to see progress"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A cold read is",
+      "c": [
+       "a reread",
+       "a first read of a new passage",
+       "reading outside"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reading too fast can hurt",
+      "c": [
+       "understanding",
+       "your eyes",
+       "spelling"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Reader's theater helps practise",
+      "c": [
+       "expression",
+       "multiplication",
+       "handwriting"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e2.json"
   },
   {
    "id": "E3",
@@ -1390,7 +1892,261 @@
    "grades": "3-8",
    "closes": "Main idea and key details; text structure; inference and theme; summary; academic vocabulary (RL and RI.3-6, L.4-6)",
    "handsBackTo": "Grade 6 or 7 ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e3-w1s1",
+    "gap-e3-w1s2",
+    "gap-e3-w1s3",
+    "gap-e3-w2s1",
+    "gap-e3-w2s2",
+    "gap-e3-w2s3",
+    "gap-e3-w3s1",
+    "gap-e3-w3s2",
+    "gap-e3-w3s3",
+    "gap-e3-w4s1",
+    "gap-e3-w4s2",
+    "gap-e3-w4s3",
+    "gap-e3-w5s1",
+    "gap-e3-w5s2",
+    "gap-e3-w5s3",
+    "gap-e3-w6s1",
+    "gap-e3-w6s2",
+    "gap-e3-w6s3",
+    "gap-e3-w7s1",
+    "gap-e3-w7s2",
+    "gap-e3-w7s3",
+    "gap-e3-w8s1",
+    "gap-e3-w8s2",
+    "gap-e3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Main idea and key details in informational text",
+    "Summarizing informational and literary text",
+    "Text structure: sequence, compare and contrast, cause and effect, problem and solution",
+    "Making inferences and supporting them with evidence",
+    "Character, setting and plot in literature",
+    "Theme and author's purpose and point of view",
+    "Vocabulary: context clues, roots and affixes, reference tools",
+    "Academic and figurative language, and putting the strategies together"
+   ],
+   "olderReaders": "Grades 7 and 8 use the same lessons with longer passages (feature articles, short stories, speeches) and write answers as short constructed responses with a quoted line of evidence.",
+   "preCheck": [
+    {
+     "q": "Passage about bees pollinating crops. Its main idea is",
+     "c": [
+      "Bees help farmers grow food.",
+      "Bees have six legs.",
+      "Some people fear bees."
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w1s1"
+    },
+    {
+     "q": "Which is the best summary of a short article?",
+     "c": [
+      "Your opinion of it",
+      "Two sentences with the main idea and key points",
+      "Every detail in order"
+     ],
+     "a": 1,
+     "lesson": "gap-e3-w2s1"
+    },
+    {
+     "q": "'Because the river flooded, the town moved uphill.' This is",
+     "c": [
+      "cause and effect",
+      "compare and contrast",
+      "sequence"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w3s2"
+    },
+    {
+     "q": "Mia slammed the door and stomped upstairs. You can infer she is",
+     "c": [
+      "sleepy",
+      "proud",
+      "angry"
+     ],
+     "a": 2,
+     "lesson": "gap-e3-w4s1"
+    },
+    {
+     "q": "A theme is",
+     "c": [
+      "a lesson or message about life",
+      "where the story happens",
+      "the main character's name"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w6s1"
+    },
+    {
+     "q": "'The arid desert got no rain for months.' Arid means",
+     "c": [
+      "very dry",
+      "very cold",
+      "very large"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w7s1"
+    },
+    {
+     "q": "In 'unbreakable', the prefix un- means",
+     "c": [
+      "not",
+      "again",
+      "before"
+     ],
+     "a": 0,
+     "lesson": "gap-e3-w7s2"
+    }
+   ],
+   "preCheckRule": "Give the items with the short passages printed for the learner. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Key details should",
+      "c": [
+       "support the main idea",
+       "be the longest sentences",
+       "come from another text"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A summary leaves out",
+      "c": [
+       "minor details and opinions",
+       "the main idea",
+       "the topic"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Signal words 'first', 'next', 'finally' show",
+      "c": [
+       "problem and solution",
+       "sequence",
+       "comparison"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Signal words 'however', 'similarly', 'unlike' show",
+      "c": [
+       "compare and contrast",
+       "sequence",
+       "description"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An inference is",
+      "c": [
+       "a conclusion from clues plus what you know",
+       "a fact stated in the text",
+       "a guess with no evidence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The best evidence for an inference is",
+      "c": [
+       "a quote from the text",
+       "your favourite part",
+       "the title alone"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A character changes from selfish to generous. This is",
+      "c": [
+       "character development",
+       "setting",
+       "the climax"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The turning point of a story is the",
+      "c": [
+       "climax",
+       "exposition",
+       "resolution"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An author writes a flyer urging people to recycle. The purpose is to",
+      "c": [
+       "describe a person",
+       "persuade",
+       "entertain"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is a theme, not a topic?",
+      "c": [
+       "Honesty earns trust.",
+       "Friendship",
+       "Dogs"
+      ],
+      "a": 0
+     },
+     {
+      "q": "'The fragile vase, which could break at a touch, sat on the shelf.' The clue for 'fragile' is",
+      "c": [
+       "sat on the shelf",
+       "vase",
+       "could break at a touch"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The root 'port' means",
+      "c": [
+       "write",
+       "carry",
+       "see"
+      ],
+      "a": 1
+     },
+     {
+      "q": "'Her voice was music to my ears' is",
+      "c": [
+       "a metaphor",
+       "a simile",
+       "a fact"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word is academic vocabulary used across subjects?",
+      "c": [
+       "analyze",
+       "pizza",
+       "awesome"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A glossary is found",
+      "c": [
+       "in the table of contents",
+       "at the back of a book",
+       "on the cover"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e3.json"
   },
   {
    "id": "E4",
@@ -1399,7 +2155,250 @@
    "grades": "2-8",
    "closes": "Complete sentences; a paragraph with a topic sentence; organizing a multi-paragraph piece (W.2.2 to W.5.2, L.2-5 conventions)",
    "handsBackTo": "Current grade ELA",
-   "lessons": []
+   "lessons": [
+    "gap-e4-w1s1",
+    "gap-e4-w1s2",
+    "gap-e4-w1s3",
+    "gap-e4-w2s1",
+    "gap-e4-w2s2",
+    "gap-e4-w2s3",
+    "gap-e4-w3s1",
+    "gap-e4-w3s2",
+    "gap-e4-w3s3",
+    "gap-e4-w4s1",
+    "gap-e4-w4s2",
+    "gap-e4-w4s3",
+    "gap-e4-w5s1",
+    "gap-e4-w5s2",
+    "gap-e4-w5s3",
+    "gap-e4-w6s1",
+    "gap-e4-w6s2",
+    "gap-e4-w6s3",
+    "gap-e4-w7s1",
+    "gap-e4-w7s2",
+    "gap-e4-w7s3",
+    "gap-e4-w8s1",
+    "gap-e4-w8s2",
+    "gap-e4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Complete sentences: subjects, predicates and fixing fragments",
+    "Run-ons, compound sentences and sentence variety",
+    "Capitals, end marks, commas and apostrophes",
+    "The paragraph: topic sentence, supporting details and closing",
+    "Transitions and elaborating with examples and explanation",
+    "Planning: purpose, audience and organizers",
+    "Writing a multi-paragraph informative piece",
+    "Revising, editing and publishing"
+   ],
+   "olderReaders": "Grades 6 to 8 use the same sequence with grade-level topics and expect longer paragraphs (5 to 8 sentences) and a three- to five-paragraph final piece with a clear introduction and conclusion.",
+   "preCheck": [
+    {
+     "q": "Which is a complete sentence?",
+     "c": [
+      "The dog at the door.",
+      "The dog barked at the mail carrier.",
+      "Barked at the mail carrier."
+     ],
+     "a": 1,
+     "lesson": "gap-e4-w1s1"
+    },
+    {
+     "q": "Which is a run-on?",
+     "c": [
+      "I like soccer, and I play every day.",
+      "I like soccer. I play every day.",
+      "I like soccer I play every day."
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w2s1"
+    },
+    {
+     "q": "Which is punctuated correctly?",
+     "c": [
+      "we visited ohio texas and maine",
+      "We visited, Ohio Texas and Maine.",
+      "We visited Ohio, Texas, and Maine."
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w3s1"
+    },
+    {
+     "q": "Which is the best topic sentence for a paragraph about why dogs make good pets?",
+     "c": [
+      "Dogs make loyal and fun pets.",
+      "My dog is named Max.",
+      "Some dogs are brown."
+     ],
+     "a": 0,
+     "lesson": "gap-e4-w4s1"
+    },
+    {
+     "q": "Which word is a transition?",
+     "c": [
+      "Purple",
+      "Jump",
+      "However"
+     ],
+     "a": 2,
+     "lesson": "gap-e4-w5s1"
+    },
+    {
+     "q": "Learner writes three paragraphs on one topic, each with its own main point. Did they?",
+     "c": [
+      "Yes",
+      "No"
+     ],
+     "a": 0,
+     "lesson": "gap-e4-w6s3"
+    }
+   ],
+   "preCheckRule": "Give the five choice items, then a 10-minute writing sample on 'a place I know well'. Answer the last item from the sample. A learner starts at the first lesson whose item was missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A sentence needs",
+      "c": [
+       "a comma",
+       "at least ten words",
+       "a subject and a predicate"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'Running down the hall.' is",
+      "c": [
+       "a fragment",
+       "a complete sentence",
+       "a run-on"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fix: 'It was late we went home.'",
+      "c": [
+       "It was late we, went home.",
+       "It was late we went, home.",
+       "It was late, so we went home."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a compound sentence?",
+      "c": [
+       "I studied hard.",
+       "Studying hard.",
+       "I studied, but the test was hard."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which needs a capital letter?",
+      "c": [
+       "words after commas",
+       "the names of people and places",
+       "every noun"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The possessive of 'the dog' is",
+      "c": [
+       "the dogs",
+       "the dogs's",
+       "the dog's"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which shows the correct comma use?",
+      "c": [
+       "After lunch we, went outside.",
+       "After lunch, we went outside.",
+       "After, lunch we went outside."
+      ],
+      "a": 1
+     },
+     {
+      "q": "A topic sentence",
+      "c": [
+       "lists every detail",
+       "tells the main idea of the paragraph",
+       "ends the paragraph"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Supporting details should",
+      "c": [
+       "explain or prove the topic sentence",
+       "start a new topic",
+       "repeat the topic sentence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which transition shows a contrast?",
+      "c": [
+       "On the other hand",
+       "First",
+       "For example"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Elaboration means",
+      "c": [
+       "making sentences shorter",
+       "removing details",
+       "adding examples and explanation"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Before writing, a planner should decide",
+      "c": [
+       "purpose and audience",
+       "the font",
+       "the page count only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An introduction paragraph should",
+      "c": [
+       "hook the reader and state the topic",
+       "list every fact",
+       "say 'the end'"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Revising is mostly about",
+      "c": [
+       "ideas and organization",
+       "spelling only",
+       "handwriting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Editing is mostly about",
+      "c": [
+       "adding a title",
+       "spelling, punctuation and grammar",
+       "changing the topic"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e4.json"
   },
   {
    "id": "E5",
@@ -1408,7 +2407,260 @@
    "grades": "6-12",
    "closes": "Claims, evidence and reasoning; citing and weighing sources; the research paper (W.6.1 to W.9-10.1, W.7-9)",
    "handsBackTo": "English I to IV",
-   "lessons": []
+   "lessons": [
+    "gap-e5-w1s1",
+    "gap-e5-w1s2",
+    "gap-e5-w1s3",
+    "gap-e5-w2s1",
+    "gap-e5-w2s2",
+    "gap-e5-w2s3",
+    "gap-e5-w3s1",
+    "gap-e5-w3s2",
+    "gap-e5-w3s3",
+    "gap-e5-w4s1",
+    "gap-e5-w4s2",
+    "gap-e5-w4s3",
+    "gap-e5-w5s1",
+    "gap-e5-w5s2",
+    "gap-e5-w5s3",
+    "gap-e5-w6s1",
+    "gap-e5-w6s2",
+    "gap-e5-w6s3",
+    "gap-e5-w7s1",
+    "gap-e5-w7s2",
+    "gap-e5-w7s3",
+    "gap-e5-w8s1",
+    "gap-e5-w8s2",
+    "gap-e5-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Claims: arguable, specific and defensible; fact versus opinion versus claim",
+    "Evidence: types of evidence, choosing the strongest, quoting and paraphrasing",
+    "Reasoning: explaining how evidence supports the claim (claim, evidence, reasoning)",
+    "Counterclaims and rebuttals; logical fallacies to avoid",
+    "Research questions and finding sources",
+    "Evaluating sources for credibility and bias; taking notes without plagiarizing",
+    "Citing sources (MLA in-text and works cited) and integrating quotes",
+    "Drafting, revising and presenting the argumentative research essay"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is an arguable claim?",
+     "c": [
+      "Schools should start later to improve student sleep.",
+      "School starts at 8 a.m.",
+      "Sleep is a biological need."
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w1s1"
+    },
+    {
+     "q": "Which is the strongest evidence that a later start helps students?",
+     "c": [
+      "My friend is always tired",
+      "Many people like sleeping in",
+      "A study showing grades rose after a district started later"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w2s1"
+    },
+    {
+     "q": "After a quote, the writer should",
+     "c": [
+      "start a new topic",
+      "add another quote right away",
+      "explain how it supports the claim"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w3s1"
+    },
+    {
+     "q": "A counterclaim is",
+     "c": [
+      "an opposing argument",
+      "your main claim",
+      "a source list"
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w4s1"
+    },
+    {
+     "q": "Which source is most credible for health facts?",
+     "c": [
+      "A government health agency site",
+      "An anonymous blog",
+      "A product ad"
+     ],
+     "a": 0,
+     "lesson": "gap-e5-w6s1"
+    },
+    {
+     "q": "Copying a sentence without quotation marks or citation is",
+     "c": [
+      "paraphrasing",
+      "summarizing",
+      "plagiarism"
+     ],
+     "a": 2,
+     "lesson": "gap-e5-w6s3"
+    },
+    {
+     "q": "An MLA in-text citation usually gives",
+     "c": [
+      "the publisher's phone",
+      "the author's last name and page",
+      "the full web address"
+     ],
+     "a": 1,
+     "lesson": "gap-e5-w7s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items, then a 20-minute response: 'Should homework be limited? Use the two short articles provided.' A learner who misses an item starts at its lesson; a learner who gets them all and writes a supported claim skips to week 5.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A claim must be",
+      "c": [
+       "a fact everyone agrees on",
+       "a question",
+       "arguable"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'Video games are the best hobby' is mainly",
+      "c": [
+       "evidence",
+       "an opinion",
+       "a fact"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Statistics are",
+      "c": [
+       "opinions",
+       "counterclaims",
+       "numerical evidence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Paraphrasing means",
+      "c": [
+       "giving your opinion",
+       "putting a source's idea in your own words and citing it",
+       "copying exactly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reasoning",
+      "c": [
+       "lists sources",
+       "explains why the evidence proves the claim",
+       "repeats the evidence"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A rebuttal",
+      "c": [
+       "answers a counterclaim",
+       "agrees with the opposing side",
+       "ends the essay"
+      ],
+      "a": 0
+     },
+     {
+      "q": "'Everyone is doing it, so you should too' is a",
+      "c": [
+       "strong reason",
+       "statistic",
+       "bandwagon fallacy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "'My opponent is ugly, so his plan is bad' is",
+      "c": [
+       "a statistic",
+       "an ad hominem attack",
+       "a fair rebuttal"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A good research question is",
+      "c": [
+       "about everything",
+       "open and focused",
+       "answered with yes or no"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which search term is most focused?",
+      "c": [
+       "school",
+       "school start times teen sleep study",
+       "sleep"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lateral reading means",
+      "c": [
+       "reading sideways",
+       "reading only the first paragraph",
+       "checking what other sites say about a source"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A source funded by a company selling the product may have",
+      "c": [
+       "no purpose",
+       "more credibility",
+       "bias"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In MLA, the list of sources at the end is the",
+      "c": [
+       "Glossary",
+       "Index",
+       "Works Cited"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which integrates a quote best?",
+      "c": [
+       "\"Teens need nine hours.\" That's true.",
+       "Teens. \"Nine hours.\"",
+       "As Dr. Lee notes, \"teens need nine hours\" (Lee 4)."
+      ],
+      "a": 2
+     },
+     {
+      "q": "In an argumentative essay, the thesis usually appears",
+      "c": [
+       "in the Works Cited",
+       "at the end of the introduction",
+       "only in the conclusion"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e5.json"
   },
   {
    "id": "S1",
@@ -1417,7 +2669,250 @@
    "grades": "3-8",
    "closes": "Asking testable questions; planning a fair test; recording data in tables and graphs; claim, evidence and reasoning (NGSS science and engineering practices 1, 3, 4, 7)",
    "handsBackTo": "Current grade science",
-   "lessons": []
+   "lessons": [
+    "gap-s1-w1s1",
+    "gap-s1-w1s2",
+    "gap-s1-w1s3",
+    "gap-s1-w2s1",
+    "gap-s1-w2s2",
+    "gap-s1-w2s3",
+    "gap-s1-w3s1",
+    "gap-s1-w3s2",
+    "gap-s1-w3s3",
+    "gap-s1-w4s1",
+    "gap-s1-w4s2",
+    "gap-s1-w4s3",
+    "gap-s1-w5s1",
+    "gap-s1-w5s2",
+    "gap-s1-w5s3",
+    "gap-s1-w6s1",
+    "gap-s1-w6s2",
+    "gap-s1-w6s3",
+    "gap-s1-w7s1",
+    "gap-s1-w7s2",
+    "gap-s1-w7s3",
+    "gap-s1-w8s1",
+    "gap-s1-w8s2",
+    "gap-s1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Observing, inferring and asking questions",
+    "Testable questions and hypotheses",
+    "Variables and planning a fair test",
+    "Measuring: tools, units and repeated trials",
+    "Recording data in tables",
+    "Graphing data: bar graphs and line graphs",
+    "Analyzing results and drawing conclusions",
+    "Claim, evidence and reasoning; sharing and revising explanations"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is an observation?",
+     "c": [
+      "The leaf is green and has jagged edges.",
+      "The plant is sad.",
+      "The plant must be old."
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w1s1"
+    },
+    {
+     "q": "Which question can be tested with an experiment?",
+     "c": [
+      "Does salt water freeze faster than fresh water?",
+      "Why is the sky pretty?",
+      "Which colour is nicest?"
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w2s1"
+    },
+    {
+     "q": "Testing whether fertilizer helps plants grow, the plants should all get",
+     "c": [
+      "different water and light",
+      "no water",
+      "the same water and light"
+     ],
+     "a": 2,
+     "lesson": "gap-s1-w3s2"
+    },
+    {
+     "q": "Which unit measures volume of a liquid?",
+     "c": [
+      "milliliters",
+      "grams",
+      "centimeters"
+     ],
+     "a": 0,
+     "lesson": "gap-s1-w4s1"
+    },
+    {
+     "q": "Showing plant height each day over two weeks, the best graph is",
+     "c": [
+      "no graph",
+      "a line graph",
+      "a pie chart"
+     ],
+     "a": 1,
+     "lesson": "gap-s1-w6s2"
+    },
+    {
+     "q": "A conclusion should be based on",
+     "c": [
+      "a guess",
+      "the data",
+      "what you hoped"
+     ],
+     "a": 1,
+     "lesson": "gap-s1-w7s2"
+    }
+   ],
+   "preCheckRule": "Give the six items, then watch the learner set up a simple ramp-and-toy-car test. A learner starts at the first lesson whose item they missed; all right and a fair setup skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "An inference is",
+      "c": [
+       "an explanation based on observations",
+       "something seen directly",
+       "a measurement"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A hypothesis is",
+      "c": [
+       "a final answer",
+       "a list of materials",
+       "a testable prediction with a reason"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The variable you change on purpose is the",
+      "c": [
+       "independent variable",
+       "dependent variable",
+       "controlled variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The variable you measure is the",
+      "c": [
+       "constant",
+       "dependent variable",
+       "independent variable"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Controlled variables are",
+      "c": [
+       "changed every trial",
+       "ignored",
+       "kept the same"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Why repeat trials?",
+      "c": [
+       "to make results more reliable",
+       "to waste time",
+       "to change the variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which tool measures mass?",
+      "c": [
+       "a ruler",
+       "a balance",
+       "a thermometer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a data table, the independent variable usually goes in",
+      "c": [
+       "the title",
+       "a footnote",
+       "the left column"
+      ],
+      "a": 2
+     },
+     {
+      "q": "On a line graph, the independent variable goes on the",
+      "c": [
+       "title",
+       "x-axis",
+       "y-axis"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Trials: 10, 12, 11 seconds. The mean is",
+      "c": [
+       "12 seconds",
+       "11 seconds",
+       "33 seconds"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A trend in data is",
+      "c": [
+       "the title",
+       "a general pattern",
+       "one odd result"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If results don't support the hypothesis, a scientist",
+      "c": [
+       "changes the data",
+       "hides it",
+       "reports it and may test again"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In CER, the reasoning",
+      "c": [
+       "explains why the evidence supports the claim",
+       "lists the materials",
+       "states the question"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a source of error?",
+      "c": [
+       "starting the timer late",
+       "using the same cups",
+       "measuring carefully"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Scientists share results so others can",
+      "c": [
+       "ignore them",
+       "check and repeat them",
+       "copy homework"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s1.json"
   },
   {
    "id": "S2",
@@ -1426,7 +2921,270 @@
    "grades": "8-9",
    "closes": "Short refreshers on the grade 6 to 8 strands: Earth and space, life science, physical science (MS-ESS, MS-LS, MS-PS)",
    "handsBackTo": "Biology, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s2-w1s1",
+    "gap-s2-w1s2",
+    "gap-s2-w1s3",
+    "gap-s2-w2s1",
+    "gap-s2-w2s2",
+    "gap-s2-w2s3",
+    "gap-s2-w3s1",
+    "gap-s2-w3s2",
+    "gap-s2-w3s3",
+    "gap-s2-w4s1",
+    "gap-s2-w4s2",
+    "gap-s2-w4s3",
+    "gap-s2-w5s1",
+    "gap-s2-w5s2",
+    "gap-s2-w5s3",
+    "gap-s2-w6s1",
+    "gap-s2-w6s2",
+    "gap-s2-w6s3",
+    "gap-s2-w7s1",
+    "gap-s2-w7s2",
+    "gap-s2-w7s3",
+    "gap-s2-w8s1",
+    "gap-s2-w8s2",
+    "gap-s2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Earth and space: the solar system, gravity, and seasons and moon phases",
+    "Earth's systems: rock cycle, plate tectonics and the water cycle",
+    "Weather, climate and human impacts",
+    "Life: cells, body systems and organisms' needs",
+    "Ecosystems: food webs, energy flow and cycling matter",
+    "Heredity, variation and natural selection",
+    "Matter: particles, states, properties and chemical change",
+    "Forces, motion, energy and waves"
+   ],
+   "preCheck": [
+    {
+     "q": "Earth has seasons mainly because",
+     "c": [
+      "its axis is tilted",
+      "it moves closer to the sun in summer",
+      "the moon blocks sunlight"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w1s3"
+    },
+    {
+     "q": "Mountains like the Himalayas form where",
+     "c": [
+      "rivers meet",
+      "deserts spread",
+      "tectonic plates collide"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w2s2"
+    },
+    {
+     "q": "Weather is",
+     "c": [
+      "the average over 30 years",
+      "the same as climate",
+      "short-term conditions"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w3s1"
+    },
+    {
+     "q": "The basic unit of life is the",
+     "c": [
+      "atom",
+      "cell",
+      "organ"
+     ],
+     "a": 1,
+     "lesson": "gap-s2-w4s1"
+    },
+    {
+     "q": "In a food chain, energy flows from",
+     "c": [
+      "producers to consumers",
+      "consumers to producers",
+      "decomposers to the sun"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w5s1"
+    },
+    {
+     "q": "Traits are passed from parents to offspring through",
+     "c": [
+      "genes",
+      "habits",
+      "food"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w6s1"
+    },
+    {
+     "q": "Which is a chemical change?",
+     "c": [
+      "burning wood",
+      "melting ice",
+      "cutting paper"
+     ],
+     "a": 0,
+     "lesson": "gap-s2-w7s3"
+    },
+    {
+     "q": "Pushing harder on a cart with the same mass makes it",
+     "c": [
+      "speed up less",
+      "stop",
+      "speed up more"
+     ],
+     "a": 2,
+     "lesson": "gap-s2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give all eight items. A learner reviews only the weeks whose item they missed and joins the rest of the group for the checkpoint; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Gravity keeps the planets",
+      "c": [
+       "spinning faster",
+       "the same size",
+       "orbiting the sun"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A lunar eclipse happens when",
+      "c": [
+       "the sun is between Earth and moon",
+       "Earth is between the sun and moon",
+       "the moon is between Earth and sun"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sedimentary rock forms from",
+      "c": [
+       "cooled lava",
+       "heat and pressure on rock",
+       "layers of pressed sediment"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Water vapour turning into clouds is",
+      "c": [
+       "evaporation",
+       "precipitation",
+       "condensation"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Burning fossil fuels adds which gas linked to warming?",
+      "c": [
+       "nitrogen",
+       "carbon dioxide",
+       "oxygen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plant cells have, but animal cells lack,",
+      "c": [
+       "cell walls and chloroplasts",
+       "nuclei",
+       "cell membranes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The system that carries oxygen to cells is the",
+      "c": [
+       "circulatory system",
+       "digestive system",
+       "skeletal system"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Decomposers",
+      "c": [
+       "make food from sunlight",
+       "only eat plants",
+       "break down dead matter"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Only about what share of energy passes to the next level of a food chain?",
+      "c": [
+       "50%",
+       "10%",
+       "90%"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A helpful trait that becomes more common over generations shows",
+      "c": [
+       "weather",
+       "a chemical change",
+       "natural selection"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a solid, particles",
+      "c": [
+       "don't move at all",
+       "vibrate in fixed positions",
+       "move freely far apart"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Density = ",
+      "c": [
+       "mass x volume",
+       "mass / volume",
+       "volume / mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a chemical reaction, mass is",
+      "c": [
+       "conserved",
+       "created",
+       "destroyed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A ball at the top of a hill has the most",
+      "c": [
+       "sound energy",
+       "potential energy",
+       "kinetic energy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sound waves need",
+      "c": [
+       "empty space",
+       "light",
+       "a medium like air or water"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s2.json"
   },
   {
    "id": "S3",
@@ -1435,7 +3193,270 @@
    "grades": "8-10",
    "closes": "Cells and body systems (MS-LS1); energy flow (MS-LS2); heredity and selection (MS-LS3, MS-LS4); reading a diagram or model",
    "handsBackTo": "Biology, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s3-w1s1",
+    "gap-s3-w1s2",
+    "gap-s3-w1s3",
+    "gap-s3-w2s1",
+    "gap-s3-w2s2",
+    "gap-s3-w2s3",
+    "gap-s3-w3s1",
+    "gap-s3-w3s2",
+    "gap-s3-w3s3",
+    "gap-s3-w4s1",
+    "gap-s3-w4s2",
+    "gap-s3-w4s3",
+    "gap-s3-w5s1",
+    "gap-s3-w5s2",
+    "gap-s3-w5s3",
+    "gap-s3-w6s1",
+    "gap-s3-w6s2",
+    "gap-s3-w6s3",
+    "gap-s3-w7s1",
+    "gap-s3-w7s2",
+    "gap-s3-w7s3",
+    "gap-s3-w8s1",
+    "gap-s3-w8s2",
+    "gap-s3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Characteristics of life and levels of organization",
+    "Cell structure, prokaryotes and eukaryotes, and the cell membrane",
+    "Cell energy: photosynthesis, cellular respiration and the role of ATP",
+    "Cell division: mitosis and meiosis",
+    "Body systems and homeostasis",
+    "Ecosystems: energy flow, cycles and population dynamics",
+    "Heredity: DNA, genes, Punnett squares and protein synthesis basics",
+    "Evolution: evidence, natural selection and reading cladograms and models"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is NOT a characteristic of all living things?",
+     "c": [
+      "uses energy",
+      "can move from place to place",
+      "made of cells"
+     ],
+     "a": 1,
+     "lesson": "gap-s3-w1s1"
+    },
+    {
+     "q": "Prokaryotic cells lack",
+     "c": [
+      "a nucleus",
+      "a cell membrane",
+      "DNA"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w2s1"
+    },
+    {
+     "q": "Water moving across a membrane from high to low water concentration is",
+     "c": [
+      "photosynthesis",
+      "mitosis",
+      "osmosis"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w2s3"
+    },
+    {
+     "q": "The main energy molecule cells use is",
+     "c": [
+      "ATP",
+      "DNA",
+      "water"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w3s3"
+    },
+    {
+     "q": "Mitosis produces",
+     "c": [
+      "two identical cells",
+      "four sex cells",
+      "one larger cell"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w4s1"
+    },
+    {
+     "q": "Sweating to cool down is an example of",
+     "c": [
+      "mutation",
+      "photosynthesis",
+      "homeostasis"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w5s3"
+    },
+    {
+     "q": "DNA's sequence of bases codes for",
+     "c": [
+      "sugars only",
+      "water",
+      "proteins"
+     ],
+     "a": 2,
+     "lesson": "gap-s3-w7s3"
+    },
+    {
+     "q": "On a cladogram, species on nearby branches",
+     "c": [
+      "share a more recent common ancestor",
+      "are unrelated",
+      "are the same species"
+     ],
+     "a": 0,
+     "lesson": "gap-s3-w8s3"
+    }
+   ],
+   "preCheckRule": "Give all eight items with the cladogram printed. A learner starts at the first week whose item they missed and may skip later weeks they answered right; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Correct order, smallest to largest",
+      "c": [
+       "organ, cell, tissue, organism",
+       "tissue, cell, organ, system",
+       "cell, tissue, organ, organ system, organism"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The organelle that makes proteins is the",
+      "c": [
+       "ribosome",
+       "vacuole",
+       "cell wall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The cell membrane is described as",
+      "c": [
+       "selectively permeable",
+       "completely solid",
+       "fully open to everything"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A cell placed in very salty water will",
+      "c": [
+       "stay the same",
+       "lose water and shrink",
+       "gain water and burst"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Products of photosynthesis are",
+      "c": [
+       "ATP and DNA",
+       "glucose and oxygen",
+       "carbon dioxide and water"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cellular respiration mainly happens in the",
+      "c": [
+       "chloroplasts",
+       "nucleus",
+       "mitochondria"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Meiosis produces cells with",
+      "c": [
+       "double the chromosomes",
+       "the same chromosomes",
+       "half the chromosomes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A human body cell has 46 chromosomes. A human sperm cell has",
+      "c": [
+       "46",
+       "92",
+       "23"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Insulin lowering blood sugar after a meal is an example of",
+      "c": [
+       "negative feedback",
+       "positive feedback",
+       "mutation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A population's carrying capacity is",
+      "c": [
+       "the number of species",
+       "the largest population the environment can support",
+       "its birth rate"
+      ],
+      "a": 1
+     },
+     {
+      "q": "DNA base pairs are",
+      "c": [
+       "A with G, C with T",
+       "A with T, C with G",
+       "A with C, T with G"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Aa x Aa. Chance of aa?",
+      "c": [
+       "25%",
+       "50%",
+       "75%"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Transcription makes",
+      "c": [
+       "mRNA from DNA",
+       "protein from mRNA",
+       "DNA from protein"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Similar bones in a human arm and a bat wing are",
+      "c": [
+       "homologous structures",
+       "vestigial structures",
+       "unrelated"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Natural selection requires",
+      "c": [
+       "all individuals to be identical",
+       "no reproduction",
+       "variation in a population"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s3.json"
   },
   {
    "id": "S4",
@@ -1444,7 +3465,260 @@
    "grades": "9-11",
    "closes": "Matter and reactions (MS-PS1); forces and energy (MS-PS2, MS-PS3); the math they need: ratios, unit conversion, scientific notation, reading a linear graph (from M3 to M5)",
    "handsBackTo": "Chemistry or Physics, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-s4-w1s1",
+    "gap-s4-w1s2",
+    "gap-s4-w1s3",
+    "gap-s4-w2s1",
+    "gap-s4-w2s2",
+    "gap-s4-w2s3",
+    "gap-s4-w3s1",
+    "gap-s4-w3s2",
+    "gap-s4-w3s3",
+    "gap-s4-w4s1",
+    "gap-s4-w4s2",
+    "gap-s4-w4s3",
+    "gap-s4-w5s1",
+    "gap-s4-w5s2",
+    "gap-s4-w5s3",
+    "gap-s4-w6s1",
+    "gap-s4-w6s2",
+    "gap-s4-w6s3",
+    "gap-s4-w7s1",
+    "gap-s4-w7s2",
+    "gap-s4-w7s3",
+    "gap-s4-w8s1",
+    "gap-s4-w8s2",
+    "gap-s4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "The math of science: ratios, rates and unit conversion",
+    "Scientific notation, significant figures and reading linear graphs",
+    "Atoms: structure, the periodic table and isotopes",
+    "Bonding, compounds, formulas and balancing equations",
+    "Reactions: types, rates and conservation of mass",
+    "Motion: speed, velocity, acceleration and motion graphs",
+    "Forces: Newton's laws, weight, friction and momentum",
+    "Energy, work, power and heat transfer"
+   ],
+   "preCheck": [
+    {
+     "q": "Convert 2.5 km to meters",
+     "c": [
+      "250 m",
+      "25,000 m",
+      "2,500 m"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w1s2"
+    },
+    {
+     "q": "Write 0.00072 in scientific notation",
+     "c": [
+      "7.2 x 10^-4",
+      "7.2 x 10^4",
+      "72 x 10^-5"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w2s1"
+    },
+    {
+     "q": "An atom's atomic number equals its number of",
+     "c": [
+      "protons",
+      "neutrons",
+      "electrons in the outer shell"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w3s1"
+    },
+    {
+     "q": "Balance: _H2 + O2 -> _H2O",
+     "c": [
+      "2, 2",
+      "1, 1",
+      "2, 1"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w4s3"
+    },
+    {
+     "q": "A car travels 150 km in 3 hours. Average speed?",
+     "c": [
+      "50 km/h",
+      "450 km/h",
+      "153 km/h"
+     ],
+     "a": 0,
+     "lesson": "gap-s4-w6s1"
+    },
+    {
+     "q": "A 2 kg object accelerates at 3 m/s^2. Net force?",
+     "c": [
+      "1.5 N",
+      "5 N",
+      "6 N"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w7s2"
+    },
+    {
+     "q": "Kinetic energy depends on",
+     "c": [
+      "height only",
+      "colour",
+      "mass and speed"
+     ],
+     "a": 2,
+     "lesson": "gap-s4-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items with a calculator allowed. A learner starts at the first lesson whose item they missed. Physics-bound learners may skip weeks 3 to 5 if items 3 and 4 are right; chemistry-bound learners may skip weeks 6 and 7 if items 5 and 6 are right.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Convert 450 g to kg",
+      "c": [
+       "450,000 kg",
+       "0.45 kg",
+       "4.5 kg"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A rate of 12 m in 4 s is",
+      "c": [
+       "16 m/s",
+       "3 m/s",
+       "48 m/s"
+      ],
+      "a": 1
+     },
+     {
+      "q": "(3 x 10^4)(2 x 10^3) =",
+      "c": [
+       "6 x 10^7",
+       "6 x 10^12",
+       "5 x 10^7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many significant figures in 0.0450?",
+      "c": [
+       "2",
+       "5",
+       "3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "On a distance-time graph, a steeper line means",
+      "c": [
+       "stopped",
+       "faster speed",
+       "slower speed"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Carbon-14 has 6 protons. How many neutrons?",
+      "c": [
+       "8",
+       "6",
+       "14"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Elements in the same column (group) have similar",
+      "c": [
+       "masses",
+       "colours",
+       "chemical properties"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sodium (metal) and chlorine (nonmetal) form",
+      "c": [
+       "no bond",
+       "an ionic bond",
+       "a covalent bond"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many oxygen atoms in 2H2O?",
+      "c": [
+       "4",
+       "1",
+       "2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Raising temperature usually makes reaction rates",
+      "c": [
+       "slower",
+       "unchanged",
+       "faster"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Velocity differs from speed because it includes",
+      "c": [
+       "time",
+       "direction",
+       "mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A car goes from 0 to 20 m/s in 5 s. Acceleration?",
+      "c": [
+       "25 m/s^2",
+       "4 m/s^2",
+       "100 m/s^2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Weight of a 10 kg mass on Earth (g = 9.8 m/s^2)",
+      "c": [
+       "98 N",
+       "10 N",
+       "0.98 N"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Momentum of a 3 kg ball at 4 m/s",
+      "c": [
+       "12 kg m/s",
+       "7 kg m/s",
+       "0.75 kg m/s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Work done lifting 50 N up 2 m",
+      "c": [
+       "100 J",
+       "25 J",
+       "52 J"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-s4.json"
   },
   {
    "id": "SS1",
@@ -1453,7 +3727,260 @@
    "grades": "3-5",
    "closes": "Reading maps and globes; timelines and sequence; how local and state government work (D2.Geo.3-5, D2.His.3-5, D2.Civ.3-5)",
    "handsBackTo": "Grade 4 or 5 social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss1-w1s1",
+    "gap-ss1-w1s2",
+    "gap-ss1-w1s3",
+    "gap-ss1-w2s1",
+    "gap-ss1-w2s2",
+    "gap-ss1-w2s3",
+    "gap-ss1-w3s1",
+    "gap-ss1-w3s2",
+    "gap-ss1-w3s3",
+    "gap-ss1-w4s1",
+    "gap-ss1-w4s2",
+    "gap-ss1-w4s3",
+    "gap-ss1-w5s1",
+    "gap-ss1-w5s2",
+    "gap-ss1-w5s3",
+    "gap-ss1-w6s1",
+    "gap-ss1-w6s2",
+    "gap-ss1-w6s3",
+    "gap-ss1-w7s1",
+    "gap-ss1-w7s2",
+    "gap-ss1-w7s3",
+    "gap-ss1-w8s1",
+    "gap-ss1-w8s2",
+    "gap-ss1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Map basics: title, key, compass rose and scale",
+    "Globes, continents, oceans and the grid (latitude and longitude)",
+    "Physical and political maps; regions and landforms",
+    "Timelines, chronology and decades and centuries",
+    "Past and present: change over time in a community",
+    "Communities and citizenship: rules, laws and responsibilities",
+    "Local government: mayor, council and services",
+    "State government and putting it all together"
+   ],
+   "preCheck": [
+    {
+     "q": "The part of a map that explains symbols is the",
+     "c": [
+      "title",
+      "scale",
+      "key (legend)"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w1s2"
+    },
+    {
+     "q": "On a compass rose, the opposite of east is",
+     "c": [
+      "west",
+      "north",
+      "south"
+     ],
+     "a": 0,
+     "lesson": "gap-ss1-w1s1"
+    },
+    {
+     "q": "Which is a continent?",
+     "c": [
+      "Mississippi",
+      "Africa",
+      "Pacific"
+     ],
+     "a": 1,
+     "lesson": "gap-ss1-w2s1"
+    },
+    {
+     "q": "A map showing mountains and rivers is a",
+     "c": [
+      "road map",
+      "physical map",
+      "political map"
+     ],
+     "a": 1,
+     "lesson": "gap-ss1-w3s1"
+    },
+    {
+     "q": "On a timeline, 1990 comes",
+     "c": [
+      "after 2010",
+      "at the same time as 2010",
+      "before 2010"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w4s1"
+    },
+    {
+     "q": "The leader of a city government is usually the",
+     "c": [
+      "governor",
+      "president",
+      "mayor"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w7s1"
+    },
+    {
+     "q": "The leader of a state government is the",
+     "c": [
+      "mayor",
+      "principal",
+      "governor"
+     ],
+     "a": 2,
+     "lesson": "gap-ss1-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the items with a simple state map printed. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "A map scale helps you find",
+      "c": [
+       "the colour key",
+       "real distance",
+       "the title"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The intermediate direction between north and east is",
+      "c": [
+       "northeast",
+       "southwest",
+       "northwest"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The largest ocean is the",
+      "c": [
+       "Indian",
+       "Pacific",
+       "Atlantic"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The equator is at latitude",
+      "c": [
+       "180 degrees",
+       "0 degrees",
+       "90 degrees"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lines of longitude run",
+      "c": [
+       "east and west",
+       "in circles around the equator",
+       "north and south"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A political map mainly shows",
+      "c": [
+       "borders, states and cities",
+       "mountains",
+       "rainfall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A region is",
+      "c": [
+       "a kind of map key",
+       "an area with shared features",
+       "a single city"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A century is",
+      "c": [
+       "100 years",
+       "10 years",
+       "1,000 years"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The 1800s are the",
+      "c": [
+       "19th century",
+       "18th century",
+       "20th century"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A primary source from the past could be",
+      "c": [
+       "an old photograph",
+       "a modern textbook",
+       "an encyclopedia article"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A responsibility of citizens is",
+      "c": [
+       "obeying laws",
+       "owning a car",
+       "living downtown"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Taxes help pay for",
+      "c": [
+       "roads and schools",
+       "private toys",
+       "nothing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "City councils",
+      "c": [
+       "make local laws",
+       "run the country's army",
+       "write the state constitution"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The three branches of state government are",
+      "c": [
+       "legislative, executive and judicial",
+       "mayor, council and police",
+       "federal, state and local"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A state's capital is",
+      "c": [
+       "where its government meets",
+       "its biggest city always",
+       "its oldest town always"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss1.json"
   },
   {
    "id": "SS2",
@@ -1462,7 +3989,260 @@
    "grades": "6-8",
    "closes": "Chronology; cause and effect; sourcing and corroborating a primary source; comparing two accounts (D2.His.6-8)",
    "handsBackTo": "Current grade social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss2-w1s1",
+    "gap-ss2-w1s2",
+    "gap-ss2-w1s3",
+    "gap-ss2-w2s1",
+    "gap-ss2-w2s2",
+    "gap-ss2-w2s3",
+    "gap-ss2-w3s1",
+    "gap-ss2-w3s2",
+    "gap-ss2-w3s3",
+    "gap-ss2-w4s1",
+    "gap-ss2-w4s2",
+    "gap-ss2-w4s3",
+    "gap-ss2-w5s1",
+    "gap-ss2-w5s2",
+    "gap-ss2-w5s3",
+    "gap-ss2-w6s1",
+    "gap-ss2-w6s2",
+    "gap-ss2-w6s3",
+    "gap-ss2-w7s1",
+    "gap-ss2-w7s2",
+    "gap-ss2-w7s3",
+    "gap-ss2-w8s1",
+    "gap-ss2-w8s2",
+    "gap-ss2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Chronology: timelines, periods and placing events in context",
+    "Cause and effect: multiple causes, short- and long-term effects",
+    "Continuity and change; turning points",
+    "Sourcing: who made a source, when and why",
+    "Close reading and contextualizing primary sources",
+    "Corroborating: comparing two or more accounts",
+    "Perspective and bias; reading images, maps and data as sources",
+    "Building a historical claim from evidence"
+   ],
+   "preCheck": [
+    {
+     "q": "Which came first?",
+     "c": [
+      "the American Revolution",
+      "the Civil War",
+      "World War I"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w1s1"
+    },
+    {
+     "q": "Historians say most big events have",
+     "c": [
+      "several causes",
+      "exactly one cause",
+      "no causes"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w2s1"
+    },
+    {
+     "q": "A turning point is",
+     "c": [
+      "any date",
+      "the end of a book",
+      "an event after which things changed significantly"
+     ],
+     "a": 2,
+     "lesson": "gap-ss2-w3s3"
+    },
+    {
+     "q": "Sourcing a document means asking",
+     "c": [
+      "who wrote it, when and why",
+      "how long it is",
+      "what font it uses"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w4s1"
+    },
+    {
+     "q": "Two accounts of a battle disagree. A historian should",
+     "c": [
+      "compare them with other evidence",
+      "pick the longer one",
+      "ignore both"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w6s1"
+    },
+    {
+     "q": "A newspaper owned by a political party may show",
+     "c": [
+      "only facts",
+      "bias",
+      "no point of view"
+     ],
+     "a": 1,
+     "lesson": "gap-ss2-w7s1"
+    },
+    {
+     "q": "A historical claim should be supported by",
+     "c": [
+      "evidence from sources",
+      "personal opinion only",
+      "a movie"
+     ],
+     "a": 0,
+     "lesson": "gap-ss2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give the seven items, then one short document with three sourcing questions. A learner starts at the first lesson whose item they missed; all right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Periodization means",
+      "c": [
+       "making maps",
+       "dividing history into eras",
+       "reading quickly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "'Anachronism' means",
+      "c": [
+       "a turning point",
+       "something placed in the wrong time",
+       "a primary source"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A long-term cause",
+      "c": [
+       "has no effect",
+       "builds over years",
+       "happens the day before"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A short-term cause is often called a",
+      "c": [
+       "trigger",
+       "continuity",
+       "source"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Continuity means",
+      "c": [
+       "what changes quickly",
+       "a new war",
+       "what stays the same over time"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When sourcing, the date matters because",
+      "c": [
+       "it shows how close the author was to the event",
+       "older is always right",
+       "it shows the font"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A diary written during a war is",
+      "c": [
+       "a secondary source",
+       "a textbook",
+       "a primary source"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Contextualizing means",
+      "c": [
+       "copying a source",
+       "translating a source",
+       "placing a source in its time and place"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Close reading means",
+      "c": [
+       "skimming the title",
+       "reading only the last line",
+       "paying attention to word choice and claims"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Corroboration is",
+      "c": [
+       "trusting one source",
+       "summarizing",
+       "checking if sources agree"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If two eyewitnesses disagree, it may be because of",
+      "c": [
+       "both being fake always",
+       "no reason",
+       "different perspectives"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A political cartoon is meant to",
+      "c": [
+       "make a point",
+       "show exact facts",
+       "teach maths"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bias means",
+      "c": [
+       "a date",
+       "a one-sided view",
+       "a primary source"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A strong historical claim is",
+      "c": [
+       "an obvious fact",
+       "an opinion with no evidence",
+       "arguable and supported by sources"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Historians write 'the evidence suggests' because",
+      "c": [
+       "they're unsure of spelling",
+       "it sounds fancy",
+       "the past can be uncertain"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss2.json"
   },
   {
    "id": "SS3",
@@ -1471,7 +4251,270 @@
    "grades": "8-12",
    "closes": "The core story to 1877; the Constitution, the three branches and rights; how a bill becomes law (D2.His and D2.Civ.6-8)",
    "handsBackTo": "US History or Government and Economics",
-   "lessons": []
+   "lessons": [
+    "gap-ss3-w1s1",
+    "gap-ss3-w1s2",
+    "gap-ss3-w1s3",
+    "gap-ss3-w2s1",
+    "gap-ss3-w2s2",
+    "gap-ss3-w2s3",
+    "gap-ss3-w3s1",
+    "gap-ss3-w3s2",
+    "gap-ss3-w3s3",
+    "gap-ss3-w4s1",
+    "gap-ss3-w4s2",
+    "gap-ss3-w4s3",
+    "gap-ss3-w5s1",
+    "gap-ss3-w5s2",
+    "gap-ss3-w5s3",
+    "gap-ss3-w6s1",
+    "gap-ss3-w6s2",
+    "gap-ss3-w6s3",
+    "gap-ss3-w7s1",
+    "gap-ss3-w7s2",
+    "gap-ss3-w7s3",
+    "gap-ss3-w8s1",
+    "gap-ss3-w8s2",
+    "gap-ss3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "First peoples, European colonization and the thirteen colonies",
+    "Roots of revolution and the Declaration of Independence",
+    "The Revolutionary War, the Articles of Confederation and the Constitutional Convention",
+    "The Constitution: principles, the three branches and checks and balances",
+    "The Bill of Rights, later amendments and citizens' rights and duties",
+    "How a bill becomes law, elections and federalism",
+    "A growing nation: expansion, reform and sectional conflict to 1860",
+    "The Civil War and Reconstruction to 1877"
+   ],
+   "preCheck": [
+    {
+     "q": "The colony founded at Jamestown in 1607 was in",
+     "c": [
+      "Georgia",
+      "Virginia",
+      "Massachusetts"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w1s2"
+    },
+    {
+     "q": "The Declaration of Independence was adopted in",
+     "c": [
+      "1776",
+      "1787",
+      "1791"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w2s3"
+    },
+    {
+     "q": "The first US plan of government, which proved too weak, was the",
+     "c": [
+      "Mayflower Compact",
+      "Articles of Confederation",
+      "Bill of Rights"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w3s2"
+    },
+    {
+     "q": "Which branch makes federal laws?",
+     "c": [
+      "legislative",
+      "executive",
+      "judicial"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w4s2"
+    },
+    {
+     "q": "Freedom of speech is protected by the",
+     "c": [
+      "First Amendment",
+      "Fifth Amendment",
+      "Tenth Amendment"
+     ],
+     "a": 0,
+     "lesson": "gap-ss3-w5s1"
+    },
+    {
+     "q": "A bill becomes law after both houses pass it and the president",
+     "c": [
+      "reads it aloud",
+      "takes it to court",
+      "signs it"
+     ],
+     "a": 2,
+     "lesson": "gap-ss3-w6s1"
+    },
+    {
+     "q": "The Missouri Compromise and Kansas-Nebraska Act were mainly about",
+     "c": [
+      "taxes on tea",
+      "voting age",
+      "the spread of slavery"
+     ],
+     "a": 2,
+     "lesson": "gap-ss3-w7s3"
+    },
+    {
+     "q": "The amendment that abolished slavery is the",
+     "c": [
+      "19th",
+      "13th",
+      "1st"
+     ],
+     "a": 1,
+     "lesson": "gap-ss3-w8s3"
+    }
+   ],
+   "preCheckRule": "Give all eight items. A learner bound for US History reviews the weeks whose items they missed among 1-3 and 7-8; a learner bound for Government and Economics reviews missed weeks among 4-6. All right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "The Columbian Exchange was",
+      "c": [
+       "a 1700s stock market",
+       "a peace treaty",
+       "the transfer of plants, animals and diseases between hemispheres"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Mayflower Compact was an early example of",
+      "c": [
+       "a royal law",
+       "a tax",
+       "self-government"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Stamp Act angered colonists because it",
+      "c": [
+       "freed enslaved people",
+       "taxed them without representation in Parliament",
+       "banned newspapers"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Natural rights in the Declaration include",
+      "c": [
+       "life, liberty and the pursuit of happiness",
+       "free land and free food",
+       "the right to a king"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Great Compromise created",
+      "c": [
+       "the Bill of Rights",
+       "a two-house Congress",
+       "the Supreme Court"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Federalists supported",
+      "c": [
+       "a monarchy",
+       "ratifying the Constitution",
+       "keeping the Articles"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Separation of powers divides government into",
+      "c": [
+       "fifty states",
+       "two parties",
+       "three branches"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Supreme Court declaring a law unconstitutional is",
+      "c": [
+       "impeachment",
+       "judicial review",
+       "a veto"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The power to tax and declare war belongs to",
+      "c": [
+       "the Supreme Court",
+       "governors",
+       "Congress"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The 19th Amendment",
+      "c": [
+       "gave women the right to vote",
+       "ended slavery",
+       "lowered the voting age to 18"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Federalism means power is shared between",
+      "c": [
+       "national and state governments",
+       "the president and the courts",
+       "two political parties"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The number of House seats a state gets depends on its",
+      "c": [
+       "age",
+       "population",
+       "land area"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Manifest Destiny was the belief that the US should",
+      "c": [
+       "expand across the continent",
+       "stay east of the Appalachians",
+       "return to Britain"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Emancipation Proclamation (1863)",
+      "c": [
+       "gave women the vote",
+       "declared enslaved people in Confederate states free",
+       "ended the Civil War"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The 14th Amendment guarantees",
+      "c": [
+       "freedom of religion",
+       "a two-term limit",
+       "citizenship and equal protection of the laws"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss3.json"
   },
   {
    "id": "SS4",
@@ -1480,7 +4523,260 @@
    "grades": "6-12",
    "closes": "Building a claim from sources and writing it up (C3 Inquiry Arc, dimensions 3 and 4); taught together with E5",
    "handsBackTo": "Current grade social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss4-w1s1",
+    "gap-ss4-w1s2",
+    "gap-ss4-w1s3",
+    "gap-ss4-w2s1",
+    "gap-ss4-w2s2",
+    "gap-ss4-w2s3",
+    "gap-ss4-w3s1",
+    "gap-ss4-w3s2",
+    "gap-ss4-w3s3",
+    "gap-ss4-w4s1",
+    "gap-ss4-w4s2",
+    "gap-ss4-w4s3",
+    "gap-ss4-w5s1",
+    "gap-ss4-w5s2",
+    "gap-ss4-w5s3",
+    "gap-ss4-w6s1",
+    "gap-ss4-w6s2",
+    "gap-ss4-w6s3",
+    "gap-ss4-w7s1",
+    "gap-ss4-w7s2",
+    "gap-ss4-w7s3",
+    "gap-ss4-w8s1",
+    "gap-ss4-w8s2",
+    "gap-ss4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Compelling and supporting questions",
+    "Gathering sources and sourcing them",
+    "Credibility, bias and corroboration",
+    "From evidence to a claim",
+    "Reasoning, counterclaims and rebuttals",
+    "Writing the argument (with E5)",
+    "Presenting and critiquing arguments",
+    "Taking informed action and the capstone inquiry"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is a compelling question?",
+     "c": [
+      "In what year did Reconstruction end?",
+      "Who was president in 1865?",
+      "Was Reconstruction a success?"
+     ],
+     "a": 2,
+     "lesson": "gap-ss4-w1s1"
+    },
+    {
+     "q": "A primary source is",
+     "c": [
+      "created at the time by someone involved",
+      "a textbook written much later",
+      "an encyclopedia summary"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w2s2"
+    },
+    {
+     "q": "Checking whether several sources agree is called",
+     "c": [
+      "corroboration",
+      "summarizing",
+      "paraphrasing"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w3s3"
+    },
+    {
+     "q": "A claim is",
+     "c": [
+      "an arguable statement you can support with evidence",
+      "a fact everyone agrees on",
+      "a question"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w4s1"
+    },
+    {
+     "q": "Reasoning in an argument explains",
+     "c": [
+      "the title of the essay",
+      "how the evidence supports the claim",
+      "where the sources came from"
+     ],
+     "a": 1,
+     "lesson": "gap-ss4-w4s3"
+    },
+    {
+     "q": "A counterclaim is",
+     "c": [
+      "an opposing position you respond to",
+      "your main claim repeated",
+      "a citation"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w5s1"
+    },
+    {
+     "q": "Citing a source means",
+     "c": [
+      "copying it without credit",
+      "summarizing it",
+      "telling where the information came from"
+     ],
+     "a": 2,
+     "lesson": "gap-ss4-w6s2"
+    }
+   ],
+   "preCheckRule": "Give all seven items. Review the weeks whose items were missed; teach weeks 6 and 8 to everyone alongside E5, since the capstone needs both. All right goes straight to the week 8 capstone.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Supporting questions help you",
+      "c": [
+       "answer the compelling question piece by piece",
+       "avoid research",
+       "pick a title"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a secondary source?",
+      "c": [
+       "a historian's book about the Civil War",
+       "a soldier's 1863 letter",
+       "a photo taken at Gettysburg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sourcing a document means asking",
+      "c": [
+       "who made it, when, why and for whom",
+       "how long it is",
+       "what color the paper is"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A source written to persuade may be",
+      "c": [
+       "automatically false",
+       "always neutral",
+       "biased toward one side"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A credible website is more likely to",
+      "c": [
+       "have no date",
+       "hide who runs it",
+       "name an author and cite its evidence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When two sources disagree, you should",
+      "c": [
+       "pick the first you read",
+       "ignore both",
+       "look for a third source and weigh each one's reliability"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a strong claim?",
+      "c": [
+       "Beaufort has marshes.",
+       "Laws are interesting.",
+       "The marsh protection law helped Beaufort more than it hurt local builders."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Evidence is",
+      "c": [
+       "your opinion",
+       "the conclusion",
+       "facts, quotes or data from sources"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A rebuttal",
+      "c": [
+       "answers a counterclaim with reasoning and evidence",
+       "agrees with every objection",
+       "restates the title"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Paraphrasing is",
+      "c": [
+       "copying word for word without quotes",
+       "making up evidence",
+       "restating a source's idea in your own words, with credit"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A conclusion in an argument should",
+      "c": [
+       "restate the claim and why it matters",
+       "add brand-new evidence",
+       "change the claim"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Critiquing an argument means",
+      "c": [
+       "agreeing politely",
+       "judging its claim, evidence and reasoning",
+       "attacking the speaker"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Taking informed action begins with",
+      "c": [
+       "posting an opinion right away",
+       "waiting for others",
+       "understanding the problem and the options"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which shows audience awareness?",
+      "c": [
+       "using a formal tone for a letter to a council member",
+       "using slang in a policy brief",
+       "leaving out the main point"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The C3 Inquiry Arc ends with",
+      "c": [
+       "choosing a source",
+       "communicating conclusions and taking informed action",
+       "memorizing dates"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss4.json"
   }
  ]
 }

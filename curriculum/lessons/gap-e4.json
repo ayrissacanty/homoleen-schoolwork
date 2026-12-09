@@ -1,0 +1,2815 @@
+[
+ {
+  "id": "gap-e4-w1s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "L.2.1f",
+   "L.3.1i"
+  ],
+  "title": "Subjects and predicates",
+  "blurb": "Who or what, and what they do.",
+  "intro": "'The puppy chased the ball.' Who did something? What did they do?",
+  "points": [
+   "The subject is who or what the sentence is about",
+   "The predicate tells what the subject does or is",
+   "Every complete sentence has both",
+   "It also starts with a capital and ends with a mark"
+  ],
+  "examples": [
+   "Subject: The puppy. Predicate: chased the ball.",
+   "Subject: My aunt. Predicate: is a nurse.",
+   "Subject: The bright stars. Predicate: shone."
+  ],
+  "practice": "Split ten sentences into subject and predicate with a line.",
+  "wrap": "Who or what, plus what they do.",
+  "homework": "Write five sentences about your day and underline each subject.",
+  "glossary": {
+   "subject": "who or what a sentence is about",
+   "predicate": "what the subject does or is",
+   "complete sentence": "a sentence with a subject and predicate that makes sense alone"
+  },
+  "whys": [
+   "Clear sentences make writing easy to read.",
+   "Every other writing skill builds on this."
+  ],
+  "misconception": "If you said 'After school', that tells when, not who.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'The puppy chased the ball.' Who did something? What did they do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Subjects and predicates",
+     "lines": [
+      "The subject is who or what the sentence is about",
+      "The predicate tells what the subject does or is",
+      "Every complete sentence has both",
+      "It also starts with a capital and ends with a mark"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Subject: The puppy. Predicate: chased the ball.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Find the subject: 'After school, my best friend rode her bike.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: my best friend.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'After school', that tells when, not who.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Who or what, plus what they do.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Subject of 'The tall tree fell.'",
+    "c": [
+     "tall",
+     "The tall tree",
+     "fell"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Predicate of 'Birds sing.'",
+    "c": [
+     "sing",
+     "Birds",
+     "Birds sing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A complete sentence has",
+    "c": [
+     "only a subject",
+     "only a verb",
+     "a subject and a predicate"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w1s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "L.3.1i",
+   "L.4.1f"
+  ],
+  "title": "Fixing fragments",
+  "blurb": "Add what's missing.",
+  "intro": "'Under the bed.' What's missing?",
+  "points": [
+   "A fragment is missing a subject, a predicate, or both",
+   "Or it can't stand alone: 'Because it rained.'",
+   "Fix by adding the missing part",
+   "Or join it to a nearby sentence"
+  ],
+  "examples": [
+   "'Under the bed.' becomes 'My shoes are under the bed.'",
+   "'Because it rained.' becomes 'We stayed in because it rained.'",
+   "'Ate the pizza.' becomes 'Leo ate the pizza.'"
+  ],
+  "practice": "Find and fix fragments in a short paragraph.",
+  "wrap": "Read it alone; does it make sense?",
+  "homework": "Fix five fragments from a sheet.",
+  "glossary": {
+   "fragment": "an incomplete sentence",
+   "dependent clause": "a group of words that can't stand alone",
+   "fix": "make complete"
+  },
+  "whys": [
+   "Fragments confuse readers.",
+   "Teachers and tests mark them as errors."
+  ],
+  "misconception": "If you left it alone, read it by itself; it leaves you waiting for more.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Under the bed.' What's missing?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fixing fragments",
+     "lines": [
+      "A fragment is missing a subject, a predicate, or both",
+      "Or it can't stand alone: 'Because it rained.'",
+      "Fix by adding the missing part",
+      "Or join it to a nearby sentence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Under the bed.' becomes 'My shoes are under the bed.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Fix: 'When the bell rang.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'When the bell rang, we lined up.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you left it alone, read it by itself; it leaves you waiting for more.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read it alone; does it make sense?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a fragment?",
+    "c": [
+     "We jumped.",
+     "Jumping in puddles.",
+     "Kids jump in puddles."
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Because I was tired.' needs",
+    "c": [
+     "another part",
+     "nothing",
+     "a question mark"
+    ],
+    "a": 0
+   },
+   {
+    "q": "One way to fix a fragment is",
+    "c": [
+     "add more commas",
+     "make it shorter",
+     "add a subject or predicate"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w1s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "L.2.1f",
+   "L.3.1h"
+  ],
+  "title": "Expanding sentences",
+  "blurb": "Add when, where, why and how.",
+  "intro": "'The dog ran.' Can we make it paint a picture?",
+  "points": [
+   "Start with a simple sentence",
+   "Add details: who, what kind, when, where, why, how",
+   "Use strong verbs and specific nouns",
+   "Don't overload: keep it clear"
+  ],
+  "examples": [
+   "The dog ran. becomes The muddy dog raced across the yard after the squirrel.",
+   "She ate. becomes She gobbled her lunch before the bell.",
+   "Strong verb: sprinted instead of ran fast."
+  ],
+  "practice": "Expand five simple sentences with question cards.",
+  "wrap": "Answer when, where, why or how.",
+  "homework": "Expand three boring sentences from an old piece of writing.",
+  "glossary": {
+   "expand": "add details",
+   "strong verb": "a precise action word",
+   "specific noun": "an exact naming word"
+  },
+  "whys": [
+   "Details make writing interesting.",
+   "It builds sentence control."
+  ],
+  "misconception": "If you only added 'very', try answering when or where instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'The dog ran.' Can we make it paint a picture?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Expanding sentences",
+     "lines": [
+      "Start with a simple sentence",
+      "Add details: who, what kind, when, where, why, how",
+      "Use strong verbs and specific nouns",
+      "Don't overload: keep it clear"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The dog ran. becomes The muddy dog raced across the yard after the squirrel.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Expand: 'The bird sang.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Early this morning, a tiny bird sang outside my window.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you only added 'very', try answering when or where instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Answer when, where, why or how.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a stronger verb than 'walked slowly'?",
+    "c": [
+     "went",
+     "moved",
+     "strolled"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Adding 'in the park' tells",
+    "c": [
+     "when",
+     "why",
+     "where"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is most specific?",
+    "c": [
+     "dog",
+     "golden retriever",
+     "animal"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w2s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "L.4.1f",
+   "L.5.2a"
+  ],
+  "title": "Fixing run-ons",
+  "blurb": "Two sentences need a proper join.",
+  "intro": "'I'm hungry I want a snack.' Where should we stop?",
+  "points": [
+   "A run-on joins two sentences with no punctuation",
+   "A comma splice joins them with only a comma",
+   "Fix with a period",
+   "Or a comma plus and, but, or, so"
+  ],
+  "examples": [
+   "I'm hungry. I want a snack.",
+   "I'm hungry, so I want a snack.",
+   "Comma splice: I'm hungry, I want a snack."
+  ],
+  "practice": "Fix eight run-ons two different ways each.",
+  "wrap": "Two thoughts need a period or a joiner.",
+  "homework": "Check a page of your own writing for run-ons.",
+  "glossary": {
+   "run-on": "two sentences joined without correct punctuation",
+   "comma splice": "two sentences joined with only a comma",
+   "conjunction": "a joining word"
+  },
+  "whys": [
+   "Run-ons are the most common writing error.",
+   "Fixing them makes writing clear."
+  ],
+  "misconception": "If you added only a comma, that's a comma splice. Add 'and' or use a period.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'I'm hungry I want a snack.' Where should we stop?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fixing run-ons",
+     "lines": [
+      "A run-on joins two sentences with no punctuation",
+      "A comma splice joins them with only a comma",
+      "Fix with a period",
+      "Or a comma plus and, but, or, so"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. I'm hungry. I want a snack.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Fix: 'The game ended we cheered.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The game ended, and we cheered. (or two sentences).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you added only a comma, that's a comma splice. Add 'and' or use a period.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Two thoughts need a period or a joiner.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a comma splice?",
+    "c": [
+     "It rained, so we stayed in.",
+     "It rained. We stayed in.",
+     "It rained, we stayed in."
+    ],
+    "a": 2
+   },
+   {
+    "q": "A run-on can be fixed with",
+    "c": [
+     "an extra noun",
+     "a capital in the middle",
+     "a period"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which joiner fits? 'I was tired, ___ I went to bed.'",
+    "c": [
+     "but",
+     "or",
+     "so"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w2s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "L.3.1h",
+   "L.5.1a"
+  ],
+  "title": "Compound and complex sentences",
+  "blurb": "Joining ideas on purpose.",
+  "intro": "Short sentences are choppy. Let's combine.",
+  "points": [
+   "Compound: two sentences joined with , and / , but / , so",
+   "Complex: one sentence plus a dependent part: because, when, although, if",
+   "Comma after a dependent part at the start",
+   "Combine ideas that belong together"
+  ],
+  "examples": [
+   "Compound: I studied, but I forgot the answer.",
+   "Complex: Although I studied, I forgot the answer.",
+   "Complex: We left when the rain stopped."
+  ],
+  "practice": "Combine choppy pairs into compound and complex sentences.",
+  "wrap": "Join related ideas with the right word.",
+  "homework": "Combine three pairs of short sentences from your writing.",
+  "glossary": {
+   "compound sentence": "two complete sentences joined",
+   "complex sentence": "a sentence with a dependent clause",
+   "FANBOYS": "for, and, nor, but, or, yet, so"
+  },
+  "whys": [
+   "Variety makes writing flow.",
+   "Joining words show how ideas connect."
+  ],
+  "misconception": "If you wrote 'Because it was raining.' alone, that's a fragment. Keep both parts together.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Short sentences are choppy. Let's combine.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Compound and complex sentences",
+     "lines": [
+      "Compound: two sentences joined with , and / , but / , so",
+      "Complex: one sentence plus a dependent part: because, when, although, if",
+      "Comma after a dependent part at the start",
+      "Combine ideas that belong together"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Compound: I studied, but I forgot the answer.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Combine with 'because': 'We cancelled the picnic. It was raining.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: We cancelled the picnic because it was raining.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'Because it was raining.' alone, that's a fragment. Keep both parts together.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Join related ideas with the right word.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is complex?",
+    "c": [
+     "It snows and school closes.",
+     "It snows.",
+     "When it snows, school closes."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Compound sentences use a comma and",
+    "c": [
+     "nothing",
+     "a conjunction",
+     "a question mark"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which word starts a dependent part?",
+    "c": [
+     "although",
+     "and",
+     "the"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w2s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "L.4.3a",
+   "L.5.3a"
+  ],
+  "title": "Sentence variety",
+  "blurb": "Mix lengths and beginnings.",
+  "intro": "Listen: 'I went. I saw. I left. I ate.' How does that sound?",
+  "points": [
+   "Use short, medium and long sentences",
+   "Start sentences different ways",
+   "Begin with a time, place or -ing word sometimes",
+   "Read aloud to hear the rhythm"
+  ],
+  "examples": [
+   "Start with time: 'At noon, the sky darkened.'",
+   "Start with place: 'Behind the barn, a fox waited.'",
+   "Short sentence for effect: 'Then silence.'"
+  ],
+  "practice": "Revise a paragraph where every sentence starts with 'I'.",
+  "wrap": "Vary length and openings.",
+  "homework": "Revise a paragraph to change at least three sentence openings.",
+  "glossary": {
+   "sentence variety": "using different kinds of sentences",
+   "opening": "how a sentence begins",
+   "rhythm": "how writing sounds"
+  },
+  "whys": [
+   "Varied sentences keep readers interested.",
+   "It shows writing skill."
+  ],
+  "misconception": "If it still starts with 'I', move the time or place to the front.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Listen: 'I went. I saw. I left. I ate.' How does that sound?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sentence variety",
+     "lines": [
+      "Use short, medium and long sentences",
+      "Start sentences different ways",
+      "Begin with a time, place or -ing word sometimes",
+      "Read aloud to hear the rhythm"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Start with time: 'At noon, the sky darkened.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Rewrite with a new opening: 'I went to the beach after school.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: After school, I went to the beach.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If it still starts with 'I', move the time or place to the front.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Vary length and openings.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Starting 'At dawn, ...' begins with",
+    "c": [
+     "a place",
+     "a person",
+     "a time"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A paragraph where every sentence starts with 'The' needs",
+    "c": [
+     "nothing",
+     "variety",
+     "more 'The'"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A very short sentence can add",
+    "c": [
+     "confusion always",
+     "nothing",
+     "emphasis"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w3s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "L.2.2",
+   "L.3.2",
+   "L.4.2"
+  ],
+  "title": "Capitals and end marks",
+  "blurb": "Start strong, end right.",
+  "intro": "What gets a capital letter? Let's list them.",
+  "points": [
+   "Capitalize the first word of a sentence and 'I'",
+   "Capitalize names of people, places, days, months, titles",
+   "End with a period, question mark or exclamation point",
+   "Don't capitalize ordinary nouns"
+  ],
+  "examples": [
+   "On Monday, Aunt Rosa flew to Chicago.",
+   "Did you see the game?",
+   "We won!"
+  ],
+  "practice": "Correct a paragraph with twelve capital and end-mark errors.",
+  "wrap": "Names and starts get capitals.",
+  "homework": "Write five sentences with a person, a place and a day.",
+  "glossary": {
+   "proper noun": "the name of a specific person, place or thing",
+   "end mark": "punctuation at the end of a sentence",
+   "capital": "an uppercase letter"
+  },
+  "whys": [
+   "Capitals and end marks are the first things readers notice.",
+   "They make writing look finished."
+  ],
+  "misconception": "If you kept 'texas' lowercase, it's the name of a place.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What gets a capital letter? Let's list them.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Capitals and end marks",
+     "lines": [
+      "Capitalize the first word of a sentence and 'I'",
+      "Capitalize names of people, places, days, months, titles",
+      "End with a period, question mark or exclamation point",
+      "Don't capitalize ordinary nouns"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. On Monday, Aunt Rosa flew to Chicago.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Fix: 'my cousin lives in texas'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: My cousin lives in Texas.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept 'texas' lowercase, it's the name of a place.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Names and starts get capitals.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which needs a capital?",
+    "c": [
+     "friday",
+     "pencil",
+     "tree"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Where are you going' needs",
+    "c": [
+     "a period",
+     "an exclamation point",
+     "a question mark"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is correct?",
+    "c": [
+     "My dad and I went.",
+     "my Dad and i went.",
+     "My Dad And I went."
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w3s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "L.3.2b",
+   "L.4.2c",
+   "L.5.2a"
+  ],
+  "title": "Commas",
+  "blurb": "Lists, introductions and joining.",
+  "intro": "Commas tell readers to take a breath. Where do they go?",
+  "points": [
+   "Between items in a list",
+   "After an introductory word or phrase",
+   "Before a joining word in a compound sentence",
+   "In dates and addresses"
+  ],
+  "examples": [
+   "We need eggs, milk, and bread.",
+   "After dinner, we played cards.",
+   "I called, but no one answered."
+  ],
+  "practice": "Add commas to ten sentences and say which rule applies.",
+  "wrap": "Lists, intros, joins.",
+  "homework": "Write a sentence for each comma rule.",
+  "glossary": {
+   "comma": "a mark for a short pause",
+   "series": "a list of three or more",
+   "introductory phrase": "words at the start before the main sentence"
+  },
+  "whys": [
+   "Commas prevent confusion.",
+   "'Let's eat, Grandma' vs 'Let's eat Grandma'."
+  ],
+  "misconception": "If you missed the comma after 'Yes', an introductory word needs one.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Commas tell readers to take a breath. Where do they go?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Commas",
+     "lines": [
+      "Between items in a list",
+      "After an introductory word or phrase",
+      "Before a joining word in a compound sentence",
+      "In dates and addresses"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. We need eggs, milk, and bread.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Add commas: 'Yes I packed socks shirts and shoes.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes, I packed socks, shirts, and shoes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you missed the comma after 'Yes', an introductory word needs one.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Lists, intros, joins.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is correct?",
+    "c": [
+     "Red, blue, and green",
+     "Red blue, and, green",
+     "Red, blue and, green"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Comma after an intro phrase:",
+    "c": [
+     "In the morning, we ran.",
+     "In the, morning we ran.",
+     "In the morning we, ran."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Date with correct comma:",
+    "c": [
+     "July 4, 1776",
+     "July, 4 1776",
+     "July 4 1776,"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w3s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "L.2.2c",
+   "L.3.2d",
+   "L.4.1g"
+  ],
+  "title": "Apostrophes and commonly confused words",
+  "blurb": "Its or it's, their or there.",
+  "intro": "Is it 'its' or 'it's'? Let's settle it for good.",
+  "points": [
+   "Apostrophes show possession: the cat's toy",
+   "Or a contraction: do not = don't",
+   "it's = it is; its = belonging to it",
+   "there (place), their (belonging), they're (they are)"
+  ],
+  "examples": [
+   "The dog wagged its tail. It's a sunny day.",
+   "Their house is over there; they're home now.",
+   "The girls' room (plural possessive)."
+  ],
+  "practice": "Choose the right word in fifteen sentences.",
+  "wrap": "Say the long form to check.",
+  "homework": "Make flash cards for its/it's and there/their/they're.",
+  "glossary": {
+   "possessive": "showing ownership",
+   "contraction": "two words shortened with an apostrophe",
+   "homophone": "words that sound alike but differ"
+  },
+  "whys": [
+   "These errors are noticed in every grade and job.",
+   "A quick check fixes them."
+  ],
+  "misconception": "If you chose 'Its', try 'It is going to rain'. It works, so use It's.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is it 'its' or 'it's'? Let's settle it for good.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Apostrophes and commonly confused words",
+     "lines": [
+      "Apostrophes show possession: the cat's toy",
+      "Or a contraction: do not = don't",
+      "it's = it is; its = belonging to it",
+      "there (place), their (belonging), they're (they are)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The dog wagged its tail. It's a sunny day.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Choose: '(Its / It's) going to rain.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It's.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you chose 'Its', try 'It is going to rain'. It works, so use It's.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Say the long form to check.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'They're' means",
+    "c": [
+     "in that place",
+     "they are",
+     "belonging to them"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The toy belonging to one baby:",
+    "c": [
+     "the baby's toy",
+     "the babys toy",
+     "the babies' toy"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'The bird built ___ nest.'",
+    "c": [
+     "it's",
+     "its'",
+     "its"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w4s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "W.2.2",
+   "W.3.2a"
+  ],
+  "title": "Topic sentences",
+  "blurb": "Tell the reader what's coming.",
+  "intro": "Here are five sentences about recycling. Which should go first?",
+  "points": [
+   "A topic sentence states the main idea of a paragraph",
+   "It's general enough to cover the details",
+   "It's specific enough to have a point",
+   "It usually comes first"
+  ],
+  "examples": [
+   "Too broad: 'There are many things.'",
+   "Too narrow: 'Cans are aluminum.'",
+   "Just right: 'Recycling saves resources and money.'"
+  ],
+  "practice": "Write topic sentences for three groups of details.",
+  "wrap": "One sentence that covers the paragraph.",
+  "homework": "Write a topic sentence about your favourite season.",
+  "glossary": {
+   "topic sentence": "the sentence that states a paragraph's main idea",
+   "general": "broad",
+   "specific": "exact"
+  },
+  "whys": [
+   "Readers rely on topic sentences.",
+   "Teachers look for them first."
+  ],
+  "misconception": "If you wrote 'Puppies need food', that's only one detail.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Here are five sentences about recycling. Which should go first?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Topic sentences",
+     "lines": [
+      "A topic sentence states the main idea of a paragraph",
+      "It's general enough to cover the details",
+      "It's specific enough to have a point",
+      "It usually comes first"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Too broad: 'There are many things.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Details: puppies need food, walks and vet visits. Topic sentence?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Taking care of a puppy is a big responsibility.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'Puppies need food', that's only one detail.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One sentence that covers the paragraph.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A topic sentence",
+    "c": [
+     "is a question only",
+     "states the main idea",
+     "is the last sentence always"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is too broad?",
+    "c": [
+     "Things are interesting.",
+     "Soccer builds teamwork.",
+     "Our garden grows tomatoes."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Topic sentences usually come",
+    "c": [
+     "last",
+     "in the middle",
+     "first"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w4s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "W.3.2b",
+   "W.4.2b"
+  ],
+  "title": "Supporting details",
+  "blurb": "Facts, reasons and examples.",
+  "intro": "We have a topic sentence. Now let's prove it.",
+  "points": [
+   "Each detail supports the topic sentence",
+   "Use facts, reasons, examples or description",
+   "Usually three or more details",
+   "Cut details that don't fit"
+  ],
+  "examples": [
+   "Topic: Recycling saves resources. Detail: one recycled can saves enough energy to run a TV for three hours.",
+   "Example: our school collected 500 bottles.",
+   "Cut: 'I like the colour green.'"
+  ],
+  "practice": "Sort details as supporting or off-topic, then write a paragraph.",
+  "wrap": "Every detail backs up the topic.",
+  "homework": "Add three supporting details to last lesson's topic sentence.",
+  "glossary": {
+   "supporting detail": "a sentence that backs up the main idea",
+   "off-topic": "not related to the main idea",
+   "fact": "something that can be proven"
+  },
+  "whys": [
+   "Details are the meat of writing.",
+   "Off-topic details confuse readers."
+  ],
+  "misconception": "If you chose 'My bike is red', it doesn't show why exercise is good.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "We have a topic sentence. Now let's prove it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Supporting details",
+     "lines": [
+      "Each detail supports the topic sentence",
+      "Use facts, reasons, examples or description",
+      "Usually three or more details",
+      "Cut details that don't fit"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Topic: Recycling saves resources. Detail: one recycled can saves enough energy to run a TV for three hours.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Topic: Exercise is good for kids. Which detail fits: 'It makes muscles stronger' or 'My bike is red'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It makes muscles stronger.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you chose 'My bike is red', it doesn't show why exercise is good.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every detail backs up the topic.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Supporting details should",
+    "c": [
+     "back up the topic sentence",
+     "start new topics",
+     "be opinions only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which can be a supporting detail?",
+    "c": [
+     "a new topic",
+     "a title",
+     "an example"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An off-topic detail should be",
+    "c": [
+     "moved to the start",
+     "repeated",
+     "cut"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w4s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "W.3.2d",
+   "W.4.2e"
+  ],
+  "title": "Closing sentences and a full paragraph",
+  "blurb": "Wrap it up.",
+  "intro": "How should a paragraph end so it doesn't just stop?",
+  "points": [
+   "A closing sentence restates or wraps up the main idea",
+   "Use different words from the topic sentence",
+   "It can add a final thought",
+   "Topic, details, closing: a complete paragraph"
+  ],
+  "examples": [
+   "Topic: Recycling saves resources. Closing: Every can we recycle makes a difference.",
+   "Not: 'That's all.'",
+   "Final thought: 'So next time, think before you toss it.'"
+  ],
+  "practice": "Write a complete paragraph using a paragraph planner.",
+  "wrap": "Open, support, close.",
+  "homework": "Write a full paragraph about a hobby.",
+  "glossary": {
+   "closing sentence": "a sentence that wraps up a paragraph",
+   "restate": "say again in new words",
+   "paragraph": "a group of sentences about one idea"
+  },
+  "whys": [
+   "Paragraphs are the building blocks of all writing.",
+   "A strong ending sticks with readers."
+  ],
+  "misconception": "If you wrote 'The end', give a final thought that wraps up the idea.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How should a paragraph end so it doesn't just stop?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Closing sentences and a full paragraph",
+     "lines": [
+      "A closing sentence restates or wraps up the main idea",
+      "Use different words from the topic sentence",
+      "It can add a final thought",
+      "Topic, details, closing: a complete paragraph"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Topic: Recycling saves resources. Closing: Every can we recycle makes a difference.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Topic: 'Gardening is relaxing.' Write a closing sentence.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Time in the garden helps me slow down and enjoy the day.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'The end', give a final thought that wraps up the idea.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Open, support, close.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A closing sentence",
+    "c": [
+     "wraps up the main idea",
+     "starts a new topic",
+     "is always a question"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A paragraph has",
+    "c": [
+     "a topic sentence, details and a closing",
+     "only details",
+     "only a title"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A closing should use",
+    "c": [
+     "the exact same words",
+     "no words",
+     "different words from the topic sentence"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w5s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "W.3.2c",
+   "W.4.2c"
+  ],
+  "title": "Transitions",
+  "blurb": "Words that connect ideas.",
+  "intro": "Without transitions, writing feels like a list. Let's add the glue.",
+  "points": [
+   "Order: first, next, then, finally",
+   "Adding: also, in addition, another",
+   "Example: for example, for instance",
+   "Contrast: however, on the other hand"
+  ],
+  "examples": [
+   "First, mix the flour. Next, add eggs.",
+   "Dogs are loyal. In addition, they're fun.",
+   "Cats are calm. However, they can be shy."
+  ],
+  "practice": "Add transitions to a choppy paragraph.",
+  "wrap": "Pick the transition that matches the link.",
+  "homework": "Highlight transitions in an article.",
+  "glossary": {
+   "transition": "a word or phrase that connects ideas",
+   "contrast": "showing a difference",
+   "sequence": "order"
+  },
+  "whys": [
+   "Transitions guide the reader.",
+   "They show how ideas relate."
+  ],
+  "misconception": "If you used 'However', that shows contrast, but both sentences are positives.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Without transitions, writing feels like a list. Let's add the glue.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Transitions",
+     "lines": [
+      "Order: first, next, then, finally",
+      "Adding: also, in addition, another",
+      "Example: for example, for instance",
+      "Contrast: however, on the other hand"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. First, mix the flour. Next, add eggs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Add a transition: 'Bikes are cheap. ___, they don't pollute.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: In addition (or Also).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you used 'However', that shows contrast, but both sentences are positives.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Pick the transition that matches the link.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which shows contrast?",
+    "c": [
+     "Also",
+     "First",
+     "However"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which introduces an example?",
+    "c": [
+     "Finally",
+     "Unlike",
+     "For instance"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which shows order?",
+    "c": [
+     "However",
+     "Similarly",
+     "Next"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w5s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "W.4.2b",
+   "W.5.2b"
+  ],
+  "title": "Elaboration",
+  "blurb": "Explain your details.",
+  "intro": "'Dogs are good pets because they're loyal.' Why does loyalty matter?",
+  "points": [
+   "Add an example after a detail",
+   "Explain why it matters or how it works",
+   "Use 'This means...' or 'This shows...'",
+   "Aim for two sentences of elaboration per detail"
+  ],
+  "examples": [
+   "Detail: Dogs are loyal. Example: My dog waits by the door every day. Explanation: This means you always have a friend.",
+   "Detail: Recess helps focus. Explanation: A break lets your brain rest.",
+   "Numbers and quotes add power."
+  ],
+  "practice": "Elaborate on three bare details using an example-explain frame.",
+  "wrap": "Detail, example, explain.",
+  "homework": "Elaborate two details in a piece you've written.",
+  "glossary": {
+   "elaborate": "add more information and explanation",
+   "explanation": "telling why or how",
+   "example": "a specific case"
+  },
+  "whys": [
+   "Elaboration is what makes writing convincing.",
+   "It's what raises writing scores."
+  ],
+  "misconception": "If you repeated 'Reading is important', add an example or a reason instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Dogs are good pets because they're loyal.' Why does loyalty matter?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Elaboration",
+     "lines": [
+      "Add an example after a detail",
+      "Explain why it matters or how it works",
+      "Use 'This means...' or 'This shows...'",
+      "Aim for two sentences of elaboration per detail"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Detail: Dogs are loyal. Example: My dog waits by the door every day. Explanation: This means you always have a friend.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Elaborate: 'Reading is important.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'Reading builds vocabulary. This means you can understand harder texts in every class.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you repeated 'Reading is important', add an example or a reason instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Detail, example, explain.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Elaboration adds",
+    "c": [
+     "more commas",
+     "a new topic",
+     "examples and explanation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'This shows...' helps",
+    "c": [
+     "explain a detail",
+     "end the essay",
+     "list items"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is elaboration of 'Plants need sun'?",
+    "c": [
+     "Plants are green.",
+     "I like plants.",
+     "Without sunlight, they can't make food."
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w5s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "W.4.2d",
+   "L.5.3a"
+  ],
+  "title": "Precise language",
+  "blurb": "The exact word.",
+  "intro": "'The food was good.' Good how?",
+  "points": [
+   "Replace vague words: good, nice, thing, stuff",
+   "Use specific nouns and verbs",
+   "Use domain words when writing about a subject",
+   "Don't overdo fancy words"
+  ],
+  "examples": [
+   "Good becomes crispy, spicy or sweet.",
+   "Thing becomes tool, idea or reason.",
+   "Science: 'evaporate' instead of 'go away'."
+  ],
+  "practice": "Replace vague words in a paragraph with precise ones.",
+  "wrap": "Say exactly what you mean.",
+  "homework": "Circle vague words in a draft and replace three.",
+  "glossary": {
+   "vague": "not exact",
+   "precise": "exact",
+   "domain-specific word": "a word for a particular subject"
+  },
+  "whys": [
+   "Precise words make writing clear.",
+   "Graders reward word choice."
+  ],
+  "misconception": "If you used 'great', that's still vague. Describe what made it that way.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'The food was good.' Good how?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Precise language",
+     "lines": [
+      "Replace vague words: good, nice, thing, stuff",
+      "Use specific nouns and verbs",
+      "Use domain words when writing about a subject",
+      "Don't overdo fancy words"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Good becomes crispy, spicy or sweet.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Replace 'nice': 'It was a nice day.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'It was a warm, breezy day.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you used 'great', that's still vague. Describe what made it that way.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Say exactly what you mean.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is most precise?",
+    "c": [
+     "moved",
+     "sprinted",
+     "went"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which word is vague?",
+    "c": [
+     "volcano",
+     "stuff",
+     "hammer"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A domain word for science writing:",
+    "c": [
+     "nice",
+     "photosynthesis",
+     "thing"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w6s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "W.4.4",
+   "W.5.4"
+  ],
+  "title": "Purpose and audience",
+  "blurb": "Why and for whom?",
+  "intro": "Would you write to the principal the same way you text a friend?",
+  "points": [
+   "Purpose: inform, explain, persuade or tell a story",
+   "Audience: who will read it",
+   "Purpose and audience shape tone and word choice",
+   "Decide both before writing"
+  ],
+  "examples": [
+   "Inform classmates about volcanoes: clear and factual.",
+   "Persuade the principal: polite and reasoned.",
+   "Story for little kids: simple and fun."
+  ],
+  "practice": "Rewrite one message for three different audiences.",
+  "wrap": "Know why and for whom before you start.",
+  "homework": "Write a two-sentence note to a grandparent and to a friend about the same news.",
+  "glossary": {
+   "purpose": "the reason for writing",
+   "audience": "the readers",
+   "tone": "the attitude of the writing"
+  },
+  "whys": [
+   "Fitting the audience gets results.",
+   "It's how real-world writing works."
+  ],
+  "misconception": "If you said entertain, the letter wants the city to act.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Would you write to the principal the same way you text a friend?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Purpose and audience",
+     "lines": [
+      "Purpose: inform, explain, persuade or tell a story",
+      "Audience: who will read it",
+      "Purpose and audience shape tone and word choice",
+      "Decide both before writing"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Inform classmates about volcanoes: clear and factual.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Purpose and audience: a letter asking the city for a crosswalk.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Persuade; city officials.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said entertain, the letter wants the city to act.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know why and for whom before you start.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A recipe's purpose is to",
+    "c": [
+     "entertain",
+     "explain how",
+     "persuade"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Writing to a principal needs a",
+    "c": [
+     "jokey tone",
+     "texting style",
+     "polite, formal tone"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Decide purpose and audience",
+    "c": [
+     "never",
+     "before writing",
+     "after publishing"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w6s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "W.4.5",
+   "W.5.5"
+  ],
+  "title": "Brainstorming and choosing a focus",
+  "blurb": "From a big topic to one point.",
+  "intro": "'Animals' is huge. How do we make it something we can write about?",
+  "points": [
+   "List or web ideas fast",
+   "Pick the one you know or care about most",
+   "Narrow it to a focus you can cover",
+   "Write a one-sentence focus"
+  ],
+  "examples": [
+   "Animals, then ocean animals, then how octopuses hide.",
+   "Sports, then basketball, then why practice matters.",
+   "Focus: 'Octopuses use colour, shape and ink to hide.'"
+  ],
+  "practice": "Web three broad topics and narrow each to a focus.",
+  "wrap": "Narrow until it fits.",
+  "homework": "Narrow a topic you're interested in and write a focus sentence.",
+  "glossary": {
+   "brainstorm": "list ideas quickly",
+   "focus": "the specific point of a piece",
+   "narrow": "make more specific"
+  },
+  "whys": [
+   "Broad topics lead to shallow writing.",
+   "A focus guides every paragraph."
+  ],
+  "misconception": "If you wrote 'foods I like', narrow to one food and one idea.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Animals' is huge. How do we make it something we can write about?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Brainstorming and choosing a focus",
+     "lines": [
+      "List or web ideas fast",
+      "Pick the one you know or care about most",
+      "Narrow it to a focus you can cover",
+      "Write a one-sentence focus"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Animals, then ocean animals, then how octopuses hide.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Narrow 'food' to a writing focus.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'How tortillas are made by hand.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 'foods I like', narrow to one food and one idea.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Narrow until it fits.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which focus is narrow enough?",
+    "c": [
+     "How bees make honey",
+     "Insects",
+     "Nature"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Brainstorming should be",
+    "c": [
+     "slow and perfect",
+     "skipped",
+     "fast and open"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A focus sentence",
+    "c": [
+     "lists sources",
+     "is a title",
+     "states the point"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w6s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "W.3.2a",
+   "W.4.2a"
+  ],
+  "title": "Graphic organizers",
+  "blurb": "Plan the paragraphs before writing.",
+  "intro": "Let's build the skeleton before the body.",
+  "points": [
+   "Pick an organizer that fits: web, outline, boxes",
+   "Introduction box: hook and focus",
+   "Body boxes: one main point each with details",
+   "Conclusion box: wrap up"
+  ],
+  "examples": [
+   "Outline: I. Intro, II. Colour, III. Shape, IV. Ink, V. Conclusion.",
+   "Each body box has 2-3 details.",
+   "Organizer notes are short phrases."
+  ],
+  "practice": "Fill an organizer for the focus chosen last lesson.",
+  "wrap": "Plan first, write second.",
+  "homework": "Finish your organizer at home.",
+  "glossary": {
+   "outline": "an ordered plan of points",
+   "graphic organizer": "a visual planning tool",
+   "body paragraph": "a middle paragraph with one main point"
+  },
+  "whys": [
+   "Planning prevents rambling.",
+   "It makes drafting faster."
+  ],
+  "misconception": "If you said one, each body paragraph gets its own main point.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's build the skeleton before the body.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Graphic organizers",
+     "lines": [
+      "Pick an organizer that fits: web, outline, boxes",
+      "Introduction box: hook and focus",
+      "Body boxes: one main point each with details",
+      "Conclusion box: wrap up"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Outline: I. Intro, II. Colour, III. Shape, IV. Ink, V. Conclusion.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many main points for a three-body-paragraph piece?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Three.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said one, each body paragraph gets its own main point.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Plan first, write second.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Organizer notes should be",
+    "c": [
+     "blank",
+     "short phrases",
+     "full paragraphs"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The introduction box holds",
+    "c": [
+     "the conclusion",
+     "a hook and focus",
+     "every detail"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Each body paragraph covers",
+    "c": [
+     "one main point",
+     "every point",
+     "no point"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w7s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "W.4.2a",
+   "W.5.2a"
+  ],
+  "title": "Introductions",
+  "blurb": "Hook, background, focus.",
+  "intro": "How do you get someone to keep reading?",
+  "points": [
+   "Hook: a question, fact, quote or short scene",
+   "Background: a sentence or two of context",
+   "Focus: say what the piece will explain",
+   "Keep it short"
+  ],
+  "examples": [
+   "Hook: 'Imagine changing colour in a blink.'",
+   "Background: 'Octopuses live in every ocean.'",
+   "Focus: 'They hide using colour, shape and ink.'"
+  ],
+  "practice": "Write three different hooks and choose the best.",
+  "wrap": "Hook them, then tell them where you're going.",
+  "homework": "Write an introduction for your organizer.",
+  "glossary": {
+   "hook": "an opening that grabs attention",
+   "background": "information that sets up the topic",
+   "thesis": "the main point of a piece"
+  },
+  "whys": [
+   "First impressions count.",
+   "A clear focus guides the reader."
+  ],
+  "misconception": "If your hook was 'This essay is about recycling', try a question or a surprising fact.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do you get someone to keep reading?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Introductions",
+     "lines": [
+      "Hook: a question, fact, quote or short scene",
+      "Background: a sentence or two of context",
+      "Focus: say what the piece will explain",
+      "Keep it short"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Hook: 'Imagine changing colour in a blink.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write a question hook about recycling.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'What if the can in your hand could become a bike?'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your hook was 'This essay is about recycling', try a question or a surprising fact.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Hook them, then tell them where you're going.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a hook?",
+    "c": [
+     "This is my essay.",
+     "The end.",
+     "Did you know sharks are older than trees?"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The focus sentence in the intro",
+    "c": [
+     "is the conclusion",
+     "is optional",
+     "tells what the piece will explain"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An introduction should be",
+    "c": [
+     "short and focused",
+     "the longest part",
+     "a list of facts"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w7s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "W.4.2b",
+   "W.5.2c"
+  ],
+  "title": "Body paragraphs",
+  "blurb": "One point each, well supported.",
+  "intro": "Turn each organizer box into a full paragraph.",
+  "points": [
+   "Start with a topic sentence for the point",
+   "Add details and elaboration",
+   "Use transitions inside and between paragraphs",
+   "End each paragraph cleanly"
+  ],
+  "examples": [
+   "Topic: 'First, octopuses change colour.'",
+   "Detail and elaboration: special skin cells.",
+   "Transition to next: 'Colour isn't their only trick.'"
+  ],
+  "practice": "Draft two body paragraphs from the organizer.",
+  "wrap": "One point per paragraph.",
+  "homework": "Draft your third body paragraph.",
+  "glossary": {
+   "draft": "a first version",
+   "transition sentence": "a sentence linking paragraphs",
+   "indent": "start a paragraph a little to the right"
+  },
+  "whys": [
+   "Body paragraphs carry the content.",
+   "Clear organization is easy to follow."
+  ],
+  "misconception": "If you started with a detail, readers won't know the point yet.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Turn each organizer box into a full paragraph.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Body paragraphs",
+     "lines": [
+      "Start with a topic sentence for the point",
+      "Add details and elaboration",
+      "Use transitions inside and between paragraphs",
+      "End each paragraph cleanly"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Topic: 'First, octopuses change colour.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What should the first sentence of a body paragraph do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: State that paragraph's main point.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you started with a detail, readers won't know the point yet.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One point per paragraph.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Each body paragraph should",
+    "c": [
+     "be one sentence",
+     "focus on one point",
+     "cover all points"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Linking paragraphs uses",
+    "c": [
+     "transitions",
+     "titles",
+     "lists"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Elaboration goes",
+    "c": [
+     "nowhere",
+     "after details",
+     "in the title"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w7s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "W.4.2e",
+   "W.5.2e"
+  ],
+  "title": "Conclusions",
+  "blurb": "Wrap up and leave a thought.",
+  "intro": "How do we end without just stopping?",
+  "points": [
+   "Restate the focus in new words",
+   "Sum up the main points briefly",
+   "End with a final thought: why it matters, a call to action, or a question",
+   "Don't add new information"
+  ],
+  "examples": [
+   "Restate: 'Octopuses are masters of disguise.'",
+   "Final thought: 'Next time you see one, look closely.'",
+   "Not: 'That's all I know.'"
+  ],
+  "practice": "Write a conclusion and compare with a partner's.",
+  "wrap": "Restate, sum up, final thought.",
+  "homework": "Finish your full draft with a conclusion.",
+  "glossary": {
+   "conclusion": "the final paragraph",
+   "restate": "say again differently",
+   "call to action": "asking the reader to do something"
+  },
+  "whys": [
+   "Endings stick with readers.",
+   "A strong close finishes the argument."
+  ],
+  "misconception": "If you said yes, new facts belong in the body; the conclusion wraps up.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do we end without just stopping?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Conclusions",
+     "lines": [
+      "Restate the focus in new words",
+      "Sum up the main points briefly",
+      "End with a final thought: why it matters, a call to action, or a question",
+      "Don't add new information"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Restate: 'Octopuses are masters of disguise.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Should a conclusion bring up a brand-new fact?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, new facts belong in the body; the conclusion wraps up.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Restate, sum up, final thought.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A conclusion should",
+    "c": [
+     "add new topics",
+     "repeat the intro word for word",
+     "restate the focus"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is a final thought?",
+    "c": [
+     "That's all.",
+     "The end.",
+     "So recycle that can."
+    ],
+    "a": 2
+   },
+   {
+    "q": "A conclusion sums up",
+    "c": [
+     "nothing",
+     "the main points",
+     "every detail"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w8s1",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "W.4.5",
+   "W.5.5"
+  ],
+  "title": "Revising",
+  "blurb": "Make the ideas stronger.",
+  "intro": "Revising isn't fixing spelling. It's re-seeing the writing.",
+  "points": [
+   "Add: missing details or examples",
+   "Remove: off-topic or repeated sentences",
+   "Move: put ideas in a better order",
+   "Substitute: replace weak words"
+  ],
+  "examples": [
+   "Add an example to a thin paragraph.",
+   "Remove a sentence about your cousin in an octopus essay.",
+   "Swap 'good' for 'clever'."
+  ],
+  "practice": "Revise a draft using the ARMS checklist with a partner.",
+  "wrap": "Add, remove, move, substitute.",
+  "homework": "Make three revisions to your draft.",
+  "glossary": {
+   "revise": "improve ideas and organization",
+   "ARMS": "add, remove, move, substitute",
+   "peer review": "feedback from a classmate"
+  },
+  "whys": [
+   "First drafts are never final.",
+   "Revising is where writing gets good."
+  ],
+  "misconception": "If you said substitute, the paragraph needs more, not different words.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Revising isn't fixing spelling. It's re-seeing the writing.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Revising",
+     "lines": [
+      "Add: missing details or examples",
+      "Remove: off-topic or repeated sentences",
+      "Move: put ideas in a better order",
+      "Substitute: replace weak words"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Add an example to a thin paragraph.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A paragraph has one detail and no example. What ARMS step?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Add.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said substitute, the paragraph needs more, not different words.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Add, remove, move, substitute.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Revising focuses on",
+    "c": [
+     "ideas and organization",
+     "spelling only",
+     "handwriting"
+    ],
+    "a": 0
+   },
+   {
+    "q": "ARMS stands for",
+    "c": [
+     "always read more slowly",
+     "a reading method",
+     "add, remove, move, substitute"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An off-topic sentence should be",
+    "c": [
+     "moved to the title",
+     "removed",
+     "added to"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w8s2",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "L.4.2",
+   "L.5.2",
+   "W.5.5"
+  ],
+  "title": "Editing",
+  "blurb": "Clean up the conventions.",
+  "intro": "Now we hunt for small errors.",
+  "points": [
+   "Check capitals",
+   "Check punctuation",
+   "Check spelling",
+   "Check sentences: fragments and run-ons"
+  ],
+  "examples": [
+   "COPS: capitals, organization, punctuation, spelling.",
+   "Read aloud to catch run-ons.",
+   "Read backwards to catch spelling."
+  ],
+  "practice": "Edit your own draft, then a partner's, with COPS.",
+  "wrap": "COPS before you publish.",
+  "homework": "Edit your final draft one more time at home.",
+  "glossary": {
+   "edit": "fix errors in conventions",
+   "conventions": "rules of capitals, punctuation, spelling and grammar",
+   "proofread": "read carefully for errors"
+  },
+  "whys": [
+   "Errors distract readers from good ideas.",
+   "Clean writing looks professional."
+  ],
+  "misconception": "If you missed 'me' to 'I', try it alone: 'me went' doesn't work.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Now we hunt for small errors.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Editing",
+     "lines": [
+      "Check capitals",
+      "Check punctuation",
+      "Check spelling",
+      "Check sentences: fragments and run-ons"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. COPS: capitals, organization, punctuation, spelling.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Edit: 'my friend and me went to the park on saturday'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: My friend and I went to the park on Saturday.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you missed 'me' to 'I', try it alone: 'me went' doesn't work.",
+    "mood": "thinking"
+   },
+   {
+    "say": "COPS before you publish.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Editing focuses on",
+    "c": [
+     "the main idea",
+     "the topic",
+     "conventions"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Reading aloud helps catch",
+    "c": [
+     "titles",
+     "run-ons",
+     "fonts"
+    ],
+    "a": 1
+   },
+   {
+    "q": "COPS includes",
+    "c": [
+     "spelling",
+     "colour",
+     "pictures"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e4-w8s3",
+  "subject": "ela",
+  "grades": "2-8",
+  "band": 1,
+  "module": "E4",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "W.4.6",
+   "W.5.6",
+   "SL.5.4"
+  ],
+  "title": "Publishing and next steps",
+  "blurb": "Share it, then set a goal.",
+  "intro": "Your piece is ready. Let's share it.",
+  "points": [
+   "Make a clean final copy, typed or neat",
+   "Add a title",
+   "Share aloud or post it",
+   "Set one writing goal from feedback"
+  ],
+  "examples": [
+   "Title: 'Masters of Disguise'.",
+   "Author's chair reading.",
+   "Goal: 'Use more transitions between paragraphs.'"
+  ],
+  "practice": "Publish and share; peers give a star and a wish.",
+  "wrap": "Share it, then grow.",
+  "homework": "Share your piece with a family member and ask for one compliment and one suggestion.",
+  "glossary": {
+   "publish": "share a final version",
+   "title": "a name for a piece",
+   "goal": "what to work on next"
+  },
+  "whys": [
+   "Real audiences make writing matter.",
+   "Goals keep improvement going in class."
+  ],
+  "misconception": "If your goal was 'write better', make it specific.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Your piece is ready. Let's share it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Publishing and next steps",
+     "lines": [
+      "Make a clean final copy, typed or neat",
+      "Add a title",
+      "Share aloud or post it",
+      "Set one writing goal from feedback"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Title: 'Masters of Disguise'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write a writing goal for next quarter.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'I will elaborate every detail with an example.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your goal was 'write better', make it specific.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Share it, then grow.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Before publishing you should",
+    "c": [
+     "remove paragraphs",
+     "revise and edit",
+     "skip the title"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A good writing goal is",
+    "c": [
+     "vague",
+     "impossible",
+     "specific"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Publishing means",
+    "c": [
+     "brainstorming",
+     "sharing a final version",
+     "the first draft"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

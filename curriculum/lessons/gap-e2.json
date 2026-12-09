@@ -1,0 +1,2796 @@
+[
+ {
+  "id": "gap-e2-w1s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "RF.2.4",
+   "RF.3.4"
+  ],
+  "title": "What fluent reading sounds like",
+  "blurb": "Accurate, smooth and with feeling.",
+  "intro": "Listen to me read this sentence two ways. Which one sounds like talking?",
+  "points": [
+   "Fluent readers read the right words",
+   "They read at a comfortable, steady pace",
+   "They sound like they are talking",
+   "Fluency frees your brain to understand"
+  ],
+  "examples": [
+   "Robot reading: 'The. cat. sat. on. the. mat.'",
+   "Fluent: 'The cat sat on the mat.'",
+   "Too fast: words blur and meaning is lost."
+  ],
+  "practice": "Partners listen to three recordings and rate each for accuracy, pace and expression.",
+  "wrap": "Read it the way you'd say it.",
+  "homework": "Read a page aloud to a family member like a storyteller.",
+  "glossary": {
+   "fluency": "reading accurately, at a good pace, with expression",
+   "accuracy": "reading the right words",
+   "expression": "reading with feeling"
+  },
+  "whys": [
+   "Fluent readers understand more.",
+   "It makes reading less tiring."
+  ],
+  "misconception": "If you said fast, speed only helps when the words are right and the meaning comes through.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Listen to me read this sentence two ways. Which one sounds like talking?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What fluent reading sounds like",
+     "lines": [
+      "Fluent readers read the right words",
+      "They read at a comfortable, steady pace",
+      "They sound like they are talking",
+      "Fluency frees your brain to understand"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Robot reading: 'The. cat. sat. on. the. mat.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which matters more: reading fast or reading so it makes sense?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Reading so it makes sense.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said fast, speed only helps when the words are right and the meaning comes through.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read it the way you'd say it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Fluent reading sounds like",
+    "c": [
+     "a race",
+     "talking",
+     "a robot"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is part of fluency?",
+    "c": [
+     "expression",
+     "neat handwriting",
+     "spelling tests"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Why does fluency matter?",
+    "c": [
+     "It's only for tests",
+     "It helps you understand",
+     "It makes books shorter"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w1s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "RF.3.4"
+  ],
+  "title": "Taking a baseline",
+  "blurb": "A one-minute read shows where we start.",
+  "intro": "Today we find your starting line. It's not a test you pass or fail.",
+  "points": [
+   "Read a new passage for one minute",
+   "The listener marks any errors",
+   "Words read minus errors = WCPM",
+   "We'll compare to this every week"
+  ],
+  "examples": [
+   "Read 98 words with 4 errors: 94 WCPM.",
+   "A skipped word counts as an error.",
+   "A self-corrected word is not an error."
+  ],
+  "practice": "Each learner takes a one-minute cold read and records WCPM on a graph.",
+  "wrap": "Your baseline is your starting line.",
+  "homework": "Practise counting words in a short paragraph at home.",
+  "glossary": {
+   "WCPM": "words correct per minute",
+   "baseline": "a first measure to compare against",
+   "cold read": "a first reading of new text"
+  },
+  "whys": [
+   "You can only see growth if you know where you started.",
+   "A graph keeps you motivated."
+  ],
+  "misconception": "If you said 116, errors come off the total, not on.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Today we find your starting line. It's not a test you pass or fail.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Taking a baseline",
+     "lines": [
+      "Read a new passage for one minute",
+      "The listener marks any errors",
+      "Words read minus errors = WCPM",
+      "We'll compare to this every week"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Read 98 words with 4 errors: 94 WCPM.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A reader read 110 words with 6 errors. WCPM?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 104.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 116, errors come off the total, not on.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Your baseline is your starting line.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "75 words, 3 errors =",
+    "c": [
+     "75",
+     "72",
+     "78"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Does a self-correction count as an error?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A cold read is",
+    "c": [
+     "reading in the cold",
+     "the first read of a passage",
+     "a reread"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w1s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "RF.3.4"
+  ],
+  "title": "Setting a fluency goal",
+  "blurb": "Small steps, every week.",
+  "intro": "If you add 2 words a week, how many more words in 8 weeks?",
+  "points": [
+   "Look at your baseline",
+   "Set a goal of 1 to 3 more WCPM each week",
+   "Write your goal on your graph",
+   "Accuracy comes before speed"
+  ],
+  "examples": [
+   "Baseline 60, goal +2 a week: 76 by week 8.",
+   "Accuracy goal: 95% or better.",
+   "Expression goal: change voice for dialogue."
+  ],
+  "practice": "Learners set a rate goal and an accuracy goal and draw a goal line.",
+  "wrap": "Aim a little higher each week.",
+  "homework": "Tell a grown-up your goal and why you chose it.",
+  "glossary": {
+   "goal": "what you are aiming for",
+   "goal line": "a line on a graph showing the target",
+   "percent accuracy": "correct words out of all words, as a percent"
+  },
+  "whys": [
+   "Goals make practice purposeful.",
+   "Small wins add up."
+  ],
+  "misconception": "If you said 82, multiply: 2 words for each of 5 weeks is 10.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If you add 2 words a week, how many more words in 8 weeks?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Setting a fluency goal",
+     "lines": [
+      "Look at your baseline",
+      "Set a goal of 1 to 3 more WCPM each week",
+      "Write your goal on your graph",
+      "Accuracy comes before speed"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Baseline 60, goal +2 a week: 76 by week 8.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Baseline 80, goal +2 a week for 5 weeks. Target?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 90.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 82, multiply: 2 words for each of 5 weeks is 10.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Aim a little higher each week.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which comes first?",
+    "c": [
+     "accuracy",
+     "speed"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A good weekly gain is about",
+    "c": [
+     "1 to 3 words",
+     "50 words",
+     "0 words"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A goal line shows",
+    "c": [
+     "the book title",
+     "where you're aiming",
+     "your errors"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w2s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "RF.2.3",
+   "RF.3.4c"
+  ],
+  "title": "Reading every word right",
+  "blurb": "Look all the way through each word.",
+  "intro": "Did I say 'house' or 'horse'? One letter changes everything.",
+  "points": [
+   "Look at every letter, left to right",
+   "Use your phonics for tricky parts",
+   "Don't guess from the first letter",
+   "Check: does it look right and make sense?"
+  ],
+  "examples": [
+   "'house' vs 'horse'",
+   "'through' vs 'though'",
+   "'quiet' vs 'quite'"
+  ],
+  "practice": "Word-pair drills, then a passage with tricky look-alikes.",
+  "wrap": "Look right, sound right, make sense.",
+  "homework": "Find five look-alike word pairs in a book.",
+  "glossary": {
+   "look-alike words": "words that look similar",
+   "decode": "sound out a word",
+   "guess": "say a word without checking it"
+  },
+  "whys": [
+   "Small misreads change meaning.",
+   "Accuracy is the base of fluency."
+  ],
+  "misconception": "If you mixed them up, look at the ending: -et is quiet; -te is quite.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Did I say 'house' or 'horse'? One letter changes everything.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading every word right",
+     "lines": [
+      "Look at every letter, left to right",
+      "Use your phonics for tricky parts",
+      "Don't guess from the first letter",
+      "Check: does it look right and make sense?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'house' vs 'horse'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: 'She was quiet, not quite ready.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: quiet (kwy-et), then quite (kwite).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you mixed them up, look at the ending: -et is quiet; -te is quite.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look right, sound right, make sense.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which word means 'not loud'?",
+    "c": [
+     "quit",
+     "quiet",
+     "quite"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Good readers",
+    "c": [
+     "look at every letter",
+     "guess from the first letter",
+     "skip long words"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'though' and 'through' are",
+    "c": [
+     "rhymes",
+     "look-alike words",
+     "the same word"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w2s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "RF.2.3f",
+   "RF.3.3d"
+  ],
+  "title": "High-frequency words",
+  "blurb": "Words you should know in a blink.",
+  "intro": "Some words show up on every page. Let's make them instant.",
+  "points": [
+   "Common words like 'because', 'their', 'would'",
+   "Many don't follow regular patterns",
+   "Read them in a blink, not sounded out",
+   "Practise in phrases, not just alone"
+  ],
+  "examples": [
+   "Phrase: 'because they were'",
+   "Phrase: 'would have been'",
+   "Phrase: 'there was a'"
+  ],
+  "practice": "Phrase card race: read twenty common phrases, retiming twice.",
+  "wrap": "Common words, read in a blink.",
+  "homework": "Practise ten phrase cards each night.",
+  "glossary": {
+   "high-frequency word": "a word that appears very often",
+   "sight word": "a word read instantly",
+   "phrase": "a small group of words"
+  },
+  "whys": [
+   "About half of most texts is common words.",
+   "Knowing them frees attention."
+  ],
+  "misconception": "If you read 'could of been', look again: it's 'have'.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Some words show up on every page. Let's make them instant.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "High-frequency words",
+     "lines": [
+      "Common words like 'because', 'their', 'would'",
+      "Many don't follow regular patterns",
+      "Read them in a blink, not sounded out",
+      "Practise in phrases, not just alone"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Phrase: 'because they were'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read this phrase quickly: 'could have been'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: could-have-been, smoothly.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read 'could of been', look again: it's 'have'.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Common words, read in a blink.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a high-frequency word?",
+    "c": [
+     "volcano",
+     "because",
+     "hippopotamus"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Best way to practise them?",
+    "c": [
+     "never aloud",
+     "in phrases",
+     "only once"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'their' means",
+    "c": [
+     "belonging to them",
+     "in that place",
+     "they are"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w2s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "RF.3.4c",
+   "RF.4.4c"
+  ],
+  "title": "Self-correcting",
+  "blurb": "Notice, go back, fix it.",
+  "intro": "I read 'The dog bark at the mailman.' Hmm, does that sound right?",
+  "points": [
+   "Listen to yourself as you read",
+   "If it doesn't sound right or make sense, stop",
+   "Go back and reread",
+   "Fixing errors is what good readers do"
+  ],
+  "examples": [
+   "'bark' becomes 'barked'.",
+   "'house' becomes 'horse' when the story is about a farm.",
+   "Rereading a sentence after a fix."
+  ],
+  "practice": "Partners read and signal 'check' when a sentence doesn't make sense.",
+  "wrap": "If it doesn't make sense, fix it.",
+  "homework": "Notice one self-correction you make tonight and tell someone.",
+  "glossary": {
+   "self-correct": "fix your own reading mistake",
+   "reread": "read again",
+   "monitor": "keep checking your understanding"
+  },
+  "whys": [
+   "Errors are normal; fixing them is a skill.",
+   "Self-correcting builds understanding."
+  ],
+  "misconception": "If you didn't notice, ask: would you wear a coat because it's hot?",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I read 'The dog bark at the mailman.' Hmm, does that sound right?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Self-correcting",
+     "lines": [
+      "Listen to yourself as you read",
+      "If it doesn't sound right or make sense, stop",
+      "Go back and reread",
+      "Fixing errors is what good readers do"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'bark' becomes 'barked'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: 'I put my coat on because it was hot.' What's wrong?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It doesn't make sense; check the word 'hot'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you didn't notice, ask: would you wear a coat because it's hot?",
+    "mood": "thinking"
+   },
+   {
+    "say": "If it doesn't make sense, fix it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What should you do if a sentence doesn't make sense?",
+    "c": [
+     "reread",
+     "keep going",
+     "close the book"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Is a self-correction an error in WCPM?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Good readers",
+    "c": [
+     "notice their mistakes",
+     "never make mistakes",
+     "skip mistakes"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w3s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "RF.3.4b",
+   "RF.4.4b"
+  ],
+  "title": "Repeated reading",
+  "blurb": "Practice makes smooth.",
+  "intro": "Read this passage once. Now read it three more times. What changed?",
+  "points": [
+   "Read the same passage 3 or 4 times",
+   "Each read gets smoother",
+   "Listen for tricky spots and fix them",
+   "Then try a new passage"
+  ],
+  "examples": [
+   "Read 1: 70 WCPM. Read 3: 92 WCPM.",
+   "Practise the hard sentence alone, then put it back.",
+   "Last read: focus on expression."
+  ],
+  "practice": "Each learner rereads a passage four times and records each WCPM.",
+  "wrap": "Smoother every time.",
+  "homework": "Reread a favourite page three times for a grown-up.",
+  "glossary": {
+   "repeated reading": "reading a passage several times",
+   "smooth": "without stops or stumbles",
+   "practice passage": "a passage chosen for rereading"
+  },
+  "whys": [
+   "Rereading builds speed and confidence.",
+   "Gains carry over to new texts."
+  ],
+  "misconception": "If you said 'to memorize it', the goal is smoother reading that carries to new texts.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Read this passage once. Now read it three more times. What changed?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Repeated reading",
+     "lines": [
+      "Read the same passage 3 or 4 times",
+      "Each read gets smoother",
+      "Listen for tricky spots and fix them",
+      "Then try a new passage"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Read 1: 70 WCPM. Read 3: 92 WCPM.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why reread the same passage?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: To build speed, accuracy and expression.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'to memorize it', the goal is smoother reading that carries to new texts.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Smoother every time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many times is good for repeated reading?",
+    "c": [
+     "3 or 4",
+     "once",
+     "20"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What usually happens to WCPM on rereads?",
+    "c": [
+     "goes up",
+     "goes down",
+     "stays the same"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Focus of the last read?",
+    "c": [
+     "skipping",
+     "expression",
+     "speed only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w3s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "RF.3.4b"
+  ],
+  "title": "Timed rereads and graphs",
+  "blurb": "Watch your line climb.",
+  "intro": "Let's time your third read and add a dot to your graph.",
+  "points": [
+   "Time one minute",
+   "Count words and errors",
+   "Plot WCPM on your graph",
+   "Compare to your goal line"
+  ],
+  "examples": [
+   "Week 1 dot at 60; goal line rising to 76.",
+   "Dots above the line: raise the goal.",
+   "Dots below: practise more phrases."
+  ],
+  "practice": "Learners time and graph a reread with a partner.",
+  "wrap": "The graph tells your story.",
+  "homework": "Show your graph to a grown-up and explain it.",
+  "glossary": {
+   "graph": "a picture of data",
+   "data point": "one dot on a graph",
+   "trend": "the direction the dots go"
+  },
+  "whys": [
+   "Seeing progress keeps you going.",
+   "Graphs help adjust goals."
+  ],
+  "misconception": "If you said 'stop practising', keep going and set a new target.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's time your third read and add a dot to your graph.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Timed rereads and graphs",
+     "lines": [
+      "Time one minute",
+      "Count words and errors",
+      "Plot WCPM on your graph",
+      "Compare to your goal line"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Week 1 dot at 60; goal line rising to 76.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Your dots are above the goal line three weeks in a row. What now?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Raise your goal.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'stop practising', keep going and set a new target.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The graph tells your story.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What goes on a fluency graph?",
+    "c": [
+     "WCPM",
+     "spelling words",
+     "page numbers"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Dots below the goal line mean",
+    "c": [
+     "you're done",
+     "change books",
+     "more practice"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A rising trend means",
+    "c": [
+     "slowing down",
+     "no change",
+     "improvement"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w3s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "RF.4.4b",
+   "RF.5.4b"
+  ],
+  "title": "Pace for understanding",
+  "blurb": "Not too fast, not too slow.",
+  "intro": "I'll read like a race car. Can you tell me what happened?",
+  "points": [
+   "Read at the speed you talk",
+   "Slow down for hard parts",
+   "Speed up a bit for easy parts",
+   "Check: can you retell it?"
+  ],
+  "examples": [
+   "Too fast: can't retell.",
+   "Too slow: lose the thread.",
+   "Just right: smooth and you remember."
+  ],
+  "practice": "Read a passage at three speeds and retell after each.",
+  "wrap": "Talking speed is the target.",
+  "homework": "Read a page and retell it in three sentences.",
+  "glossary": {
+   "pace": "how fast you read",
+   "retell": "say what happened in your own words",
+   "adjust": "change to fit the text"
+  },
+  "whys": [
+   "Fluency serves understanding.",
+   "Good readers change pace on purpose."
+  ],
+  "misconception": "If you said speed up, slowing down helps you get the word and its meaning.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "I'll read like a race car. Can you tell me what happened?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Pace for understanding",
+     "lines": [
+      "Read at the speed you talk",
+      "Slow down for hard parts",
+      "Speed up a bit for easy parts",
+      "Check: can you retell it?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Too fast: can't retell.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. You hit a hard science word. What should you do to your pace?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Slow down.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said speed up, slowing down helps you get the word and its meaning.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Talking speed is the target.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Best reading pace is about",
+    "c": [
+     "talking speed",
+     "as fast as possible",
+     "one word a second"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Reading too fast can make you",
+    "c": [
+     "miss the meaning",
+     "understand more",
+     "read louder"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How can you check your pace?",
+    "c": [
+     "look at pictures",
+     "retell the passage",
+     "count pages"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w4s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "RF.3.4b",
+   "RF.4.4b"
+  ],
+  "title": "Reading in phrases",
+  "blurb": "Group words that go together.",
+  "intro": "Read with me: 'The little girl / in the red coat / waved.'",
+  "points": [
+   "Words that belong together are read together",
+   "Phrases often follow who, did what, where, when",
+   "Slashes can mark phrases while practising",
+   "Phrased reading sounds like speech"
+  ],
+  "examples": [
+   "After school / we walked / to the park.",
+   "The tallest tree / in the forest / fell down.",
+   "Not: The tallest / tree in / the forest."
+  ],
+  "practice": "Mark phrase slashes in a passage, then read it smoothly.",
+  "wrap": "Read in chunks that carry meaning.",
+  "homework": "Mark phrases in three sentences from a book.",
+  "glossary": {
+   "phrase": "a group of words that go together",
+   "chunk": "a small meaningful group",
+   "scoop": "sweep under words that go together"
+  },
+  "whys": [
+   "Phrasing shows you understand.",
+   "Word-by-word reading slows meaning."
+  ],
+  "misconception": "If you split 'my brother' from 'and I', keep the people together.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Read with me: 'The little girl / in the red coat / waved.'",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading in phrases",
+     "lines": [
+      "Words that belong together are read together",
+      "Phrases often follow who, did what, where, when",
+      "Slashes can mark phrases while practising",
+      "Phrased reading sounds like speech"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. After school / we walked / to the park.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Mark phrases: 'My brother and I went to the store on Saturday.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: My brother and I / went to the store / on Saturday.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you split 'my brother' from 'and I', keep the people together.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Read in chunks that carry meaning.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is read in good phrases?",
+    "c": [
+     "The boy / kicked the ball.",
+     "The / boy kicked / the ball."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Phrased reading sounds like",
+    "c": [
+     "a list",
+     "a robot",
+     "talking"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Where would a phrase usually break?",
+    "c": [
+     "before 'in the park'",
+     "between 'the' and 'park'"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w4s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "RF.2.4b",
+   "L.3.2"
+  ],
+  "title": "Punctuation as road signs",
+  "blurb": "Stop, pause, rise.",
+  "intro": "Punctuation is like traffic signs for your voice.",
+  "points": [
+   "Period: stop",
+   "Comma: short pause",
+   "Question mark: voice goes up",
+   "Exclamation point: strong feeling"
+  ],
+  "examples": [
+   "'Wait, where are you going?' pause then rise.",
+   "'We won!' with excitement.",
+   "'First, mix the eggs.' pause after First."
+  ],
+  "practice": "Read sentences with the same words and different punctuation.",
+  "wrap": "Let punctuation steer your voice.",
+  "homework": "Read a comic aloud paying attention to every mark.",
+  "glossary": {
+   "punctuation": "marks that guide reading",
+   "comma": "a mark for a short pause",
+   "exclamation point": "a mark for strong feeling"
+  },
+  "whys": [
+   "Punctuation carries meaning.",
+   "Ignoring it makes reading confusing."
+  ],
+  "misconception": "If they sounded the same, let the question mark lift your voice and the exclamation point add feeling.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Punctuation is like traffic signs for your voice.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Punctuation as road signs",
+     "lines": [
+      "Period: stop",
+      "Comma: short pause",
+      "Question mark: voice goes up",
+      "Exclamation point: strong feeling"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Wait, where are you going?' pause then rise.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: 'You ate it?' then 'You ate it!'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: First rises like a question; second shows surprise.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If they sounded the same, let the question mark lift your voice and the exclamation point add feeling.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Let punctuation steer your voice.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A comma tells you to",
+    "c": [
+     "shout",
+     "pause briefly",
+     "stop completely"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A question mark makes your voice",
+    "c": [
+     "rise",
+     "fall",
+     "stop"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which mark shows strong feeling?",
+    "c": [
+     ",",
+     ".",
+     "!"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w4s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "RF.4.4b"
+  ],
+  "title": "Long sentences",
+  "blurb": "Hold the thread to the end.",
+  "intro": "This sentence is 30 words long. How do we keep from getting lost?",
+  "points": [
+   "Find the main subject and verb",
+   "Use commas to find the phrases",
+   "Keep your voice up until the period",
+   "Reread if you lose the thread"
+  ],
+  "examples": [
+   "'When the storm finally passed, the children, who had waited all morning, ran outside.'",
+   "Main idea: the children ran outside.",
+   "Middle phrase: who had waited all morning."
+  ],
+  "practice": "Read five long sentences, then say each one's main idea.",
+  "wrap": "Find the core, carry the rest.",
+  "homework": "Find the longest sentence in a book and read it smoothly.",
+  "glossary": {
+   "subject": "who or what the sentence is about",
+   "clause": "a group of words with a subject and verb",
+   "thread": "the main meaning running through"
+  },
+  "whys": [
+   "Upper-grade texts use long sentences.",
+   "Holding meaning builds comprehension."
+  ],
+  "misconception": "If you picked 'it was late', that's extra detail. Who did what?",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This sentence is 30 words long. How do we keep from getting lost?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Long sentences",
+     "lines": [
+      "Find the main subject and verb",
+      "Use commas to find the phrases",
+      "Keep your voice up until the period",
+      "Reread if you lose the thread"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'When the storm finally passed, the children, who had waited all morning, ran outside.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Main idea of: 'Although it was late, the baker, tired from a long day, kept working.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The baker kept working.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you picked 'it was late', that's extra detail. Who did what?",
+    "mood": "thinking"
+   },
+   {
+    "say": "Find the core, carry the rest.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Long sentences are easier when you find the",
+    "c": [
+     "last word",
+     "subject and verb",
+     "longest word"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Commas in long sentences help mark",
+    "c": [
+     "new paragraphs",
+     "questions",
+     "phrases"
+    ],
+    "a": 2
+   },
+   {
+    "q": "If you lose track, you should",
+    "c": [
+     "reread",
+     "skip ahead",
+     "stop reading"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w5s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "RF.2.4b",
+   "RF.3.4b"
+  ],
+  "title": "Reading with expression",
+  "blurb": "Let your voice show meaning.",
+  "intro": "Say 'I can't wait' as if you're excited, then bored, then nervous.",
+  "points": [
+   "Expression shows feeling and meaning",
+   "Change your volume, speed and tone",
+   "Match your voice to what's happening",
+   "Expression proves you understand"
+  ],
+  "examples": [
+   "Excited: fast, bright.",
+   "Sad: slower, softer.",
+   "Scary: low, careful."
+  ],
+  "practice": "Read one sentence in five moods; then choose the mood that fits the story.",
+  "wrap": "Your voice shows what the words mean.",
+  "homework": "Read a bedtime story with expression to someone.",
+  "glossary": {
+   "tone": "the feeling in your voice",
+   "volume": "how loud or soft",
+   "mood": "the feeling of a part of a story"
+  },
+  "whys": [
+   "Expression helps listeners and you understand.",
+   "It makes reading enjoyable."
+  ],
+  "misconception": "If you read it loud and cheerful, think about the mood the words create.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Say 'I can't wait' as if you're excited, then bored, then nervous.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading with expression",
+     "lines": [
+      "Expression shows feeling and meaning",
+      "Change your volume, speed and tone",
+      "Match your voice to what's happening",
+      "Expression proves you understand"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Excited: fast, bright.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How should you read 'The house was dark and silent'?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Slow and quiet, a little spooky.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you read it loud and cheerful, think about the mood the words create.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Your voice shows what the words mean.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Expression shows",
+    "c": [
+     "how fast you read",
+     "spelling",
+     "feeling and meaning"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A sad part should sound",
+    "c": [
+     "softer and slower",
+     "fast and loud",
+     "flat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which can you change for expression?",
+    "c": [
+     "volume",
+     "the words",
+     "the punctuation"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w5s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "RF.3.4b"
+  ],
+  "title": "Emphasis on key words",
+  "blurb": "Stress changes meaning.",
+  "intro": "'I didn't take your pen.' Say it stressing a different word each time.",
+  "points": [
+   "Stressing a word makes it stand out",
+   "Different stress, different meaning",
+   "Italic or bold words often need stress",
+   "Stress the word that carries the point"
+  ],
+  "examples": [
+   "'I didn't take your pen' (someone else did).",
+   "'I didn't take your pen' (I took someone else's).",
+   "'It was *huge*.'"
+  ],
+  "practice": "Read sentences with stress on each word and explain the meaning change.",
+  "wrap": "Lean on the important word.",
+  "homework": "Find three italic words in a book and read them with stress.",
+  "glossary": {
+   "emphasis": "saying a word with extra force",
+   "stress": "the push on a word",
+   "italics": "slanted print"
+  },
+  "whys": [
+   "Emphasis makes meaning clear.",
+   "Writers use italics to tell you where."
+  ],
+  "misconception": "If you stressed 'said', look at the italics; the contrast is between colours.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'I didn't take your pen.' Say it stressing a different word each time.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Emphasis on key words",
+     "lines": [
+      "Stressing a word makes it stand out",
+      "Different stress, different meaning",
+      "Italic or bold words often need stress",
+      "Stress the word that carries the point"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'I didn't take your pen' (someone else did).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which word gets stress? 'I said *blue*, not green.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: blue.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you stressed 'said', look at the italics; the contrast is between colours.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Lean on the important word.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Italic words usually get",
+    "c": [
+     "whispered",
+     "emphasis",
+     "skipped"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Changing stress can change",
+    "c": [
+     "nothing",
+     "meaning",
+     "spelling"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'She *did* finish' stresses that",
+    "c": [
+     "she finished",
+     "someone else finished",
+     "she started"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w5s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "RF.3.4b",
+   "RL.3.6"
+  ],
+  "title": "Reading dialogue",
+  "blurb": "Give each character a voice.",
+  "intro": "'Hurry up!' shouted Dad. 'I'm coming,' sighed Maya. How should each line sound?",
+  "points": [
+   "Quotation marks show who is speaking",
+   "Dialogue tags tell how: shouted, whispered, sighed",
+   "Give each character a voice that fits",
+   "Read the tag in your normal voice"
+  ],
+  "examples": [
+   "'Hurry up!' loud and quick.",
+   "'I'm coming,' slow and tired.",
+   "'Shh,' whispered Grandma: soft."
+  ],
+  "practice": "Partners read a dialogue scene, each taking a character.",
+  "wrap": "Let the tag tell you how it sounds.",
+  "homework": "Read a dialogue page with a family member taking parts.",
+  "glossary": {
+   "dialogue": "words characters say",
+   "quotation marks": "marks around spoken words",
+   "dialogue tag": "words like 'she said'"
+  },
+  "whys": [
+   "Dialogue brings characters to life.",
+   "Voicing it shows you understand them."
+  ],
+  "misconception": "If you shouted it, 'muttered' means quiet and grumbling.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Hurry up!' shouted Dad. 'I'm coming,' sighed Maya. How should each line sound?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading dialogue",
+     "lines": [
+      "Quotation marks show who is speaking",
+      "Dialogue tags tell how: shouted, whispered, sighed",
+      "Give each character a voice that fits",
+      "Read the tag in your normal voice"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Hurry up!' loud and quick.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How should '\"Leave me alone,\" he muttered' sound?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Low and grumpy.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you shouted it, 'muttered' means quiet and grumbling.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Let the tag tell you how it sounds.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Quotation marks show",
+    "c": [
+     "someone speaking",
+     "a title",
+     "a list"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'whispered' means read it",
+    "c": [
+     "fast",
+     "softly",
+     "loudly"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read the dialogue tag in",
+    "c": [
+     "a whisper",
+     "your normal voice",
+     "the character's voice"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w6s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "RF.4.4",
+   "RI.4.5"
+  ],
+  "title": "Fluency in informational text",
+  "blurb": "Headings, captions and new terms.",
+  "intro": "Science books read differently from stories. What do you notice?",
+  "points": [
+   "Read the heading first: it tells the topic",
+   "Slow down for new terms",
+   "Read captions and labels too",
+   "Keep a steady, clear voice"
+  ],
+  "examples": [
+   "Heading: 'How Volcanoes Form'.",
+   "New term: 'magma' read carefully.",
+   "Caption under a diagram."
+  ],
+  "practice": "Read a science article aloud, practising headings and new words first.",
+  "wrap": "Preview, then read clearly.",
+  "homework": "Read a news article aloud to someone.",
+  "glossary": {
+   "heading": "a title for a section",
+   "caption": "words under a picture",
+   "term": "a special word for a subject"
+  },
+  "whys": [
+   "Most later reading is informational.",
+   "Clear reading helps you learn facts."
+  ],
+  "misconception": "If you skipped it, the heading gets your brain ready for the topic.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Science books read differently from stories. What do you notice?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fluency in informational text",
+     "lines": [
+      "Read the heading first: it tells the topic",
+      "Slow down for new terms",
+      "Read captions and labels too",
+      "Keep a steady, clear voice"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Heading: 'How Volcanoes Form'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What should you do before reading a section?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Read the heading.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you skipped it, the heading gets your brain ready for the topic.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Preview, then read clearly.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A caption is",
+    "c": [
+     "words under a picture",
+     "the book title",
+     "a question"
+    ],
+    "a": 0
+   },
+   {
+    "q": "With a new term you should",
+    "c": [
+     "guess fast",
+     "slow down",
+     "skip it"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Informational text is mostly",
+    "c": [
+     "made-up stories",
+     "poems",
+     "facts"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w6s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "RF.4.4",
+   "4.NBT.2"
+  ],
+  "title": "Numbers, dates and symbols",
+  "blurb": "Read them smoothly too.",
+  "intro": "How do you say 1,250? 1865? 3.5? 25%?",
+  "points": [
+   "Big numbers: say the thousands then the rest",
+   "Years: usually in two parts (eighteen sixty-five)",
+   "Decimals: 'three point five'",
+   "Symbols: % is percent, $ is dollars"
+  ],
+  "examples": [
+   "1,250: one thousand two hundred fifty.",
+   "1865: eighteen sixty-five.",
+   "$4.99: four dollars and ninety-nine cents."
+  ],
+  "practice": "Read a fact sheet full of numbers and symbols aloud.",
+  "wrap": "Numbers are words too.",
+  "homework": "Read the prices on a receipt or menu aloud.",
+  "glossary": {
+   "decimal": "a number with a point",
+   "percent": "out of 100",
+   "symbol": "a sign that stands for a word"
+  },
+  "whys": [
+   "Science and history texts are full of numbers.",
+   "Stumbling on numbers breaks the flow."
+  ],
+  "misconception": "If you said 'one nine six nine', years are read in two parts.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do you say 1,250? 1865? 3.5? 25%?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Numbers, dates and symbols",
+     "lines": [
+      "Big numbers: say the thousands then the rest",
+      "Years: usually in two parts (eighteen sixty-five)",
+      "Decimals: 'three point five'",
+      "Symbols: % is percent, $ is dollars"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1,250: one thousand two hundred fifty.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Read: 'In 1969, 600 million people watched.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: In nineteen sixty-nine, six hundred million people watched.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'one nine six nine', years are read in two parts.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Numbers are words too.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How do you read 2.5?",
+    "c": [
+     "two point five",
+     "twenty-five",
+     "two five"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'%' means",
+    "c": [
+     "percent",
+     "dollars",
+     "number"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How is 1776 usually read?",
+    "c": [
+     "seventeen seventy-six",
+     "one seven seven six",
+     "one thousand"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w6s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "RF.5.4",
+   "L.5.4"
+  ],
+  "title": "Multisyllable content words",
+  "blurb": "Break them, then blend them.",
+  "intro": "Photosynthesis. Constitution. Let's not panic.",
+  "points": [
+   "Find the parts: prefixes, roots, suffixes",
+   "Read part by part",
+   "Blend the parts smoothly",
+   "Reread the whole sentence"
+  ],
+  "examples": [
+   "pho-to-syn-the-sis",
+   "con-sti-tu-tion",
+   "ir-re-spon-si-ble"
+  ],
+  "practice": "Break and read fifteen content words, then use them in sentences.",
+  "wrap": "Break it, blend it, reread.",
+  "homework": "Find three long words in a textbook and break them.",
+  "glossary": {
+   "syllable": "a word part with one vowel sound",
+   "prefix": "a part at the start",
+   "suffix": "a part at the end"
+  },
+  "whys": [
+   "Long words carry key content.",
+   "Breaking them makes them easy."
+  ],
+  "misconception": "If you stopped at 'trans', keep going part by part.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Photosynthesis. Constitution. Let's not panic.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multisyllable content words",
+     "lines": [
+      "Find the parts: prefixes, roots, suffixes",
+      "Read part by part",
+      "Blend the parts smoothly",
+      "Reread the whole sentence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. pho-to-syn-the-sis",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Break: 'transportation'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: trans-por-ta-tion.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you stopped at 'trans', keep going part by part.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Break it, blend it, reread.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many syllables in 'environment'?",
+    "c": [
+     "5",
+     "4",
+     "3"
+    ],
+    "a": 1
+   },
+   {
+    "q": "First step with a long word",
+    "c": [
+     "skip it",
+     "guess",
+     "find the parts"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'un-be-liev-a-ble' has how many parts?",
+    "c": [
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w7s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "RF.3.4b",
+   "RL.3.5"
+  ],
+  "title": "Reader's theater",
+  "blurb": "Read a script like a performer.",
+  "intro": "Today we're a cast. Our job is to make the audience see the story.",
+  "points": [
+   "Each reader has a part",
+   "Practise your lines several times",
+   "Use expression and timing",
+   "Listen and come in on cue"
+  ],
+  "examples": [
+   "Narrator sets the scene clearly.",
+   "Characters speak with feeling.",
+   "Pause for the audience to react."
+  ],
+  "practice": "Groups rehearse a short script three times.",
+  "wrap": "Rehearse, then perform.",
+  "homework": "Practise your lines with a family member.",
+  "glossary": {
+   "script": "words written for performance",
+   "cue": "the line before yours",
+   "narrator": "the storyteller"
+  },
+  "whys": [
+   "Performance gives a reason to reread.",
+   "It builds expression and confidence."
+  ],
+  "misconception": "If you said 'plays the main character', the narrator describes, not acts.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Today we're a cast. Our job is to make the audience see the story.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reader's theater",
+     "lines": [
+      "Each reader has a part",
+      "Practise your lines several times",
+      "Use expression and timing",
+      "Listen and come in on cue"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Narrator sets the scene clearly.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What does a narrator do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Tells the parts of the story that aren't dialogue.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'plays the main character', the narrator describes, not acts.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rehearse, then perform.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A cue is",
+    "c": [
+     "the stage",
+     "the line before yours",
+     "your costume"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Reader's theater practises",
+    "c": [
+     "math facts",
+     "spelling",
+     "expression"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How many times should you rehearse?",
+    "c": [
+     "several",
+     "zero",
+     "once"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w7s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "RF.4.4b",
+   "RL.4.5"
+  ],
+  "title": "Reading poetry aloud",
+  "blurb": "Rhythm, rhyme and line breaks.",
+  "intro": "Poems are meant to be heard. Listen to the beat.",
+  "points": [
+   "Feel the rhythm: the beat of stressed syllables",
+   "Line breaks are small pauses, not full stops",
+   "Follow punctuation over line ends",
+   "Read slowly enough to enjoy the sound"
+  ],
+  "examples": [
+   "Rhythm: 'TWIN-kle, TWIN-kle, LIT-tle STAR'.",
+   "A line ending without punctuation flows on.",
+   "Repetition gets a little more feeling each time."
+  ],
+  "practice": "Practise a short poem three times and perform it.",
+  "wrap": "Let the beat carry you.",
+  "homework": "Memorize a short poem and say it aloud.",
+  "glossary": {
+   "rhythm": "the beat of a poem",
+   "line break": "where a line ends",
+   "stanza": "a group of lines in a poem"
+  },
+  "whys": [
+   "Poetry builds expression and memory.",
+   "Rhythm makes reading smooth."
+  ],
+  "misconception": "If you stopped hard, follow punctuation, not the line end.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Poems are meant to be heard. Listen to the beat.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading poetry aloud",
+     "lines": [
+      "Feel the rhythm: the beat of stressed syllables",
+      "Line breaks are small pauses, not full stops",
+      "Follow punctuation over line ends",
+      "Read slowly enough to enjoy the sound"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Rhythm: 'TWIN-kle, TWIN-kle, LIT-tle STAR'.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A line has no punctuation at its end. Do you stop?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No, flow into the next line.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you stopped hard, follow punctuation, not the line end.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Let the beat carry you.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A stanza is",
+    "c": [
+     "a group of lines",
+     "a single word",
+     "the title"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Rhythm is",
+    "c": [
+     "the title",
+     "the beat",
+     "the rhyme"
+    ],
+    "a": 1
+   },
+   {
+    "q": "At a line end with no punctuation you",
+    "c": [
+     "keep going",
+     "stop fully",
+     "skip a line"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w7s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "RF.5.4b"
+  ],
+  "title": "Performance day",
+  "blurb": "Share and give feedback.",
+  "intro": "Today we perform. Listeners, use our fluency checklist.",
+  "points": [
+   "Perform a passage, poem or script",
+   "Listeners note accuracy, pace, phrasing and expression",
+   "Give one star and one wish",
+   "Set a next goal from the feedback"
+  ],
+  "examples": [
+   "Star: 'Your dialogue voices were clear.'",
+   "Wish: 'Slow down at the commas.'",
+   "Goal: 'Pause at every comma next week.'"
+  ],
+  "practice": "Each learner performs; peers give a star and a wish.",
+  "wrap": "Kind, specific feedback helps everyone.",
+  "homework": "Write your own star and wish after listening to a recording of yourself.",
+  "glossary": {
+   "feedback": "comments that help improve",
+   "star": "something done well",
+   "wish": "something to work on"
+  },
+  "whys": [
+   "Feedback shows what to practise.",
+   "Performing builds confidence."
+  ],
+  "misconception": "If you said 'be better', make it specific so they know what to do.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Today we perform. Listeners, use our fluency checklist.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Performance day",
+     "lines": [
+      "Perform a passage, poem or script",
+      "Listeners note accuracy, pace, phrasing and expression",
+      "Give one star and one wish",
+      "Set a next goal from the feedback"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Star: 'Your dialogue voices were clear.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Give a useful wish for someone who read too fast.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Slow down to talking speed so we can follow.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'be better', make it specific so they know what to do.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Kind, specific feedback helps everyone.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A good wish is",
+    "c": [
+     "mean",
+     "vague",
+     "specific"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Fluency checklist includes",
+    "c": [
+     "handwriting",
+     "spelling",
+     "phrasing"
+    ],
+    "a": 2
+   },
+   {
+    "q": "After feedback you should",
+    "c": [
+     "stop practising",
+     "ignore it",
+     "set a next goal"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w8s1",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "RF.4.4"
+  ],
+  "title": "Cold reads",
+  "blurb": "New text, same skills.",
+  "intro": "Rereading helped. Now can you read something brand new smoothly?",
+  "points": [
+   "Preview the passage: title, headings, bold words",
+   "Read at talking pace",
+   "Self-correct as you go",
+   "Use phrasing and punctuation from the start"
+  ],
+  "examples": [
+   "Preview finds two hard words first.",
+   "Self-correction mid-sentence.",
+   "Steady pace through a new article."
+  ],
+  "practice": "Three short cold reads with a partner checking accuracy.",
+  "wrap": "Preview, then read like a pro.",
+  "homework": "Do a cold read of a new page each night this week.",
+  "glossary": {
+   "preview": "look over before reading",
+   "cold read": "first reading of new text",
+   "transfer": "use a skill in a new place"
+  },
+  "whys": [
+   "Real reading is mostly cold reads.",
+   "The goal is fluency in any text."
+  ],
+  "misconception": "If you jumped straight in, a quick preview helps you spot hard words.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Rereading helped. Now can you read something brand new smoothly?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Cold reads",
+     "lines": [
+      "Preview the passage: title, headings, bold words",
+      "Read at talking pace",
+      "Self-correct as you go",
+      "Use phrasing and punctuation from the start"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Preview finds two hard words first.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What do you do before a cold read?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Preview it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you jumped straight in, a quick preview helps you spot hard words.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Preview, then read like a pro.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Cold reads are",
+    "c": [
+     "new passages",
+     "rereads",
+     "memorized"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Previewing includes",
+    "c": [
+     "nothing",
+     "headings and bold words",
+     "the last page only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Fluency should transfer to",
+    "c": [
+     "only practised texts",
+     "no texts",
+     "new texts"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w8s2",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "RF.5.4"
+  ],
+  "title": "Final timing",
+  "blurb": "See how far you've come.",
+  "intro": "Same kind of passage as week 1. Let's see the difference.",
+  "points": [
+   "Take a one-minute cold read",
+   "Calculate WCPM and accuracy",
+   "Plot it on your graph",
+   "Compare to your baseline and goal"
+  ],
+  "examples": [
+   "Baseline 62, final 80: up 18.",
+   "Accuracy from 92% to 97%.",
+   "Expression rated higher on the checklist."
+  ],
+  "practice": "Each learner takes and graphs a final cold read.",
+  "wrap": "Look how far you've come.",
+  "homework": "Share your graph with your family.",
+  "glossary": {
+   "growth": "how much you improved",
+   "final": "the last measure",
+   "compare": "look at differences"
+  },
+  "whys": [
+   "Seeing growth builds confidence.",
+   "It decides your next step."
+  ],
+  "misconception": "If you said 155, find the difference, not the sum.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Same kind of passage as week 1. Let's see the difference.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Final timing",
+     "lines": [
+      "Take a one-minute cold read",
+      "Calculate WCPM and accuracy",
+      "Plot it on your graph",
+      "Compare to your baseline and goal"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Baseline 62, final 80: up 18.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Baseline 70, final 85. Growth?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 15 WCPM.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 155, find the difference, not the sum.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look how far you've come.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Growth = final minus",
+    "c": [
+     "errors",
+     "baseline",
+     "goal"
+    ],
+    "a": 1
+   },
+   {
+    "q": "97 correct out of 100 words is",
+    "c": [
+     "3% accuracy",
+     "100%",
+     "97% accuracy"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Final timing should use",
+    "c": [
+     "a new passage",
+     "the same reread passage"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-e2-w8s3",
+  "subject": "ela",
+  "grades": "2-6",
+  "band": 1,
+  "module": "E2",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "RF.5.4",
+   "SL.5.1"
+  ],
+  "title": "Next goals and handing back",
+  "blurb": "Keep the habit going.",
+  "intro": "You've built fluency. How do you keep it growing in your regular class?",
+  "points": [
+   "Read aloud a little every day",
+   "Keep rereading tricky passages",
+   "Use phrasing and expression in all subjects",
+   "Set one new goal for next quarter"
+  ],
+  "examples": [
+   "Goal: 100 WCPM by spring.",
+   "Habit: 10 minutes of aloud reading nightly.",
+   "Plan: reread science sections before class."
+  ],
+  "practice": "Learners write a fluency plan and share it.",
+  "wrap": "Fluency grows with daily practice.",
+  "homework": "Post your plan where you'll see it.",
+  "glossary": {
+   "habit": "something you do regularly",
+   "plan": "steps to reach a goal",
+   "independent": "on your own"
+  },
+  "whys": [
+   "Skills fade without practice.",
+   "Owning your plan keeps you going."
+  ],
+  "misconception": "If your goal was 'read better', make it something you can measure.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You've built fluency. How do you keep it growing in your regular class?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Next goals and handing back",
+     "lines": [
+      "Read aloud a little every day",
+      "Keep rereading tricky passages",
+      "Use phrasing and expression in all subjects",
+      "Set one new goal for next quarter"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Goal: 100 WCPM by spring.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write a goal for next quarter.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Any specific, measurable goal, like '95 WCPM with 97% accuracy'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your goal was 'read better', make it something you can measure.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Fluency grows with daily practice.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A good goal is",
+    "c": [
+     "impossible",
+     "specific and measurable",
+     "vague"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Daily aloud reading helps",
+    "c": [
+     "only spelling",
+     "keep fluency growing",
+     "nothing"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Fluency matters in",
+    "c": [
+     "no class",
+     "all subjects",
+     "reading class only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

@@ -1,0 +1,2805 @@
+[
+ {
+  "id": "gap-ss4-w1s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "D1.1.6-8",
+   "D1.2.6-8"
+  ],
+  "title": "What makes a question compelling",
+  "blurb": "Big questions worth arguing about.",
+  "intro": "'When did the Civil War end?' has one answer. 'Was Reconstruction a success?' has many. Which is worth a week of work?",
+  "points": [
+   "Compelling questions are open, important and arguable",
+   "They can't be answered with a quick search",
+   "They connect the past to people's lives",
+   "Good ones make people want to know more"
+  ],
+  "examples": [
+   "Compelling: Should the Lowcountry protect its marshes from development?",
+   "Not compelling: How many acres of marsh are in Beaufort County?",
+   "Compelling: Was the Constitution a democratic document?"
+  ],
+  "practice": "Sort ten questions into compelling and not; rewrite three to make them compelling.",
+  "wrap": "Open, important, arguable.",
+  "homework": "Write one compelling question about your community.",
+  "glossary": {
+   "compelling question": "a big, open question worth investigating",
+   "inquiry": "a structured investigation",
+   "arguable": "reasonable people can disagree"
+  },
+  "whys": [
+   "Every inquiry starts with a good question.",
+   "This is how historians and citizens think."
+  ],
+  "misconception": "If your question still has a one-word answer, ask why or how instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'When did the Civil War end?' has one answer. 'Was Reconstruction a success?' has many. Which is worth a week of work?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What makes a question compelling",
+     "lines": [
+      "Compelling questions are open, important and arguable",
+      "They can't be answered with a quick search",
+      "They connect the past to people's lives",
+      "Good ones make people want to know more"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Compelling: Should the Lowcountry protect its marshes from development?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Make 'What year did women win the vote?' compelling.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: Why did it take so long for women to win the vote?.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your question still has a one-word answer, ask why or how instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Open, important, arguable.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is compelling?",
+    "c": [
+     "Should voting be required?",
+     "How old must voters be?",
+     "When is Election Day?"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A compelling question is",
+    "c": [
+     "about trivia",
+     "open and arguable",
+     "answered in one word"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A compelling question should matter to",
+    "c": [
+     "people's lives",
+     "no one",
+     "only historians"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w1s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "D1.3.6-8",
+   "D1.5.6-8"
+  ],
+  "title": "Supporting questions",
+  "blurb": "Breaking the big question down.",
+  "intro": "A big question is like a house. Supporting questions are the rooms you walk through to understand it.",
+  "points": [
+   "Supporting questions are smaller and answerable",
+   "Each one helps answer the compelling question",
+   "Mix who, what, when, where, why and how",
+   "They point you to the sources you need"
+  ],
+  "examples": [
+   "Compelling: Was Reconstruction a success?",
+   "Supporting: What rights did freed people gain? What happened to those rights by 1877? Who held office?",
+   "Each one needs different sources."
+  ],
+  "practice": "Write three supporting questions for a class compelling question.",
+  "wrap": "Small questions build big answers.",
+  "homework": "Write three supporting questions for your community question.",
+  "glossary": {
+   "supporting question": "a smaller question that helps answer the compelling one",
+   "scope": "how much a question covers",
+   "factual": "about facts that can be checked"
+  },
+  "whys": [
+   "It keeps research focused.",
+   "It makes a big task doable."
+  ],
+  "misconception": "If your supporting question is as big as the compelling one, narrow it down.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A big question is like a house. Supporting questions are the rooms you walk through to understand it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Supporting questions",
+     "lines": [
+      "Supporting questions are smaller and answerable",
+      "Each one helps answer the compelling question",
+      "Mix who, what, when, where, why and how",
+      "They point you to the sources you need"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Compelling: Was Reconstruction a success?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write one supporting question for 'Should our town protect its marshes?'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: What happens to wildlife when marshes are filled?.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your supporting question is as big as the compelling one, narrow it down.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Small questions build big answers.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Supporting questions are",
+    "c": [
+     "bigger than the compelling question",
+     "unrelated",
+     "smaller and answerable"
+    ],
+    "a": 2
+   },
+   {
+    "q": "They help you find",
+    "c": [
+     "a title",
+     "a rhyme",
+     "the sources you need"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A good set mixes",
+    "c": [
+     "only yes/no questions",
+     "one repeated question",
+     "who, what, when, why and how"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w1s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "D1.4.6-8",
+   "D1.5.6-8"
+  ],
+  "title": "Planning the inquiry",
+  "blurb": "Map before you march.",
+  "intro": "You have a question. Now what? Where will you look, and how will you know when you're done?",
+  "points": [
+   "List what you already know and what you need",
+   "Decide which kinds of sources each question needs",
+   "Set a schedule and a note-taking system",
+   "Plan for different points of view"
+  ],
+  "examples": [
+   "Know: marshes protect from storms. Need: economic data, wildlife data, local opinions.",
+   "Sources: county records, scientific reports, interviews, newspaper archives.",
+   "Notes: one card per source."
+  ],
+  "practice": "Build an inquiry plan chart for a class question.",
+  "wrap": "A plan saves time and catches gaps.",
+  "homework": "Start your own inquiry plan.",
+  "glossary": {
+   "inquiry plan": "a map of questions, sources and steps",
+   "perspective": "a point of view",
+   "note-taking system": "a consistent way to record sources"
+  },
+  "whys": [
+   "Planning makes research efficient.",
+   "It ensures balanced sources."
+  ],
+  "misconception": "If you said it makes the essay longer, the reason is fairness and strength.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have a question. Now what? Where will you look, and how will you know when you're done?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Planning the inquiry",
+     "lines": [
+      "List what you already know and what you need",
+      "Decide which kinds of sources each question needs",
+      "Set a schedule and a note-taking system",
+      "Plan for different points of view"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Know: marshes protect from storms. Need: economic data, wildlife data, local opinions.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why should you plan to find more than one point of view?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: So your argument is fair and you can answer counterclaims.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it makes the essay longer, the reason is fairness and strength.",
+    "mood": "thinking"
+   },
+   {
+    "say": "A plan saves time and catches gaps.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An inquiry plan lists",
+    "c": [
+     "questions, sources and steps",
+     "only the conclusion",
+     "your grade"
+    ],
+    "a": 0
+   },
+   {
+    "q": "You should seek",
+    "c": [
+     "only sources that agree with you",
+     "one source",
+     "different points of view"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Notes should record",
+    "c": [
+     "where each idea came from",
+     "nothing about sources",
+     "only opinions"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w2s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "D3.1.6-8"
+  ],
+  "title": "Finding sources",
+  "blurb": "Where the evidence lives.",
+  "intro": "Not every source is a web search away. Where else can you look?",
+  "points": [
+   "Libraries, archives and museums",
+   "Government and university websites",
+   "Newspapers, including historic archives",
+   "People: interviews and oral histories"
+  ],
+  "examples": [
+   "Library of Congress digital collections.",
+   "South Carolina Historical Society archives.",
+   "An interview with a longtime Gullah Geechee resident."
+  ],
+  "practice": "Scavenger hunt: find one source of each kind for a class question.",
+  "wrap": "Look wide, not just online.",
+  "homework": "Find two sources of different kinds for your question.",
+  "glossary": {
+   "archive": "a collection of historical records",
+   "oral history": "recorded memories from people who lived it",
+   "database": "an organized searchable collection"
+  },
+  "whys": [
+   "Variety makes evidence stronger.",
+   "Some voices only appear in archives or interviews."
+  ],
+  "misconception": "If you named a website, think of a place or a person.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Not every source is a web search away. Where else can you look?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding sources",
+     "lines": [
+      "Libraries, archives and museums",
+      "Government and university websites",
+      "Newspapers, including historic archives",
+      "People: interviews and oral histories"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Library of Congress digital collections.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one source that isn't a website.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: an interview, a museum exhibit, a library book.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named a website, think of a place or a person.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look wide, not just online.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An oral history is",
+    "c": [
+     "a textbook",
+     "recorded memories from people",
+     "a novel"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Archives hold",
+    "c": [
+     "historical records",
+     "only fiction",
+     "video games"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Good research uses",
+    "c": [
+     "one search result",
+     "only memory",
+     "many kinds of sources"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w2s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "D2.His.9.6-8",
+   "D3.1.6-8"
+  ],
+  "title": "Primary and secondary sources",
+  "blurb": "Eyewitness or looking back.",
+  "intro": "A letter from 1863 and a 2020 history book both talk about the Civil War. How are they different?",
+  "points": [
+   "Primary: created at the time by participants or witnesses",
+   "Secondary: written later, analyzing primary sources",
+   "Both are useful in different ways",
+   "Some sources can be either, depending on the question"
+  ],
+  "examples": [
+   "Primary: Robert Smalls's speech to Congress.",
+   "Secondary: a biography of Robert Smalls.",
+   "A 1950s newspaper is primary for the 1950s, secondary for 1776."
+  ],
+  "practice": "Sort twelve sources into primary and secondary and explain borderline cases.",
+  "wrap": "Close in time, or looking back.",
+  "homework": "Label each source you found as primary or secondary.",
+  "glossary": {
+   "primary source": "created at the time by someone involved",
+   "secondary source": "created later to explain the past",
+   "artifact": "an object from the past"
+  },
+  "whys": [
+   "You need both to build a strong case.",
+   "Historians are trained to tell them apart."
+  ],
+  "misconception": "If you said primary, it was made centuries later.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A letter from 1863 and a 2020 history book both talk about the Civil War. How are they different?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Primary and secondary sources",
+     "lines": [
+      "Primary: created at the time by participants or witnesses",
+      "Secondary: written later, analyzing primary sources",
+      "Both are useful in different ways",
+      "Some sources can be either, depending on the question"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Primary: Robert Smalls's speech to Congress.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is a modern documentary about Jamestown primary or secondary?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Secondary.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said primary, it was made centuries later.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Close in time, or looking back.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A diary from the period is",
+    "c": [
+     "secondary",
+     "neither",
+     "primary"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A textbook is usually",
+    "c": [
+     "an artifact",
+     "secondary",
+     "primary"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A photo taken at an event is",
+    "c": [
+     "primary",
+     "secondary",
+     "fiction"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w2s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "D3.1.6-8",
+   "D2.His.10.6-8"
+  ],
+  "title": "Sourcing a document",
+  "blurb": "Who, when, why, for whom.",
+  "intro": "Before you read what a source says, ask who made it. Why does that matter?",
+  "points": [
+   "Author: who made it, and what did they know?",
+   "Date and place: when and where?",
+   "Purpose: why was it made?",
+   "Audience: who was it for?"
+  ],
+  "examples": [
+   "A plantation owner's letter about enslaved workers reflects his interests.",
+   "A government report may present the government favorably.",
+   "A protest flyer aims to persuade."
+  ],
+  "practice": "Source three documents using a SOAP chart (Speaker, Occasion, Audience, Purpose).",
+  "wrap": "Know the maker before you trust the message.",
+  "homework": "Source two documents from your inquiry.",
+  "glossary": {
+   "sourcing": "examining where a source came from",
+   "purpose": "why it was made",
+   "audience": "who it was made for"
+  },
+  "whys": [
+   "Sourcing reveals bias and limits.",
+   "It's the first move of historical thinking."
+  ],
+  "misconception": "If you said purpose doesn't matter, it can shape every word.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Before you read what a source says, ask who made it. Why does that matter?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sourcing a document",
+     "lines": [
+      "Author: who made it, and what did they know?",
+      "Date and place: when and where?",
+      "Purpose: why was it made?",
+      "Audience: who was it for?"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A plantation owner's letter about enslaved workers reflects his interests.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why does a source's purpose matter?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It shows what the author wanted readers to think, which may shape what's included.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said purpose doesn't matter, it can shape every word.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know the maker before you trust the message.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "SOAP stands for Speaker, Occasion, Audience and",
+    "c": [
+     "Place",
+     "Purpose",
+     "Paper"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Sourcing comes",
+    "c": [
+     "never",
+     "before reading closely",
+     "after the essay"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A flyer's purpose is often to",
+    "c": [
+     "entertain only",
+     "record weather",
+     "persuade"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w3s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "D3.2.6-8"
+  ],
+  "title": "Credibility",
+  "blurb": "Can I trust this?",
+  "intro": "Two websites say opposite things. How do you decide which to believe?",
+  "points": [
+   "Check the author's expertise",
+   "Look for evidence and citations",
+   "Check the date and the publisher",
+   "Read laterally: see what other sites say about the source"
+  ],
+  "examples": [
+   "A .gov report with data and authors.",
+   "An anonymous blog with no sources.",
+   "Lateral reading: searching the organization's name to see who funds it."
+  ],
+  "practice": "Rate five sources on a credibility checklist and defend your ratings.",
+  "wrap": "Expertise, evidence, date, reputation.",
+  "homework": "Rate the credibility of each source you've found.",
+  "glossary": {
+   "credibility": "how trustworthy a source is",
+   "lateral reading": "checking what other sources say about a source",
+   "expertise": "special knowledge or training"
+  },
+  "whys": [
+   "Bad sources make bad arguments.",
+   "It protects you from misinformation."
+  ],
+  "misconception": "If you said reading the whole page carefully, that's vertical reading; lateral means checking elsewhere.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two websites say opposite things. How do you decide which to believe?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Credibility",
+     "lines": [
+      "Check the author's expertise",
+      "Look for evidence and citations",
+      "Check the date and the publisher",
+      "Read laterally: see what other sites say about the source"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A .gov report with data and authors.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is lateral reading?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Leaving a site to check what other trusted sources say about it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said reading the whole page carefully, that's vertical reading; lateral means checking elsewhere.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Expertise, evidence, date, reputation.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A credible source usually",
+    "c": [
+     "cites evidence",
+     "hides its author",
+     "has no date"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Lateral reading means",
+    "c": [
+     "reading sideways",
+     "skimming only titles",
+     "checking other sources about the source"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is most credible on marsh science?",
+    "c": [
+     "an anonymous comment",
+     "an ad",
+     "a university research report"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w3s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "D3.2.6-8",
+   "D2.His.6.6-8"
+  ],
+  "title": "Bias and perspective",
+  "blurb": "Every source stands somewhere.",
+  "intro": "Is a biased source useless? Or can it still teach you something?",
+  "points": [
+   "Bias: a leaning toward one side",
+   "Perspective: where a person stands shapes what they see",
+   "Biased sources still reveal what people believed",
+   "Watch for loaded words and missing information"
+  ],
+  "examples": [
+   "A Confederate newspaper and a Union newspaper on the same battle.",
+   "Loaded words: 'heroic' vs 'reckless'.",
+   "A developer's brochure leaving out flood risk."
+  ],
+  "practice": "Compare two accounts of the same event and mark loaded words.",
+  "wrap": "Bias isn't trash; it's evidence of a viewpoint.",
+  "homework": "Find one loaded word in a source you're using.",
+  "glossary": {
+   "bias": "a one-sided leaning",
+   "loaded language": "words chosen to stir feelings",
+   "omission": "leaving something out"
+  },
+  "whys": [
+   "Spotting bias makes you a sharp reader.",
+   "Biased sources answer 'what did people think?'"
+  ],
+  "misconception": "If you said no, historians use biased sources all the time to understand viewpoints.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is a biased source useless? Or can it still teach you something?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Bias and perspective",
+     "lines": [
+      "Bias: a leaning toward one side",
+      "Perspective: where a person stands shapes what they see",
+      "Biased sources still reveal what people believed",
+      "Watch for loaded words and missing information"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. A Confederate newspaper and a Union newspaper on the same battle.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Can a biased source still be useful? How?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes, it shows what that group believed or wanted others to believe.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no, historians use biased sources all the time to understand viewpoints.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Bias isn't trash; it's evidence of a viewpoint.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Loaded language aims to",
+    "c": [
+     "stir feelings",
+     "stay neutral",
+     "list facts only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A biased source can show",
+    "c": [
+     "what a group believed",
+     "nothing at all",
+     "only lies"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Leaving out key facts is",
+    "c": [
+     "omission",
+     "corroboration",
+     "citation"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w3s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "D3.2.9-12",
+   "D2.His.12.6-8"
+  ],
+  "title": "Corroboration",
+  "blurb": "Do the sources agree?",
+  "intro": "One witness says the bridge collapsed at noon. Another says at dusk. What do you do?",
+  "points": [
+   "Corroborate: compare sources for agreement",
+   "Agreement from independent sources builds confidence",
+   "Disagreement means dig deeper",
+   "Weigh each source's reliability"
+  ],
+  "examples": [
+   "Three newspapers and a diary agree on a date.",
+   "Two accounts disagree; one was written decades later.",
+   "Census data checks a family story."
+  ],
+  "practice": "Corroborate four documents on one event and write what you can be confident about.",
+  "wrap": "Many voices, checked against each other.",
+  "homework": "Corroborate one key fact in your inquiry with two sources.",
+  "glossary": {
+   "corroborate": "confirm with other sources",
+   "independent": "not copied from each other",
+   "reliability": "how dependable a source is"
+  },
+  "whys": [
+   "It's how historians reach solid conclusions.",
+   "It guards against one bad source."
+  ],
+  "misconception": "If you said pick the one you like, weigh reliability instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "One witness says the bridge collapsed at noon. Another says at dusk. What do you do?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Corroboration",
+     "lines": [
+      "Corroborate: compare sources for agreement",
+      "Agreement from independent sources builds confidence",
+      "Disagreement means dig deeper",
+      "Weigh each source's reliability"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Three newspapers and a diary agree on a date.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. If two sources disagree, what's a good next step?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Find a third source and compare how reliable each is.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said pick the one you like, weigh reliability instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Many voices, checked against each other.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Corroboration means",
+    "c": [
+     "copying a source",
+     "ignoring sources",
+     "comparing sources for agreement"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Independent sources",
+    "c": [
+     "aren't copied from each other",
+     "are always wrong",
+     "are the same source"
+    ],
+    "a": 0
+   },
+   {
+    "q": "When sources disagree you should",
+    "c": [
+     "dig deeper",
+     "give up",
+     "choose randomly"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w4s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "D3.4.6-8"
+  ],
+  "title": "Writing a claim",
+  "blurb": "Take a stand.",
+  "intro": "'Marshes are important' is true but weak. How do you make it a real claim?",
+  "points": [
+   "A claim answers the compelling question",
+   "It is arguable, specific and supportable",
+   "It previews your reasons",
+   "It isn't a fact everyone agrees on or a pure opinion"
+  ],
+  "examples": [
+   "Weak: Reconstruction happened.",
+   "Strong: Reconstruction succeeded in expanding rights but failed to protect them after 1877.",
+   "Strong: Beaufort should limit marsh development because marshes protect homes from storm surge."
+  ],
+  "practice": "Upgrade five weak claims into strong ones.",
+  "wrap": "Arguable, specific, supportable.",
+  "homework": "Draft a claim for your inquiry.",
+  "glossary": {
+   "claim": "an arguable statement answered with evidence",
+   "thesis": "the main claim of an essay",
+   "specific": "clear and precise"
+  },
+  "whys": [
+   "The claim is the backbone of the argument.",
+   "It's shared with E5's writing work."
+  ],
+  "misconception": "If your claim is a fact no one disputes, add a position someone could argue against.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Marshes are important' is true but weak. How do you make it a real claim?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Writing a claim",
+     "lines": [
+      "A claim answers the compelling question",
+      "It is arguable, specific and supportable",
+      "It previews your reasons",
+      "It isn't a fact everyone agrees on or a pure opinion"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Weak: Reconstruction happened.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Make 'Voting is good' into a strong claim.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: Lowering the voting age to 16 would increase lifelong voter turnout.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your claim is a fact no one disputes, add a position someone could argue against.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Arguable, specific, supportable.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A strong claim is",
+    "c": [
+     "arguable and specific",
+     "a widely accepted fact",
+     "a question"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a claim?",
+    "c": [
+     "Schools have bells.",
+     "Is school fun?",
+     "Schools should start later to improve student health."
+    ],
+    "a": 2
+   },
+   {
+    "q": "A claim answers",
+    "c": [
+     "nothing",
+     "the compelling question",
+     "the title"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w4s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "D3.3.6-8"
+  ],
+  "title": "Selecting evidence",
+  "blurb": "The right proof for the point.",
+  "intro": "You have fifty notes. Which ones go in your argument?",
+  "points": [
+   "Choose evidence that directly supports the claim",
+   "Use the most credible sources",
+   "Mix kinds: quotes, data, examples",
+   "Quote, paraphrase or summarize appropriately"
+  ],
+  "examples": [
+   "Data: storm damage was lower where marshes remained.",
+   "Quote: a scientist explaining wave absorption.",
+   "Example: a 2016 hurricane's effect on two neighborhoods."
+  ],
+  "practice": "Rank evidence cards for relevance and strength.",
+  "wrap": "Relevant, credible, varied.",
+  "homework": "Choose your three strongest pieces of evidence.",
+  "glossary": {
+   "evidence": "facts, quotes or data from sources",
+   "relevant": "connected to the point",
+   "paraphrase": "restate in your own words"
+  },
+  "whys": [
+   "Strong evidence persuades.",
+   "Weak evidence sinks good claims."
+  ],
+  "misconception": "If you said it adds length, the goal is strength, not length.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have fifty notes. Which ones go in your argument?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Selecting evidence",
+     "lines": [
+      "Choose evidence that directly supports the claim",
+      "Use the most credible sources",
+      "Mix kinds: quotes, data, examples",
+      "Quote, paraphrase or summarize appropriately"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Data: storm damage was lower where marshes remained.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why use different kinds of evidence?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It makes the argument stronger and convinces different readers.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it adds length, the goal is strength, not length.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Relevant, credible, varied.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Good evidence is",
+    "c": [
+     "relevant and credible",
+     "random",
+     "from one opinion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Data, quotes and examples are",
+    "c": [
+     "kinds of evidence",
+     "kinds of claims",
+     "conclusions"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Restating in your own words is",
+    "c": [
+     "plagiarizing",
+     "quoting",
+     "paraphrasing"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w4s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "D3.4.6-8",
+   "D4.1.6-8"
+  ],
+  "title": "Reasoning",
+  "blurb": "Connecting the dots.",
+  "intro": "Evidence doesn't speak for itself. You have to explain why it proves your point.",
+  "points": [
+   "Reasoning explains how evidence supports the claim",
+   "Claim, evidence, reasoning (CER)",
+   "Use connecting words: this shows, because, therefore",
+   "Avoid jumping to conclusions"
+  ],
+  "examples": [
+   "Claim: marshes protect homes.",
+   "Evidence: less damage near marshes in 2016.",
+   "Reasoning: marsh grasses slow waves, so less water reaches houses."
+  ],
+  "practice": "Write CER paragraphs from evidence cards.",
+  "wrap": "Claim, evidence, then the why.",
+  "homework": "Write one CER paragraph for your inquiry.",
+  "glossary": {
+   "reasoning": "explanation linking evidence to claim",
+   "CER": "claim, evidence, reasoning",
+   "inference": "a conclusion drawn from evidence"
+  },
+  "whys": [
+   "Reasoning is what makes evidence persuade.",
+   "It's the heart of argument writing."
+  ],
+  "misconception": "If you said it repeats the evidence, reasoning interprets it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Evidence doesn't speak for itself. You have to explain why it proves your point.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reasoning",
+     "lines": [
+      "Reasoning explains how evidence supports the claim",
+      "Claim, evidence, reasoning (CER)",
+      "Use connecting words: this shows, because, therefore",
+      "Avoid jumping to conclusions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim: marshes protect homes.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What does reasoning add to evidence?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It explains why the evidence proves the claim.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said it repeats the evidence, reasoning interprets it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, evidence, then the why.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "CER stands for",
+    "c": [
+     "claim, evidence, reasoning",
+     "cite, explain, repeat",
+     "conclude, edit, revise"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Reasoning explains",
+    "c": [
+     "the source's title",
+     "nothing new",
+     "how evidence supports the claim"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A connecting phrase is",
+    "c": [
+     "once upon a time",
+     "this shows that",
+     "the end"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w5s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "D3.4.6-8"
+  ],
+  "title": "Counterclaims",
+  "blurb": "What would the other side say?",
+  "intro": "The strongest arguments don't ignore the other side. They face it.",
+  "points": [
+   "A counterclaim is a reasonable opposing view",
+   "Present it fairly, not as a straw man",
+   "Find counterclaims in your sources",
+   "Addressing them makes you more convincing"
+  ],
+  "examples": [
+   "Counterclaim: limiting development hurts jobs and housing.",
+   "Straw man: 'opponents just hate nature.'",
+   "Fair: builders worry about housing costs."
+  ],
+  "practice": "Write the strongest counterclaim to three class claims.",
+  "wrap": "Face the best opposing view.",
+  "homework": "Write the strongest counterclaim to your claim.",
+  "glossary": {
+   "counterclaim": "an opposing position",
+   "straw man": "a weak, distorted version of the other side",
+   "concede": "admit a point"
+  },
+  "whys": [
+   "It shows fairness and builds trust.",
+   "Readers expect it in strong arguments."
+  ],
+  "misconception": "If you said nothing, readers notice unfair arguments.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The strongest arguments don't ignore the other side. They face it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Counterclaims",
+     "lines": [
+      "A counterclaim is a reasonable opposing view",
+      "Present it fairly, not as a straw man",
+      "Find counterclaims in your sources",
+      "Addressing them makes you more convincing"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Counterclaim: limiting development hurts jobs and housing.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What's wrong with a straw man?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: It misrepresents the other side, so beating it proves nothing.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said nothing, readers notice unfair arguments.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Face the best opposing view.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A counterclaim is",
+    "c": [
+     "an opposing view",
+     "your claim again",
+     "a source"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A straw man",
+    "c": [
+     "distorts the other side",
+     "is fair",
+     "is evidence"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Addressing counterclaims makes you",
+    "c": [
+     "off topic",
+     "more convincing",
+     "weaker"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w5s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "D3.4.9-12",
+   "D4.1.9-12"
+  ],
+  "title": "Rebuttals",
+  "blurb": "Answering back with evidence.",
+  "intro": "You stated the counterclaim. Now how do you answer it without being rude?",
+  "points": [
+   "Concede what's true",
+   "Rebut with evidence and reasoning",
+   "Use phrases: while it's true that..., however",
+   "Return to your claim"
+  ],
+  "examples": [
+   "While new housing is needed, building away from marshes protects both homes and jobs in fishing and tourism.",
+   "Evidence: tourism revenue tied to marshes.",
+   "Return: so protection serves the economy too."
+  ],
+  "practice": "Write rebuttals to the counterclaims from the last lesson.",
+  "wrap": "Concede, rebut, return.",
+  "homework": "Write a rebuttal to your counterclaim.",
+  "glossary": {
+   "rebuttal": "a response that answers a counterclaim",
+   "concession": "admitting a fair point",
+   "transition": "a phrase that links ideas"
+  },
+  "whys": [
+   "Rebuttals win readers over.",
+   "They're required in strong argument writing."
+  ],
+  "misconception": "If you started with 'You're wrong', try a respectful transition.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You stated the counterclaim. Now how do you answer it without being rude?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Rebuttals",
+     "lines": [
+      "Concede what's true",
+      "Rebut with evidence and reasoning",
+      "Use phrases: while it's true that..., however",
+      "Return to your claim"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. While new housing is needed, building away from marshes protects both homes and jobs in fishing and tourism.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Give a transition that starts a rebuttal.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: However, ... or While it is true that ..., the evidence shows .",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you started with 'You're wrong', try a respectful transition.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Concede, rebut, return.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A rebuttal uses",
+    "c": [
+     "evidence and reasoning",
+     "insults",
+     "silence"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A concession",
+    "c": [
+     "rejects everything",
+     "adds a new claim",
+     "admits a fair point"
+    ],
+    "a": 2
+   },
+   {
+    "q": "After rebutting you should",
+    "c": [
+     "end abruptly",
+     "return to your claim",
+     "change your claim"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w5s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "D4.1.9-12",
+   "D4.4.6-8"
+  ],
+  "title": "Reasoning errors",
+  "blurb": "Spot the shaky logic.",
+  "intro": "'Everyone's doing it, so it must be right.' What's wrong with that?",
+  "points": [
+   "Hasty generalization: too few examples",
+   "Bandwagon: popularity isn't proof",
+   "False cause: one thing after another isn't cause",
+   "Either-or: ignoring other options"
+  ],
+  "examples": [
+   "Hasty: one storm proves marshes always save homes.",
+   "False cause: the law passed, then tourism rose, so the law caused it.",
+   "Either-or: protect all marshes or build nothing."
+  ],
+  "practice": "Identify fallacies in sample arguments and fix one.",
+  "wrap": "Good reasoning avoids shortcuts.",
+  "homework": "Check your draft for one reasoning error.",
+  "glossary": {
+   "fallacy": "an error in reasoning",
+   "bandwagon": "believing because others do",
+   "false cause": "assuming one event caused another"
+  },
+  "whys": [
+   "It sharpens your argument and your judgment of others'.",
+   "It protects you from manipulation."
+  ],
+  "misconception": "If you said bandwagon, that's about popularity.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Everyone's doing it, so it must be right.' What's wrong with that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reasoning errors",
+     "lines": [
+      "Hasty generalization: too few examples",
+      "Bandwagon: popularity isn't proof",
+      "False cause: one thing after another isn't cause",
+      "Either-or: ignoring other options"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Hasty: one storm proves marshes always save homes.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name the fallacy: 'The new principal came and grades fell, so she caused it.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: False cause.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said bandwagon, that's about popularity.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Good reasoning avoids shortcuts.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bandwagon means",
+    "c": [
+     "it's popular, so it's right",
+     "one example proves all",
+     "two choices only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Either-or ignores",
+    "c": [
+     "sources",
+     "other options",
+     "evidence"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A hasty generalization uses",
+    "c": [
+     "too many sources",
+     "careful data",
+     "too few examples"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w6s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "D4.1.6-8",
+   "D4.2.6-8"
+  ],
+  "title": "Outlining the argument (with E5)",
+  "blurb": "Blueprint before building.",
+  "intro": "You have a claim, evidence, a counterclaim and a rebuttal. How do they fit together?",
+  "points": [
+   "Introduction: hook, context, claim",
+   "Body paragraphs: one reason each, with CER",
+   "Counterclaim and rebuttal paragraph",
+   "Conclusion: restate and say why it matters"
+  ],
+  "examples": [
+   "Hook: a 2016 hurricane image.",
+   "Body 1: storm protection. Body 2: economy.",
+   "Counterclaim: housing needs; rebuttal: build elsewhere."
+  ],
+  "practice": "Outline an argument from a sample evidence set.",
+  "wrap": "Intro, reasons, counter, conclusion.",
+  "homework": "Outline your argument.",
+  "glossary": {
+   "outline": "a plan of an essay's parts",
+   "hook": "an opening that grabs attention",
+   "body paragraph": "a paragraph that develops one reason"
+  },
+  "whys": [
+   "Outlining prevents rambling.",
+   "It matches E5's structure."
+  ],
+  "misconception": "If you said in the introduction only, it usually needs room to be answered.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You have a claim, evidence, a counterclaim and a rebuttal. How do they fit together?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Outlining the argument (with E5)",
+     "lines": [
+      "Introduction: hook, context, claim",
+      "Body paragraphs: one reason each, with CER",
+      "Counterclaim and rebuttal paragraph",
+      "Conclusion: restate and say why it matters"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Hook: a 2016 hurricane image.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Where does the counterclaim usually go?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: In its own paragraph before the conclusion (or within body paragraphs).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said in the introduction only, it usually needs room to be answered.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Intro, reasons, counter, conclusion.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The claim appears in the",
+    "c": [
+     "works cited only",
+     "title only",
+     "introduction"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Each body paragraph develops",
+    "c": [
+     "no evidence",
+     "one reason",
+     "all reasons"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A hook",
+    "c": [
+     "grabs attention",
+     "lists sources",
+     "ends the essay"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w6s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "D4.1.6-8",
+   "D3.1.6-8"
+  ],
+  "title": "Citing sources",
+  "blurb": "Credit where it's due.",
+  "intro": "Using someone's words or ideas without credit has a name. What is it, and how do you avoid it?",
+  "points": [
+   "Plagiarism: using others' work as your own",
+   "Cite quotes, paraphrases and data",
+   "In-text citation and a works cited list",
+   "Use a consistent style (like MLA)"
+  ],
+  "examples": [
+   "In text: (National Park Service).",
+   "Works cited entry: author, title, publisher, date, URL.",
+   "Quote with quotation marks plus citation."
+  ],
+  "practice": "Fix uncited paragraphs and build a works cited list.",
+  "wrap": "Credit every borrowed idea.",
+  "homework": "Create a works cited list for your inquiry.",
+  "glossary": {
+   "plagiarism": "using others' work without credit",
+   "citation": "a note telling where information came from",
+   "works cited": "a list of sources used"
+  },
+  "whys": [
+   "Citations make your argument trustworthy.",
+   "Plagiarism has serious consequences."
+  ],
+  "misconception": "If you said no because the words are yours, the idea isn't.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Using someone's words or ideas without credit has a name. What is it, and how do you avoid it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Citing sources",
+     "lines": [
+      "Plagiarism: using others' work as your own",
+      "Cite quotes, paraphrases and data",
+      "In-text citation and a works cited list",
+      "Use a consistent style (like MLA)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. In text: (National Park Service).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Do you need to cite a paraphrase?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes, the idea still came from the source.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no because the words are yours, the idea isn't.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Credit every borrowed idea.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Plagiarism is",
+    "c": [
+     "using others' work without credit",
+     "citing correctly",
+     "paraphrasing with credit"
+    ],
+    "a": 0
+   },
+   {
+    "q": "You cite",
+    "c": [
+     "nothing",
+     "quotes, paraphrases and data",
+     "only quotes"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A works cited list goes",
+    "c": [
+     "in the title",
+     "nowhere",
+     "at the end"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w6s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "D4.2.9-12",
+   "D4.3.6-8"
+  ],
+  "title": "Drafting and revising",
+  "blurb": "Write, then make it better.",
+  "intro": "First drafts are supposed to be messy. Revision is where arguments get strong.",
+  "points": [
+   "Draft from your outline",
+   "Revise for claim, evidence and reasoning",
+   "Check that every paragraph supports the claim",
+   "Edit for clarity, grammar and citations"
+  ],
+  "examples": [
+   "Revision question: does this evidence prove this reason?",
+   "Cutting a paragraph that wanders off topic.",
+   "Peer review with a CER checklist."
+  ],
+  "practice": "Draft, then revise with a partner using a checklist.",
+  "wrap": "Draft fast, revise smart.",
+  "homework": "Finish a full draft of your argument.",
+  "glossary": {
+   "revise": "improve ideas and structure",
+   "edit": "fix grammar and mechanics",
+   "peer review": "feedback from classmates"
+  },
+  "whys": [
+   "Revision separates good from great.",
+   "It's the same process E5 teaches."
+  ],
+  "misconception": "If you said they're the same, revision is about meaning first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "First drafts are supposed to be messy. Revision is where arguments get strong.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Drafting and revising",
+     "lines": [
+      "Draft from your outline",
+      "Revise for claim, evidence and reasoning",
+      "Check that every paragraph supports the claim",
+      "Edit for clarity, grammar and citations"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Revision question: does this evidence prove this reason?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What's the difference between revising and editing?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Revising improves ideas and structure; editing fixes grammar and mechanics.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said they're the same, revision is about meaning first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Draft fast, revise smart.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Revising focuses on",
+    "c": [
+     "ideas and structure",
+     "commas only",
+     "font"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Editing fixes",
+    "c": [
+     "the claim's meaning",
+     "the research question",
+     "grammar and mechanics"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Peer review gives",
+    "c": [
+     "new topics",
+     "feedback",
+     "grades only"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w7s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "D4.3.6-8",
+   "D4.3.9-12"
+  ],
+  "title": "Presenting to an audience",
+  "blurb": "Speak it, show it.",
+  "intro": "The same argument sounds different to a city council, a classmate and a newspaper reader. Why?",
+  "points": [
+   "Know your audience and purpose",
+   "Choose a format: speech, slides, letter, podcast, poster",
+   "Lead with the claim and strongest evidence",
+   "Practice eye contact, pace and clear visuals"
+  ],
+  "examples": [
+   "Council: formal, brief, data-focused.",
+   "Classmates: stories and visuals.",
+   "Letter to the editor: under 250 words."
+  ],
+  "practice": "Adapt one argument for two audiences.",
+  "wrap": "Fit the message to the listener.",
+  "homework": "Plan how you'll present your argument.",
+  "glossary": {
+   "audience": "who receives the message",
+   "format": "the form a presentation takes",
+   "tone": "the attitude of the language"
+  },
+  "whys": [
+   "Real arguments reach real audiences.",
+   "Communication is part of C3 Dimension 4."
+  ],
+  "misconception": "If you added jokes and slang, match the formal setting.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The same argument sounds different to a city council, a classmate and a newspaper reader. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Presenting to an audience",
+     "lines": [
+      "Know your audience and purpose",
+      "Choose a format: speech, slides, letter, podcast, poster",
+      "Lead with the claim and strongest evidence",
+      "Practice eye contact, pace and clear visuals"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Council: formal, brief, data-focused.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How would you change a speech for the county council?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Make it formal, brief and focused on data and local impact.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you added jokes and slang, match the formal setting.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Fit the message to the listener.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A council presentation should be",
+    "c": [
+     "formal and focused",
+     "slangy",
+     "very long"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Tone should fit the",
+    "c": [
+     "weather",
+     "audience",
+     "font"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Lead with",
+    "c": [
+     "the claim and strongest evidence",
+     "an apology",
+     "random facts"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w7s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "D4.4.6-8",
+   "D4.5.6-8"
+  ],
+  "title": "Critiquing arguments",
+  "blurb": "Judge the reasoning, not the person.",
+  "intro": "How do you disagree with someone's argument without attacking them?",
+  "points": [
+   "Evaluate the claim: clear and arguable?",
+   "Evaluate the evidence: credible and enough?",
+   "Evaluate the reasoning: logical, no fallacies?",
+   "Give specific, respectful feedback"
+  ],
+  "examples": [
+   "'Your second reason needs a source.'",
+   "'This data is from 1998; is there newer data?'",
+   "Ad hominem: attacking the speaker, not the argument."
+  ],
+  "practice": "Critique a published op-ed with a rubric.",
+  "wrap": "Claim, evidence, reasoning: judge all three.",
+  "homework": "Critique one argument from a newspaper or speech.",
+  "glossary": {
+   "critique": "careful judgment of strengths and weaknesses",
+   "ad hominem": "attacking the person instead of the argument",
+   "rubric": "a scoring guide"
+  },
+  "whys": [
+   "Critique sharpens your own thinking.",
+   "Civil disagreement is a citizen skill."
+  ],
+  "misconception": "If your feedback is 'This is bad', make it specific and kind.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do you disagree with someone's argument without attacking them?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Critiquing arguments",
+     "lines": [
+      "Evaluate the claim: clear and arguable?",
+      "Evaluate the evidence: credible and enough?",
+      "Evaluate the reasoning: logical, no fallacies?",
+      "Give specific, respectful feedback"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 'Your second reason needs a source.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Give one specific, respectful critique of a weak claim.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: The claim is too broad; can you narrow it to Beaufort County?.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your feedback is 'This is bad', make it specific and kind.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, evidence, reasoning: judge all three.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Ad hominem attacks",
+    "c": [
+     "the claim",
+     "the person",
+     "the evidence"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Good feedback is",
+    "c": [
+     "insulting",
+     "specific and respectful",
+     "vague"
+    ],
+    "a": 1
+   },
+   {
+    "q": "You critique",
+    "c": [
+     "claim, evidence and reasoning",
+     "only spelling",
+     "the speaker's clothes"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w7s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "D4.4.9-12",
+   "D2.Civ.10.9-12"
+  ],
+  "title": "Civil discourse",
+  "blurb": "Disagreeing well.",
+  "intro": "Democracy needs people who disagree and still talk. How?",
+  "points": [
+   "Listen to understand, not just to reply",
+   "Use evidence, not volume",
+   "Find common ground",
+   "Accept that reasonable people disagree"
+  ],
+  "examples": [
+   "Structured academic controversy: argue both sides, then find consensus.",
+   "Sentence starter: 'I hear you saying..., and I think...'",
+   "Common ground: both sides want safe homes."
+  ],
+  "practice": "Hold a structured academic controversy on a class question.",
+  "wrap": "Listen, evidence, common ground.",
+  "homework": "Practice civil discourse with a family member on a question.",
+  "glossary": {
+   "civil discourse": "respectful discussion across disagreement",
+   "consensus": "general agreement",
+   "common ground": "shared interests or beliefs"
+  },
+  "whys": [
+   "It's essential for democracy.",
+   "It builds the skills E5 and SS4 aim for."
+  ],
+  "misconception": "If you said 'You're wrong', try acknowledging first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Democracy needs people who disagree and still talk. How?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Civil discourse",
+     "lines": [
+      "Listen to understand, not just to reply",
+      "Use evidence, not volume",
+      "Find common ground",
+      "Accept that reasonable people disagree"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Structured academic controversy: argue both sides, then find consensus.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Give a sentence starter for respectful disagreement.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: I see your point about..., but the evidence suggests.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'You're wrong', try acknowledging first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Listen, evidence, common ground.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Civil discourse means",
+    "c": [
+     "respectful discussion",
+     "shouting",
+     "avoiding topics"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Listening to understand means",
+    "c": [
+     "interrupting",
+     "hearing the other view fully",
+     "planning your reply only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Common ground is",
+    "c": [
+     "shared interests",
+     "a playground",
+     "a fallacy"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w8s1",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "D4.6.6-8",
+   "D4.7.6-8"
+  ],
+  "title": "From inquiry to action",
+  "blurb": "Knowing, then doing.",
+  "intro": "You've studied a problem. Now what can you actually do about it?",
+  "points": [
+   "Understand the problem's causes and who is affected",
+   "Identify options: letters, petitions, service, meetings, voting",
+   "Weigh each option's costs and benefits",
+   "Choose actions that fit your role and power"
+  ],
+  "examples": [
+   "Write to the county council about marsh rules.",
+   "Join a marsh cleanup.",
+   "Present findings at a public meeting."
+  ],
+  "practice": "Compare three action options with a decision matrix.",
+  "wrap": "Informed action starts with understanding.",
+  "homework": "List three possible actions for your inquiry topic.",
+  "glossary": {
+   "informed action": "civic action based on research",
+   "petition": "a formal request signed by many",
+   "decision matrix": "a chart to compare options"
+  },
+  "whys": [
+   "Inquiry should lead somewhere.",
+   "It's C3 Dimension 4's final step."
+  ],
+  "misconception": "If you said the first idea is always best, weighing options helps.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You've studied a problem. Now what can you actually do about it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "From inquiry to action",
+     "lines": [
+      "Understand the problem's causes and who is affected",
+      "Identify options: letters, petitions, service, meetings, voting",
+      "Weigh each option's costs and benefits",
+      "Choose actions that fit your role and power"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Write to the county council about marsh rules.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why compare action options before choosing?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: To pick the one most likely to work and fit your role.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the first idea is always best, weighing options helps.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Informed action starts with understanding.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Informed action is based on",
+    "c": [
+     "random choice",
+     "research",
+     "rumors"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A petition is",
+    "c": [
+     "a lawsuit",
+     "a vote count",
+     "a formal request signed by many"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A decision matrix helps you",
+    "c": [
+     "compare options",
+     "write citations",
+     "find sources"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w8s2",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "D4.8.6-8",
+   "D4.8.9-12"
+  ],
+  "title": "Capstone inquiry: build it",
+  "blurb": "Putting the arc together.",
+  "intro": "Time to run a full inquiry: question, sources, claim, argument and action.",
+  "points": [
+   "Choose or refine your compelling question",
+   "Gather and source at least four sources",
+   "Write a CER argument with counterclaim and rebuttal",
+   "Propose one informed action"
+  ],
+  "examples": [
+   "Sample: Should Beaufort County expand protected marshland?",
+   "Sources: county data, a scientist, a builder, a Gullah Geechee elder.",
+   "Action: letter to council with evidence."
+  ],
+  "practice": "Workshop the capstone with a checklist and conferences.",
+  "wrap": "Question to action, start to finish.",
+  "homework": "Complete your capstone draft and action plan.",
+  "glossary": {
+   "capstone": "a culminating project",
+   "Inquiry Arc": "the C3 path from questions to action",
+   "conference": "a one-on-one feedback meeting"
+  },
+  "whys": [
+   "It proves you can do the whole arc.",
+   "It's a portfolio piece."
+  ],
+  "misconception": "If you left out the action, the arc ends with doing.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Time to run a full inquiry: question, sources, claim, argument and action.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Capstone inquiry: build it",
+     "lines": [
+      "Choose or refine your compelling question",
+      "Gather and source at least four sources",
+      "Write a CER argument with counterclaim and rebuttal",
+      "Propose one informed action"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Sample: Should Beaufort County expand protected marshland?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. List the four parts the capstone needs.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A compelling question, sourced evidence, an argument with counterclaim, and an informed action.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you left out the action, the arc ends with doing.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Question to action, start to finish.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The capstone needs at least",
+    "c": [
+     "four sources",
+     "one source",
+     "no sources"
+    ],
+    "a": 0
+   },
+   {
+    "q": "It must include a",
+    "c": [
+     "counterclaim and rebuttal",
+     "poem",
+     "map only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "It ends with",
+    "c": [
+     "a quiz",
+     "a summary only",
+     "an informed action"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-ss4-w8s3",
+  "subject": "history",
+  "grades": "6-12",
+  "band": 3,
+  "module": "SS4",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "D4.3.9-12",
+   "D4.8.9-12"
+  ],
+  "title": "Capstone share and handing back",
+  "blurb": "Show what you can do.",
+  "intro": "You started with a question. Now you have an argument and a plan. Share it.",
+  "points": [
+   "Present your capstone to an audience",
+   "Respond to questions with evidence",
+   "Reflect: what did you learn about inquiry?",
+   "Carry the arc into every social studies class"
+  ],
+  "examples": [
+   "Gallery walk with peer feedback.",
+   "Mock council hearing.",
+   "Reflection: my sources changed my mind about..."
+  ],
+  "practice": "Present capstones and give structured feedback.",
+  "wrap": "Inquiry is a habit, not a single project.",
+  "homework": "Write a reflection on how your thinking changed.",
+  "glossary": {
+   "reflection": "thinking back on what you learned",
+   "gallery walk": "viewing and responding to displayed work",
+   "habit of mind": "a way of thinking you use automatically"
+  },
+  "whys": [
+   "These skills power every social studies course.",
+   "This hands you back ready for current grade social studies."
+  ],
+  "misconception": "If you can't name one, revisit sourcing, corroboration or CER.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You started with a question. Now you have an argument and a plan. Share it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Capstone share and handing back",
+     "lines": [
+      "Present your capstone to an audience",
+      "Respond to questions with evidence",
+      "Reflect: what did you learn about inquiry?",
+      "Carry the arc into every social studies class"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Gallery walk with peer feedback.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one inquiry habit you'll use in your next class.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: sourcing every document before trusting it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you can't name one, revisit sourcing, corroboration or CER.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Inquiry is a habit, not a single project.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Responding to questions should use",
+    "c": [
+     "guesses",
+     "silence",
+     "evidence"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Reflection asks",
+    "c": [
+     "what your grade is",
+     "nothing",
+     "what you learned"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The inquiry arc is useful in",
+    "c": [
+     "no class",
+     "every social studies class",
+     "only this module"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

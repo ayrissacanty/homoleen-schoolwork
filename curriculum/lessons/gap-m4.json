@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "gap-m4-w1s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "6.NS.A.1",
+   "5.NF.A.1"
+  ],
+  "title": "Adding, subtracting and multiplying fractions",
+  "blurb": "Common denominators and straight across.",
+  "intro": "Half a pan of cornbread plus a third of another pan. How much is that together?",
+  "points": [
+   "To add or subtract, rewrite with a common denominator",
+   "Add or subtract the numerators; keep the denominator",
+   "To multiply, multiply numerators and denominators straight across",
+   "Simplify the answer"
+  ],
+  "examples": [
+   "1/2 + 1/3 = 3/6 + 2/6 = 5/6",
+   "5/6 - 1/4 = 10/12 - 3/12 = 7/12",
+   "3/4 × 2/3 = 6/12 = 1/2"
+  ],
+  "practice": "Fraction stations: recipe scaling, board-length cutting and mixed-number sums.",
+  "wrap": "Common denominator to add; straight across to multiply.",
+  "homework": "Ten mixed problems on adding, subtracting and multiplying fractions.",
+  "glossary": {
+   "common denominator": "a shared bottom number",
+   "numerator": "the top number of a fraction",
+   "simplify": "write in lowest terms"
+  },
+  "whys": [
+   "Fractions run through every later unit.",
+   "Algebra treats fractions the same way."
+  ],
+  "misconception": "If you got 3/9, you added the bottoms; find a common denominator first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Half a pan of cornbread plus a third of another pan. How much is that together?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding, subtracting and multiplying fractions",
+     "lines": [
+      "To add or subtract, rewrite with a common denominator",
+      "Add or subtract the numerators; keep the denominator",
+      "To multiply, multiply numerators and denominators straight across",
+      "Simplify the answer"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1/2 + 1/3 = 3/6 + 2/6 = 5/6",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 2/5 + 1/4 = ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 13/20.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 3/9, you added the bottoms; find a common denominator first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Common denominator to add; straight across to multiply.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "1/2 + 1/3 =",
+    "c": [
+     "2/5",
+     "1/6",
+     "5/6"
+    ],
+    "a": 2
+   },
+   {
+    "q": "3/4 × 2/3 =",
+    "c": [
+     "9/8",
+     "1/2",
+     "5/7"
+    ],
+    "a": 1
+   },
+   {
+    "q": "5/6 - 1/4 =",
+    "c": [
+     "7/12",
+     "4/2",
+     "1/3"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w1s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "6.NS.A.1"
+  ],
+  "title": "Dividing fractions",
+  "blurb": "Keep, change, flip, and why it works.",
+  "intro": "How many half-cup scoops are in 3/4 of a cup of rice?",
+  "points": [
+   "Dividing asks how many groups fit",
+   "Multiply by the reciprocal of the divisor",
+   "Write whole numbers as fractions first",
+   "Check with a model or by multiplying back"
+  ],
+  "examples": [
+   "3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 1 1/2",
+   "2 ÷ 1/3 = 2 × 3 = 6",
+   "5/6 ÷ 5/12 = 5/6 × 12/5 = 2"
+  ],
+  "practice": "Model with fraction strips, then solve story problems.",
+  "wrap": "Multiply by the flip of the divisor.",
+  "homework": "Eight division problems, four of them stories.",
+  "glossary": {
+   "reciprocal": "a fraction flipped upside down",
+   "divisor": "the number you divide by",
+   "quotient": "the answer to a division"
+  },
+  "whys": [
+   "Unit rates often need fraction division.",
+   "It shows up again with rational expressions."
+  ],
+  "misconception": "If you got 1/9, you flipped the wrong fraction; flip the divisor.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many half-cup scoops are in 3/4 of a cup of rice?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Dividing fractions",
+     "lines": [
+      "Dividing asks how many groups fit",
+      "Multiply by the reciprocal of the divisor",
+      "Write whole numbers as fractions first",
+      "Check with a model or by multiplying back"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 1 1/2",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 2/3 ÷ 1/6 = ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 4.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 1/9, you flipped the wrong fraction; flip the divisor.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Multiply by the flip of the divisor.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3/4 ÷ 1/2 =",
+    "c": [
+     "3/8",
+     "2/3",
+     "1 1/2"
+    ],
+    "a": 2
+   },
+   {
+    "q": "2 ÷ 1/3 =",
+    "c": [
+     "6",
+     "2/3",
+     "1/6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5/6 ÷ 5/12 =",
+    "c": [
+     "2",
+     "1/2",
+     "25/72"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w1s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "6.NS.B.3"
+  ],
+  "title": "Decimal operations",
+  "blurb": "Line up, count places, move the point.",
+  "intro": "Gas costs $3.45 a gallon. What do 4.2 gallons cost?",
+  "points": [
+   "Line up decimal points to add and subtract",
+   "Multiply as whole numbers, then count decimal places",
+   "To divide by a decimal, move both points to make the divisor whole",
+   "Estimate first to check your answer"
+  ],
+  "examples": [
+   "3.75 + 2.4 = 6.15",
+   "4.5 × 0.2 = 0.90",
+   "7.2 ÷ 0.6 = 72 ÷ 6 = 12"
+  ],
+  "practice": "Grocery receipt challenge: totals, change and unit prices.",
+  "wrap": "Line up, count places, make the divisor whole.",
+  "homework": "Ten decimal problems with estimates.",
+  "glossary": {
+   "decimal point": "separates whole numbers from parts",
+   "estimate": "a close, rounded guess",
+   "place value": "the value of a digit by its position"
+  },
+  "whys": [
+   "Money and measurement use decimals daily.",
+   "Percent work builds on this."
+  ],
+  "misconception": "If you got 3.6, count the decimal places in both factors: two in all.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Gas costs $3.45 a gallon. What do 4.2 gallons cost?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Decimal operations",
+     "lines": [
+      "Line up decimal points to add and subtract",
+      "Multiply as whole numbers, then count decimal places",
+      "To divide by a decimal, move both points to make the divisor whole",
+      "Estimate first to check your answer"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3.75 + 2.4 = 6.15",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 1.2 × 0.3 = ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 0.36.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 3.6, count the decimal places in both factors: two in all.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Line up, count places, make the divisor whole.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4.5 × 0.2 =",
+    "c": [
+     "0.09",
+     "0.9",
+     "9"
+    ],
+    "a": 1
+   },
+   {
+    "q": "7.2 ÷ 0.6 =",
+    "c": [
+     "0.12",
+     "12",
+     "1.2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "3.75 + 2.4 =",
+    "c": [
+     "5.79",
+     "6.15",
+     "3.99"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w2s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "6.RP.A.1",
+   "6.RP.A.3a"
+  ],
+  "title": "Ratios and ratio tables",
+  "blurb": "Comparing two amounts.",
+  "intro": "Sweet tea uses 2 cups of sugar for every 5 quarts. How much sugar for 15 quarts?",
+  "points": [
+   "A ratio compares two quantities",
+   "Write it as a:b, a to b or a/b",
+   "Equivalent ratios multiply or divide both parts by the same number",
+   "Part-to-part differs from part-to-whole"
+  ],
+  "examples": [
+   "4 boys to 6 girls simplifies to 2:3",
+   "2:5 = 6:15 (both × 3)",
+   "3 red and 5 blue: red to total is 3:8"
+  ],
+  "practice": "Build ratio tables for recipes and paint mixes.",
+  "wrap": "Scale both parts the same way.",
+  "homework": "Complete five ratio tables.",
+  "glossary": {
+   "ratio": "a comparison of two quantities",
+   "equivalent ratios": "ratios that name the same relationship",
+   "ratio table": "a table of equivalent ratios"
+  },
+  "whys": [
+   "Ratios lead to rates, percent and slope.",
+   "Scaling recipes and maps uses them."
+  ],
+  "misconception": "If you got 11, you added 6 to 5; multiply both parts by 4 instead.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Sweet tea uses 2 cups of sugar for every 5 quarts. How much sugar for 15 quarts?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ratios and ratio tables",
+     "lines": [
+      "A ratio compares two quantities",
+      "Write it as a:b, a to b or a/b",
+      "Equivalent ratios multiply or divide both parts by the same number",
+      "Part-to-part differs from part-to-whole"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4 boys to 6 girls simplifies to 2:3",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 2:5 = 8:?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 20.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 11, you added 6 to 5; multiply both parts by 4 instead.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Scale both parts the same way.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4 boys to 6 girls in simplest form",
+    "c": [
+     "4:6",
+     "3:2",
+     "2:3"
+    ],
+    "a": 2
+   },
+   {
+    "q": "2:5 = 6:?",
+    "c": [
+     "11",
+     "15",
+     "9"
+    ],
+    "a": 1
+   },
+   {
+    "q": "3 red, 5 blue. Red to total?",
+    "c": [
+     "3:8",
+     "3:5",
+     "5:8"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w2s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "6.RP.A.2",
+   "6.RP.A.3b"
+  ],
+  "title": "Unit rates",
+  "blurb": "How much for one?",
+  "intro": "A 16-ounce jar of pickles is $4.00. A 24-ounce jar is $5.04. Which is the better buy?",
+  "points": [
+   "A rate compares different units",
+   "A unit rate has 1 in the denominator",
+   "Divide to find a unit rate",
+   "Compare unit rates to find the better buy"
+  ],
+  "examples": [
+   "240 miles in 4 hours = 60 miles per hour",
+   "$3.60 for 12 eggs = $0.30 per egg",
+   "$4.00 / 16 oz = $0.25; $5.04 / 24 oz = $0.21, so the 24-ounce jar"
+  ],
+  "practice": "Better-buy shopping challenge with real circulars.",
+  "wrap": "Divide to get the amount for one.",
+  "homework": "Find unit rates for six store items.",
+  "glossary": {
+   "rate": "a ratio of different units",
+   "unit rate": "a rate for one unit",
+   "unit price": "cost for one unit"
+  },
+  "whys": [
+   "Every shopper uses unit rates.",
+   "Unit rate becomes slope in week 6."
+  ],
+  "misconception": "If you got 750, you multiplied; divide miles by gallons.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A 16-ounce jar of pickles is $4.00. A 24-ounce jar is $5.04. Which is the better buy?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Unit rates",
+     "lines": [
+      "A rate compares different units",
+      "A unit rate has 1 in the denominator",
+      "Divide to find a unit rate",
+      "Compare unit rates to find the better buy"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 240 miles in 4 hours = 60 miles per hour",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A car travels 150 miles on 5 gallons. Miles per gallon?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 30.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 750, you multiplied; divide miles by gallons.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Divide to get the amount for one.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "240 miles in 4 hours is",
+    "c": [
+     "60 mph",
+     "960 mph",
+     "244 mph"
+    ],
+    "a": 0
+   },
+   {
+    "q": "$3.60 for 12 eggs is",
+    "c": [
+     "$0.03 each",
+     "$0.30 each",
+     "$3.00 each"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Better buy?",
+    "c": [
+     "24 oz for $5.04",
+     "16 oz for $4.00",
+     "they cost the same per ounce"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w2s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "7.RP.A.2"
+  ],
+  "title": "Proportional relationships",
+  "blurb": "Same rate all the way through.",
+  "intro": "Crab traps cost $4 each. Is total cost proportional to the number of traps?",
+  "points": [
+   "Proportional: y/x stays the same",
+   "The constant of proportionality is k in y = kx",
+   "Graphs are straight lines through the origin",
+   "Solve proportions by cross multiplying"
+  ],
+  "examples": [
+   "y = 4x, k = 4",
+   "(1, 3), (2, 6), (4, 12): y/x = 3 every time, so proportional",
+   "x/6 = 10/15, so 15x = 60 and x = 4"
+  ],
+  "practice": "Test tables, graphs and stories for proportionality.",
+  "wrap": "Same ratio, line through zero.",
+  "homework": "Solve six proportions and test three tables.",
+  "glossary": {
+   "proportional": "having a constant ratio",
+   "constant of proportionality": "k in y = kx",
+   "origin": "the point (0, 0)"
+  },
+  "whys": [
+   "It's the foundation of linear functions.",
+   "Scale drawings and maps rely on it."
+  ],
+  "misconception": "If you got 27, check: 12x = 36, so x = 3.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Crab traps cost $4 each. Is total cost proportional to the number of traps?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Proportional relationships",
+     "lines": [
+      "Proportional: y/x stays the same",
+      "The constant of proportionality is k in y = kx",
+      "Graphs are straight lines through the origin",
+      "Solve proportions by cross multiplying"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. y = 4x, k = 4",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Solve x/4 = 9/12",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: x = 3.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 27, check: 12x = 36, so x = 3.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Same ratio, line through zero.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In y = 4x, the constant is",
+    "c": [
+     "x",
+     "y",
+     "4"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Solve x/6 = 10/15",
+    "c": [
+     "x = 25",
+     "x = 4",
+     "x = 9"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Is (1,3), (2,6), (4,12) proportional?",
+    "c": [
+     "yes",
+     "no",
+     "can't tell"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w3s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "6.RP.A.3c"
+  ],
+  "title": "What percent means",
+  "blurb": "Per hundred.",
+  "intro": "A test says 25% of 80 shrimp boats came in early. How many boats is that?",
+  "points": [
+   "Percent means per hundred",
+   "Percent, decimal and fraction are three names for one amount",
+   "To find a percent of a number, multiply by the decimal",
+   "Benchmarks: 10%, 25%, 50% help estimate"
+  ],
+  "examples": [
+   "25% of 80 = 0.25 × 80 = 20",
+   "0.35 = 35%",
+   "3/5 = 0.6 = 60%"
+  ],
+  "practice": "Percent bar models and a fraction-decimal-percent matching game.",
+  "wrap": "Per hundred, in three forms.",
+  "homework": "Convert ten numbers between all three forms.",
+  "glossary": {
+   "percent": "per hundred",
+   "benchmark": "a familiar reference value",
+   "percent bar": "a bar model split into hundredths"
+  },
+  "whys": [
+   "Percents are everywhere: grades, sales, taxes.",
+   "Next lessons use these conversions."
+  ],
+  "misconception": "If you got 2,500, multiply by 0.10, not 10.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A test says 25% of 80 shrimp boats came in early. How many boats is that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What percent means",
+     "lines": [
+      "Percent means per hundred",
+      "Percent, decimal and fraction are three names for one amount",
+      "To find a percent of a number, multiply by the decimal",
+      "Benchmarks: 10%, 25%, 50% help estimate"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 25% of 80 = 0.25 × 80 = 20",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is 10% of 250?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 25.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 2,500, multiply by 0.10, not 10.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Per hundred, in three forms.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "25% of 80 =",
+    "c": [
+     "25",
+     "55",
+     "20"
+    ],
+    "a": 2
+   },
+   {
+    "q": "0.35 as a percent",
+    "c": [
+     "0.35%",
+     "35%",
+     "3.5%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "3/5 as a percent",
+    "c": [
+     "53%",
+     "60%",
+     "35%"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w3s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "6.RP.A.3c",
+   "7.RP.A.3"
+  ],
+  "title": "Finding the percent and the whole",
+  "blurb": "Three kinds of percent questions.",
+  "intro": "You got 18 out of 24 right. What percent is that?",
+  "points": [
+   "Part = percent × whole",
+   "Percent = part ÷ whole, then × 100",
+   "Whole = part ÷ percent",
+   "Use a percent bar or double number line"
+  ],
+  "examples": [
+   "18 out of 24 = 0.75 = 75%",
+   "12 is what percent of 48? 12 ÷ 48 = 25%",
+   "15 is 30% of what? 15 ÷ 0.30 = 50"
+  ],
+  "practice": "Sort and solve the three question types.",
+  "wrap": "Know which piece is missing.",
+  "homework": "Solve four of each question type.",
+  "glossary": {
+   "part": "the portion being considered",
+   "whole": "the total amount",
+   "double number line": "two lined-up scales for comparing"
+  },
+  "whys": [
+   "Real problems hide which piece is missing.",
+   "It prepares you for percent change."
+  ],
+  "misconception": "If you got 400%, you divided 36 by 9; divide part by whole.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You got 18 out of 24 right. What percent is that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding the percent and the whole",
+     "lines": [
+      "Part = percent × whole",
+      "Percent = part ÷ whole, then × 100",
+      "Whole = part ÷ percent",
+      "Use a percent bar or double number line"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 18 out of 24 = 0.75 = 75%",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 9 is what percent of 36?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 25%.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 400%, you divided 36 by 9; divide part by whole.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Know which piece is missing.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "18 out of 24 is",
+    "c": [
+     "75%",
+     "6%",
+     "18%"
+    ],
+    "a": 0
+   },
+   {
+    "q": "12 is what percent of 48?",
+    "c": [
+     "36%",
+     "25%",
+     "4%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "15 is 30% of what?",
+    "c": [
+     "45",
+     "50",
+     "4.5"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w3s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "7.RP.A.3"
+  ],
+  "title": "Percent in real life",
+  "blurb": "Sales, tax, tips and change.",
+  "intro": "A $40 shirt is 20% off, and there's 6% tax. What do you pay?",
+  "points": [
+   "Discount: subtract the percent off from the price",
+   "Tax and tip: add the percent to the price",
+   "Percent change = change ÷ original × 100",
+   "Multiply by 0.80 to take 20% off in one step"
+  ],
+  "examples": [
+   "$40 with 20% off: 40 × 0.80 = $32",
+   "$50 with 6% tax: 50 × 1.06 = $53",
+   "20 to 25 is an increase of 5; 5 ÷ 20 = 25%"
+  ],
+  "practice": "Plan a shopping trip with a budget, sales and tax.",
+  "wrap": "Off subtracts, tax adds, change compares to the start.",
+  "homework": "Price out three items with discount and tax.",
+  "glossary": {
+   "discount": "an amount taken off a price",
+   "sales tax": "a percent added to a price",
+   "percent change": "how much something changed compared to where it started"
+  },
+  "whys": [
+   "Money decisions need this.",
+   "Interest and growth use the same math."
+  ],
+  "misconception": "If you got $4.50, that's only the tip; add it to the $25.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A $40 shirt is 20% off, and there's 6% tax. What do you pay?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Percent in real life",
+     "lines": [
+      "Discount: subtract the percent off from the price",
+      "Tax and tip: add the percent to the price",
+      "Percent change = change ÷ original × 100",
+      "Multiply by 0.80 to take 20% off in one step"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. $40 with 20% off: 40 × 0.80 = $32",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A $25 meal with an 18% tip costs?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: $29.50.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got $4.50, that's only the tip; add it to the $25.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Off subtracts, tax adds, change compares to the start.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "$40 at 20% off",
+    "c": [
+     "$38",
+     "$32",
+     "$20"
+    ],
+    "a": 1
+   },
+   {
+    "q": "$50 plus 6% tax",
+    "c": [
+     "$53",
+     "$56",
+     "$50.06"
+    ],
+    "a": 0
+   },
+   {
+    "q": "20 to 25 is a percent increase of",
+    "c": [
+     "20%",
+     "5%",
+     "25%"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w4s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "6.NS.C.5",
+   "6.NS.C.7"
+  ],
+  "title": "Integers on the number line",
+  "blurb": "Below zero and back.",
+  "intro": "Low tide is 2 feet below the dock mark. High tide is 5 feet above. How do we show both?",
+  "points": [
+   "Integers include negatives, zero and positives",
+   "Opposites are the same distance from zero",
+   "Absolute value is distance from zero",
+   "Farther right on the number line is greater"
+  ],
+  "examples": [
+   "|-8| = 8",
+   "-3 > -7 because -3 is to the right",
+   "The opposite of 5 is -5"
+  ],
+  "practice": "Human number line ordering and tide-chart questions.",
+  "wrap": "Right is greater; absolute value is distance.",
+  "homework": "Order ten integers and find five absolute values.",
+  "glossary": {
+   "integer": "a whole number or its opposite",
+   "absolute value": "distance from zero",
+   "opposite": "the same distance on the other side of zero"
+  },
+  "whys": [
+   "Temperatures, depths and money all go negative.",
+   "Every operation this week needs it."
+  ],
+  "misconception": "If you said -2, picture the number line: -9 is farther left.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Low tide is 2 feet below the dock mark. High tide is 5 feet above. How do we show both?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Integers on the number line",
+     "lines": [
+      "Integers include negatives, zero and positives",
+      "Opposites are the same distance from zero",
+      "Absolute value is distance from zero",
+      "Farther right on the number line is greater"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. |-8| = 8",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which is less, -2 or -9?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: -9.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said -2, picture the number line: -9 is farther left.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Right is greater; absolute value is distance.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "|-8| =",
+    "c": [
+     "8",
+     "-8",
+     "0"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is greater?",
+    "c": [
+     "-7",
+     "they are equal",
+     "-3"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The opposite of 5",
+    "c": [
+     "-5",
+     "5",
+     "1/5"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w4s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "7.NS.A.1"
+  ],
+  "title": "Adding and subtracting integers",
+  "blurb": "Moves on the number line.",
+  "intro": "It was -6°F at dawn and warmed 9 degrees. What's the temperature now?",
+  "points": [
+   "Same signs: add and keep the sign",
+   "Different signs: subtract and take the sign of the larger absolute value",
+   "Subtracting means adding the opposite",
+   "Check with a number line or chips"
+  ],
+  "examples": [
+   "-6 + 9 = 3",
+   "4 - (-5) = 4 + 5 = 9",
+   "-3 - 8 = -3 + (-8) = -11"
+  ],
+  "practice": "Integer chips and number-line walks, then a temperature-change set.",
+  "wrap": "Subtract means add the opposite.",
+  "homework": "Twelve mixed adding and subtracting problems.",
+  "glossary": {
+   "additive inverse": "a number's opposite",
+   "zero pair": "a positive and negative that make zero",
+   "sum": "the result of adding"
+  },
+  "whys": [
+   "Algebra needs signed numbers constantly.",
+   "Errors here cause most equation mistakes."
+  ],
+  "misconception": "If you got -9, remember subtracting a negative adds.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "It was -6°F at dawn and warmed 9 degrees. What's the temperature now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Adding and subtracting integers",
+     "lines": [
+      "Same signs: add and keep the sign",
+      "Different signs: subtract and take the sign of the larger absolute value",
+      "Subtracting means adding the opposite",
+      "Check with a number line or chips"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. -6 + 9 = 3",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. -7 - (-2) = ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: -5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got -9, remember subtracting a negative adds.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Subtract means add the opposite.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "-6 + 9 =",
+    "c": [
+     "3",
+     "-15",
+     "-3"
+    ],
+    "a": 0
+   },
+   {
+    "q": "4 - (-5) =",
+    "c": [
+     "9",
+     "-1",
+     "1"
+    ],
+    "a": 0
+   },
+   {
+    "q": "-3 - 8 =",
+    "c": [
+     "5",
+     "-5",
+     "-11"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w4s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "7.NS.A.2"
+  ],
+  "title": "Multiplying and dividing integers",
+  "blurb": "Sign rules.",
+  "intro": "You lose $4 a day for 6 days. How did your money change?",
+  "points": [
+   "Same signs: positive answer",
+   "Different signs: negative answer",
+   "Count negatives: even count is positive, odd is negative",
+   "Exponents with negatives: watch the parentheses"
+  ],
+  "examples": [
+   "-4 × -6 = 24",
+   "-36 ÷ 4 = -9",
+   "(-2)³ = -2 × -2 × -2 = -8"
+  ],
+  "practice": "Sign-rule sort, then a mixed operations relay.",
+  "wrap": "Same signs positive, different signs negative.",
+  "homework": "Twelve mixed multiplying and dividing problems.",
+  "glossary": {
+   "product": "the result of multiplying",
+   "quotient": "the result of dividing",
+   "exponent": "how many times a base is multiplied"
+  },
+  "whys": [
+   "Equations and slope use these rules.",
+   "It prevents sign mistakes later."
+  ],
+  "misconception": "If you got 20, the signs differ, so the product is negative.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You lose $4 a day for 6 days. How did your money change?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiplying and dividing integers",
+     "lines": [
+      "Same signs: positive answer",
+      "Different signs: negative answer",
+      "Count negatives: even count is positive, odd is negative",
+      "Exponents with negatives: watch the parentheses"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. -4 × -6 = 24",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. -5 × 4 = ?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: -20.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 20, the signs differ, so the product is negative.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Same signs positive, different signs negative.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "-4 × -6 =",
+    "c": [
+     "-10",
+     "24",
+     "-24"
+    ],
+    "a": 1
+   },
+   {
+    "q": "-36 ÷ 4 =",
+    "c": [
+     "9",
+     "-32",
+     "-9"
+    ],
+    "a": 2
+   },
+   {
+    "q": "(-2)³ =",
+    "c": [
+     "-8",
+     "8",
+     "-6"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w5s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "6.EE.A.2c",
+   "6.EE.A.3",
+   "7.EE.A.1"
+  ],
+  "title": "Expressions and properties",
+  "blurb": "Simplify and evaluate.",
+  "intro": "A boat rental is $3 per hour plus $4. How do you write that for any number of hours?",
+  "points": [
+   "Variables stand for numbers",
+   "Distributive property: a(b + c) = ab + ac",
+   "Combine like terms",
+   "Evaluate by substituting and following the order of operations"
+  ],
+  "examples": [
+   "3(x + 4) = 3x + 12",
+   "5a + 2 - 3a = 2a + 2",
+   "2x² when x = 3: 2 × 9 = 18"
+  ],
+  "practice": "Expression card sort and substitution practice.",
+  "wrap": "Distribute, combine, then substitute.",
+  "homework": "Simplify six expressions and evaluate four.",
+  "glossary": {
+   "variable": "a letter that stands for a number",
+   "like terms": "terms with the same variable part",
+   "evaluate": "find the value"
+  },
+  "whys": [
+   "Every equation starts as expressions.",
+   "Algebra I assumes this fluency."
+  ],
+  "misconception": "If you got 5y - 2, distribute the 4 to both terms.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A boat rental is $3 per hour plus $4. How do you write that for any number of hours?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Expressions and properties",
+     "lines": [
+      "Variables stand for numbers",
+      "Distributive property: a(b + c) = ab + ac",
+      "Combine like terms",
+      "Evaluate by substituting and following the order of operations"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3(x + 4) = 3x + 12",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Simplify 4(y - 2) + y",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5y - 8.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 5y - 2, distribute the 4 to both terms.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Distribute, combine, then substitute.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3(x + 4) =",
+    "c": [
+     "3x + 12",
+     "3x + 4",
+     "7x"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5a + 2 - 3a =",
+    "c": [
+     "4a",
+     "2a + 2",
+     "8a + 2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "2x² when x = 3",
+    "c": [
+     "12",
+     "18",
+     "36"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w5s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "7.EE.B.4a",
+   "8.EE.C.7"
+  ],
+  "title": "Solving equations",
+  "blurb": "Undo in reverse order.",
+  "intro": "Three equal bags of oysters plus 5 loose ones make 16. How many in each bag?",
+  "points": [
+   "Keep the equation balanced: same thing to both sides",
+   "Undo addition and subtraction first, then multiplication and division",
+   "Distribute and combine like terms before solving",
+   "Check by substituting"
+  ],
+  "examples": [
+   "x + 7 = 15, so x = 8",
+   "3x - 5 = 16: 3x = 21, x = 7",
+   "x/4 + 2 = 6: x/4 = 4, x = 16"
+  ],
+  "practice": "Balance models, then solve-and-check pairs.",
+  "wrap": "Undo in reverse order and check.",
+  "homework": "Solve ten equations and check each.",
+  "glossary": {
+   "equation": "a statement that two expressions are equal",
+   "inverse operation": "an operation that undoes another",
+   "solution": "a value that makes the equation true"
+  },
+  "whys": [
+   "Equations are the core of Algebra I.",
+   "Word problems become equations."
+  ],
+  "misconception": "If you got 6.2, subtract 3 before dividing by 5.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Three equal bags of oysters plus 5 loose ones make 16. How many in each bag?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Solving equations",
+     "lines": [
+      "Keep the equation balanced: same thing to both sides",
+      "Undo addition and subtraction first, then multiplication and division",
+      "Distribute and combine like terms before solving",
+      "Check by substituting"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. x + 7 = 15, so x = 8",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Solve 5x + 3 = 28",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: x = 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 6.2, subtract 3 before dividing by 5.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Undo in reverse order and check.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "x + 7 = 15",
+    "c": [
+     "x = 22",
+     "x = 7",
+     "x = 8"
+    ],
+    "a": 2
+   },
+   {
+    "q": "3x - 5 = 16",
+    "c": [
+     "x = 7",
+     "x = 11/3",
+     "x = 3.67"
+    ],
+    "a": 0
+   },
+   {
+    "q": "x/4 + 2 = 6",
+    "c": [
+     "x = 32",
+     "x = 16",
+     "x = 1"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w5s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "7.EE.B.4b"
+  ],
+  "title": "Inequalities",
+  "blurb": "More than one answer.",
+  "intro": "You need at least $11 for a ferry ticket and have $3. Each chore pays $2. How many chores?",
+  "points": [
+   "Inequalities use <, >, ≤, ≥",
+   "Solve like equations",
+   "Flip the sign when multiplying or dividing by a negative",
+   "Graph: open circle for < or >, closed for ≤ or ≥"
+  ],
+  "examples": [
+   "2x + 3 > 11: 2x > 8, x > 4",
+   "-3x ≤ 12: x ≥ -4 (sign flips)",
+   "x ≥ 4 graphs with a closed circle at 4"
+  ],
+  "practice": "Solve and graph; then write inequalities from stories.",
+  "wrap": "Solve like an equation; flip for negatives.",
+  "homework": "Solve and graph eight inequalities.",
+  "glossary": {
+   "inequality": "a statement that two values are not equal",
+   "solution set": "all values that make it true",
+   "closed circle": "shows the endpoint is included"
+  },
+  "whys": [
+   "Budgets and limits are inequalities.",
+   "Algebra I extends this."
+  ],
+  "misconception": "If you got x > -5, you forgot to flip the sign.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "You need at least $11 for a ferry ticket and have $3. Each chore pays $2. How many chores?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Inequalities",
+     "lines": [
+      "Inequalities use <, >, ≤, ≥",
+      "Solve like equations",
+      "Flip the sign when multiplying or dividing by a negative",
+      "Graph: open circle for < or >, closed for ≤ or ≥"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2x + 3 > 11: 2x > 8, x > 4",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Solve -2x > 10",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: x < -5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got x > -5, you forgot to flip the sign.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Solve like an equation; flip for negatives.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2x + 3 > 11",
+    "c": [
+     "x > 4",
+     "x > 7",
+     "x < 4"
+    ],
+    "a": 0
+   },
+   {
+    "q": "-3x ≤ 12",
+    "c": [
+     "x ≥ 4",
+     "x ≥ -4",
+     "x ≤ -4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "An open circle is used for",
+    "c": [
+     "< or >",
+     "≤ or ≥",
+     "="
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w6s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "8.EE.B.5",
+   "8.F.B.4"
+  ],
+  "title": "Slope as rate of change",
+  "blurb": "Rise over run.",
+  "intro": "A shrimp boat's fuel drops steadily. How fast? That's slope.",
+  "points": [
+   "Slope = change in y ÷ change in x",
+   "Positive slope rises, negative falls",
+   "Horizontal lines have slope 0",
+   "From a table, slope is the steady change in y per 1 in x"
+  ],
+  "examples": [
+   "Through (1, 2) and (3, 8): 6 ÷ 2 = 3",
+   "y = 5 is horizontal: slope 0",
+   "x: 0, 1, 2 and y: 5, 7, 9: slope 2"
+  ],
+  "practice": "Find slope from graphs, tables and pairs of points.",
+  "wrap": "Rise over run, from anywhere.",
+  "homework": "Find slope in eight problems of mixed forms.",
+  "glossary": {
+   "slope": "rate of change of a line",
+   "rise": "vertical change",
+   "run": "horizontal change"
+  },
+  "whys": [
+   "Slope connects unit rate to algebra.",
+   "Linear functions depend on it."
+  ],
+  "misconception": "If you got 2, check the sign: y went down 4 as x went up 2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A shrimp boat's fuel drops steadily. How fast? That's slope.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Slope as rate of change",
+     "lines": [
+      "Slope = change in y ÷ change in x",
+      "Positive slope rises, negative falls",
+      "Horizontal lines have slope 0",
+      "From a table, slope is the steady change in y per 1 in x"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Through (1, 2) and (3, 8): 6 ÷ 2 = 3",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Slope through (2, 5) and (4, 1)",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: -2.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 2, check the sign: y went down 4 as x went up 2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rise over run, from anywhere.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Slope through (1, 2) and (3, 8)",
+    "c": [
+     "3",
+     "1/3",
+     "6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Slope of a horizontal line",
+    "c": [
+     "undefined",
+     "0",
+     "1"
+    ],
+    "a": 1
+   },
+   {
+    "q": "y goes 5, 7, 9 as x goes 0, 1, 2. Slope?",
+    "c": [
+     "7",
+     "2",
+     "5"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w6s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "8.EE.B.6",
+   "8.F.B.4"
+  ],
+  "title": "Writing y = mx + b",
+  "blurb": "Slope and starting point.",
+  "intro": "A kayak rental is $10 plus $4 an hour. Write the rule.",
+  "points": [
+   "m is the slope; b is the y-intercept",
+   "Graph: start at b, then use the slope to move",
+   "Write an equation from a slope and a point",
+   "Use the equation to predict values"
+  ],
+  "examples": [
+   "y = 2x - 3 has y-intercept -3",
+   "Slope 4 through (0, 1): y = 4x + 1",
+   "In y = 2x - 3, x = 5 gives y = 7"
+  ],
+  "practice": "Graph from equations and write equations from graphs and stories.",
+  "wrap": "Start at b, move by m.",
+  "homework": "Write and graph four equations from stories.",
+  "glossary": {
+   "y-intercept": "where a line crosses the y-axis",
+   "slope-intercept form": "y = mx + b",
+   "linear": "forming a straight line"
+  },
+  "whys": [
+   "This is the main form in Algebra I.",
+   "It models real costs and change."
+  ],
+  "misconception": "If you wrote y = 10x + 4, the hourly rate is the slope.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A kayak rental is $10 plus $4 an hour. Write the rule.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Writing y = mx + b",
+     "lines": [
+      "m is the slope; b is the y-intercept",
+      "Graph: start at b, then use the slope to move",
+      "Write an equation from a slope and a point",
+      "Use the equation to predict values"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. y = 2x - 3 has y-intercept -3",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write the rule: $10 plus $4 an hour",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: y = 4x + 10.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote y = 10x + 4, the hourly rate is the slope.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Start at b, move by m.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "y-intercept of y = 2x - 3",
+    "c": [
+     "3",
+     "-3",
+     "2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Slope 4 through (0, 1)",
+    "c": [
+     "y = 4x + 1",
+     "y = x + 4",
+     "y = 1x + 4"
+    ],
+    "a": 0
+   },
+   {
+    "q": "y = 2x - 3 when x = 5",
+    "c": [
+     "13",
+     "10",
+     "7"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w6s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "8.F.A.1",
+   "8.F.A.3"
+  ],
+  "title": "Functions",
+  "blurb": "One input, one output.",
+  "intro": "A vending machine gives one snack per button. What if a button gave two different snacks?",
+  "points": [
+   "A function gives exactly one output for each input",
+   "Check tables and mappings for repeated inputs",
+   "Vertical line test on graphs",
+   "Linear functions graph as lines; others are nonlinear"
+  ],
+  "examples": [
+   "{(1, 2), (1, 5)} is not a function",
+   "y = 3x + 1 is linear",
+   "y = x² is nonlinear"
+  ],
+  "practice": "Function or not? Sort tables, graphs and rules.",
+  "wrap": "Each input, one output.",
+  "homework": "Decide function or not for eight relations.",
+  "glossary": {
+   "function": "a rule with one output for each input",
+   "input": "the x-value",
+   "nonlinear": "not forming a straight line"
+  },
+  "whys": [
+   "Functions are the language of high school math.",
+   "This hands you into Algebra I."
+  ],
+  "misconception": "If you said no because 4 repeats, repeated outputs are fine; repeated inputs are not.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A vending machine gives one snack per button. What if a button gave two different snacks?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Functions",
+     "lines": [
+      "A function gives exactly one output for each input",
+      "Check tables and mappings for repeated inputs",
+      "Vertical line test on graphs",
+      "Linear functions graph as lines; others are nonlinear"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. {(1, 2), (1, 5)} is not a function",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is {(2, 4), (3, 4), (5, 6)} a function?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes, each input has one output.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no because 4 repeats, repeated outputs are fine; repeated inputs are not.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Each input, one output.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "{(1, 2), (1, 5)} is",
+    "c": [
+     "a function",
+     "linear",
+     "not a function"
+    ],
+    "a": 2
+   },
+   {
+    "q": "y = x² is",
+    "c": [
+     "nonlinear",
+     "linear",
+     "not a function"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A function gives each input",
+    "c": [
+     "one output",
+     "two outputs",
+     "no output"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w7s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "6.G.A.1"
+  ],
+  "title": "Area and perimeter",
+  "blurb": "Around and inside.",
+  "intro": "Fencing a garden needs perimeter. Planting sod needs area. Which is which?",
+  "points": [
+   "Perimeter adds the side lengths",
+   "Rectangle area = length × width",
+   "Parallelogram area = base × height",
+   "Triangle area = 1/2 × base × height"
+  ],
+  "examples": [
+   "7 by 4 rectangle: perimeter 22",
+   "Parallelogram base 8, height 5: area 40",
+   "Triangle base 10, height 6: area 30"
+  ],
+  "practice": "Measure the classroom and a porch plan; split odd shapes.",
+  "wrap": "Perimeter around, area inside.",
+  "homework": "Find area and perimeter of six shapes.",
+  "glossary": {
+   "perimeter": "the distance around",
+   "area": "the space inside, in square units",
+   "height": "the perpendicular distance to the base"
+  },
+  "whys": [
+   "Home projects use both.",
+   "Surface area builds on this."
+  ],
+  "misconception": "If you got 60, multiply by 1/2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Fencing a garden needs perimeter. Planting sod needs area. Which is which?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Area and perimeter",
+     "lines": [
+      "Perimeter adds the side lengths",
+      "Rectangle area = length × width",
+      "Parallelogram area = base × height",
+      "Triangle area = 1/2 × base × height"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 7 by 4 rectangle: perimeter 22",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Area of a triangle with base 12 and height 5",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 30.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 60, multiply by 1/2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Perimeter around, area inside.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Perimeter of a 7 by 4 rectangle",
+    "c": [
+     "22",
+     "28",
+     "11"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Parallelogram, base 8, height 5",
+    "c": [
+     "20",
+     "40",
+     "13"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Triangle, base 10, height 6",
+    "c": [
+     "60",
+     "16",
+     "30"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w7s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "7.G.B.4",
+   "7.G.B.6"
+  ],
+  "title": "Circles, surface area and volume",
+  "blurb": "Round things and boxes.",
+  "intro": "How much water fits in a cooler? How much paint covers it?",
+  "points": [
+   "Circumference = π × diameter",
+   "Circle area = π × r²",
+   "Volume of a box = length × width × height",
+   "Surface area adds the areas of all faces"
+  ],
+  "examples": [
+   "Diameter 10: circumference ≈ 31.4",
+   "Radius 5: area = 25π ≈ 78.5",
+   "3 by 4 by 5 box: volume 60"
+  ],
+  "practice": "Measure cans and boxes; compute and compare.",
+  "wrap": "Circles use π; boxes multiply three sides.",
+  "homework": "Six problems on circles, volume and surface area.",
+  "glossary": {
+   "radius": "center to edge",
+   "diameter": "across through the center",
+   "volume": "space inside a solid, in cubic units"
+  },
+  "whys": [
+   "Packaging and building use these.",
+   "Geometry courses extend them."
+  ],
+  "misconception": "If you got 24, that's volume; add the six faces: 2(6 + 8 + 12).",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How much water fits in a cooler? How much paint covers it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Circles, surface area and volume",
+     "lines": [
+      "Circumference = π × diameter",
+      "Circle area = π × r²",
+      "Volume of a box = length × width × height",
+      "Surface area adds the areas of all faces"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Diameter 10: circumference ≈ 31.4",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Surface area of a 2 by 3 by 4 box",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 52 square units.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 24, that's volume; add the six faces: 2(6 + 8 + 12).",
+    "mood": "thinking"
+   },
+   {
+    "say": "Circles use π; boxes multiply three sides.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Area of a circle, radius 5",
+    "c": [
+     "about 15.7",
+     "about 78.5",
+     "about 31.4"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Volume of a 3 by 4 by 5 box",
+    "c": [
+     "60",
+     "12",
+     "47"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Circumference, diameter 10",
+    "c": [
+     "about 78.5",
+     "about 62.8",
+     "about 31.4"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w7s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "7.G.B.5",
+   "8.G.B.7"
+  ],
+  "title": "Angles and the Pythagorean theorem",
+  "blurb": "Angle facts and right triangles.",
+  "intro": "A ramp to a dock rises 6 feet over 8 feet of ground. How long is the ramp?",
+  "points": [
+   "Supplementary angles add to 180°; complementary to 90°",
+   "Triangle angles add to 180°",
+   "Pythagorean theorem: a² + b² = c² for right triangles",
+   "c is the hypotenuse, across from the right angle"
+  ],
+  "examples": [
+   "Supplement of 70°: 110°",
+   "Angles 50° and 60°: third is 70°",
+   "Legs 6 and 8: 36 + 64 = 100, so c = 10"
+  ],
+  "practice": "Angle puzzles and a dock-ramp design.",
+  "wrap": "180 in a triangle; a² + b² = c².",
+  "homework": "Eight angle and right-triangle problems.",
+  "glossary": {
+   "supplementary": "adding to 180°",
+   "hypotenuse": "the longest side of a right triangle",
+   "right angle": "a 90° angle"
+  },
+  "whys": [
+   "Construction and navigation use it.",
+   "Geometry and trigonometry start here."
+  ],
+  "misconception": "If you got 21, square first: 81 + 144 = 225, and √225 = 15.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A ramp to a dock rises 6 feet over 8 feet of ground. How long is the ramp?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Angles and the Pythagorean theorem",
+     "lines": [
+      "Supplementary angles add to 180°; complementary to 90°",
+      "Triangle angles add to 180°",
+      "Pythagorean theorem: a² + b² = c² for right triangles",
+      "c is the hypotenuse, across from the right angle"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Supplement of 70°: 110°",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Legs 9 and 12. Hypotenuse?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 15.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 21, square first: 81 + 144 = 225, and √225 = 15.",
+    "mood": "thinking"
+   },
+   {
+    "say": "180 in a triangle; a² + b² = c².",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Legs 6 and 8, hypotenuse",
+    "c": [
+     "14",
+     "48",
+     "10"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The supplement of 70°",
+    "c": [
+     "20°",
+     "290°",
+     "110°"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Triangle angles 50° and 60°. Third?",
+    "c": [
+     "90°",
+     "70°",
+     "110°"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w8s1",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "6.SP.B.5"
+  ],
+  "title": "Mean, median, mode and range",
+  "blurb": "Describing data.",
+  "intro": "Five fishing trips caught 4, 8, 6, 10 and 7 fish. What's typical?",
+  "points": [
+   "Mean: add and divide by the count",
+   "Median: middle value in order",
+   "Mode: most frequent value",
+   "Range: largest minus smallest"
+  ],
+  "examples": [
+   "4, 8, 6, 10, 7: mean 35 ÷ 5 = 7",
+   "In order 4, 6, 7, 8, 10: median 7",
+   "Range: 10 - 4 = 6"
+  ],
+  "practice": "Collect class data and find all four measures.",
+  "wrap": "Center and spread describe data.",
+  "homework": "Find all four measures for three data sets.",
+  "glossary": {
+   "mean": "the average",
+   "median": "the middle value",
+   "range": "the spread from least to greatest"
+  },
+  "whys": [
+   "Data shows up in every subject.",
+   "Statistics courses build on it."
+  ],
+  "misconception": "If you got 7, order first: 1, 3, 7, 9, then average 3 and 7.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Five fishing trips caught 4, 8, 6, 10 and 7 fish. What's typical?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Mean, median, mode and range",
+     "lines": [
+      "Mean: add and divide by the count",
+      "Median: middle value in order",
+      "Mode: most frequent value",
+      "Range: largest minus smallest"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4, 8, 6, 10, 7: mean 35 ÷ 5 = 7",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Median of 3, 7, 1, 9",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 7, order first: 1, 3, 7, 9, then average 3 and 7.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Center and spread describe data.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mean of 4, 8, 6, 10, 7",
+    "c": [
+     "35",
+     "7",
+     "6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Median of 4, 8, 6, 10, 7",
+    "c": [
+     "8",
+     "7",
+     "6"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Range of 4, 8, 6, 10, 7",
+    "c": [
+     "10",
+     "4",
+     "6"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w8s2",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "7.SP.C.5",
+   "7.SP.C.7",
+   "7.SP.C.8"
+  ],
+  "title": "Probability",
+  "blurb": "How likely?",
+  "intro": "There's a 30% chance of rain. What does that mean for the Saturday crab boil?",
+  "points": [
+   "Probability is between 0 and 1",
+   "P(event) = favorable outcomes ÷ total outcomes",
+   "Compound events: list or multiply",
+   "Experiments get closer to theory with more trials"
+  ],
+  "examples": [
+   "P(even on a die) = 3/6 = 1/2",
+   "3 red and 5 blue: P(red) = 3/8",
+   "Two coins: P(both heads) = 1/4"
+  ],
+  "practice": "Coin, die and spinner experiments compared to theory.",
+  "wrap": "Favorable over total.",
+  "homework": "Six probability problems and one experiment.",
+  "glossary": {
+   "probability": "how likely an event is",
+   "outcome": "a possible result",
+   "compound event": "two or more events together"
+  },
+  "whys": [
+   "Weather, games and risk use probability.",
+   "Statistics depends on it."
+  ],
+  "misconception": "If you got 5/6, that's the chance of not rolling a 5.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "There's a 30% chance of rain. What does that mean for the Saturday crab boil?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Probability",
+     "lines": [
+      "Probability is between 0 and 1",
+      "P(event) = favorable outcomes ÷ total outcomes",
+      "Compound events: list or multiply",
+      "Experiments get closer to theory with more trials"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. P(even on a die) = 3/6 = 1/2",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. P(rolling a 5 on a die)",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 1/6.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 5/6, that's the chance of not rolling a 5.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Favorable over total.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "P(even on a die)",
+    "c": [
+     "1/2",
+     "1/3",
+     "1/6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "3 red, 5 blue. P(red)?",
+    "c": [
+     "3/8",
+     "3/5",
+     "5/8"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Two coins, P(both heads)",
+    "c": [
+     "1/3",
+     "1/4",
+     "1/2"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m4-w8s3",
+  "subject": "math",
+  "grades": "6-8",
+  "band": 2,
+  "module": "M4",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "8.SP.A.1",
+   "8.SP.A.2"
+  ],
+  "title": "Scatter plots and handing back",
+  "blurb": "Patterns in two variables.",
+  "intro": "Do warmer days sell more snowballs at the beach stand?",
+  "points": [
+   "A scatter plot shows two variables as points",
+   "Association can be positive, negative or none",
+   "Outliers sit far from the pattern",
+   "A line of best fit shows the trend and helps predict"
+  ],
+  "examples": [
+   "Temperature up, snowball sales up: positive association",
+   "One rainy hot day with low sales: an outlier",
+   "Trend line used to predict sales at 95°F"
+  ],
+  "practice": "Plot class data, draw a line of best fit, and predict.",
+  "wrap": "Look for the trend, then predict.",
+  "homework": "Make a scatter plot from a data set you choose.",
+  "glossary": {
+   "scatter plot": "a graph of paired data",
+   "association": "a relationship between variables",
+   "outlier": "a point far from the rest"
+  },
+  "whys": [
+   "Data and functions meet here.",
+   "This hands you back ready for grade 8 or Algebra I."
+  ],
+  "misconception": "If you said negative, both go up together, so it's positive.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Do warmer days sell more snowballs at the beach stand?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Scatter plots and handing back",
+     "lines": [
+      "A scatter plot shows two variables as points",
+      "Association can be positive, negative or none",
+      "Outliers sit far from the pattern",
+      "A line of best fit shows the trend and helps predict"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Temperature up, snowball sales up: positive association",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. As study time rises, test scores rise. What association?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Positive.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said negative, both go up together, so it's positive.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Look for the trend, then predict.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Both variables rise together",
+    "c": [
+     "positive association",
+     "negative association",
+     "no association"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A point far from the pattern",
+    "c": [
+     "median",
+     "outlier",
+     "intercept"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A line showing the trend",
+    "c": [
+     "axis",
+     "line of best fit",
+     "number line"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

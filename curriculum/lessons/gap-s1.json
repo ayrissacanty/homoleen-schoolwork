@@ -1,0 +1,2799 @@
+[
+ {
+  "id": "gap-s1-w1s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 1",
+   "NGSS SEP 3"
+  ],
+  "title": "Observations",
+  "blurb": "Use your senses, report what's there.",
+  "intro": "Look at this mystery object. Tell me only what you can see, feel, hear or smell.",
+  "points": [
+   "Observations use the senses",
+   "Qualitative: describe qualities (colour, texture)",
+   "Quantitative: use numbers (5 cm, 30 grams)",
+   "Observations don't include guesses"
+  ],
+  "examples": [
+   "Qualitative: the rock is grey and rough.",
+   "Quantitative: the rock has a mass of 120 g.",
+   "Not an observation: the rock is from a volcano."
+  ],
+  "practice": "Observation stations: record five observations at each of four objects.",
+  "wrap": "Describe what's there, not what you think.",
+  "homework": "Observe a plant or pet for five minutes and record ten observations.",
+  "glossary": {
+   "observation": "information gathered with the senses",
+   "qualitative": "described with words",
+   "quantitative": "described with numbers"
+  },
+  "whys": [
+   "All science starts with careful observing.",
+   "Good observations lead to good questions."
+  ],
+  "misconception": "If you said only qualitative, '8 cm' is a number, so it's quantitative too.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at this mystery object. Tell me only what you can see, feel, hear or smell.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Observations",
+     "lines": [
+      "Observations use the senses",
+      "Qualitative: describe qualities (colour, texture)",
+      "Quantitative: use numbers (5 cm, 30 grams)",
+      "Observations don't include guesses"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Qualitative: the rock is grey and rough.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is 'The apple is red and 8 cm wide' qualitative, quantitative or both?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Both.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said only qualitative, '8 cm' is a number, so it's quantitative too.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Describe what's there, not what you think.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is quantitative?",
+    "c": [
+     "The water is 22 degrees C.",
+     "The water is clear.",
+     "The water is nice."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is NOT an observation?",
+    "c": [
+     "The bird is blue.",
+     "The bird chirped 3 times.",
+     "The bird is hungry."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Observations use",
+    "c": [
+     "opinions",
+     "the senses",
+     "guesses"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w1s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 6"
+  ],
+  "title": "Inferences",
+  "blurb": "Explain what you observe.",
+  "intro": "The ground is wet and there are puddles. What might have happened?",
+  "points": [
+   "An inference explains observations",
+   "It uses observations plus what you know",
+   "More than one inference may fit",
+   "Inferences can be tested"
+  ],
+  "examples": [
+   "Observation: wet ground. Inference: it rained.",
+   "Another inference: a sprinkler was on.",
+   "Test: check the weather report."
+  ],
+  "practice": "Footprint puzzle: list observations, then propose inferences.",
+  "wrap": "Observe first, then explain.",
+  "homework": "Make one observation and two possible inferences about something at home.",
+  "glossary": {
+   "inference": "an explanation based on observations",
+   "evidence": "observations that support an idea",
+   "test": "a way to check an idea"
+  },
+  "whys": [
+   "Science moves from what we see to why.",
+   "Knowing several inferences can fit keeps us open-minded."
+  ],
+  "misconception": "If you said 'the jar is empty', that's the observation; explain it.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "The ground is wet and there are puddles. What might have happened?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Inferences",
+     "lines": [
+      "An inference explains observations",
+      "It uses observations plus what you know",
+      "More than one inference may fit",
+      "Inferences can be tested"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Observation: wet ground. Inference: it rained.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Observation: the cookie jar is empty and there are crumbs on the dog's nose. Inference?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The dog ate the cookies.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'the jar is empty', that's the observation; explain it.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Observe first, then explain.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "An inference is",
+    "c": [
+     "an explanation of observations",
+     "a direct observation",
+     "a unit"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Can more than one inference fit?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'The candle got shorter' is",
+    "c": [
+     "an observation",
+     "an inference"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w1s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 1"
+  ],
+  "title": "Asking scientific questions",
+  "blurb": "Wonder, then sharpen.",
+  "intro": "Why do some things float? Let's turn that wonder into questions we can investigate.",
+  "points": [
+   "Start with 'I notice... I wonder...'",
+   "Scientific questions can be answered with evidence",
+   "Not science: questions of opinion or value",
+   "Sort questions: research, observe or test"
+  ],
+  "examples": [
+   "I notice ice floats. I wonder if all ice floats in all liquids.",
+   "Not science: Which drink tastes best?",
+   "Testable: Does salt change how fast ice melts?"
+  ],
+  "practice": "Generate twenty questions about a phenomenon and sort them.",
+  "wrap": "Turn wonder into evidence-based questions.",
+  "homework": "Write five 'I wonder' questions about your kitchen.",
+  "glossary": {
+   "scientific question": "a question answerable with evidence",
+   "phenomenon": "an event we can observe",
+   "investigate": "study carefully"
+  },
+  "whys": [
+   "Questions drive investigations.",
+   "Sorting saves time on dead ends."
+  ],
+  "misconception": "If you said yes, ask what evidence could answer it; it depends on taste.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why do some things float? Let's turn that wonder into questions we can investigate.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Asking scientific questions",
+     "lines": [
+      "Start with 'I notice... I wonder...'",
+      "Scientific questions can be answered with evidence",
+      "Not science: questions of opinion or value",
+      "Sort questions: research, observe or test"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. I notice ice floats. I wonder if all ice floats in all liquids.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Is 'Which pet is the cutest?' a scientific question?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: No, it's an opinion.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said yes, ask what evidence could answer it; it depends on taste.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Turn wonder into evidence-based questions.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is scientific?",
+    "c": [
+     "Is blue the best colour?",
+     "Should I eat pizza?",
+     "How does temperature affect dissolving speed?"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'I notice... I wonder...' helps",
+    "c": [
+     "graph data",
+     "generate questions",
+     "make conclusions"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Scientific questions are answered with",
+    "c": [
+     "votes",
+     "evidence",
+     "opinions"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w2s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 1",
+   "NGSS SEP 3"
+  ],
+  "title": "Testable questions",
+  "blurb": "Change one thing, measure one thing.",
+  "intro": "'Does the height of a ramp affect how far a car rolls?' Why is that testable?",
+  "points": [
+   "A testable question names what you change",
+   "And what you measure",
+   "Pattern: How does ___ affect ___?",
+   "It must be safe and doable"
+  ],
+  "examples": [
+   "How does ramp height affect roll distance?",
+   "How does water temperature affect sugar dissolving time?",
+   "Not testable here: How did the universe begin?"
+  ],
+  "practice": "Rewrite ten wonder questions as testable questions.",
+  "wrap": "How does what you change affect what you measure?",
+  "homework": "Write three testable questions you could do at home.",
+  "glossary": {
+   "testable question": "a question answered by an experiment",
+   "measure": "find an amount with a tool",
+   "affect": "change or influence"
+  },
+  "whys": [
+   "Testable questions lead to experiments.",
+   "They make results clear."
+  ],
+  "misconception": "If you kept 'like', name what you can measure, like height.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "'Does the height of a ramp affect how far a car rolls?' Why is that testable?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Testable questions",
+     "lines": [
+      "A testable question names what you change",
+      "And what you measure",
+      "Pattern: How does ___ affect ___?",
+      "It must be safe and doable"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. How does ramp height affect roll distance?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Make testable: 'Do plants like music?'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'How does playing music affect bean plant height over two weeks?'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you kept 'like', name what you can measure, like height.",
+    "mood": "thinking"
+   },
+   {
+    "say": "How does what you change affect what you measure?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A testable question names",
+    "c": [
+     "only your opinion",
+     "the answer",
+     "what you change and measure"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is testable?",
+    "c": [
+     "Who invented planes?",
+     "How does paper type affect plane flight distance?",
+     "Why are planes cool?"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'How does ___ affect ___?' first blank is",
+    "c": [
+     "the title",
+     "what you change",
+     "what you measure"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w2s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 3"
+  ],
+  "title": "Writing a hypothesis",
+  "blurb": "If, then, because.",
+  "intro": "Before we test, what do you predict, and why?",
+  "points": [
+   "A hypothesis is a testable prediction",
+   "Format: If ___, then ___, because ___",
+   "The 'because' gives scientific reasoning",
+   "It can be supported or not supported"
+  ],
+  "examples": [
+   "If the ramp is higher, then the car will roll farther, because it gains more speed.",
+   "If water is warmer, then sugar dissolves faster, because particles move faster.",
+   "Not a hypothesis: 'The car is cool.'"
+  ],
+  "practice": "Write hypotheses for five testable questions.",
+  "wrap": "If, then, because.",
+  "homework": "Write a hypothesis for one of your home questions.",
+  "glossary": {
+   "hypothesis": "a testable prediction with a reason",
+   "prediction": "what you expect to happen",
+   "supported": "agreed with by the data"
+  },
+  "whys": [
+   "Hypotheses focus the test.",
+   "Even a wrong hypothesis teaches something."
+  ],
+  "misconception": "If you skipped 'because', add a reason based on what you know.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Before we test, what do you predict, and why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Writing a hypothesis",
+     "lines": [
+      "A hypothesis is a testable prediction",
+      "Format: If ___, then ___, because ___",
+      "The 'because' gives scientific reasoning",
+      "It can be supported or not supported"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. If the ramp is higher, then the car will roll farther, because it gains more speed.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write a hypothesis: How does light affect plant growth?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: If plants get more light, then they will grow taller, because they use light to make food.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you skipped 'because', add a reason based on what you know.",
+    "mood": "thinking"
+   },
+   {
+    "say": "If, then, because.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A hypothesis must be",
+    "c": [
+     "testable",
+     "proven already",
+     "an opinion"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The 'because' part gives",
+    "c": [
+     "the title",
+     "a reason",
+     "the results"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If data disagree with a hypothesis, it is",
+    "c": [
+     "a failure of science",
+     "deleted",
+     "not supported"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w2s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 3",
+   "NGSS SEP 8"
+  ],
+  "title": "Safety and materials",
+  "blurb": "Plan to be safe.",
+  "intro": "Before any investigation: goggles, gloves, or none? Let's decide.",
+  "points": [
+   "Read the steps before starting",
+   "Wear goggles with liquids, heat or flying parts",
+   "Never taste or smell chemicals directly",
+   "Clean up and wash hands"
+  ],
+  "examples": [
+   "Vinegar and baking soda: goggles.",
+   "Hot water: adult help, mitts.",
+   "Glass: report breaks, don't touch."
+  ],
+  "practice": "Safety scenario cards: decide what's needed and why.",
+  "wrap": "Safety first, every time.",
+  "homework": "Make a safety checklist for a home experiment.",
+  "glossary": {
+   "goggles": "eye protection",
+   "procedure": "the steps of an investigation",
+   "materials": "the items needed"
+  },
+  "whys": [
+   "Safe habits prevent injuries.",
+   "Labs require them in every grade."
+  ],
+  "misconception": "If you'd wipe it with your hand, it might be harmful; tell an adult first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Before any investigation: goggles, gloves, or none? Let's decide.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Safety and materials",
+     "lines": [
+      "Read the steps before starting",
+      "Wear goggles with liquids, heat or flying parts",
+      "Never taste or smell chemicals directly",
+      "Clean up and wash hands"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Vinegar and baking soda: goggles.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. You spill a liquid on the table. What should you do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Tell the adult and follow cleanup directions.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd wipe it with your hand, it might be harmful; tell an adult first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Safety first, every time.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Wear goggles when",
+    "c": [
+     "drawing",
+     "working with liquids or heat",
+     "reading a book"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Should you taste lab materials?",
+    "c": [
+     "No",
+     "Yes"
+    ],
+    "a": 0
+   },
+   {
+    "q": "After the lab you should",
+    "c": [
+     "wash your hands",
+     "leave everything out",
+     "skip cleanup"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w3s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 3",
+   "MS-ETS1-3"
+  ],
+  "title": "Independent and dependent variables",
+  "blurb": "What you change and what you measure.",
+  "intro": "In our ramp test, what are we changing? What are we measuring?",
+  "points": [
+   "Independent variable: what you change on purpose",
+   "Dependent variable: what you measure",
+   "The dependent depends on the independent",
+   "Only one independent variable at a time"
+  ],
+  "examples": [
+   "Ramp: independent = height; dependent = distance.",
+   "Plants: independent = light hours; dependent = height.",
+   "Dissolving: independent = temperature; dependent = time."
+  ],
+  "practice": "Identify variables in eight experiment descriptions.",
+  "wrap": "Change one, measure one.",
+  "homework": "Name the variables in one of your home questions.",
+  "glossary": {
+   "independent variable": "the variable you change",
+   "dependent variable": "the variable you measure",
+   "variable": "a factor that can change"
+  },
+  "whys": [
+   "Clear variables make clear results.",
+   "Every lab report asks for them."
+  ],
+  "misconception": "If you said water soaked up, that's what you measure: the dependent variable.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "In our ramp test, what are we changing? What are we measuring?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Independent and dependent variables",
+     "lines": [
+      "Independent variable: what you change on purpose",
+      "Dependent variable: what you measure",
+      "The dependent depends on the independent",
+      "Only one independent variable at a time"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ramp: independent = height; dependent = distance.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Testing if paper towel brand affects how much water it soaks up. Independent variable?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Paper towel brand.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said water soaked up, that's what you measure: the dependent variable.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Change one, measure one.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What you measure is the",
+    "c": [
+     "control",
+     "dependent variable",
+     "independent variable"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many independent variables per test?",
+    "c": [
+     "three",
+     "as many as you like",
+     "one"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Testing sleep hours and test scores, sleep hours is",
+    "c": [
+     "independent",
+     "dependent"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w3s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 3"
+  ],
+  "title": "Controlled variables and fair tests",
+  "blurb": "Keep everything else the same.",
+  "intro": "If one car is heavier, is the ramp test fair?",
+  "points": [
+   "Controlled variables stay the same in every trial",
+   "A fair test changes only the independent variable",
+   "List what must stay the same",
+   "Unfair tests can't show cause"
+  ],
+  "examples": [
+   "Ramp: same car, same surface, same release.",
+   "Plants: same soil, water, pot, seed type.",
+   "Unfair: different cars and different heights."
+  ],
+  "practice": "Find what's unfair in five experiment stories and fix them.",
+  "wrap": "Only one thing changes.",
+  "homework": "List the controlled variables for your home question.",
+  "glossary": {
+   "controlled variable": "a factor kept the same",
+   "fair test": "a test that changes only one variable",
+   "constant": "something that doesn't change"
+  },
+  "whys": [
+   "Fair tests let you say what caused the result.",
+   "Unfair tests mislead."
+  ],
+  "misconception": "If you named the ball type, that's what you're changing.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If one car is heavier, is the ramp test fair?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Controlled variables and fair tests",
+     "lines": [
+      "Controlled variables stay the same in every trial",
+      "A fair test changes only the independent variable",
+      "List what must stay the same",
+      "Unfair tests can't show cause"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Ramp: same car, same surface, same release.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Testing which ball bounces highest. Name two controlled variables.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Drop height and floor surface.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you named the ball type, that's what you're changing.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Only one thing changes.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Controlled variables are",
+    "c": [
+     "measured",
+     "changed",
+     "kept the same"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A test changing two things at once is",
+    "c": [
+     "fair",
+     "better",
+     "unfair"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Testing fertilizer, plants should get the same",
+    "c": [
+     "fertilizer amount",
+     "nothing",
+     "water"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w3s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 3",
+   "MS-ETS1-4"
+  ],
+  "title": "Control groups and writing a procedure",
+  "blurb": "Compare to normal; write steps anyone can follow.",
+  "intro": "How do we know fertilizer helped if we don't have plants without it?",
+  "points": [
+   "A control group gets no change, for comparison",
+   "Procedures are numbered steps",
+   "Include amounts and times",
+   "Someone else should be able to repeat it"
+  ],
+  "examples": [
+   "Control: plants with no fertilizer.",
+   "Step 3: Add 50 mL of water at 9 a.m. daily.",
+   "Vague: 'Water it some.'"
+  ],
+  "practice": "Write a procedure for the ramp test and swap to test clarity.",
+  "wrap": "Clear steps, with a control to compare.",
+  "homework": "Write a full procedure for a home investigation.",
+  "glossary": {
+   "control group": "the group with no change",
+   "procedure": "numbered steps",
+   "replicate": "repeat an investigation"
+  },
+  "whys": [
+   "Controls show what 'normal' looks like.",
+   "Clear procedures make science repeatable."
+  ],
+  "misconception": "If you said plants with loud music, that's a test group; the control has no change.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How do we know fertilizer helped if we don't have plants without it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Control groups and writing a procedure",
+     "lines": [
+      "A control group gets no change, for comparison",
+      "Procedures are numbered steps",
+      "Include amounts and times",
+      "Someone else should be able to repeat it"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Control: plants with no fertilizer.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Testing whether music helps plants grow. What's the control group?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Plants grown without music.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said plants with loud music, that's a test group; the control has no change.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Clear steps, with a control to compare.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A control group",
+    "c": [
+     "is skipped",
+     "gets no change",
+     "gets the most change"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which step is clearer?",
+    "c": [
+     "Add 20 mL of water.",
+     "Add some water.",
+     "Water it."
+    ],
+    "a": 0
+   },
+   {
+    "q": "A good procedure lets others",
+    "c": [
+     "skip steps",
+     "repeat it",
+     "guess it"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w4s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 3",
+   "5.MD.1"
+  ],
+  "title": "Measuring with tools and units",
+  "blurb": "The right tool, the right unit.",
+  "intro": "How would you measure the length of a pencil, the mass of an apple and the temperature of water?",
+  "points": [
+   "Length: ruler or meter stick (cm, m)",
+   "Mass: balance (g, kg)",
+   "Volume: graduated cylinder (mL, L)",
+   "Temperature: thermometer (degrees C)"
+  ],
+  "examples": [
+   "Pencil: 17.5 cm.",
+   "Apple: 150 g.",
+   "Water: 250 mL at 20 degrees C."
+  ],
+  "practice": "Measurement stations with each tool; record with units.",
+  "wrap": "Always write the unit.",
+  "homework": "Measure three things at home with a ruler or measuring cup.",
+  "glossary": {
+   "metric system": "the measurement system scientists use",
+   "mass": "the amount of matter",
+   "volume": "the space something takes up"
+  },
+  "whys": [
+   "Scientists worldwide use metric units.",
+   "A number without a unit is meaningless."
+  ],
+  "misconception": "If you said a balance, that measures mass.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How would you measure the length of a pencil, the mass of an apple and the temperature of water?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Measuring with tools and units",
+     "lines": [
+      "Length: ruler or meter stick (cm, m)",
+      "Mass: balance (g, kg)",
+      "Volume: graduated cylinder (mL, L)",
+      "Temperature: thermometer (degrees C)"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Pencil: 17.5 cm.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which tool measures the volume of water?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A graduated cylinder.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a balance, that measures mass.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Always write the unit.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mass is measured in",
+    "c": [
+     "milliliters",
+     "meters",
+     "grams"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A thermometer measures",
+    "c": [
+     "mass",
+     "temperature",
+     "length"
+    ],
+    "a": 1
+   },
+   {
+    "q": "1 meter = ",
+    "c": [
+     "10 centimeters",
+     "1,000 centimeters",
+     "100 centimeters"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w4s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 3",
+   "NGSS SEP 5"
+  ],
+  "title": "Reading scales precisely",
+  "blurb": "Read at eye level, to the smallest mark.",
+  "intro": "Two people read the same cylinder and got 42 and 45 mL. Why?",
+  "points": [
+   "Read at eye level",
+   "For liquids, read the bottom of the curve (meniscus)",
+   "Know what each small mark is worth",
+   "Record to the smallest marked unit"
+  ],
+  "examples": [
+   "Meniscus read at 42 mL.",
+   "A ruler with mm marks: 12.3 cm.",
+   "Thermometer marks every 2 degrees."
+  ],
+  "practice": "Read ten pictured scales and record values.",
+  "wrap": "Eye level, smallest mark.",
+  "homework": "Read a measuring cup at eye level and at an angle; compare.",
+  "glossary": {
+   "meniscus": "the curve at a liquid's surface",
+   "scale": "marks on a tool",
+   "precision": "how exact a measurement is"
+  },
+  "whys": [
+   "Small reading errors add up.",
+   "Precise data is trustworthy."
+  ],
+  "misconception": "If you said 40, look halfway between the marks.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two people read the same cylinder and got 42 and 45 mL. Why?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading scales precisely",
+     "lines": [
+      "Read at eye level",
+      "For liquids, read the bottom of the curve (meniscus)",
+      "Know what each small mark is worth",
+      "Record to the smallest marked unit"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Meniscus read at 42 mL.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Marks on a cylinder are every 2 mL. The liquid is halfway between 40 and 42. Reading?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 41 mL.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 40, look halfway between the marks.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Eye level, smallest mark.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Read a graduated cylinder at the",
+    "c": [
+     "very top of the cylinder",
+     "bottom of the meniscus",
+     "top of the curve"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Read scales at",
+    "c": [
+     "eye level",
+     "an angle",
+     "from above"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Precision means",
+    "c": [
+     "how fast",
+     "how big",
+     "how exact"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w4s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 5",
+   "6.SP.3"
+  ],
+  "title": "Repeated trials and averages",
+  "blurb": "One try isn't enough.",
+  "intro": "My car went 120 cm, then 95 cm, then 118 cm. Which is right?",
+  "points": [
+   "Do at least three trials",
+   "Repeated trials reduce the effect of errors",
+   "Find the mean: add, then divide by the number of trials",
+   "Note any outliers"
+  ],
+  "examples": [
+   "120 + 118 + 122 = 360; 360 / 3 = 120 cm.",
+   "Outlier: 95 when others are near 120.",
+   "Recheck or explain outliers."
+  ],
+  "practice": "Run three ramp trials and calculate the mean.",
+  "wrap": "Repeat, then average.",
+  "homework": "Time three tries of a task and find the mean.",
+  "glossary": {
+   "trial": "one run of a test",
+   "mean": "the average",
+   "outlier": "a value far from the others"
+  },
+  "whys": [
+   "Repeating makes results reliable.",
+   "Means smooth out small errors."
+  ],
+  "misconception": "If you said 30, divide the total by the number of trials.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "My car went 120 cm, then 95 cm, then 118 cm. Which is right?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Repeated trials and averages",
+     "lines": [
+      "Do at least three trials",
+      "Repeated trials reduce the effect of errors",
+      "Find the mean: add, then divide by the number of trials",
+      "Note any outliers"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 120 + 118 + 122 = 360; 360 / 3 = 120 cm.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Trials: 8, 10, 12 seconds. Mean?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 10 seconds.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 30, divide the total by the number of trials.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Repeat, then average.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why repeat trials?",
+    "c": [
+     "to make results reliable",
+     "to change variables",
+     "to finish faster"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Mean of 4, 6, 8",
+    "c": [
+     "18",
+     "8",
+     "6"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Trials 20, 21, 19, 45. The outlier is",
+    "c": [
+     "19",
+     "45",
+     "20"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w5s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 4"
+  ],
+  "title": "Building a data table",
+  "blurb": "Organize before you collect.",
+  "intro": "Where should we write our ramp results so they're easy to read?",
+  "points": [
+   "Title the table",
+   "Independent variable in the first column",
+   "Dependent variable with units in the next columns",
+   "Add columns for each trial and the mean"
+  ],
+  "examples": [
+   "Columns: Ramp height (cm) | Trial 1 (cm) | Trial 2 | Trial 3 | Mean.",
+   "Rows: 10, 20, 30 cm.",
+   "Units in headers, not in every cell."
+  ],
+  "practice": "Design tables for three experiments before collecting data.",
+  "wrap": "Independent left, dependent right, units in headers.",
+  "homework": "Make a data table for your home investigation.",
+  "glossary": {
+   "data table": "an organized grid for data",
+   "column": "a vertical list",
+   "header": "the label at the top of a column"
+  },
+  "whys": [
+   "Tables prevent lost or confused data.",
+   "They make graphing easy."
+  ],
+  "misconception": "If you put it last, the variable you change goes first.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Where should we write our ramp results so they're easy to read?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Building a data table",
+     "lines": [
+      "Title the table",
+      "Independent variable in the first column",
+      "Dependent variable with units in the next columns",
+      "Add columns for each trial and the mean"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Columns: Ramp height (cm) | Trial 1 (cm) | Trial 2 | Trial 3 | Mean.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Where does 'Temperature (degrees C)' go in a dissolving test table?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: The first column (independent variable).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you put it last, the variable you change goes first.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Independent left, dependent right, units in headers.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Units should go in",
+    "c": [
+     "the column headers",
+     "nowhere",
+     "the title only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The first column usually holds",
+    "c": [
+     "the mean",
+     "notes",
+     "the independent variable"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Tables should have",
+    "c": [
+     "a title",
+     "no labels",
+     "only numbers"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w5s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 3",
+   "NGSS SEP 4"
+  ],
+  "title": "Collecting data carefully",
+  "blurb": "Record right away, record everything.",
+  "intro": "Why not just remember the numbers and write them later?",
+  "points": [
+   "Record data immediately",
+   "Write what you see, even surprises",
+   "Note anything that went wrong",
+   "Never erase: cross out with one line"
+  ],
+  "examples": [
+   "Trial 2: car hit the wall, crossed out and redone.",
+   "Note: room was warmer on day 2.",
+   "Raw data stays in your notebook."
+  ],
+  "practice": "Collect ramp data with a partner using roles: tester, timer, recorder.",
+  "wrap": "Record now, record honestly.",
+  "homework": "Collect data for your home investigation.",
+  "glossary": {
+   "raw data": "data as first recorded",
+   "notebook": "a record of an investigation",
+   "honest": "truthful, not changed"
+  },
+  "whys": [
+   "Honest data is the core of science.",
+   "Notes explain odd results later."
+  ],
+  "misconception": "If you'd erase it, scientists keep a record of every change.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why not just remember the numbers and write them later?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Collecting data carefully",
+     "lines": [
+      "Record data immediately",
+      "Write what you see, even surprises",
+      "Note anything that went wrong",
+      "Never erase: cross out with one line"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Trial 2: car hit the wall, crossed out and redone.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. You make a mistake writing a number. What do you do?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Cross it out with one line and write the correct value.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you'd erase it, scientists keep a record of every change.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Record now, record honestly.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Record data",
+    "c": [
+     "only if it's good",
+     "right away",
+     "at the end of the week"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Surprising results should be",
+    "c": [
+     "thrown out",
+     "hidden",
+     "recorded"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Fix a mistake by",
+    "c": [
+     "crossing out with one line",
+     "erasing completely",
+     "using a new page"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w5s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 4",
+   "NGSS SEP 8"
+  ],
+  "title": "Lab notebooks",
+  "blurb": "Your science diary.",
+  "intro": "A scientist in 50 years should understand your notebook. What must be in it?",
+  "points": [
+   "Date every entry",
+   "Question, hypothesis, procedure",
+   "Data tables and observations",
+   "Sketches with labels"
+  ],
+  "examples": [
+   "Entry: Dec 3, ramp test, trial data, labelled diagram.",
+   "Sketch with arrows and labels.",
+   "Reflection: what I'd change next time."
+  ],
+  "practice": "Set up a notebook entry for the class investigation.",
+  "wrap": "If it's not written, it didn't happen.",
+  "homework": "Write a full notebook entry for your home investigation.",
+  "glossary": {
+   "lab notebook": "a record of investigations",
+   "sketch": "a simple labelled drawing",
+   "reflection": "thinking about what happened"
+  },
+  "whys": [
+   "Notebooks let others check your work.",
+   "They help you write reports later."
+  ],
+  "misconception": "If you drew it beautifully but without labels, others won't know what the parts are.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A scientist in 50 years should understand your notebook. What must be in it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Lab notebooks",
+     "lines": [
+      "Date every entry",
+      "Question, hypothesis, procedure",
+      "Data tables and observations",
+      "Sketches with labels"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Entry: Dec 3, ramp test, trial data, labelled diagram.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What should a sketch always include?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Labels.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you drew it beautifully but without labels, others won't know what the parts are.",
+    "mood": "thinking"
+   },
+   {
+    "say": "If it's not written, it didn't happen.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Every notebook entry needs",
+    "c": [
+     "a date",
+     "a cover",
+     "colours"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sketches should be",
+    "c": [
+     "skipped",
+     "labelled",
+     "artistic only"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A reflection says",
+    "c": [
+     "what you'd change",
+     "the materials list",
+     "the date"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w6s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 4",
+   "3.MD.3"
+  ],
+  "title": "Bar graphs",
+  "blurb": "Compare categories.",
+  "intro": "Which paper towel brand soaked up the most water? Let's see it at a glance.",
+  "points": [
+   "Use bar graphs for categories",
+   "Categories on the x-axis; measurement on the y-axis",
+   "Label axes with units; title the graph",
+   "Even intervals on the scale"
+  ],
+  "examples": [
+   "Brands A, B, C on the x-axis; mL absorbed on the y-axis.",
+   "Scale by 10s: 0, 10, 20, 30.",
+   "Title: Water Absorbed by Paper Towel Brand."
+  ],
+  "practice": "Graph a provided data set as a bar graph.",
+  "wrap": "Categories across, amounts up.",
+  "homework": "Make a bar graph of your family's favourite fruits.",
+  "glossary": {
+   "bar graph": "a graph comparing categories with bars",
+   "axis": "a reference line on a graph",
+   "interval": "the step between scale numbers"
+  },
+  "whys": [
+   "Graphs show patterns faster than tables.",
+   "Choosing the right graph matters."
+  ],
+  "misconception": "If you put brands, they're categories and go on the x-axis.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Which paper towel brand soaked up the most water? Let's see it at a glance.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Bar graphs",
+     "lines": [
+      "Use bar graphs for categories",
+      "Categories on the x-axis; measurement on the y-axis",
+      "Label axes with units; title the graph",
+      "Even intervals on the scale"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Brands A, B, C on the x-axis; mL absorbed on the y-axis.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What goes on the y-axis in a bar graph of brand vs mL absorbed?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: mL absorbed.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you put brands, they're categories and go on the x-axis.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Categories across, amounts up.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Bar graphs are best for",
+    "c": [
+     "change over time",
+     "parts of a whole",
+     "comparing categories"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Scale intervals should be",
+    "c": [
+     "even",
+     "random",
+     "skipped"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A graph needs",
+    "c": [
+     "only bars",
+     "colours only",
+     "a title and axis labels"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w6s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 4",
+   "5.G.2"
+  ],
+  "title": "Line graphs",
+  "blurb": "Show change.",
+  "intro": "How did the plant's height change each day?",
+  "points": [
+   "Use line graphs for continuous change, often over time",
+   "Independent variable on the x-axis",
+   "Dependent variable on the y-axis",
+   "Plot points, then connect them"
+  ],
+  "examples": [
+   "Day (x) vs height in cm (y).",
+   "Temperature (x) vs dissolving time (y).",
+   "A rising line shows increase."
+  ],
+  "practice": "Graph plant-growth data as a line graph and describe the shape.",
+  "wrap": "x is what you change, y is what you measure.",
+  "homework": "Track and graph a daily temperature for a week.",
+  "glossary": {
+   "line graph": "a graph showing change with connected points",
+   "x-axis": "the horizontal axis",
+   "y-axis": "the vertical axis"
+  },
+  "whys": [
+   "Line graphs reveal trends.",
+   "Math and science graphs use the same rules."
+  ],
+  "misconception": "If you said distance, that's what you measure: the y-axis.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How did the plant's height change each day?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Line graphs",
+     "lines": [
+      "Use line graphs for continuous change, often over time",
+      "Independent variable on the x-axis",
+      "Dependent variable on the y-axis",
+      "Plot points, then connect them"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Day (x) vs height in cm (y).",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Graphing ramp height vs distance, which goes on the x-axis?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Ramp height.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said distance, that's what you measure: the y-axis.",
+    "mood": "thinking"
+   },
+   {
+    "say": "x is what you change, y is what you measure.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Line graphs are best for",
+    "c": [
+     "categories",
+     "parts of a whole",
+     "change over time"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The x-axis holds the",
+    "c": [
+     "dependent variable",
+     "title",
+     "independent variable"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A line going down shows",
+    "c": [
+     "a decrease",
+     "an increase",
+     "no change"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w6s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 4",
+   "6.SP.5"
+  ],
+  "title": "Reading graphs",
+  "blurb": "What's the story?",
+  "intro": "This graph has a lot to say. Let's read it like a sentence.",
+  "points": [
+   "Read the title and axes first",
+   "Find the trend: up, down, flat, or up then flat",
+   "Find highest and lowest points",
+   "Look for outliers"
+  ],
+  "examples": [
+   "As temperature rises, dissolving time falls.",
+   "Growth rises quickly then levels off.",
+   "One point far off the line: outlier."
+  ],
+  "practice": "Write a two-sentence description for five graphs.",
+  "wrap": "Title, axes, trend, details.",
+  "homework": "Find a graph in a newspaper or site and describe it.",
+  "glossary": {
+   "trend": "the general direction of data",
+   "level off": "stop increasing",
+   "interpret": "explain meaning"
+  },
+  "whys": [
+   "Graphs are everywhere: news, health, sports.",
+   "Reading them is a life skill."
+  ],
+  "misconception": "If you said heart rate goes down, check the direction: up to the right means both increase.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "This graph has a lot to say. Let's read it like a sentence.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading graphs",
+     "lines": [
+      "Read the title and axes first",
+      "Find the trend: up, down, flat, or up then flat",
+      "Find highest and lowest points",
+      "Look for outliers"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. As temperature rises, dissolving time falls.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A graph of exercise minutes vs heart rate slopes upward. What's the trend?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: More exercise, higher heart rate.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said heart rate goes down, check the direction: up to the right means both increase.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Title, axes, trend, details.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "First thing to read on a graph",
+    "c": [
+     "the last point",
+     "colours",
+     "title and axes"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A flat line shows",
+    "c": [
+     "no change",
+     "increase",
+     "decrease"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A point far from the rest is",
+    "c": [
+     "the title",
+     "an outlier",
+     "the trend"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w7s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 4",
+   "6.SP.2"
+  ],
+  "title": "Finding patterns in data",
+  "blurb": "What changed together?",
+  "intro": "Look at our table. What happens to distance as height goes up?",
+  "points": [
+   "Compare the independent and dependent variables",
+   "Describe the pattern: as ___ increases, ___ increases or decreases",
+   "Check whether it's consistent",
+   "Patterns don't always prove cause"
+  ],
+  "examples": [
+   "As ramp height increases, distance increases.",
+   "As temperature increases, dissolving time decreases.",
+   "Ice cream sales and sunburns rise together: both caused by sunny days."
+  ],
+  "practice": "Describe patterns in six data tables.",
+  "wrap": "As one changes, how does the other change?",
+  "homework": "Find a pattern in data you collected.",
+  "glossary": {
+   "pattern": "a regular relationship",
+   "correlation": "variables changing together",
+   "cause": "something that makes another thing happen"
+  },
+  "whys": [
+   "Patterns lead to conclusions.",
+   "Knowing correlation isn't cause avoids mistakes."
+  ],
+  "misconception": "If you said no pattern, compare each pair: distance doubles and triples with height.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at our table. What happens to distance as height goes up?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Finding patterns in data",
+     "lines": [
+      "Compare the independent and dependent variables",
+      "Describe the pattern: as ___ increases, ___ increases or decreases",
+      "Check whether it's consistent",
+      "Patterns don't always prove cause"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. As ramp height increases, distance increases.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Heights 10, 20, 30 cm; distances 50, 100, 150 cm. Pattern?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: As height increases, distance increases.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no pattern, compare each pair: distance doubles and triples with height.",
+    "mood": "thinking"
+   },
+   {
+    "say": "As one changes, how does the other change?",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'As X increases, Y decreases' describes",
+    "c": [
+     "a pattern",
+     "a hypothesis",
+     "a material"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Things changing together always means one causes the other.",
+    "c": [
+     "True",
+     "False"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In a fair test, a pattern suggests",
+    "c": [
+     "nothing",
+     "bad data",
+     "the independent variable affects the dependent"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w7s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 6",
+   "NGSS SEP 7"
+  ],
+  "title": "Drawing conclusions",
+  "blurb": "Answer the question with the data.",
+  "intro": "So, does ramp height affect distance? What do our data say?",
+  "points": [
+   "Restate the question",
+   "Answer it using data",
+   "Say if the hypothesis was supported",
+   "Give specific numbers"
+  ],
+  "examples": [
+   "The higher the ramp, the farther the car went: 50 cm at 10 cm height, 150 cm at 30 cm. The hypothesis was supported.",
+   "Not a conclusion: 'It was fun.'",
+   "If not supported: say so."
+  ],
+  "practice": "Write conclusions for the class investigation.",
+  "wrap": "Answer with the data.",
+  "homework": "Write a conclusion for your home investigation.",
+  "glossary": {
+   "conclusion": "an answer to the question based on data",
+   "supported": "agreed with by data",
+   "specific": "exact, with numbers"
+  },
+  "whys": [
+   "Conclusions show what you learned.",
+   "Using numbers makes them convincing."
+  ],
+  "misconception": "If you said no, compare times: warmer water took less time.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "So, does ramp height affect distance? What do our data say?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Drawing conclusions",
+     "lines": [
+      "Restate the question",
+      "Answer it using data",
+      "Say if the hypothesis was supported",
+      "Give specific numbers"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. The higher the ramp, the farther the car went: 50 cm at 10 cm height, 150 cm at 30 cm. The hypothesis was supported.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Hypothesis: warmer water dissolves sugar faster. Data: 20 C took 60 s; 60 C took 20 s. Supported?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Yes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said no, compare times: warmer water took less time.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Answer with the data.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A conclusion should include",
+    "c": [
+     "feelings",
+     "the materials list",
+     "data"
+    ],
+    "a": 2
+   },
+   {
+    "q": "If data don't match the hypothesis, say it was",
+    "c": [
+     "proven",
+     "wrong to test",
+     "not supported"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is a conclusion?",
+    "c": [
+     "Plants are fun.",
+     "We used pots.",
+     "Plants with more light grew 5 cm taller."
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w7s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 7",
+   "MS-ETS1-3"
+  ],
+  "title": "Error and improving the investigation",
+  "blurb": "What could be better?",
+  "intro": "No experiment is perfect. Where might ours have gone wrong?",
+  "points": [
+   "Sources of error: timing, measuring, uncontrolled variables",
+   "Error is not the same as a mistake you can ignore",
+   "Suggest specific improvements",
+   "More trials, better tools, clearer steps"
+  ],
+  "examples": [
+   "Timer started late: use a sensor or video.",
+   "Floor was uneven in one spot: use a board.",
+   "Only two trials: do five."
+  ],
+  "practice": "List errors and improvements for three investigations.",
+  "wrap": "Name the error, suggest a fix.",
+  "homework": "Write two improvements for your home investigation.",
+  "glossary": {
+   "source of error": "something that makes data less accurate",
+   "improvement": "a change to make it better",
+   "accuracy": "closeness to the true value"
+  },
+  "whys": [
+   "Honest scientists explain limits.",
+   "Improvements lead to better tests."
+  ],
+  "misconception": "If you said 'the car was blue', that doesn't affect measurement.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "No experiment is perfect. Where might ours have gone wrong?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Error and improving the investigation",
+     "lines": [
+      "Sources of error: timing, measuring, uncontrolled variables",
+      "Error is not the same as a mistake you can ignore",
+      "Suggest specific improvements",
+      "More trials, better tools, clearer steps"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Timer started late: use a sensor or video.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Name one source of error in timing a toy car by hand.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Human reaction time starting or stopping the timer.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'the car was blue', that doesn't affect measurement.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Name the error, suggest a fix.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is a source of error?",
+    "c": [
+     "reading the cylinder at an angle",
+     "using the same ramp",
+     "repeating trials"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A good improvement is",
+    "c": [
+     "specific",
+     "vague",
+     "'do better'"
+    ],
+    "a": 0
+   },
+   {
+    "q": "More trials improve",
+    "c": [
+     "reliability",
+     "the hypothesis",
+     "nothing"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w8s1",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "NGSS SEP 6",
+   "NGSS SEP 7"
+  ],
+  "title": "Claim, evidence and reasoning in science",
+  "blurb": "Explain the why.",
+  "intro": "Our claim: higher ramps make cars go farther. How do we convince someone?",
+  "points": [
+   "Claim: answers the question",
+   "Evidence: specific data",
+   "Reasoning: science ideas explaining why the evidence supports the claim",
+   "Reasoning links to concepts like energy or force"
+  ],
+  "examples": [
+   "Claim: higher ramps make cars roll farther.",
+   "Evidence: 50 cm at 10 cm height, 150 cm at 30 cm.",
+   "Reasoning: higher ramps give the car more energy as it rolls down, so it travels farther."
+  ],
+  "practice": "Write CER for two investigations.",
+  "wrap": "Claim, data, science reasons.",
+  "homework": "Write a CER for your home investigation.",
+  "glossary": {
+   "claim": "an answer to the question",
+   "evidence": "data supporting a claim",
+   "reasoning": "a science explanation linking evidence and claim"
+  },
+  "whys": [
+   "CER is how scientists argue.",
+   "Every middle and high school science class uses it."
+  ],
+  "misconception": "If your claim was 'ice melts', make it answer the question about salt.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Our claim: higher ramps make cars go farther. How do we convince someone?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Claim, evidence and reasoning in science",
+     "lines": [
+      "Claim: answers the question",
+      "Evidence: specific data",
+      "Reasoning: science ideas explaining why the evidence supports the claim",
+      "Reasoning links to concepts like energy or force"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Claim: higher ramps make cars roll farther.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Evidence: ice in salt water melted in 8 min, plain water 12 min. Claim?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Salt makes ice melt faster.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If your claim was 'ice melts', make it answer the question about salt.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Claim, data, science reasons.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Reasoning uses",
+    "c": [
+     "opinions",
+     "the title",
+     "science ideas"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Evidence should be",
+    "c": [
+     "the question",
+     "specific data",
+     "a guess"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The claim",
+    "c": [
+     "is the title",
+     "answers the question",
+     "lists materials"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w8s2",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "NGSS SEP 7",
+   "NGSS SEP 8"
+  ],
+  "title": "Peer review and argument",
+  "blurb": "Check each other's science.",
+  "intro": "Scientists check each other. Let's review a classmate's CER.",
+  "points": [
+   "Is the claim clear?",
+   "Is the evidence specific and enough?",
+   "Does the reasoning use science ideas?",
+   "Give respectful, specific feedback"
+  ],
+  "examples": [
+   "Feedback: 'Add the actual distances.'",
+   "Feedback: 'Explain why salt matters.'",
+   "Respond: revise or explain with evidence."
+  ],
+  "practice": "Peer review CERs with a checklist; revise your own.",
+  "wrap": "Question the evidence, respect the scientist.",
+  "homework": "Revise your CER after feedback.",
+  "glossary": {
+   "peer review": "checking by other scientists",
+   "critique": "careful judgment",
+   "revise": "improve based on feedback"
+  },
+  "whys": [
+   "Science improves through critique.",
+   "It builds communication skills."
+  ],
+  "misconception": "If you said 'good job', add something specific to improve.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Scientists check each other. Let's review a classmate's CER.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Peer review and argument",
+     "lines": [
+      "Is the claim clear?",
+      "Is the evidence specific and enough?",
+      "Does the reasoning use science ideas?",
+      "Give respectful, specific feedback"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Feedback: 'Add the actual distances.'",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Give useful feedback: 'Plants grew more in light.'",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: For example: 'How much more? Add the heights.'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 'good job', add something specific to improve.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Question the evidence, respect the scientist.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Good feedback is",
+    "c": [
+     "rude",
+     "specific and respectful",
+     "vague"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Peer review checks",
+    "c": [
+     "colours",
+     "claim, evidence and reasoning",
+     "handwriting"
+    ],
+    "a": 1
+   },
+   {
+    "q": "After feedback you",
+    "c": [
+     "revise",
+     "give up",
+     "ignore it"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s1-w8s3",
+  "subject": "science",
+  "grades": "3-8",
+  "band": 2,
+  "module": "S1",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "NGSS SEP 8"
+  ],
+  "title": "Sharing results",
+  "blurb": "Tell the world what you found.",
+  "intro": "Let's present our investigation as a mini science conference.",
+  "points": [
+   "Share question, hypothesis, method, data, conclusion",
+   "Use a graph as your main visual",
+   "Explain errors and next steps",
+   "Answer questions with evidence"
+  ],
+  "examples": [
+   "Poster with a graph in the centre.",
+   "Two-minute talk following the sections.",
+   "Next step: test different surfaces."
+  ],
+  "practice": "Present investigations; audience asks one question each.",
+  "wrap": "Question, method, data, conclusion, next step.",
+  "homework": "Explain your home investigation to someone and answer their questions.",
+  "glossary": {
+   "present": "share with an audience",
+   "visual": "a picture, graph or diagram",
+   "next step": "what to investigate next"
+  },
+  "whys": [
+   "Sharing lets others repeat and build on work.",
+   "This hands you back to class ready for labs."
+  ],
+  "misconception": "If you said a photo of the setup, it's helpful but the graph shows the results.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's present our investigation as a mini science conference.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Sharing results",
+     "lines": [
+      "Share question, hypothesis, method, data, conclusion",
+      "Use a graph as your main visual",
+      "Explain errors and next steps",
+      "Answer questions with evidence"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Poster with a graph in the centre.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What's the best main visual for showing results?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: A labelled graph.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said a photo of the setup, it's helpful but the graph shows the results.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Question, method, data, conclusion, next step.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Presentations should include",
+    "c": [
+     "data and conclusion",
+     "only pictures",
+     "only the title"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Explaining errors shows",
+    "c": [
+     "honesty",
+     "failure",
+     "nothing"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A next step is",
+    "c": [
+     "a new question to test",
+     "the title",
+     "the materials"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]

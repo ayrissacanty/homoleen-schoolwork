@@ -1,0 +1,2794 @@
+[
+ {
+  "id": "gap-s4-w1s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "7.RP.2",
+   "HS-PS SEP 5"
+  ],
+  "title": "Ratios and rates in science",
+  "blurb": "Per means divide.",
+  "intro": "Speed, density, concentration: all of them are 'per' something.",
+  "points": [
+   "A ratio compares two quantities",
+   "A rate is a ratio with different units: m/s, g/mL",
+   "'Per' means divide",
+   "Units tell you what to divide"
+  ],
+  "examples": [
+   "60 km in 2 h: 30 km/h.",
+   "Density: 40 g / 20 mL = 2 g/mL.",
+   "Concentration: 5 g salt per 100 mL water."
+  ],
+  "practice": "Solve ten rate problems and label units.",
+  "wrap": "Per means divide; keep the units.",
+  "homework": "Find three rates on food labels or in sports.",
+  "glossary": {
+   "ratio": "a comparison of two quantities",
+   "rate": "a ratio with different units",
+   "unit": "a standard of measurement"
+  },
+  "whys": [
+   "Almost every chemistry and physics formula is a rate.",
+   "Units catch mistakes."
+  ],
+  "misconception": "If you said 270, you multiplied; 'per minute' means divide by minutes.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Speed, density, concentration: all of them are 'per' something.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ratios and rates in science",
+     "lines": [
+      "A ratio compares two quantities",
+      "A rate is a ratio with different units: m/s, g/mL",
+      "'Per' means divide",
+      "Units tell you what to divide"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 60 km in 2 h: 30 km/h.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A pump moves 90 L in 3 minutes. Rate?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 30 L/min.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 270, you multiplied; 'per minute' means divide by minutes.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Per means divide; keep the units.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "100 m in 20 s is",
+    "c": [
+     "2,000 m/s",
+     "0.2 m/s",
+     "5 m/s"
+    ],
+    "a": 2
+   },
+   {
+    "q": "30 g in 10 mL is",
+    "c": [
+     "0.3 g/mL",
+     "3 g/mL",
+     "300 g/mL"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Per' means",
+    "c": [
+     "multiply",
+     "add",
+     "divide"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w1s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "HS-PS SEP 5"
+  ],
+  "title": "Metric prefixes and conversions",
+  "blurb": "Move the decimal by powers of ten.",
+  "intro": "How many millimeters in a meter? How many grams in a kilogram?",
+  "points": [
+   "kilo = 1,000; centi = 1/100; milli = 1/1,000",
+   "Bigger unit to smaller: multiply",
+   "Smaller unit to larger: divide",
+   "Each step is a power of ten"
+  ],
+  "examples": [
+   "2.5 km = 2,500 m.",
+   "350 mL = 0.35 L.",
+   "4.2 g = 4,200 mg."
+  ],
+  "practice": "Conversion relay: twenty metric conversions.",
+  "wrap": "Big to small, the number gets bigger.",
+  "homework": "Convert five measurements from recipes or labels to other metric units.",
+  "glossary": {
+   "kilo-": "thousand",
+   "milli-": "one thousandth",
+   "centi-": "one hundredth"
+  },
+  "whys": [
+   "Science uses metric everywhere.",
+   "Conversion errors cause big mistakes."
+  ],
+  "misconception": "If you said 7,200, centimeters are smaller, so the number of meters is smaller.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many millimeters in a meter? How many grams in a kilogram?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Metric prefixes and conversions",
+     "lines": [
+      "kilo = 1,000; centi = 1/100; milli = 1/1,000",
+      "Bigger unit to smaller: multiply",
+      "Smaller unit to larger: divide",
+      "Each step is a power of ten"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2.5 km = 2,500 m.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Convert 72 cm to m.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 0.72 m.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 7,200, centimeters are smaller, so the number of meters is smaller.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Big to small, the number gets bigger.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "1 kg =",
+    "c": [
+     "1,000 g",
+     "100 g",
+     "10 g"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5 m =",
+    "c": [
+     "5,000 cm",
+     "500 cm",
+     "50 cm"
+    ],
+    "a": 1
+   },
+   {
+    "q": "250 mg =",
+    "c": [
+     "25 g",
+     "0.25 g",
+     "2.5 g"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w1s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "HS-PS SEP 5",
+   "N-Q.1"
+  ],
+  "title": "Dimensional analysis",
+  "blurb": "Let the units guide you.",
+  "intro": "How many seconds in a day? Let's chain conversion factors.",
+  "points": [
+   "Write the starting quantity with units",
+   "Multiply by conversion factors equal to 1",
+   "Arrange so unwanted units cancel",
+   "Check the final unit"
+  ],
+  "examples": [
+   "1 day x 24 h/day x 60 min/h x 60 s/min = 86,400 s.",
+   "60 mi/h to km/h: x 1.61 km/mi = 96.6 km/h.",
+   "Units cancel like numbers."
+  ],
+  "practice": "Solve six multi-step conversions with factor chains.",
+  "wrap": "Cancel units until only the one you want is left.",
+  "homework": "Calculate how many minutes you've been alive.",
+  "glossary": {
+   "conversion factor": "a ratio equal to 1, like 60 s/1 min",
+   "dimensional analysis": "using units to solve problems",
+   "cancel": "remove from top and bottom"
+  },
+  "whys": [
+   "Chemistry stoichiometry uses this daily.",
+   "It prevents setup mistakes."
+  ],
+  "misconception": "If you got 180, you stopped at minutes; multiply by 60 again.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How many seconds in a day? Let's chain conversion factors.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Dimensional analysis",
+     "lines": [
+      "Write the starting quantity with units",
+      "Multiply by conversion factors equal to 1",
+      "Arrange so unwanted units cancel",
+      "Check the final unit"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1 day x 24 h/day x 60 min/h x 60 s/min = 86,400 s.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Convert 3 hours to seconds.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 10,800 s.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 180, you stopped at minutes; multiply by 60 again.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Cancel units until only the one you want is left.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "1 h =",
+    "c": [
+     "60 s",
+     "360 s",
+     "3,600 s"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A conversion factor equals",
+    "c": [
+     "0",
+     "10",
+     "1"
+    ],
+    "a": 2
+   },
+   {
+    "q": "To convert m to cm, multiply by",
+    "c": [
+     "1 m / 100 cm",
+     "1,000",
+     "100 cm / 1 m"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w2s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "8.EE.3",
+   "8.EE.4"
+  ],
+  "title": "Scientific notation in science",
+  "blurb": "Tiny atoms, huge distances.",
+  "intro": "An atom is about 0.0000000001 m wide. There must be an easier way.",
+  "points": [
+   "a x 10^n with 1 <= a < 10",
+   "Large: positive exponent; small: negative",
+   "Multiply: multiply a's, add exponents",
+   "Divide: divide a's, subtract exponents"
+  ],
+  "examples": [
+   "Avogadro's number: 6.02 x 10^23.",
+   "Atom width: 1 x 10^-10 m.",
+   "(4 x 10^6)/(2 x 10^2) = 2 x 10^4."
+  ],
+  "practice": "Convert and compute with fifteen science quantities.",
+  "wrap": "One digit before the point, then a power of ten.",
+  "homework": "Find three huge or tiny numbers in science news and write them in notation.",
+  "glossary": {
+   "scientific notation": "a number written as a x 10^n",
+   "exponent": "the power of ten",
+   "coefficient": "the number before x 10^n"
+  },
+  "whys": [
+   "Chemistry and physics numbers span huge ranges.",
+   "It practices exponent rules."
+  ],
+  "misconception": "If you wrote 34 x 10^4, the coefficient must be between 1 and 10.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "An atom is about 0.0000000001 m wide. There must be an easier way.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Scientific notation in science",
+     "lines": [
+      "a x 10^n with 1 <= a < 10",
+      "Large: positive exponent; small: negative",
+      "Multiply: multiply a's, add exponents",
+      "Divide: divide a's, subtract exponents"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Avogadro's number: 6.02 x 10^23.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Write 340,000 in scientific notation.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 3.4 x 10^5.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 34 x 10^4, the coefficient must be between 1 and 10.",
+    "mood": "thinking"
+   },
+   {
+    "say": "One digit before the point, then a power of ten.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "0.005 =",
+    "c": [
+     "5 x 10^3",
+     "0.5 x 10^-2",
+     "5 x 10^-3"
+    ],
+    "a": 2
+   },
+   {
+    "q": "(2 x 10^3)(3 x 10^5) =",
+    "c": [
+     "6 x 10^8",
+     "6 x 10^15",
+     "5 x 10^8"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is in correct notation?",
+    "c": [
+     "4.7 x 10^2",
+     "47 x 10^1",
+     "0.47 x 10^3"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w2s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "N-Q.3",
+   "HS-PS SEP 5"
+  ],
+  "title": "Significant figures and precision",
+  "blurb": "Report what you actually measured.",
+  "intro": "A ruler marked in cm can't give 12.347 cm. How exact can we be?",
+  "points": [
+   "Nonzero digits are significant",
+   "Zeros between nonzero digits are significant",
+   "Leading zeros are not; trailing zeros after a decimal are",
+   "Answers keep the precision of the least precise measurement"
+  ],
+  "examples": [
+   "0.0450 has 3 sig figs.",
+   "1,205 has 4.",
+   "12.0 cm x 3.1 cm = 37 cm^2 (2 sig figs)."
+  ],
+  "practice": "Count sig figs in twenty numbers; round five calculated answers.",
+  "wrap": "Don't claim more precision than you measured.",
+  "homework": "Measure three objects and record with correct sig figs.",
+  "glossary": {
+   "significant figures": "digits that show measured precision",
+   "precision": "how finely a value is measured",
+   "rounding": "shortening a number"
+  },
+  "whys": [
+   "Lab reports require correct precision.",
+   "It shows honesty about measurement."
+  ],
+  "misconception": "If you said 2, zeros between nonzero digits count.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A ruler marked in cm can't give 12.347 cm. How exact can we be?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Significant figures and precision",
+     "lines": [
+      "Nonzero digits are significant",
+      "Zeros between nonzero digits are significant",
+      "Leading zeros are not; trailing zeros after a decimal are",
+      "Answers keep the precision of the least precise measurement"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 0.0450 has 3 sig figs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How many sig figs in 2,004?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 4.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 2, zeros between nonzero digits count.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Don't claim more precision than you measured.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sig figs in 0.008",
+    "c": [
+     "4",
+     "1",
+     "3"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Sig figs in 5.20",
+    "c": [
+     "3",
+     "2",
+     "1"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Leading zeros are",
+    "c": [
+     "significant",
+     "doubled",
+     "not significant"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w2s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "F-IF.6",
+   "HS-PS SEP 4"
+  ],
+  "title": "Reading linear graphs",
+  "blurb": "Slope means something.",
+  "intro": "On a distance-time graph, what does the slope tell you?",
+  "points": [
+   "Slope = rise / run, with units",
+   "On distance-time, slope is speed",
+   "On mass-volume, slope is density",
+   "The y-intercept is the starting value"
+  ],
+  "examples": [
+   "Distance-time line through (0,0) and (4,20): 5 m/s.",
+   "Mass-volume slope 2.7 g/mL: aluminium.",
+   "Flat line: no change."
+  ],
+  "practice": "Find slopes with units from six science graphs and explain them.",
+  "wrap": "Slope is a rate with units.",
+  "homework": "Graph your walk: time vs distance for three points and find your speed.",
+  "glossary": {
+   "slope": "change in y over change in x",
+   "y-intercept": "where the line crosses the y-axis",
+   "linear": "a straight-line relationship"
+  },
+  "whys": [
+   "Physics labs are built on slopes.",
+   "It connects algebra to science (from M5)."
+  ],
+  "misconception": "If you said 0.11, density is mass over volume: 89/10.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "On a distance-time graph, what does the slope tell you?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reading linear graphs",
+     "lines": [
+      "Slope = rise / run, with units",
+      "On distance-time, slope is speed",
+      "On mass-volume, slope is density",
+      "The y-intercept is the starting value"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Distance-time line through (0,0) and (4,20): 5 m/s.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A mass-volume graph passes (0,0) and (10 mL, 89 g). Density?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 8.9 g/mL (copper).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 0.11, density is mass over volume: 89/10.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Slope is a rate with units.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Slope of a distance-time graph is",
+    "c": [
+     "time",
+     "speed",
+     "mass"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A horizontal line on distance-time means",
+    "c": [
+     "fast",
+     "speeding up",
+     "not moving"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Slope through (0,0) and (2,12)",
+    "c": [
+     "6",
+     "24",
+     "1/6"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w3s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "HS-PS1-1"
+  ],
+  "title": "Atomic structure",
+  "blurb": "Protons, neutrons, electrons.",
+  "intro": "Everything is made of about 100 kinds of atoms. What's inside one?",
+  "points": [
+   "Protons (+) and neutrons (no charge) in the nucleus",
+   "Electrons (-) around the nucleus",
+   "Atomic number = protons; identifies the element",
+   "Mass number = protons + neutrons"
+  ],
+  "examples": [
+   "Carbon: 6 protons, usually 6 neutrons, 6 electrons.",
+   "Mass number 23 sodium: 11 protons, 12 neutrons.",
+   "Neutral atoms: electrons = protons."
+  ],
+  "practice": "Fill an atom chart for ten elements.",
+  "wrap": "Protons name it; protons plus neutrons weigh it.",
+  "homework": "Draw an atom model of oxygen.",
+  "glossary": {
+   "proton": "positive particle in the nucleus",
+   "neutron": "neutral particle in the nucleus",
+   "electron": "negative particle around the nucleus"
+  },
+  "whys": [
+   "All chemistry depends on atomic structure.",
+   "It starts chemistry Q1."
+  ],
+  "misconception": "If you said 16, subtract protons from the mass number.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Everything is made of about 100 kinds of atoms. What's inside one?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Atomic structure",
+     "lines": [
+      "Protons (+) and neutrons (no charge) in the nucleus",
+      "Electrons (-) around the nucleus",
+      "Atomic number = protons; identifies the element",
+      "Mass number = protons + neutrons"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Carbon: 6 protons, usually 6 neutrons, 6 electrons.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Oxygen has atomic number 8 and mass number 16. Neutrons?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 8.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 16, subtract protons from the mass number.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Protons name it; protons plus neutrons weigh it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Atomic number =",
+    "c": [
+     "protons",
+     "neutrons",
+     "mass"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Electrons have charge",
+    "c": [
+     "positive",
+     "none",
+     "negative"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Mass number =",
+    "c": [
+     "protons + neutrons",
+     "protons + electrons",
+     "neutrons only"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w3s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "HS-PS1-1",
+   "HS-PS1-2"
+  ],
+  "title": "The periodic table",
+  "blurb": "A map of the elements.",
+  "intro": "Why are sodium and potassium both stored in oil?",
+  "points": [
+   "Arranged by atomic number",
+   "Columns (groups) share properties",
+   "Rows (periods) show electron shells",
+   "Metals left, nonmetals right, metalloids on the staircase"
+  ],
+  "examples": [
+   "Group 1: very reactive metals.",
+   "Group 18: noble gases, unreactive.",
+   "Valence electrons explain reactivity."
+  ],
+  "practice": "Colour-code a blank periodic table and predict properties.",
+  "wrap": "Same group, similar behaviour.",
+  "homework": "Pick an element and make a fact card.",
+  "glossary": {
+   "group": "a column on the periodic table",
+   "period": "a row on the periodic table",
+   "valence electron": "an outer-shell electron"
+  },
+  "whys": [
+   "The table predicts behaviour.",
+   "Chemistry uses it every day."
+  ],
+  "misconception": "If you said sodium, it's a group 1 metal.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why are sodium and potassium both stored in oil?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The periodic table",
+     "lines": [
+      "Arranged by atomic number",
+      "Columns (groups) share properties",
+      "Rows (periods) show electron shells",
+      "Metals left, nonmetals right, metalloids on the staircase"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Group 1: very reactive metals.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which is a noble gas: neon or sodium?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Neon.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said sodium, it's a group 1 metal.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Same group, similar behaviour.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Elements in a group share",
+    "c": [
+     "the same mass",
+     "the same row",
+     "similar properties"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Metals are mostly on the",
+    "c": [
+     "top row only",
+     "left",
+     "right"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Noble gases are",
+    "c": [
+     "unreactive",
+     "very reactive",
+     "metals"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w3s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "HS-PS1-8"
+  ],
+  "title": "Isotopes and atomic mass",
+  "blurb": "Same element, different neutrons.",
+  "intro": "Carbon-12 and carbon-14: how can both be carbon?",
+  "points": [
+   "Isotopes have the same protons, different neutrons",
+   "Name: element-mass number",
+   "Average atomic mass weights isotopes by abundance",
+   "Some isotopes are radioactive"
+  ],
+  "examples": [
+   "C-12: 6 neutrons; C-14: 8 neutrons.",
+   "Chlorine average mass about 35.45 from Cl-35 and Cl-37.",
+   "C-14 dating uses radioactive decay."
+  ],
+  "practice": "Calculate neutrons and a simple weighted average mass.",
+  "wrap": "Isotopes differ only in neutrons.",
+  "homework": "Research how carbon dating works.",
+  "glossary": {
+   "isotope": "atoms of one element with different neutrons",
+   "atomic mass": "weighted average mass of isotopes",
+   "radioactive": "giving off radiation as the nucleus decays"
+  },
+  "whys": [
+   "Isotopes explain atomic masses on the table.",
+   "They're used in medicine and dating."
+  ],
+  "misconception": "If you said 238, subtract the 92 protons.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Carbon-12 and carbon-14: how can both be carbon?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Isotopes and atomic mass",
+     "lines": [
+      "Isotopes have the same protons, different neutrons",
+      "Name: element-mass number",
+      "Average atomic mass weights isotopes by abundance",
+      "Some isotopes are radioactive"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. C-12: 6 neutrons; C-14: 8 neutrons.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Uranium-238 has 92 protons. Neutrons?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 146.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 238, subtract the 92 protons.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Isotopes differ only in neutrons.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Isotopes differ in",
+    "c": [
+     "element name",
+     "neutrons",
+     "protons"
+    ],
+    "a": 1
+   },
+   {
+    "q": "C-14 has how many protons?",
+    "c": [
+     "8",
+     "6",
+     "14"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Average atomic mass is",
+    "c": [
+     "weighted by abundance",
+     "always a whole number",
+     "the proton count"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w4s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "HS-PS1-1",
+   "HS-PS1-3"
+  ],
+  "title": "Ionic and covalent bonds",
+  "blurb": "Transfer or share.",
+  "intro": "Table salt and water are both compounds, but they bond differently.",
+  "points": [
+   "Ionic: metal gives electrons to nonmetal; ions attract",
+   "Covalent: nonmetals share electrons",
+   "Ionic compounds: high melting points, conduct when dissolved",
+   "Covalent compounds: often lower melting points"
+  ],
+  "examples": [
+   "NaCl: ionic.",
+   "H2O: covalent.",
+   "CO2: covalent."
+  ],
+  "practice": "Classify twelve compounds and test conductivity of solutions.",
+  "wrap": "Metal plus nonmetal: ionic. Nonmetals: covalent.",
+  "homework": "List five household compounds and guess bond types.",
+  "glossary": {
+   "ionic bond": "attraction between ions",
+   "covalent bond": "shared electrons",
+   "ion": "a charged atom"
+  },
+  "whys": [
+   "Bonding explains properties.",
+   "Chemistry's core idea."
+  ],
+  "misconception": "If you said covalent, magnesium is a metal and oxygen a nonmetal.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Table salt and water are both compounds, but they bond differently.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Ionic and covalent bonds",
+     "lines": [
+      "Ionic: metal gives electrons to nonmetal; ions attract",
+      "Covalent: nonmetals share electrons",
+      "Ionic compounds: high melting points, conduct when dissolved",
+      "Covalent compounds: often lower melting points"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. NaCl: ionic.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. MgO: ionic or covalent?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Ionic.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said covalent, magnesium is a metal and oxygen a nonmetal.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Metal plus nonmetal: ionic. Nonmetals: covalent.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Covalent bonds involve",
+    "c": [
+     "sharing electrons",
+     "transferring electrons",
+     "no electrons"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Salt water conducts electricity because of",
+    "c": [
+     "ions",
+     "covalent bonds",
+     "air"
+    ],
+    "a": 0
+   },
+   {
+    "q": "CH4 is",
+    "c": [
+     "covalent",
+     "ionic"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w4s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "HS-PS1-2"
+  ],
+  "title": "Chemical formulas",
+  "blurb": "Reading the recipe.",
+  "intro": "What does the 2 in H2O tell us?",
+  "points": [
+   "Subscripts show atoms in one molecule or formula unit",
+   "Coefficients show how many molecules",
+   "Parentheses multiply groups: Ca(OH)2",
+   "Count atoms carefully"
+  ],
+  "examples": [
+   "H2O: 2 H, 1 O.",
+   "3CO2: 3 C, 6 O.",
+   "Ca(OH)2: 1 Ca, 2 O, 2 H."
+  ],
+  "practice": "Count atoms in fifteen formulas.",
+  "wrap": "Subscript inside, coefficient in front.",
+  "homework": "Read ingredient labels and find chemical formulas.",
+  "glossary": {
+   "subscript": "small number after an atom",
+   "coefficient": "number in front of a formula",
+   "formula": "symbols showing a compound's atoms"
+  },
+  "whys": [
+   "Formulas are chemistry's language.",
+   "Counting atoms is needed for balancing."
+  ],
+  "misconception": "If you said 12, the coefficient 2 doubles everything: 2 x 3 x 4 = 24.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What does the 2 in H2O tell us?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Chemical formulas",
+     "lines": [
+      "Subscripts show atoms in one molecule or formula unit",
+      "Coefficients show how many molecules",
+      "Parentheses multiply groups: Ca(OH)2",
+      "Count atoms carefully"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. H2O: 2 H, 1 O.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Atoms of O in 2Al2(SO4)3?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 24.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 12, the coefficient 2 doubles everything: 2 x 3 x 4 = 24.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Subscript inside, coefficient in front.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "H atoms in 2H2O",
+    "c": [
+     "4",
+     "2",
+     "3"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Atoms in one CO2",
+    "c": [
+     "2",
+     "1",
+     "3"
+    ],
+    "a": 2
+   },
+   {
+    "q": "O atoms in Mg(OH)2",
+    "c": [
+     "4",
+     "2",
+     "1"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w4s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "HS-PS1-7"
+  ],
+  "title": "Balancing equations",
+  "blurb": "Atoms in equal atoms out.",
+  "intro": "H2 + O2 makes H2O. Count the atoms. Something's off.",
+  "points": [
+   "Mass is conserved: same atoms each side",
+   "Change coefficients only, never subscripts",
+   "Balance one element at a time",
+   "Check every element at the end"
+  ],
+  "examples": [
+   "2H2 + O2 -> 2H2O.",
+   "CH4 + 2O2 -> CO2 + 2H2O.",
+   "N2 + 3H2 -> 2NH3."
+  ],
+  "practice": "Balance ten equations; check with atom tallies.",
+  "wrap": "Coefficients only, count everything.",
+  "homework": "Balance three equations from a worksheet.",
+  "glossary": {
+   "chemical equation": "symbols showing a reaction",
+   "reactant": "a starting substance",
+   "product": "a substance formed"
+  },
+  "whys": [
+   "Balancing shows conservation of mass.",
+   "It's tested constantly in chemistry."
+  ],
+  "misconception": "If you wrote NaCl2, never change subscripts; change coefficients.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "H2 + O2 makes H2O. Count the atoms. Something's off.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Balancing equations",
+     "lines": [
+      "Mass is conserved: same atoms each side",
+      "Change coefficients only, never subscripts",
+      "Balance one element at a time",
+      "Check every element at the end"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2H2 + O2 -> 2H2O.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Balance: _Na + Cl2 -> _NaCl",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 2Na + Cl2 -> 2NaCl.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote NaCl2, never change subscripts; change coefficients.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Coefficients only, count everything.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "To balance, change",
+    "c": [
+     "symbols",
+     "coefficients",
+     "subscripts"
+    ],
+    "a": 1
+   },
+   {
+    "q": "_N2 + _H2 -> _NH3 balanced:",
+    "c": [
+     "1, 3, 2",
+     "1, 1, 1",
+     "2, 3, 2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Balanced equations show",
+    "c": [
+     "faster reactions",
+     "new elements",
+     "conservation of mass"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w5s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "HS-PS1-2"
+  ],
+  "title": "Types of reactions",
+  "blurb": "Patterns in reactions.",
+  "intro": "Can we predict products by recognizing the pattern?",
+  "points": [
+   "Synthesis: A + B -> AB",
+   "Decomposition: AB -> A + B",
+   "Single replacement: A + BC -> AC + B",
+   "Double replacement and combustion"
+  ],
+  "examples": [
+   "2H2 + O2 -> 2H2O: synthesis.",
+   "2H2O2 -> 2H2O + O2: decomposition.",
+   "CH4 + 2O2 -> CO2 + 2H2O: combustion."
+  ],
+  "practice": "Classify twelve reactions by type.",
+  "wrap": "Spot the pattern, name the type.",
+  "homework": "Find a combustion reaction at home (stove, candle) and write it in words.",
+  "glossary": {
+   "synthesis": "two substances combine",
+   "decomposition": "one substance breaks apart",
+   "combustion": "burning with oxygen"
+  },
+  "whys": [
+   "Patterns make reactions predictable.",
+   "Chemistry Q1 uses these types."
+  ],
+  "misconception": "If you said double replacement, only one element swaps here.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Can we predict products by recognizing the pattern?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Types of reactions",
+     "lines": [
+      "Synthesis: A + B -> AB",
+      "Decomposition: AB -> A + B",
+      "Single replacement: A + BC -> AC + B",
+      "Double replacement and combustion"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2H2 + O2 -> 2H2O: synthesis.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Classify: Zn + 2HCl -> ZnCl2 + H2",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Single replacement.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said double replacement, only one element swaps here.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Spot the pattern, name the type.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "AB -> A + B is",
+    "c": [
+     "synthesis",
+     "combustion",
+     "decomposition"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Burning fuel with oxygen is",
+    "c": [
+     "combustion",
+     "decomposition",
+     "synthesis"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A + B -> AB is",
+    "c": [
+     "single replacement",
+     "synthesis",
+     "decomposition"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w5s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "HS-PS1-5"
+  ],
+  "title": "Reaction rates",
+  "blurb": "What speeds reactions up?",
+  "intro": "Why does sugar dissolve faster in hot tea and why do we refrigerate food?",
+  "points": [
+   "Particles must collide with enough energy",
+   "Higher temperature: faster",
+   "Higher concentration and more surface area: faster",
+   "Catalysts speed reactions without being used up"
+  ],
+  "examples": [
+   "Crushed antacid fizzes faster than whole.",
+   "Enzymes are biological catalysts.",
+   "Refrigeration slows spoiling."
+  ],
+  "practice": "Antacid tablet lab: vary temperature and surface area.",
+  "wrap": "More, harder, faster collisions.",
+  "homework": "Explain why kindling catches fire faster than a log.",
+  "glossary": {
+   "reaction rate": "how fast a reaction happens",
+   "catalyst": "a substance that speeds a reaction",
+   "surface area": "the exposed outer area"
+  },
+  "whys": [
+   "Rates matter in cooking, medicine and industry.",
+   "Collision theory returns in chemistry."
+  ],
+  "misconception": "If you said the cube, powder has much more surface area.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why does sugar dissolve faster in hot tea and why do we refrigerate food?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Reaction rates",
+     "lines": [
+      "Particles must collide with enough energy",
+      "Higher temperature: faster",
+      "Higher concentration and more surface area: faster",
+      "Catalysts speed reactions without being used up"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Crushed antacid fizzes faster than whole.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Will powdered sugar or a sugar cube dissolve faster?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Powdered sugar.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said the cube, powder has much more surface area.",
+    "mood": "thinking"
+   },
+   {
+    "say": "More, harder, faster collisions.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Raising temperature usually",
+    "c": [
+     "stops reactions",
+     "speeds reactions",
+     "slows reactions"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A catalyst is",
+    "c": [
+     "not used up",
+     "used up",
+     "a product"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Enzymes are",
+    "c": [
+     "fuels",
+     "products",
+     "biological catalysts"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w5s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "HS-PS1-7"
+  ],
+  "title": "Conservation of mass in the lab",
+  "blurb": "Nothing lost, nothing gained.",
+  "intro": "Vinegar and baking soda in an open cup lose mass. Did matter disappear?",
+  "points": [
+   "Closed systems keep mass constant",
+   "Open systems can lose gas",
+   "Measure before and after",
+   "Use balanced equations to predict amounts"
+  ],
+  "examples": [
+   "Sealed bag: same mass before and after.",
+   "Open cup: CO2 escapes, mass drops.",
+   "Burning: products include gases."
+  ],
+  "practice": "Compare open and sealed reactions and explain the data.",
+  "wrap": "Count the gas; mass is conserved.",
+  "homework": "Explain why a burned log seems to weigh less.",
+  "glossary": {
+   "closed system": "matter can't enter or leave",
+   "open system": "matter can enter or leave",
+   "conservation of mass": "mass is neither created nor destroyed"
+  },
+  "whys": [
+   "It confirms equations represent reality.",
+   "It's a classic lab claim to defend."
+  ],
+  "misconception": "If you said matter was destroyed, mass is conserved; it left the container.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Vinegar and baking soda in an open cup lose mass. Did matter disappear?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Conservation of mass in the lab",
+     "lines": [
+      "Closed systems keep mass constant",
+      "Open systems can lose gas",
+      "Measure before and after",
+      "Use balanced equations to predict amounts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Sealed bag: same mass before and after.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Why does an open reaction cup lose mass?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Gas escapes into the air.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said matter was destroyed, mass is conserved; it left the container.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Count the gas; mass is conserved.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In a closed system, mass",
+    "c": [
+     "stays the same",
+     "decreases",
+     "increases"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A burned log's missing mass is mostly",
+    "c": [
+     "gases released",
+     "destroyed",
+     "turned to energy"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Balanced equations show",
+    "c": [
+     "more products",
+     "fewer atoms",
+     "equal atoms each side"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w6s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "HS-PS2-1"
+  ],
+  "title": "Speed and velocity",
+  "blurb": "How fast, and which way.",
+  "intro": "Two cars go 60 km/h. One north, one south. Same velocity?",
+  "points": [
+   "Speed = distance / time",
+   "Velocity = displacement / time, with direction",
+   "Average speed covers the whole trip",
+   "Instantaneous speed is at one moment"
+  ],
+  "examples": [
+   "150 km in 3 h: 50 km/h.",
+   "Velocity: 20 m/s east.",
+   "Round trip: average velocity 0 if you return home."
+  ],
+  "practice": "Calculate speeds and velocities for ten trips.",
+  "wrap": "Velocity adds direction.",
+  "homework": "Time a walk and calculate your average speed.",
+  "glossary": {
+   "speed": "distance per unit time",
+   "velocity": "speed with direction",
+   "displacement": "change in position with direction"
+  },
+  "whys": [
+   "Motion is the start of physics.",
+   "Direction matters for forces."
+  ],
+  "misconception": "If you said velocity is 5 m/s, she ended where she began, so displacement is 0.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Two cars go 60 km/h. One north, one south. Same velocity?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Speed and velocity",
+     "lines": [
+      "Speed = distance / time",
+      "Velocity = displacement / time, with direction",
+      "Average speed covers the whole trip",
+      "Instantaneous speed is at one moment"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 150 km in 3 h: 50 km/h.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A runner goes 400 m around a track in 80 s, ending where she started. Average speed? Average velocity?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5 m/s; 0 m/s.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said velocity is 5 m/s, she ended where she began, so displacement is 0.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Velocity adds direction.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Speed =",
+    "c": [
+     "time / distance",
+     "distance x time",
+     "distance / time"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Velocity includes",
+    "c": [
+     "colour",
+     "direction",
+     "mass"
+    ],
+    "a": 1
+   },
+   {
+    "q": "90 m in 30 s",
+    "c": [
+     "3 m/s",
+     "2,700 m/s",
+     "0.33 m/s"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w6s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "HS-PS2-1"
+  ],
+  "title": "Acceleration",
+  "blurb": "Changing velocity.",
+  "intro": "A car speeds up from a stoplight. How do we measure that?",
+  "points": [
+   "Acceleration = change in velocity / time",
+   "Units: m/s^2",
+   "Speeding up, slowing down or turning are all acceleration",
+   "Negative acceleration opposes motion"
+  ],
+  "examples": [
+   "0 to 20 m/s in 5 s: 4 m/s^2.",
+   "30 to 10 m/s in 4 s: -5 m/s^2.",
+   "Turning at constant speed: accelerating."
+  ],
+  "practice": "Ramp lab: measure velocity at two points and calculate acceleration.",
+  "wrap": "Change in velocity per second.",
+  "homework": "Calculate a sprinter's acceleration from 0 to 10 m/s in 2 s.",
+  "glossary": {
+   "acceleration": "rate of change of velocity",
+   "m/s^2": "metres per second per second",
+   "deceleration": "slowing down"
+  },
+  "whys": [
+   "Acceleration links motion to forces.",
+   "It's used in Newton's second law."
+  ],
+  "misconception": "If you said 8/3, use the change in velocity: 8 - 2 = 6.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A car speeds up from a stoplight. How do we measure that?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Acceleration",
+     "lines": [
+      "Acceleration = change in velocity / time",
+      "Units: m/s^2",
+      "Speeding up, slowing down or turning are all acceleration",
+      "Negative acceleration opposes motion"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 0 to 20 m/s in 5 s: 4 m/s^2.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A bike goes from 2 m/s to 8 m/s in 3 s. Acceleration?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 2 m/s^2.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 8/3, use the change in velocity: 8 - 2 = 6.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Change in velocity per second.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Acceleration units",
+    "c": [
+     "m/s",
+     "m",
+     "m/s^2"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Turning at a steady speed is",
+    "c": [
+     "accelerating",
+     "not accelerating"
+    ],
+    "a": 0
+   },
+   {
+    "q": "10 to 0 m/s in 2 s",
+    "c": [
+     "5 m/s",
+     "20 m/s^2",
+     "-5 m/s^2"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w6s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "HS-PS2-1",
+   "F-IF.4"
+  ],
+  "title": "Motion graphs",
+  "blurb": "Position-time and velocity-time.",
+  "intro": "Same motion, two graphs. Let's read both.",
+  "points": [
+   "Position-time slope = velocity",
+   "Velocity-time slope = acceleration",
+   "Area under velocity-time = displacement",
+   "Flat lines mean constant value"
+  ],
+  "examples": [
+   "Steeper position-time line: faster.",
+   "Flat velocity-time line: constant velocity.",
+   "Velocity-time rising: accelerating."
+  ],
+  "practice": "Match motion stories to both graph types.",
+  "wrap": "Slope tells the next quantity.",
+  "homework": "Sketch both graphs for walking, stopping, then walking faster.",
+  "glossary": {
+   "position-time graph": "position plotted against time",
+   "velocity-time graph": "velocity plotted against time",
+   "area under curve": "displacement on a velocity-time graph"
+  },
+  "whys": [
+   "Physics tests rely on graphs.",
+   "It joins algebra slopes with motion."
+  ],
+  "misconception": "If you said 0, that's acceleration; area under the line gives displacement.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Same motion, two graphs. Let's read both.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Motion graphs",
+     "lines": [
+      "Position-time slope = velocity",
+      "Velocity-time slope = acceleration",
+      "Area under velocity-time = displacement",
+      "Flat lines mean constant value"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Steeper position-time line: faster.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A velocity-time graph is a flat line at 5 m/s for 4 s. Displacement?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 20 m.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 0, that's acceleration; area under the line gives displacement.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Slope tells the next quantity.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Slope of position-time is",
+    "c": [
+     "mass",
+     "velocity",
+     "acceleration"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Slope of velocity-time is",
+    "c": [
+     "time",
+     "acceleration",
+     "position"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Flat position-time line means",
+    "c": [
+     "slowing down",
+     "at rest",
+     "speeding up"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w7s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "HS-PS2-1"
+  ],
+  "title": "Newton's first law and net force",
+  "blurb": "Balanced and unbalanced forces.",
+  "intro": "A book sits on a table. Are there forces on it?",
+  "points": [
+   "Inertia: objects keep their motion unless a net force acts",
+   "Net force = sum of all forces with direction",
+   "Balanced forces: no change in motion",
+   "Free-body diagrams show all forces"
+  ],
+  "examples": [
+   "Book: gravity down, table up, balanced.",
+   "10 N right and 4 N left: 6 N right.",
+   "Seatbelts and inertia."
+  ],
+  "practice": "Draw free-body diagrams for eight situations.",
+  "wrap": "Net force changes motion.",
+  "homework": "Draw a free-body diagram for something at rest at home.",
+  "glossary": {
+   "net force": "the sum of all forces",
+   "inertia": "resistance to change in motion",
+   "free-body diagram": "a sketch of forces on an object"
+  },
+  "whys": [
+   "Free-body diagrams are physics' main tool.",
+   "They prevent force mistakes."
+  ],
+  "misconception": "If you said 30 N, opposite forces subtract.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A book sits on a table. Are there forces on it?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Newton's first law and net force",
+     "lines": [
+      "Inertia: objects keep their motion unless a net force acts",
+      "Net force = sum of all forces with direction",
+      "Balanced forces: no change in motion",
+      "Free-body diagrams show all forces"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Book: gravity down, table up, balanced.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Forces: 15 N east and 15 N west. Net force?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 0 N; balanced.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 30 N, opposite forces subtract.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Net force changes motion.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Balanced forces cause",
+    "c": [
+     "faster speed",
+     "no change in motion",
+     "acceleration"
+    ],
+    "a": 1
+   },
+   {
+    "q": "8 N up and 3 N down: net",
+    "c": [
+     "5 N up",
+     "11 N up",
+     "5 N down"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Inertia keeps a moving object",
+    "c": [
+     "stopping",
+     "turning",
+     "moving"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w7s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "HS-PS2-1"
+  ],
+  "title": "F = ma and weight",
+  "blurb": "Force, mass and acceleration.",
+  "intro": "Why is it harder to push a full shopping cart?",
+  "points": [
+   "Net force = mass x acceleration",
+   "Units: newtons (kg m/s^2)",
+   "Weight = mass x g (9.8 m/s^2 on Earth)",
+   "Mass stays the same everywhere; weight changes"
+  ],
+  "examples": [
+   "2 kg x 3 m/s^2 = 6 N.",
+   "10 kg on Earth weighs 98 N.",
+   "On the moon, weight is about 1/6."
+  ],
+  "practice": "Solve ten F = ma and weight problems.",
+  "wrap": "More mass, more force needed.",
+  "homework": "Calculate your weight in newtons.",
+  "glossary": {
+   "newton": "unit of force",
+   "weight": "force of gravity on a mass",
+   "mass": "amount of matter, in kg"
+  },
+  "whys": [
+   "F = ma is the core physics equation.",
+   "Mass vs weight confusion is common."
+  ],
+  "misconception": "If you said 500, multiply mass by acceleration.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Why is it harder to push a full shopping cart?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "F = ma and weight",
+     "lines": [
+      "Net force = mass x acceleration",
+      "Units: newtons (kg m/s^2)",
+      "Weight = mass x g (9.8 m/s^2 on Earth)",
+      "Mass stays the same everywhere; weight changes"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2 kg x 3 m/s^2 = 6 N.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A 1,000 kg car accelerates at 2 m/s^2. Net force?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 2,000 N.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 500, multiply mass by acceleration.",
+    "mood": "thinking"
+   },
+   {
+    "say": "More mass, more force needed.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "F = ma, so a =",
+    "c": [
+     "F / m",
+     "F x m",
+     "m / F"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Weight of 5 kg on Earth",
+    "c": [
+     "0.5 N",
+     "49 N",
+     "5 N"
+    ],
+    "a": 1
+   },
+   {
+    "q": "On the moon your mass",
+    "c": [
+     "decreases",
+     "increases",
+     "stays the same"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w7s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "HS-PS2-2",
+   "HS-PS2-3"
+  ],
+  "title": "Action-reaction, friction and momentum",
+  "blurb": "Pairs, resistance and collisions.",
+  "intro": "When you jump, you push Earth. Why doesn't it move?",
+  "points": [
+   "Third law: forces come in equal, opposite pairs on different objects",
+   "Friction opposes sliding",
+   "Momentum = mass x velocity",
+   "Momentum is conserved in collisions"
+  ],
+  "examples": [
+   "Rocket pushes exhaust down; exhaust pushes rocket up.",
+   "3 kg at 4 m/s: 12 kg m/s.",
+   "Airbags increase stopping time to reduce force."
+  ],
+  "practice": "Collision cart lab: total momentum before and after.",
+  "wrap": "Pairs, friction, momentum conserved.",
+  "homework": "Explain how a seatbelt or airbag uses physics.",
+  "glossary": {
+   "momentum": "mass times velocity",
+   "friction": "a force resisting sliding",
+   "action-reaction pair": "two equal, opposite forces on different objects"
+  },
+  "whys": [
+   "Safety engineering uses momentum.",
+   "These laws finish the force unit."
+  ],
+  "misconception": "If you said 3 m/s, total momentum 6 kg m/s is shared by 3 kg: 6/3 = 2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "When you jump, you push Earth. Why doesn't it move?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Action-reaction, friction and momentum",
+     "lines": [
+      "Third law: forces come in equal, opposite pairs on different objects",
+      "Friction opposes sliding",
+      "Momentum = mass x velocity",
+      "Momentum is conserved in collisions"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Rocket pushes exhaust down; exhaust pushes rocket up.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A 2 kg cart at 3 m/s hits and sticks to a resting 1 kg cart. Speed after?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 2 m/s.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 3 m/s, total momentum 6 kg m/s is shared by 3 kg: 6/3 = 2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Pairs, friction, momentum conserved.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Momentum =",
+    "c": [
+     "force x time only",
+     "mass x velocity",
+     "mass / velocity"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Friction acts",
+    "c": [
+     "opposite to motion",
+     "with motion",
+     "upward only"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Action-reaction forces act on",
+    "c": [
+     "nothing",
+     "different objects",
+     "the same object"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w8s1",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "HS-PS3-1",
+   "HS-PS3-2"
+  ],
+  "title": "Kinetic and potential energy",
+  "blurb": "Calculating energy.",
+  "intro": "How much energy does a moving car have?",
+  "points": [
+   "Kinetic energy KE = 1/2 m v^2",
+   "Gravitational potential energy PE = m g h",
+   "Units: joules (J)",
+   "Energy transforms but total is conserved"
+  ],
+  "examples": [
+   "2 kg at 3 m/s: KE = 9 J.",
+   "5 kg at 2 m height: PE = 98 J.",
+   "Falling: PE turns into KE."
+  ],
+  "practice": "Pendulum lab: calculate PE at top and KE at bottom.",
+  "wrap": "Height stores it; speed spends it.",
+  "homework": "Calculate the PE of a backpack on a shelf.",
+  "glossary": {
+   "joule": "unit of energy",
+   "kinetic energy": "energy of motion",
+   "gravitational potential energy": "stored energy from height"
+  },
+  "whys": [
+   "Energy is the bridge between chemistry and physics.",
+   "Conservation solves many problems."
+  ],
+  "misconception": "If you said 10, square the velocity: 1/2 x 4 x 25 = 50.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How much energy does a moving car have?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Kinetic and potential energy",
+     "lines": [
+      "Kinetic energy KE = 1/2 m v^2",
+      "Gravitational potential energy PE = m g h",
+      "Units: joules (J)",
+      "Energy transforms but total is conserved"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2 kg at 3 m/s: KE = 9 J.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A 4 kg ball moves at 5 m/s. KE?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 50 J.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 10, square the velocity: 1/2 x 4 x 25 = 50.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Height stores it; speed spends it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "KE doubles when",
+    "c": [
+     "mass doubles",
+     "speed doubles",
+     "height doubles"
+    ],
+    "a": 0
+   },
+   {
+    "q": "PE = mgh depends on",
+    "c": [
+     "height",
+     "speed",
+     "colour"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Energy unit",
+    "c": [
+     "joule",
+     "newton",
+     "watt"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w8s2",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "HS-PS3-3"
+  ],
+  "title": "Work and power",
+  "blurb": "Force over a distance; energy per second.",
+  "intro": "Carrying a box upstairs slowly or quickly: same work?",
+  "points": [
+   "Work = force x distance (in the direction of force)",
+   "Power = work / time",
+   "Units: joules and watts",
+   "Machines change force or distance, not work"
+  ],
+  "examples": [
+   "50 N lifted 2 m: 100 J.",
+   "100 J in 4 s: 25 W.",
+   "A ramp reduces force but increases distance."
+  ],
+  "practice": "Stair climb lab: calculate your work and power.",
+  "wrap": "Same work, faster means more power.",
+  "homework": "Compare power of two household appliances from labels.",
+  "glossary": {
+   "work": "force times distance",
+   "power": "rate of doing work",
+   "watt": "one joule per second"
+  },
+  "whys": [
+   "It explains machines and electricity bills.",
+   "It extends energy ideas."
+  ],
+  "misconception": "If you said 1,800, that's work; divide by time for power.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Carrying a box upstairs slowly or quickly: same work?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Work and power",
+     "lines": [
+      "Work = force x distance (in the direction of force)",
+      "Power = work / time",
+      "Units: joules and watts",
+      "Machines change force or distance, not work"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 50 N lifted 2 m: 100 J.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A 600 N student climbs 3 m in 6 s. Power?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 300 W.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 1,800, that's work; divide by time for power.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Same work, faster means more power.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Work =",
+    "c": [
+     "force / time",
+     "mass x speed",
+     "force x distance"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Power unit",
+    "c": [
+     "newton",
+     "watt",
+     "joule"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Same work done faster means",
+    "c": [
+     "more work",
+     "more power",
+     "less power"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-s4-w8s3",
+  "subject": "science",
+  "grades": "9-11",
+  "band": 3,
+  "module": "S4",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "HS-PS3-4"
+  ],
+  "title": "Heat transfer and handing back",
+  "blurb": "Conduction, convection, radiation.",
+  "intro": "A metal spoon in hot soup gets hot. The air above the stove rises. The sun warms your face. Three ways heat moves.",
+  "points": [
+   "Conduction: through direct contact",
+   "Convection: through moving fluids",
+   "Radiation: through electromagnetic waves",
+   "Heat flows from hot to cold until equal"
+  ],
+  "examples": [
+   "Pan handle heating: conduction.",
+   "Boiling water circulating: convection.",
+   "Sunlight: radiation."
+  ],
+  "practice": "Classify ten heat-transfer examples; design an insulated cup.",
+  "wrap": "Hot to cold, by contact, flow or waves.",
+  "homework": "Find each heat-transfer type in your kitchen.",
+  "glossary": {
+   "conduction": "heat transfer by contact",
+   "convection": "heat transfer by fluid movement",
+   "radiation": "heat transfer by waves"
+  },
+  "whys": [
+   "Heat transfer is central to chemistry and physics.",
+   "This hands you back ready for Q1 of either course."
+  ],
+  "misconception": "If you said conduction, the air flows around the room rather than heat passing through contact.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A metal spoon in hot soup gets hot. The air above the stove rises. The sun warms your face. Three ways heat moves.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Heat transfer and handing back",
+     "lines": [
+      "Conduction: through direct contact",
+      "Convection: through moving fluids",
+      "Radiation: through electromagnetic waves",
+      "Heat flows from hot to cold until equal"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Pan handle heating: conduction.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. A heater warms a room by moving air. Which transfer?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: Convection.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said conduction, the air flows around the room rather than heat passing through contact.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Hot to cold, by contact, flow or waves.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sunlight warming Earth is",
+    "c": [
+     "conduction",
+     "convection",
+     "radiation"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Heat flows from",
+    "c": [
+     "cold to hot",
+     "neither",
+     "hot to cold"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A metal spoon heating in soup is",
+    "c": [
+     "convection",
+     "conduction",
+     "radiation"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]
