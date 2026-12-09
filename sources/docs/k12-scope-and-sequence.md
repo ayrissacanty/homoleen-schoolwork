@@ -109,34 +109,34 @@ Writing is scored on one shared rubric across grades (ideas, organization, evide
 
 ## Grade 6
 
-| Quarter | Math | ELA | Science (Earth and space) | Social studies (Ancient world) |
+| Quarter | Math | ELA | Science (integrated: Earth and space, life, physical) | Social studies (Ancient world) |
 | --- | --- | --- | --- | --- |
 | Q1 | Ratios and rates (6.RP.1–3) | Plot and character (RL.6.1–3); narrative (W.6.3) | Earth, sun, moon and gravity (MS-ESS1-1 to MS-ESS1-3) | Geography skills and early humans (D2.Geo.6-8) |
-| Q2 | Dividing fractions, decimals (6.NS.1–4); negative numbers and the coordinate plane (6.NS.5–8) | Central idea and structure (RI.6.2, RI.6.5); informative writing (W.6.2) | Weather and climate (MS-ESS2-4 to MS-ESS2-6, MS-ESS3-5) | Mesopotamia, Egypt and Kush (D2.His.6-8) |
-| Q3 | Expressions and equations (6.EE.1–9) | Claims and evidence (RI.6.8, W.6.1) | Rocks, plate tectonics and Earth's history (MS-ESS1-4, MS-ESS2-1 to MS-ESS2-3) | India, China and Greece (D2.His.6-8, D2.Civ.6-8) |
-| Q4 | Area, surface area and volume (6.G.1–4); statistics (6.SP.1–5) | Research and multimedia (W.6.7–8, SL.6.5); poetry and drama | Resources, human impact and engineering (MS-ESS3-1 to MS-ESS3-4, MS-ETS1-1 to MS-ETS1-4) | Rome and the spread of ideas (D2.His.6-8, D2.Eco.6-8) |
+| Q2 | Dividing fractions, decimals (6.NS.1–4); negative numbers and the coordinate plane (6.NS.5–8) | Central idea and structure (RI.6.2, RI.6.5); informative writing (W.6.2) | Cells and body systems (MS-LS1-1 to MS-LS1-3) | Mesopotamia, Egypt and Kush (D2.His.6-8) |
+| Q3 | Expressions and equations (6.EE.1–9) | Claims and evidence (RI.6.8, W.6.1) | Forces and motion (MS-PS2-1 to MS-PS2-5) | India, China and Greece (D2.His.6-8, D2.Civ.6-8) |
+| Q4 | Area, surface area and volume (6.G.1–4); statistics (6.SP.1–5) | Research and multimedia (W.6.7–8, SL.6.5); poetry and drama | Weather and climate (MS-ESS2-4 to MS-ESS2-6, MS-ESS3-5) | Rome and the spread of ideas (D2.His.6-8, D2.Eco.6-8) |
 
 **End of year:** reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.
 
 ## Grade 7
 
-| Quarter | Math | ELA | Science (Life science) | Social studies (Medieval to early modern world) |
+| Quarter | Math | ELA | Science (integrated: Earth and space, life, physical) | Social studies (Medieval to early modern world) |
 | --- | --- | --- | --- | --- |
-| Q1 | Operations with positive and negative numbers (7.NS.1–3) | Theme and character development (RL.7.2–3); narrative (W.7.3) | Cells and body systems (MS-LS1-1 to MS-LS1-3) | Fall of Rome, the Byzantine and Islamic worlds (D2.His.6-8) |
+| Q1 | Operations with positive and negative numbers (7.NS.1–3) | Theme and character development (RL.7.2–3); narrative (W.7.3) | Matter and chemical reactions (MS-PS1-1 to MS-PS1-6) | Fall of Rome, the Byzantine and Islamic worlds (D2.His.6-8) |
 | Q2 | Expressions, equations and inequalities (7.EE.1–4) | How ideas and events interact (RI.7.3); informative writing (W.7.2) | Photosynthesis, food and energy flow (MS-LS1-6, MS-LS1-7, MS-LS2-3) | Medieval Africa, Asia and Europe (D2.His.6-8, D2.Geo.6-8) |
-| Q3 | Proportional relationships and percent (7.RP.1–3) | Judging claims and arguments (RI.7.8, W.7.1) | Ecosystems and interactions (MS-LS2-1, MS-LS2-2, MS-LS2-4, MS-LS2-5) | Renaissance, Reformation and global exchange (D2.His.6-8, D2.Eco.6-8) |
-| Q4 | Scale drawings, angles, circles (7.G.1–6); probability and sampling (7.SP.1–8) | Research (W.7.7); fiction and history side by side (RL.7.9) | Growth, heredity and natural selection (MS-LS1-4, MS-LS1-5, MS-LS3-1, MS-LS3-2, MS-LS4-1 to MS-LS4-6) | Exploration and early modern empires (D2.His.6-8, D2.Geo.6-8) |
+| Q3 | Proportional relationships and percent (7.RP.1–3) | Judging claims and arguments (RI.7.8, W.7.1) | Rocks, plate tectonics and Earth's history (MS-ESS1-4, MS-ESS2-1 to MS-ESS2-3) | Renaissance, Reformation and global exchange (D2.His.6-8, D2.Eco.6-8) |
+| Q4 | Scale drawings, angles, circles (7.G.1–6); probability and sampling (7.SP.1–8) | Research (W.7.7); fiction and history side by side (RL.7.9) | Ecosystems and interactions (MS-LS2-1, MS-LS2-2, MS-LS2-4, MS-LS2-5) | Exploration and early modern empires (D2.His.6-8, D2.Geo.6-8) |
 
 **End of year:** solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.
 
 ## Grade 8
 
-| Quarter | Math | ELA | Science (Physical science) | Social studies (US History to 1877) |
+| Quarter | Math | ELA | Science (integrated: Earth and space, life, physical) | Social studies (US History to 1877) |
 | --- | --- | --- | --- | --- |
-| Q1 | Exponents, roots, scientific notation, irrational numbers (8.NS.1–2, 8.EE.1–4) | Dialogue and turning points (RL.8.3); narrative (W.8.3) | Matter and chemical reactions (MS-PS1-1 to MS-PS1-6) | Colonies to Revolution (D2.His.6-8, D2.Civ.6-8) |
-| Q2 | Linear equations and systems (8.EE.5–8) | Author's point of view, conflicting sources (RI.8.6, RI.8.9); informative writing (W.8.2) | Forces and motion (MS-PS2-1 to MS-PS2-5) | The Constitution and the early republic (D2.Civ.6-8) |
-| Q3 | Functions (8.F.1–5) | Argument (RI.8.8, W.8.1) | Energy (MS-PS3-1 to MS-PS3-5) | Westward expansion and a dividing nation (D2.His.6-8, D2.Geo.6-8, D2.Eco.6-8) |
-| Q4 | Transformations, Pythagorean theorem, volume (8.G.1–9); scatter plots and trends (8.SP.1–4) | Research and presentation (W.8.7, SL.8.4) | Waves and light (MS-PS4-1 to MS-PS4-3) | Civil War and Reconstruction (D2.His.6-8) |
+| Q1 | Exponents, roots, scientific notation, irrational numbers (8.NS.1–2, 8.EE.1–4) | Dialogue and turning points (RL.8.3); narrative (W.8.3) | Energy (MS-PS3-1 to MS-PS3-5) | Colonies to Revolution (D2.His.6-8, D2.Civ.6-8) |
+| Q2 | Linear equations and systems (8.EE.5–8) | Author's point of view, conflicting sources (RI.8.6, RI.8.9); informative writing (W.8.2) | Growth, heredity and natural selection (MS-LS1-4, MS-LS1-5, MS-LS3-1, MS-LS3-2, MS-LS4-1 to MS-LS4-6) | The Constitution and the early republic (D2.Civ.6-8) |
+| Q3 | Functions (8.F.1–5) | Argument (RI.8.8, W.8.1) | Waves and light (MS-PS4-1 to MS-PS4-3) | Westward expansion and a dividing nation (D2.His.6-8, D2.Geo.6-8, D2.Eco.6-8) |
+| Q4 | Transformations, Pythagorean theorem, volume (8.G.1–9); scatter plots and trends (8.SP.1–4) | Research and presentation (W.8.7, SL.8.4) | Resources, human impact and engineering (MS-ESS3-1 to MS-ESS3-4, MS-ETS1-1 to MS-ETS1-4) | Civil War and Reconstruction (D2.His.6-8) |
 
 **End of year:** writes and graphs linear functions, writes a research paper with citations, ready for Algebra I and Biology.
 
@@ -200,7 +200,7 @@ Writing is scored on one shared rubric across grades (ideas, organization, evide
 1. **Standards set:** national (Common Core, NGSS, C3) or your state's. This has the most knock-on effect.
 2. **Calendar:** 36 weeks in quarters, or semesters, or a different length.
 3. **State:** decided Dec 8: grades 3 and 4 cover all the states by region, and students apply each unit to their own state.
-4. **Middle school science model:** one theme per grade, or integrated.
+4. **Middle school science model:** decided Dec 8: integrated, so grades 6, 7 and 8 each have Earth and space, life and physical science units, going deeper each year.
 5. **Accelerated math:** Algebra I in grade 8, and the entry test for it.
 6. **Grade 12 math and science:** Precalculus or Statistics; Earth and Space or Environmental; whether to add AP options.
 7. **High school social studies order.**

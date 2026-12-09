@@ -2252,5 +2252,546 @@
     "a": 1
    }
   ]
+ },
+ {
+  "id": "g10-language-q1-l1",
+  "subject": "language",
+  "title": "Pretérito o imperfecto: contar una historia",
+  "blurb": "How Spanish tells a story: background in the imperfect, events in the preterite.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish III",
+  "intro": "¡Bienvenidos a Español III! Esta unidad trata de contar historias. Cada buena historia tiene un escenario y unos eventos, y el español usa dos tiempos pasados para eso.",
+  "points": [
+   "The imperfect describes the background: time, weather, age, feelings, habits and actions in progress.",
+   "The preterite tells the events: completed actions that move the story forward.",
+   "The imperfect has regular endings (-aba, -ía) and only three irregular verbs: ser (era), ir (iba) and ver (veía).",
+   "An action in progress (imperfect) is often interrupted by another action (preterite): Dormía cuando sonó el teléfono.",
+   "Some verbs change meaning in the preterite: conocí (I met), supe (I found out), quise (I tried), pude (I managed)."
+  ],
+  "examples": [
+   "Era sábado y llovía. Mis primos jugaban adentro cuando de repente se fue la luz. (It was Saturday and it was raining. My cousins were playing inside when suddenly the power went out.)",
+   "De niño, siempre iba a la playa con mi abuelo, pero un día conocí a mi mejor amigo allí. (As a child, I always went to the beach with my grandfather, but one day I met my best friend there.)",
+   "Hacía frío y todos estaban cansados. Por fin, llegamos al pueblo. (It was cold and everyone was tired. Finally, we arrived in the town.)"
+  ],
+  "wrap": "The imperfect paints the scene and the preterite moves the story: two past tenses, one story.",
+  "homework": "Write ten sentences about a memorable day: five setting the scene in the imperfect and five telling what happened in the preterite.",
+  "glossary": {
+   "el pretérito": "the preterite (completed past)",
+   "el imperfecto": "the imperfect (ongoing or habitual past)",
+   "el escenario": "the setting, scenery",
+   "de repente": "suddenly",
+   "mientras": "while",
+   "conocí": "I met"
+  },
+  "whys": [
+   "English uses one past tense for both jobs, so Spanish asks you to think about what each verb does in the story.",
+   "Choosing well makes your stories clear and natural to native speakers.",
+   "Every reading, legend and family story in this unit uses both tenses."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! Imaginen una película. ¿Qué vemos primero, el escenario o la acción?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Primero vemos el escenario: dónde estamos, qué tiempo hace, cómo se sienten las personas. En español, eso va en el imperfecto.",
+    "mood": "neutral"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Imperfecto: el escenario",
+     "lines": [
+      "Era de noche. Llovía.",
+      "Tenía diez años.",
+      "Siempre jugábamos afuera.",
+      "Mientras cocinaba..."
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Pretérito: los eventos",
+     "lines": [
+      "Sonó el teléfono.",
+      "Llegó mi tío.",
+      "Conocí a Ana.",
+      "Por fin terminamos."
+     ]
+    }
+   },
+   {
+    "say": "Escuchen: Dormía cuando sonó el teléfono. ¿Qué acción estaba en progreso y cuál la interrumpió?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Exacto! Dormía es el escenario; sonó es el evento. Esta unidad vamos a contar muchas historias así.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which verb sets the background in 'Llovía cuando salí'?",
+    "c": [
+     "salí",
+     "llovía",
+     "cuando"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What are the three irregular verbs in the imperfect?",
+    "c": [
+     "ser, ir, ver",
+     "tener, hacer, decir",
+     "estar, poder, querer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Conocí a Marta en 2020' means:",
+    "c": [
+     "I knew Marta in 2020",
+     "I met Marta in 2020",
+     "I will meet Marta in 2020"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Choose: Yo ___ (leer) cuando entró mi hermana.",
+    "c": [
+     "leía",
+     "leí",
+     "leeré"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g10-language-q2-l1",
+  "subject": "language",
+  "title": "Los mandatos: dar instrucciones en la comunidad",
+  "blurb": "Tú, usted and ustedes commands for home, school and community.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish III",
+  "intro": "En esta unidad aprenden a dar instrucciones, consejos y direcciones, y a invitar a otros a ayudar en la comunidad. Para eso usamos los mandatos.",
+  "points": [
+   "Affirmative tú commands use the él form of the present: habla, come, escribe; eight are irregular: di, haz, ve, pon, sal, sé, ten, ven.",
+   "Negative tú commands start from the yo form, drop -o and add the opposite ending: no hables, no comas, no digas.",
+   "Formal commands follow the negative rule without -s: hable, coma (usted); add -n for ustedes: hablen, coman.",
+   "Pronouns attach to affirmative commands (dímelo) and go before negative ones (no me lo digas).",
+   "Dar, estar, ir, ser and saber are fully irregular: no des, no estés, vaya, sean, sepan."
+  ],
+  "examples": [
+   "Ven aquí, pon la mesa y no hagas ruido. (Come here, set the table and don't make noise.)",
+   "Señora, siga derecho dos cuadras y doble a la izquierda. (Ma'am, go straight two blocks and turn left.)",
+   "Voluntarios, traigan las cajas y ábranlas con cuidado. (Volunteers, bring the boxes and open them carefully.)"
+  ],
+  "wrap": "Choose the command by who you are talking to: tú for friends and family, usted for respect, ustedes for groups.",
+  "homework": "Write a set of instructions for a community event: five tú commands for a friend, five usted commands for a guest and five ustedes commands for volunteers.",
+  "glossary": {
+   "el mandato": "the command",
+   "la comunidad": "the community",
+   "el voluntario": "the volunteer",
+   "doblar": "to turn",
+   "por favor": "please",
+   "no te preocupes": "don't worry"
+  },
+  "whys": [
+   "Commands are how we get things done together: at home, at school and in the community.",
+   "Choosing tú, usted or ustedes correctly shows respect, an important value in Spanish-speaking cultures.",
+   "Signs, recipes, ads and directions are full of commands, so reading them is a real-world skill."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! Escuchen bien. Levántense. Siéntense. ¿Qué acabo de hacer?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Les di mandatos! Un mandato dice a alguien qué hacer. Hay mandatos para tú, para usted y para ustedes.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Tú",
+     "lines": [
+      "Afirmativo: habla, come, escribe",
+      "Irregulares: di, haz, ve, pon, sal, sé, ten, ven",
+      "Negativo: no hables, no comas, no digas"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Usted / ustedes",
+     "lines": [
+      "hable / hablen",
+      "coma / coman",
+      "diga / digan",
+      "vaya / vayan"
+     ]
+    }
+   },
+   {
+    "say": "Si hablo con mi abuela y quiero que pase, ¿digo 'pasa' o 'pase'?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Depende de la familia, pero con respeto decimos 'pase'. En esta unidad vamos a dar instrucciones para ayudar a nuestra comunidad.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The affirmative tú command of 'hacer' is:",
+    "c": [
+     "hace",
+     "haz",
+     "haga"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The negative tú command of 'hablar' is:",
+    "c": [
+     "no hablas",
+     "no hables",
+     "no habla"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The ustedes command of 'venir' is:",
+    "c": [
+     "vengan",
+     "vienen",
+     "ven"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Tell it to me' (tú) is:",
+    "c": [
+     "Me lo dices.",
+     "No me lo digas.",
+     "Dímelo."
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g10-language-q3-l1",
+  "subject": "language",
+  "title": "El futuro y el condicional: imaginar un planeta mejor",
+  "blurb": "Predicting with the future and imagining with the conditional.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish III",
+  "intro": "¿Cómo será el mundo en 2050? ¿Qué harías tú para protegerlo? En esta unidad hablamos del medio ambiente con dos tiempos nuevos: el futuro y el condicional.",
+  "points": [
+   "The future adds -é, -ás, -á, -emos, -éis, -án to the whole infinitive: reciclaré, comerás, vivirá.",
+   "The conditional adds -ía, -ías, -ía, -íamos, -íais, -ían to the whole infinitive: reciclaría, comerías.",
+   "Both tenses share eleven irregular stems: tendr-, pondr-, saldr-, vendr-, podr-, sabr-, habr-, querr-, cabr-, dir-, har-.",
+   "Real conditions use si + present with a future result: Si reciclamos, habrá menos basura.",
+   "The conditional also makes requests polite (¿Podría...?) and gives soft advice (Deberías... Yo que tú...)."
+  ],
+  "examples": [
+   "En 2050 habrá más energía solar y usaremos menos plástico. (In 2050 there will be more solar energy and we will use less plastic.)",
+   "Yo que tú, iría a la escuela en bicicleta. (If I were you, I would go to school by bike.)",
+   "Si protegemos la selva, las especies tendrán un futuro. (If we protect the rainforest, the species will have a future.)"
+  ],
+  "wrap": "The future predicts and promises; the conditional imagines, requests and advises, and both share the same irregular stems.",
+  "homework": "Write a short letter to a student in 2050: five predictions in the future and five pieces of advice in the conditional.",
+  "glossary": {
+   "el futuro": "the future tense",
+   "el condicional": "the conditional",
+   "el medio ambiente": "the environment",
+   "habrá": "there will be",
+   "habría": "there would be",
+   "reciclar": "to recycle"
+  },
+  "whys": [
+   "Talking about the planet's future needs both predictions and ideas for solutions.",
+   "Once you know the future's stems, you already know the conditional's hardest part.",
+   "Polite requests with the conditional are essential in formal situations."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! Cierren los ojos e imaginen el mundo en el año 2050. ¿Qué ven?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Para describir ese mundo usamos el futuro: habrá carros eléctricos, viviremos en ciudades verdes.",
+    "mood": "neutral"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "El futuro",
+     "lines": [
+      "reciclaré, reciclarás, reciclará",
+      "tendré, haré, diré",
+      "habrá = there will be"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "El condicional",
+     "lines": [
+      "reciclaría, reciclarías, reciclaría",
+      "tendría, haría, diría",
+      "habría = there would be"
+     ]
+    }
+   },
+   {
+    "say": "Imaginen que son alcaldes por un día. ¿Qué harían ustedes por el medio ambiente? Usen el condicional: yo plantaría, yo pondría...",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Excelentes ideas! En esta unidad vamos a predecir, imaginar y proponer soluciones para nuestro planeta.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The future of 'tener' for yo is:",
+    "c": [
+     "teneré",
+     "tendré",
+     "tendría"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Habría menos tráfico' means:",
+    "c": [
+     "There would be less traffic",
+     "There will be less traffic",
+     "There was less traffic"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is correct?",
+    "c": [
+     "Si reciclaremos, habrá menos basura.",
+     "Si reciclamos, habrá menos basura.",
+     "Si reciclaríamos, hay menos basura."
+    ],
+    "a": 1
+   },
+   {
+    "q": "The most polite request is:",
+    "c": [
+     "¿Puede ayudarme?",
+     "¡Ayúdeme!",
+     "¿Podría ayudarme?"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g10-language-q4-l1",
+  "subject": "language",
+  "title": "Un viaje por las culturas hispanas",
+  "blurb": "Narrating history and comparing cultures across the Spanish-speaking world.",
+  "grade": "10",
+  "grades": "10",
+  "band": 3,
+  "unit": "g10-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish III",
+  "intro": "El español se habla en veinte países y en Puerto Rico, y en millones de hogares de Estados Unidos. En esta unidad viajamos por sus historias y culturas.",
+  "points": [
+   "Spanish is official in 20 countries and Puerto Rico, across Europe, the Americas and Africa.",
+   "Each region has its own history: Al-Ándalus and 1492 in Spain, the Mexica and the Maya in Mexico and Central America, the Inca in the Andes.",
+   "History uses the preterite for events (Colón llegó en 1492) and the imperfect for context (Los taínos vivían en aldeas).",
+   "Cultures mix Indigenous, African and European roots, visible in language, food, music and art.",
+   "Latino communities have been part of U.S. history since St. Augustine was founded in 1565."
+  ],
+  "examples": [
+   "Los mexicas fundaron Tenochtitlan en 1325; la ciudad tenía canales y mercados enormes. (The Mexica founded Tenochtitlan in 1325; the city had canals and enormous markets.)",
+   "En Paraguay, la mayoría de la gente habla guaraní y español. (In Paraguay, most people speak Guaraní and Spanish.)",
+   "Frida Kahlo pintaba autorretratos llenos de símbolos mexicanos. (Frida Kahlo painted self-portraits full of Mexican symbols.)"
+  ],
+  "wrap": "Every region has its own story, and we tell it with the preterite and the imperfect while comparing it with our own.",
+  "homework": "Choose one Spanish-speaking country and write ten sentences: three facts, three historical events, three cultural traditions and one wish to visit, using the conditional.",
+  "glossary": {
+   "la cultura": "the culture",
+   "la historia": "history, story",
+   "la herencia": "the heritage",
+   "indígena": "Indigenous",
+   "hispanohablante": "Spanish-speaking",
+   "la tradición": "the tradition"
+  },
+  "whys": [
+   "Language and culture can't be separated: knowing the history helps you understand the people.",
+   "Comparing perspectives, like how different people remember October 12, builds cultural understanding.",
+   "The Spanish-speaking world includes your own community in the United States."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! ¿En cuántos países se habla español? Adivinen.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "En veinte países y en Puerto Rico, ¡en cuatro continentes! Y más de cuarenta millones de personas lo hablan en casa en Estados Unidos.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Nuestro viaje",
+     "lines": [
+      "España",
+      "México",
+      "Centroamérica y el Caribe",
+      "Sudamérica",
+      "Estados Unidos"
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Contar la historia",
+     "lines": [
+      "Pretérito: Colón llegó en 1492.",
+      "Imperfecto: Los taínos vivían en aldeas.",
+      "Condicional: Me gustaría visitar Cusco."
+     ]
+    }
+   },
+   {
+    "say": "¿Qué saben ya de la cultura de un país hispanohablante? Compartan una comida, una canción o una fiesta.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Qué variedad! En esta unidad vamos a conocer la historia detrás de todo eso.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Spanish is official in how many countries plus Puerto Rico?",
+    "c": [
+     "12",
+     "20",
+     "35"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Colón llegó en 1492' uses the:",
+    "c": [
+     "preterite",
+     "imperfect",
+     "conditional"
+    ],
+    "a": 0
+   },
+   {
+    "q": "St. Augustine, Florida, was founded in:",
+    "c": [
+     "1776",
+     "1848",
+     "1565"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In Paraguay, Spanish is co-official with:",
+    "c": [
+     "Guaraní",
+     "Quechua",
+     "Basque"
+    ],
+    "a": 0
+   }
+  ]
  }
 ]

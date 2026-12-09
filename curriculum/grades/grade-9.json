@@ -6,7 +6,8 @@
   "math": "Algebra I",
   "ela": "English I",
   "science": "Biology",
-  "history": "World Geography"
+  "history": "World Geography",
+  "language": "Spanish II"
  },
  "units": [
   {
@@ -4418,6 +4419,1130 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g9-history-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g9-language-q1",
+   "grade": "9",
+   "subject": "language",
+   "course": "Spanish II",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Mi rutina diaria: daily routines and reflexive verbs",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.4.1",
+    "WL.4.2"
+   ],
+   "objectives": [
+    "I can describe my daily routine in connected sentences using reflexive verbs (target: Novice High).",
+    "I can use e to ie, o to ue and e to i stem-changing verbs, including reflexive ones, in the present tense.",
+    "I can tell time, read 24-hour schedules and sequence my day with primero, luego, después and por fin.",
+    "I can compare my routine with routines in Spain, Argentina, Ecuador and Mexico."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and Spanish I review - greetings, ser and estar, present tense, gustar and ir a",
+    "Week 2: Reflexive verbs - morning and evening routines and where the pronoun goes",
+    "Week 3: Time and sequence - telling time, the 24-hour clock, sequencing and frequency words",
+    "Week 4: Stem-changing verbs - e to ie, o to ue, e to i in a reflexive routine; mid-unit check",
+    "Week 5: Personal care and routines abroad - toiletries, para plus infinitive, school and meal times",
+    "Week 6: Comparing routines - adverbs, comparisons, weekday versus weekend, each other",
+    "Week 7: Presenting my routine - interviews, a routine paragraph, pronunciation and presentations",
+    "Week 8: Review and end-of-unit assessment - routine interview, reading, listening and writing test"
+   ],
+   "assessments": {
+    "preCheck": "Ten Spanish I items: greetings, ser and estar, present tense endings and gustar.",
+    "midUnit": "Conjugate reflexive and stem-changing verbs and tell the time of six routine actions.",
+    "endOfUnit": "Routine interview, reading, listening and a routine paragraph, with 80% to move on."
+   },
+   "lessons": [
+    "g9-language-q1-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g9-language-q2",
+   "grade": "9",
+   "subject": "language",
+   "course": "Spanish II",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "¿Qué pasó? Talking about the past with the preterite",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.2.2",
+    "WL.3.2",
+    "WL.4.1",
+    "WL.4.2"
+   ],
+   "objectives": [
+    "I can tell what I and others did using regular and irregular preterite verbs (target: Novice High).",
+    "I can ask and answer questions about past events with time expressions like ayer, anoche and hace.",
+    "I can narrate a short past-tense story with a beginning, middle and end using connectors.",
+    "I can read and retell a legend or blog from the Spanish-speaking world and compare it to my own stories."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and talking about yesterday - why a new tense, past time expressions, goals",
+    "Week 2: Regular -ar verbs in the preterite - endings, accents, reflexives and asking about the past",
+    "Week 3: Regular -er and -ir verbs - mixed practice, food memories and journal entries",
+    "Week 4: Spelling-change and -ir stem-changing verbs - busqué, leyó, pidió; mid-unit check",
+    "Week 5: Irregulars ir, ser, hacer, dar and ver - fui, hice, vi, a Mexico City museum visit",
+    "Week 6: More irregulars - u, i and j stems, a party story and a phone call from Chile",
+    "Week 7: Telling a story - structure, reactions, the legend of La Llorona and storytelling",
+    "Week 8: Review and end-of-unit assessment - my last weekend story told and written"
+   ],
+   "assessments": {
+    "preCheck": "Eight items on past time words and recognizing past versus present sentences.",
+    "midUnit": "Conjugate regular, spelling-change and -ir stem-changing preterite verbs in sentences.",
+    "endOfUnit": "Tell and write a past-tense weekend story, plus reading and listening, with 80% to move on."
+   },
+   "lessons": [
+    "g9-language-q2-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g9-language-q3",
+   "grade": "9",
+   "subject": "language",
+   "course": "Spanish II",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "De viaje: travel and places in the Spanish-speaking world",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.2.2",
+    "WL.3.1",
+    "WL.4.1",
+    "WL.5.1",
+    "WL.5.2"
+   ],
+   "objectives": [
+    "I can handle travel situations at an airport, station and hotel using polite requests (target: Intermediate Low).",
+    "I can ask for and give directions and find my way around a city or metro.",
+    "I can describe a past trip in connected paragraphs using the preterite and opinions.",
+    "I can share facts about destinations in Peru, Spain, Argentina, Colombia, Mexico and Puerto Rico and find Spanish in my own community."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and travel vocabulary - trips, transportation, plans and the map of the Spanish-speaking world",
+    "Week 2: At the airport and the train station - check-in, departure boards, tickets and asking for help",
+    "Week 3: At the hotel - reservations, ordinal numbers, money, problems and reviews",
+    "Week 4: Directions and places in a city - plazas, prepositions, directions and the metro; mid-unit check",
+    "Week 5: Destinations - Cusco, Madrid and Barcelona, Buenos Aires, Old San Juan and a destination pitch",
+    "Week 6: Telling about a trip in the preterite - souvenirs, weather, a Colombian travel blog and interviews",
+    "Week 7: Postcards and travel blogs - writing, peer review, a gallery walk and Spanish in our community",
+    "Week 8: Review and end-of-unit assessment - travel blog presentation and travel situations test"
+   ],
+   "assessments": {
+    "preCheck": "Ten items on travel words, countries and capitals, and ir a plans.",
+    "midUnit": "Role-play an airport or hotel situation and give directions on a city map.",
+    "endOfUnit": "Travel blog presentation plus reading, listening and situation tasks, with 80% to move on."
+   },
+   "lessons": [
+    "g9-language-q3-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g9-language-q4",
+   "grade": "9",
+   "subject": "language",
+   "course": "Spanish II",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "La salud: the body, the doctor and healthy habits",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.3.1",
+    "WL.4.1",
+    "WL.4.2",
+    "WL.5.1",
+    "WL.5.2"
+   ],
+   "objectives": [
+    "I can name body parts, describe symptoms and say what hurts with doler and tener dolor de (target: Intermediate Low).",
+    "I can explain what happened in an accident or illness and understand a doctor's advice.",
+    "I can use direct and indirect object pronouns to avoid repetition.",
+    "I can give healthy advice and compare health care and home remedies across the Spanish-speaking world and my community."
+   ],
+   "weekPlan": [
+    "Week 1: Pre-check and the body - body parts, the face and senses, describing people and goals",
+    "Week 2: Saying what hurts - me duele, tener dolor de, symptoms, accidents and the school nurse",
+    "Week 3: At the doctor - the visit, medicine, the preterite with a doctor, health careers and a health article",
+    "Week 4: Direct object pronouns - lo, la, los, las, people and placement; mid-unit check",
+    "Week 5: Indirect object pronouns - le and les, verbs of giving and telling, both pronouns and a sick-day story",
+    "Week 6: Healthy habits - wellness, advice, nutrition, exercise and managing stress",
+    "Week 7: Health across the Spanish-speaking world - health care abroad, home remedies, a doctor role-play and community health",
+    "Week 8: Review and end-of-unit assessment - doctor's visit role-play, listening and writing"
+   ],
+   "assessments": {
+    "preCheck": "Ten items on body words, gustar-style verbs and the preterite of common verbs.",
+    "midUnit": "Say what hurts, explain an accident and replace objects with lo, la, los and las.",
+    "endOfUnit": "Doctor's visit role-play, listening to advice and a sick-day story, with 80% to move on."
+   },
+   "lessons": [
+    "g9-language-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g9-language-q4-w8d3"
     },
     {
      "week": 8,

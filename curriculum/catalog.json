@@ -1493,15 +1493,15 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Earth and space)",
+    "science": "Science (integrated: Earth and space, life, physical)",
     "history": "Social studies (Ancient world)"
    },
    "endOfYear": "reasons with ratios and one-variable equations, writes a cited argument, plans and runs a simple investigation.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g6-math.json",
     "ela": "curriculum/lessons/daily/g6-ela.json",
-    "science": "curriculum/lessons/daily/g6-science.json",
-    "history": "curriculum/lessons/daily/g6-history.json"
+    "history": "curriculum/lessons/daily/g6-history.json",
+    "science": "curriculum/lessons/daily/g6-science.json"
    },
    "units": [
     {
@@ -1529,19 +1529,6 @@
      ],
      "lessons": [
       "g6-ela-q1-l1"
-     ]
-    },
-    {
-     "id": "g6-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Earth, sun, moon and gravity",
-     "standards": [
-      "MS-ESS1-1 to MS-ESS1-3"
-     ],
-     "lessons": [
-      "g6-science-q1-l1",
-      "campus-m_sci_1"
      ]
     },
     {
@@ -1584,20 +1571,6 @@
      ],
      "lessons": [
       "g6-ela-q2-l1"
-     ]
-    },
-    {
-     "id": "g6-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Weather and climate",
-     "standards": [
-      "MS-ESS2-4 to MS-ESS2-6",
-      "MS-ESS3-5"
-     ],
-     "lessons": [
-      "g6-science-q2-l1",
-      "campus-m_sci_3"
      ]
     },
     {
@@ -1644,20 +1617,6 @@
      ]
     },
     {
-     "id": "g6-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Rocks, plate tectonics and Earth's history",
-     "standards": [
-      "MS-ESS1-4",
-      "MS-ESS2-1 to MS-ESS2-3"
-     ],
-     "lessons": [
-      "g6-science-q3-l1",
-      "seed-68-science-30"
-     ]
-    },
-    {
      "id": "g6-history-q3",
      "subject": "history",
      "quarter": 3,
@@ -1700,19 +1659,6 @@
      ]
     },
     {
-     "id": "g6-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Resources, human impact and engineering",
-     "standards": [
-      "MS-ESS3-1 to MS-ESS3-4",
-      "MS-ETS1-1 to MS-ETS1-4"
-     ],
-     "lessons": [
-      "g6-science-q4-l1"
-     ]
-    },
-    {
      "id": "g6-history-q4",
      "subject": "history",
      "quarter": 4,
@@ -1725,6 +1671,60 @@
       "g6-history-q4-l1",
       "seed-g6-geography"
      ]
+    },
+    {
+     "id": "g6-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Earth, sun, moon and gravity",
+     "standards": [
+      "MS-ESS1-1 to MS-ESS1-3"
+     ],
+     "lessons": [
+      "g6-science-q1-l1",
+      "campus-m_sci_1"
+     ]
+    },
+    {
+     "id": "g6-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Cells and body systems",
+     "standards": [
+      "MS-LS1-1 to MS-LS1-3"
+     ],
+     "lessons": [
+      "g6-science-q2-l1",
+      "seed-g6-science",
+      "campus-m_sci_2"
+     ]
+    },
+    {
+     "id": "g6-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Forces and motion",
+     "standards": [
+      "MS-PS2-1 to MS-PS2-5"
+     ],
+     "lessons": [
+      "g6-science-q3-l1",
+      "s2a"
+     ]
+    },
+    {
+     "id": "g6-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Weather and climate",
+     "standards": [
+      "MS-ESS2-4 to MS-ESS2-6",
+      "MS-ESS3-5"
+     ],
+     "lessons": [
+      "g6-science-q4-l1",
+      "campus-m_sci_3"
+     ]
     }
    ]
   },
@@ -1735,15 +1735,17 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Life science)",
-    "history": "Social studies (Medieval to early modern world)"
+    "science": "Science (integrated: Earth and space, life, physical)",
+    "history": "Social studies (Medieval to early modern world)",
+    "language": "Spanish I, part 1"
    },
    "endOfYear": "solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g7-math.json",
     "ela": "curriculum/lessons/daily/g7-ela.json",
-    "science": "curriculum/lessons/daily/g7-science.json",
-    "history": "curriculum/lessons/daily/g7-history.json"
+    "history": "curriculum/lessons/daily/g7-history.json",
+    "language": "curriculum/lessons/daily/g7-language.json",
+    "science": "curriculum/lessons/daily/g7-science.json"
    },
    "units": [
     {
@@ -1772,20 +1774,6 @@
       "g7-ela-q1-l1",
       "seed-g7-english",
       "campus-m_ela_1"
-     ]
-    },
-    {
-     "id": "g7-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Cells and body systems",
-     "standards": [
-      "MS-LS1-1 to MS-LS1-3"
-     ],
-     "lessons": [
-      "g7-science-q1-l1",
-      "seed-g6-science",
-      "campus-m_sci_2"
      ]
     },
     {
@@ -1824,21 +1812,6 @@
      ],
      "lessons": [
       "g7-ela-q2-l1"
-     ]
-    },
-    {
-     "id": "g7-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Photosynthesis, food and energy flow",
-     "standards": [
-      "MS-LS1-6",
-      "MS-LS1-7",
-      "MS-LS2-3"
-     ],
-     "lessons": [
-      "g7-science-q2-l1",
-      "photosynthesis"
      ]
     },
     {
@@ -1884,22 +1857,6 @@
      ]
     },
     {
-     "id": "g7-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Ecosystems and interactions",
-     "standards": [
-      "MS-LS2-1",
-      "MS-LS2-2",
-      "MS-LS2-4",
-      "MS-LS2-5"
-     ],
-     "lessons": [
-      "g7-science-q3-l1",
-      "seed-g7-science"
-     ]
-    },
-    {
      "id": "g7-history-q3",
      "subject": "history",
      "quarter": 3,
@@ -1940,23 +1897,6 @@
      ]
     },
     {
-     "id": "g7-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Growth, heredity and natural selection",
-     "standards": [
-      "MS-LS1-4",
-      "MS-LS1-5",
-      "MS-LS3-1",
-      "MS-LS3-2",
-      "MS-LS4-1 to MS-LS4-6"
-     ],
-     "lessons": [
-      "g7-science-q4-l1",
-      "seed-g8-science"
-     ]
-    },
-    {
      "id": "g7-history-q4",
      "subject": "history",
      "quarter": 4,
@@ -1968,6 +1908,135 @@
      "lessons": [
       "g7-history-q4-l1"
      ]
+    },
+    {
+     "id": "g7-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "¡Hola! Greetings, introductions and the sounds of Spanish",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g7-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g7-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "Numbers, dates, time and weather",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g7-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g7-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "En la escuela: school and the classroom",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g7-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g7-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "Mi familia y mis amigos: describing people, likes and -ar verbs",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g7-language-q4-l1"
+     ]
+    },
+    {
+     "id": "g7-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Matter and chemical reactions",
+     "standards": [
+      "MS-PS1-1 to MS-PS1-6"
+     ],
+     "lessons": [
+      "g7-science-q1-l1",
+      "seed-68-science-29"
+     ]
+    },
+    {
+     "id": "g7-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Photosynthesis, food and energy flow",
+     "standards": [
+      "MS-LS1-6",
+      "MS-LS1-7",
+      "MS-LS2-3"
+     ],
+     "lessons": [
+      "g7-science-q2-l1",
+      "photosynthesis"
+     ]
+    },
+    {
+     "id": "g7-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Rocks, plate tectonics and Earth's history",
+     "standards": [
+      "MS-ESS1-4",
+      "MS-ESS2-1 to MS-ESS2-3"
+     ],
+     "lessons": [
+      "g7-science-q3-l1",
+      "seed-68-science-30"
+     ]
+    },
+    {
+     "id": "g7-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Ecosystems and interactions",
+     "standards": [
+      "MS-LS2-1",
+      "MS-LS2-2",
+      "MS-LS2-4",
+      "MS-LS2-5"
+     ],
+     "lessons": [
+      "g7-science-q4-l1",
+      "seed-g7-science"
+     ]
     }
    ]
   },
@@ -1978,15 +2047,17 @@
    "courses": {
     "math": "Math",
     "ela": "ELA",
-    "science": "Science (Physical science)",
-    "history": "Social studies (US History to 1877)"
+    "science": "Science (integrated: Earth and space, life, physical)",
+    "history": "Social studies (US History to 1877)",
+    "language": "Spanish I, part 2"
    },
    "endOfYear": "writes and graphs linear functions, writes a research paper with citations, ready for Algebra I and Biology.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g8-math.json",
     "ela": "curriculum/lessons/daily/g8-ela.json",
-    "science": "curriculum/lessons/daily/g8-science.json",
-    "history": "curriculum/lessons/daily/g8-history.json"
+    "history": "curriculum/lessons/daily/g8-history.json",
+    "language": "curriculum/lessons/daily/g8-language.json",
+    "science": "curriculum/lessons/daily/g8-science.json"
    },
    "units": [
     {
@@ -2013,19 +2084,6 @@
      ],
      "lessons": [
       "g8-ela-q1-l1"
-     ]
-    },
-    {
-     "id": "g8-science-q1",
-     "subject": "science",
-     "quarter": 1,
-     "title": "Matter and chemical reactions",
-     "standards": [
-      "MS-PS1-1 to MS-PS1-6"
-     ],
-     "lessons": [
-      "g8-science-q1-l1",
-      "seed-68-science-29"
      ]
     },
     {
@@ -2072,19 +2130,6 @@
      ]
     },
     {
-     "id": "g8-science-q2",
-     "subject": "science",
-     "quarter": 2,
-     "title": "Forces and motion",
-     "standards": [
-      "MS-PS2-1 to MS-PS2-5"
-     ],
-     "lessons": [
-      "g8-science-q2-l1",
-      "s2a"
-     ]
-    },
-    {
      "id": "g8-history-q2",
      "subject": "history",
      "quarter": 2,
@@ -2122,18 +2167,6 @@
      "lessons": [
       "g8-ela-q3-l1",
       "campus-m_ela_2"
-     ]
-    },
-    {
-     "id": "g8-science-q3",
-     "subject": "science",
-     "quarter": 3,
-     "title": "Energy",
-     "standards": [
-      "MS-PS3-1 to MS-PS3-5"
-     ],
-     "lessons": [
-      "g8-science-q3-l1"
      ]
     },
     {
@@ -2177,18 +2210,6 @@
      ]
     },
     {
-     "id": "g8-science-q4",
-     "subject": "science",
-     "quarter": 4,
-     "title": "Waves and light",
-     "standards": [
-      "MS-PS4-1 to MS-PS4-3"
-     ],
-     "lessons": [
-      "g8-science-q4-l1"
-     ]
-    },
-    {
      "id": "g8-history-q4",
      "subject": "history",
      "quarter": 4,
@@ -2201,6 +2222,137 @@
       "seed-g8-history",
       "campus-m_ss_1"
      ]
+    },
+    {
+     "id": "g8-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "La comida: -er and -ir verbs, meals and restaurants",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g8-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g8-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "Mi casa: rooms, estar, tener and chores",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g8-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g8-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "En la ciudad: places, ir and making plans",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g8-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "De compras y repaso: clothing, shopping and Spanish I review",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g8-language-q4-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q1",
+     "subject": "science",
+     "quarter": 1,
+     "title": "Energy",
+     "standards": [
+      "MS-PS3-1 to MS-PS3-5"
+     ],
+     "lessons": [
+      "g8-science-q1-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q2",
+     "subject": "science",
+     "quarter": 2,
+     "title": "Growth, heredity and natural selection",
+     "standards": [
+      "MS-LS1-4",
+      "MS-LS1-5",
+      "MS-LS3-1",
+      "MS-LS3-2",
+      "MS-LS4-1 to MS-LS4-6"
+     ],
+     "lessons": [
+      "g8-science-q2-l1",
+      "seed-g8-science"
+     ]
+    },
+    {
+     "id": "g8-science-q3",
+     "subject": "science",
+     "quarter": 3,
+     "title": "Waves and light",
+     "standards": [
+      "MS-PS4-1 to MS-PS4-3"
+     ],
+     "lessons": [
+      "g8-science-q3-l1"
+     ]
+    },
+    {
+     "id": "g8-science-q4",
+     "subject": "science",
+     "quarter": 4,
+     "title": "Resources, human impact and engineering",
+     "standards": [
+      "MS-ESS3-1 to MS-ESS3-4",
+      "MS-ETS1-1 to MS-ETS1-4"
+     ],
+     "lessons": [
+      "g8-science-q4-l1"
+     ]
     }
    ]
   },
@@ -2212,14 +2364,16 @@
     "math": "Algebra I",
     "ela": "English I",
     "science": "Biology",
-    "history": "World Geography"
+    "history": "World Geography",
+    "language": "Spanish II"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g9-math.json",
     "ela": "curriculum/lessons/daily/g9-ela.json",
     "science": "curriculum/lessons/daily/g9-science.json",
-    "history": "curriculum/lessons/daily/g9-history.json"
+    "history": "curriculum/lessons/daily/g9-history.json",
+    "language": "curriculum/lessons/daily/g9-language.json"
    },
    "units": [
     {
@@ -2451,6 +2605,82 @@
       "g9-history-q4-l1",
       "seed-912-geography-46"
      ]
+    },
+    {
+     "id": "g9-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "Mi rutina diaria: daily routines and reflexive verbs",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g9-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g9-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "¿Qué pasó? Talking about the past with the preterite",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g9-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g9-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "De viaje: travel and places in the Spanish-speaking world",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g9-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g9-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "La salud: the body, the doctor and healthy habits",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g9-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2462,14 +2692,16 @@
     "math": "Geometry",
     "ela": "English II (World literature)",
     "science": "Chemistry",
-    "history": "World History"
+    "history": "World History",
+    "language": "Spanish III"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g10-math.json",
     "ela": "curriculum/lessons/daily/g10-ela.json",
     "science": "curriculum/lessons/daily/g10-science.json",
-    "history": "curriculum/lessons/daily/g10-history.json"
+    "history": "curriculum/lessons/daily/g10-history.json",
+    "language": "curriculum/lessons/daily/g10-language.json"
    },
    "units": [
     {
@@ -2687,6 +2919,75 @@
      "lessons": [
       "g10-history-q4-l1"
      ]
+    },
+    {
+     "id": "g10-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "Telling stories: the imperfect and the preterite",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.4.1"
+     ],
+     "lessons": [
+      "g10-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g10-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "Commands and community: getting things done",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g10-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g10-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "The future, the conditional and the environment",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g10-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g10-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "Cultures and histories of the Spanish-speaking world",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g10-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2698,14 +2999,16 @@
     "math": "Algebra II",
     "ela": "English III (American literature)",
     "science": "Physics",
-    "history": "US History"
+    "history": "US History",
+    "language": "Spanish IV"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g11-math.json",
     "ela": "curriculum/lessons/daily/g11-ela.json",
     "science": "curriculum/lessons/daily/g11-science.json",
-    "history": "curriculum/lessons/daily/g11-history.json"
+    "history": "curriculum/lessons/daily/g11-history.json",
+    "language": "curriculum/lessons/daily/g11-language.json"
    },
    "units": [
     {
@@ -2920,6 +3223,81 @@
       "g11-history-q4-l1",
       "campus-hs_hist_1"
      ]
+    },
+    {
+     "id": "g11-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "Wishes and advice: the present subjunctive",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g11-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "Emotions and doubts: the subjunctive of feeling and uncertainty",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g11-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "What we have done: the perfect tenses, media and technology",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g11-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g11-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "Art and identity: Martí, Kahlo, music and murals",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.3.2",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g11-language-q4-l1"
+     ]
     }
    ]
   },
@@ -2931,14 +3309,16 @@
     "math": "Precalculus",
     "ela": "English IV (British and world literature, senior capstone)",
     "science": "Earth and Space Science",
-    "history": "Government and Economics"
+    "history": "Government and Economics",
+    "language": "Spanish V"
    },
    "endOfYear": "four years of each core subject, a senior research paper, a science capstone and a civics inquiry project.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g12-math.json",
     "ela": "curriculum/lessons/daily/g12-ela.json",
     "science": "curriculum/lessons/daily/g12-science.json",
-    "history": "curriculum/lessons/daily/g12-history.json"
+    "history": "curriculum/lessons/daily/g12-history.json",
+    "language": "curriculum/lessons/daily/g12-language.json"
    },
    "units": [
     {
@@ -3143,6 +3523,81 @@
      "lessons": [
       "g12-history-q4-l1"
      ]
+    },
+    {
+     "id": "g12-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "Familias y comunidades: el imperfecto de subjuntivo",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g12-language-q1-l1"
+     ]
+    },
+    {
+     "id": "g12-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "Desafíos mundiales: oraciones con si y argumentación",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.5.1"
+     ],
+     "lessons": [
+      "g12-language-q2-l1"
+     ]
+    },
+    {
+     "id": "g12-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "Ciencia, tecnología y belleza: concordancia de tiempos y literatura",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.2"
+     ],
+     "lessons": [
+      "g12-language-q3-l1"
+     ]
+    },
+    {
+     "id": "g12-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "Proyecto final: investigación y presentación en español",
+     "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.2",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1",
+      "WL.5.2"
+     ],
+     "lessons": [
+      "g12-language-q4-l1"
+     ]
     }
    ]
   }
@@ -3150,6 +3605,11 @@
  "gapModules": "curriculum/gap-modules.json",
  "electives": "curriculum/electives.json",
  "lessonFiles": [
+  "curriculum/lessons/gap-e1.json",
+  "curriculum/lessons/gap-m1.json",
+  "curriculum/lessons/gap-m2.json",
+  "curriculum/lessons/gap-m3.json",
+  "curriculum/lessons/gap-m5.json",
   "curriculum/lessons/grade-1.json",
   "curriculum/lessons/grade-10.json",
   "curriculum/lessons/grade-11.json",

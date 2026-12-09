@@ -21,6 +21,8 @@ const unitDays = (unitId) => {
   }
   return days;
 };
+// world language (Spanish by default), grades 7-12, period 5: units live in the grade files, not the scope doc table
+const LANGUAGE_COURSES = { 7: "Spanish I, part 1", 8: "Spanish I, part 2", 9: "Spanish II", 10: "Spanish III", 11: "Spanish IV", 12: "Spanish V" };
 const band = (g) => (g === "K" || +g <= 2 ? "K-2" : +g <= 5 ? "3-5" : +g <= 8 ? "6-8" : "9-12");
 
 // split into "## Kindergarten" / "## Grade N" sections
@@ -82,11 +84,19 @@ for (const g of GRADES) {
     doc = { grade: g, band: band(g), endOfYear, courses: Object.fromEntries(SUBJECTS.map((s, i) => [s, header[i] || SUBJECT_NAME[s]])),
       units: units.map((u) => ({ ...u, objectives: [], weekPlan: [], assessments: {}, lessons: [] })) };
   }
+  if (LANGUAGE_COURSES[g]) {
+    doc.courses.language = LANGUAGE_COURSES[g];
+    for (let q = 1; q <= 4; q++) {
+      const id = `g${g}-language-q${q}`;
+      if (!doc.units.find((x) => x.id === id))
+        doc.units.push({ id, grade: g, subject: "language", course: LANGUAGE_COURSES[g], quarter: q, weeks: `${(q - 1) * 9 + 1}-${(q - 1) * 9 + 8}`, title: "", standards: [], objectives: [], weekPlan: [], assessments: {}, lessons: [] });
+    }
+  }
   doc.endOfYear = endOfYear;
   for (const u of doc.units) u.days = unitDays(u.id);
   writeFileSync(file, JSON.stringify(doc, null, 1) + "\n");
   catalog.grades.push({ grade: g, band: band(g), file: `curriculum/grades/grade-${g.toLowerCase()}.json`, courses: doc.courses, endOfYear,
-    dailyLessons: Object.fromEntries(SUBJECTS.map((s) => [s, `curriculum/lessons/daily/g${g.toLowerCase()}-${s}.json`])),
+    dailyLessons: Object.fromEntries([...new Set(doc.units.map((u) => u.subject))].map((s) => [s, `curriculum/lessons/daily/g${g.toLowerCase()}-${s}.json`])),
     units: doc.units.map((u) => ({ id: u.id, subject: u.subject, quarter: u.quarter, title: u.title, standards: u.standards, lessons: u.lessons })) });
 }
 

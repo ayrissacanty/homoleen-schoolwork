@@ -6,7 +6,8 @@
   "math": "Precalculus",
   "ela": "English IV (British and world literature, senior capstone)",
   "science": "Earth and Space Science",
-  "history": "Government and Economics"
+  "history": "Government and Economics",
+  "language": "Spanish V"
  },
  "units": [
   {
@@ -4391,6 +4392,1129 @@
      "day": 3,
      "kind": "lesson",
      "lesson": "g12-history-q4-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g12-language-q1",
+   "grade": "12",
+   "subject": "language",
+   "course": "Spanish V",
+   "quarter": 1,
+   "weeks": "1-8",
+   "title": "Familias y comunidades: el imperfecto de subjuntivo",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.2.2",
+    "WL.4.1",
+    "WL.4.2",
+    "WL.5.1"
+   ],
+   "objectives": [
+    "I can form the imperfect subjunctive of regular and irregular verbs and use it after past wishes, advice, emotion, doubt and como si (Intermediate Mid).",
+    "I can interview someone in Spanish about family history and react naturally to the answers (Intermediate Mid interpersonal).",
+    "I can explain the products, practices and perspectives behind celebrations such as the quinceañera, Día de Muertos and las posadas.",
+    "I can read José Martí's Versos sencillos and write a short narrative and poem about family and identity (Intermediate Mid presentational)."
+   ],
+   "weekPlan": [
+    "Week 1: Families today - family vocabulary and a present subjunctive review",
+    "Week 2: The imperfect subjunctive - forming it from the preterite, regular and irregular",
+    "Week 3: Wishes and advice in the past - quería que, me pidió que, era importante que, ojalá",
+    "Week 4: Emotion, doubt and como si - me alegró que, no creía que, como si fuera",
+    "Week 5: Traditions and celebrations - quinceañeras, Día de Muertos, las posadas, fiestas patronales",
+    "Week 6: Communities and immigration - Hispanic neighborhoods, bilingualism and migration stories",
+    "Week 7: José Martí's Versos sencillos - reading and writing poetry about identity",
+    "Week 8: Review and end-of-unit assessment - family interview and essay"
+   ],
+   "assessments": {
+    "preCheck": "Five items on the present subjunctive and family vocabulary, plus one spoken sentence about your family.",
+    "midUnit": "A mid-unit check forming and choosing the imperfect subjunctive after past wishes, emotion and doubt.",
+    "endOfUnit": "An end-of-unit test, a recorded family interview and a 300-word essay in Spanish; 80% to move on."
+   },
+   "lessons": [
+    "g12-language-q1-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q1-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g12-language-q2",
+   "grade": "12",
+   "subject": "language",
+   "course": "Spanish V",
+   "quarter": 2,
+   "weeks": "10-17",
+   "title": "Desafíos mundiales: oraciones con si y argumentación",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.2",
+    "WL.3.2",
+    "WL.4.1",
+    "WL.5.1"
+   ],
+   "objectives": [
+    "I can use all three kinds of si clauses: likely, hypothetical and past contrary-to-fact (Intermediate Mid to High).",
+    "I can understand articles, infographics and an essay such as Martí's Nuestra América about global challenges (Intermediate High interpretive).",
+    "I can write an argumentative essay in Spanish with a thesis, cited evidence, connectors and a counterargument.",
+    "I can debate a global issue in formal register, refuting respectfully (Intermediate High interpersonal)."
+   ],
+   "weekPlan": [
+    "Week 1: Global challenges - vocabulary of the environment, health and inequality",
+    "Week 2: Si clauses I - likely conditions with the present, future and commands",
+    "Week 3: Si clauses II - hypotheticals with the imperfect subjunctive and the conditional",
+    "Week 4: Si clauses III - past regrets with the pluperfect subjunctive and conditional perfect",
+    "Week 5: Building an argument - thesis, evidence, connectors and peer review",
+    "Week 6: Reading for argument - Martí's Nuestra América, infographics and reliable sources",
+    "Week 7: Formal debate - register, counterarguments and respectful rebuttal",
+    "Week 8: Review and end-of-unit assessment - argumentative essay with sources"
+   ],
+   "assessments": {
+    "preCheck": "Five items on opinion expressions and the conditional, plus a one-minute spoken opinion.",
+    "midUnit": "A mid-unit check choosing and forming the three kinds of si clauses.",
+    "endOfUnit": "An end-of-unit test and a 450-word argumentative essay with cited sources; 80% to move on."
+   },
+   "lessons": [
+    "g12-language-q2-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q2-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g12-language-q3",
+   "grade": "12",
+   "subject": "language",
+   "course": "Spanish V",
+   "quarter": 3,
+   "weeks": "19-26",
+   "title": "Ciencia, tecnología y belleza: concordancia de tiempos y literatura",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.2",
+    "WL.3.1",
+    "WL.4.2"
+   ],
+   "objectives": [
+    "I can apply the sequence of tenses, including the pluperfect subjunctive and reported speech (Intermediate High).",
+    "I can discuss science, technology and ethics, including artificial intelligence and privacy, with supported opinions.",
+    "I can describe and interpret works by Velázquez, Goya, Kahlo and Gaudí.",
+    "I can analyze public-domain literature by Bécquer, Sor Juana Inés de la Cruz and Cervantes in a literary essay in Spanish (Intermediate High presentational)."
+   ],
+   "weekPlan": [
+    "Week 1: Science and technology - vocabulary, Hispanic inventors and Nobel scientists",
+    "Week 2: Sequence of tenses - matching the main verb and the subjunctive",
+    "Week 3: The pluperfect subjunctive and reported speech - no creía que hubiera, ojalá hubiera, dijo que",
+    "Week 4: Ethics of technology - artificial intelligence, privacy and medical ethics",
+    "Week 5: Beauty and aesthetics - Velázquez, Goya, Frida Kahlo and Gaudí",
+    "Week 6: Gustavo Adolfo Bécquer's Rimas - Romantic poetry and imagery",
+    "Week 7: Sor Juana Inés de la Cruz and Cervantes - Baroque voices and Don Quijote",
+    "Week 8: Review and end-of-unit assessment - literary analysis in Spanish"
+   ],
+   "assessments": {
+    "preCheck": "Five items on subjunctive triggers and science vocabulary, plus a short description of an image.",
+    "midUnit": "A mid-unit check on the sequence of tenses and the pluperfect subjunctive.",
+    "endOfUnit": "An end-of-unit test and a 400-word literary analysis of a text from the unit; 80% to move on."
+   },
+   "lessons": [
+    "g12-language-q3-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q3-w8d3"
+    },
+    {
+     "week": 8,
+     "day": 4,
+     "kind": "review"
+    },
+    {
+     "week": 8,
+     "day": 5,
+     "kind": "end-of-unit assessment"
+    }
+   ]
+  },
+  {
+   "id": "g12-language-q4",
+   "grade": "12",
+   "subject": "language",
+   "course": "Spanish V",
+   "quarter": 4,
+   "weeks": "28-35",
+   "title": "Proyecto final: investigación y presentación en español",
+   "standards": [
+    "WL.1.1",
+    "WL.1.2",
+    "WL.1.3",
+    "WL.2.1",
+    "WL.2.2",
+    "WL.3.2",
+    "WL.4.1",
+    "WL.4.2",
+    "WL.5.1",
+    "WL.5.2"
+   ],
+   "objectives": [
+    "I can research a topic in Spanish-language sources, paraphrase and cite them honestly (Intermediate High interpretive).",
+    "I can interview a Spanish speaker in my community using formal register and follow-up questions.",
+    "I can write a capstone essay that uses all tenses and moods naturally and compares cultures through products, practices and perspectives.",
+    "I can give an eight-minute presentation in Spanish and answer audience questions (Intermediate High presentational)."
+   ],
+   "weekPlan": [
+    "Week 1: Choosing a capstone topic - focus, research questions and a work plan",
+    "Week 2: Researching in Spanish - finding, reading, paraphrasing and citing sources",
+    "Week 3: Interviewing a Spanish speaker in the community - register and follow-up questions",
+    "Week 4: Writing the capstone essay - introduction, body, conclusion and grammar check",
+    "Week 5: Presentational speaking - structure, visuals, pronunciation and audience questions",
+    "Week 6: Cultural comparisons - products, practices, perspectives and Spanish in the US",
+    "Week 7: Rehearsal and peer feedback - revising for accuracy and fluency",
+    "Week 8: Review and end-of-unit assessment - capstone presentation in Spanish"
+   ],
+   "assessments": {
+    "preCheck": "A short survey of interests and a five-item check on research vocabulary.",
+    "midUnit": "A mid-unit check of the capstone essay draft against the rubric.",
+    "endOfUnit": "The capstone essay and an eight-minute presentation in Spanish with questions, scored on the rubric; 80% to move on."
+   },
+   "lessons": [
+    "g12-language-q4-l1"
+   ],
+   "days": [
+    {
+     "week": 1,
+     "day": 1,
+     "kind": "pre-check"
+    },
+    {
+     "week": 1,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w1d2"
+    },
+    {
+     "week": 1,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w1d3"
+    },
+    {
+     "week": 1,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w1d4"
+    },
+    {
+     "week": 1,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w1d5"
+    },
+    {
+     "week": 2,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w2d1"
+    },
+    {
+     "week": 2,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w2d2"
+    },
+    {
+     "week": 2,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w2d3"
+    },
+    {
+     "week": 2,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w2d4"
+    },
+    {
+     "week": 2,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w2d5"
+    },
+    {
+     "week": 3,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w3d1"
+    },
+    {
+     "week": 3,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w3d2"
+    },
+    {
+     "week": 3,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w3d3"
+    },
+    {
+     "week": 3,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w3d4"
+    },
+    {
+     "week": 3,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w3d5"
+    },
+    {
+     "week": 4,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w4d1"
+    },
+    {
+     "week": 4,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w4d2"
+    },
+    {
+     "week": 4,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w4d3"
+    },
+    {
+     "week": 4,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w4d4"
+    },
+    {
+     "week": 4,
+     "day": 5,
+     "kind": "mid-unit check"
+    },
+    {
+     "week": 5,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w5d1"
+    },
+    {
+     "week": 5,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w5d2"
+    },
+    {
+     "week": 5,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w5d3"
+    },
+    {
+     "week": 5,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w5d4"
+    },
+    {
+     "week": 5,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w5d5"
+    },
+    {
+     "week": 6,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w6d1"
+    },
+    {
+     "week": 6,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w6d2"
+    },
+    {
+     "week": 6,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w6d3"
+    },
+    {
+     "week": 6,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w6d4"
+    },
+    {
+     "week": 6,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w6d5"
+    },
+    {
+     "week": 7,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w7d1"
+    },
+    {
+     "week": 7,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w7d2"
+    },
+    {
+     "week": 7,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w7d3"
+    },
+    {
+     "week": 7,
+     "day": 4,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w7d4"
+    },
+    {
+     "week": 7,
+     "day": 5,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w7d5"
+    },
+    {
+     "week": 8,
+     "day": 1,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w8d1"
+    },
+    {
+     "week": 8,
+     "day": 2,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w8d2"
+    },
+    {
+     "week": 8,
+     "day": 3,
+     "kind": "lesson",
+     "lesson": "g12-language-q4-w8d3"
     },
     {
      "week": 8,

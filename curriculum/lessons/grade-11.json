@@ -2223,5 +2223,537 @@
     "a": 1
    }
   ]
+ },
+ {
+  "id": "g11-language-q1-l1",
+  "subject": "language",
+  "title": "Quiero que... : el modo subjuntivo",
+  "blurb": "Spanish uses the subjunctive when one person wants, advises or hopes something about another.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish IV",
+  "intro": "¡Bienvenidos a Español IV! Esta unidad presenta un modo nuevo: el subjuntivo, el modo de los deseos y los consejos.",
+  "points": [
+   "The indicative states facts; the subjunctive expresses wishes, advice and hopes.",
+   "Pattern: verb of wishing or advice + que + new subject + subjunctive: Quiero que estudies.",
+   "Form: take the yo form of the present, drop -o and add the opposite vowel: hablo → hable, como → coma.",
+   "Six irregular verbs (DISHES): dar, ir, saber, haber, estar, ser → dé, vaya, sepa, haya, esté, sea.",
+   "With only one subject, use the infinitive: Quiero estudiar."
+  ],
+  "examples": [
+   "Mis padres quieren que yo estudie medicina, pero yo quiero estudiar arte. (My parents want me to study medicine, but I want to study art.)",
+   "Te recomiendo que vayas al médico. (I recommend that you go to the doctor.)",
+   "Ojalá que haga sol mañana. (I hope it's sunny tomorrow.)"
+  ],
+  "wrap": "Un sujeto, infinitivo; dos sujetos con un deseo o consejo, que + subjuntivo.",
+  "homework": "Write eight sentences about what different people want you to do, and two things you want to do yourself.",
+  "glossary": {
+   "el subjuntivo": "the subjunctive",
+   "el deseo": "the wish",
+   "el consejo": "the advice",
+   "ojalá": "I hope, hopefully",
+   "recomendar": "to recommend"
+  },
+  "whys": [
+   "English hides the subjunctive ('I want you to go'), so Spanish marks it clearly and you need to hear it.",
+   "Advice, requests and hopes are some of the most common things people say every day."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! ¿Qué quieren sus padres que ustedes hagan esta semana?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Escuchen: Mis padres quieren que yo limpie mi cuarto. Dos personas, un deseo, y el verbo cambia.",
+    "mood": "neutral"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Indicativo: hechos",
+     "lines": [
+      "Ana estudia.",
+      "Tú vas al cine.",
+      "Ellos comen tarde."
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Subjuntivo: deseos",
+     "lines": [
+      "Quiero que Ana estudie.",
+      "Espero que vayas al cine.",
+      "Es mejor que coman temprano."
+     ]
+    }
+   },
+   {
+    "say": "¿Cuál es la diferencia entre 'estudia' y 'estudie'? ¿Qué palabra viene antes?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Exacto! Después de un deseo y que, usamos el subjuntivo. ¡Esta unidad lo vamos a usar muchísimo!",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Quiero que tú ___ (estudiar).'",
+    "c": [
+     "estudias",
+     "estudies",
+     "estudiar"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'I want to study' (one subject):",
+    "c": [
+     "Quiero que estudie.",
+     "Quiero que estudio.",
+     "Quiero estudiar."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Subjunctive of 'ir' for yo:",
+    "c": [
+     "vaya",
+     "voy",
+     "iré"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which verb is NOT in DISHES?",
+    "c": [
+     "saber",
+     "tener",
+     "estar"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g11-language-q2-l1",
+  "subject": "language",
+  "title": "Me alegra que... y dudo que...",
+  "blurb": "Feelings and doubts about others also take the subjunctive; certainty takes the indicative.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish IV",
+  "intro": "Hoy aprendemos a reaccionar a lo que pasa con emoción y con duda.",
+  "points": [
+   "Emotion about someone else's action: Me alegra que vengas; Siento que estés enfermo.",
+   "Doubt and denial: Dudo que llueva; No creo que sea fácil; No es verdad que...",
+   "Certainty takes the indicative: Creo que es fácil; Es verdad que viene; No dudo que tienes razón.",
+   "Quizás and tal vez can take either mood; a lo mejor always takes the indicative.",
+   "Gustar-type verbs work too: Me molesta que haya ruido."
+  ],
+  "examples": [
+   "Me alegra que hayas vuelto, pero dudo que te quedes mucho tiempo. (I'm glad you've come back, but I doubt you'll stay long.)",
+   "Creo que el concierto es el sábado. No creo que sea el viernes. (I think the concert is on Saturday. I don't think it's on Friday.)",
+   "¡Qué pena que no puedas venir! (What a shame you can't come!)"
+  ],
+  "wrap": "Emoción y duda: subjuntivo. Certeza: indicativo.",
+  "homework": "Write ten reactions to news from friends: five with emotion and five with doubt or certainty.",
+  "glossary": {
+   "me alegra": "I'm glad",
+   "dudar": "to doubt",
+   "la certeza": "certainty",
+   "negar": "to deny",
+   "tal vez": "maybe"
+  },
+  "whys": [
+   "Reacting to other people is the heart of real conversation.",
+   "The mood shows how sure you are, so it changes the meaning."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola! Tengo una noticia: ¡el viernes no hay clase! ¿Cómo reaccionan?",
+    "mood": "joy",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Pueden decir: ¡Me alegra que no haya clase! O pueden decir: Dudo que sea verdad.",
+    "mood": "smile"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Subjuntivo",
+     "lines": [
+      "Me alegra que vengas.",
+      "Dudo que llueva.",
+      "No creo que sea fácil."
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Indicativo",
+     "lines": [
+      "Sé que vienes.",
+      "Es verdad que llueve.",
+      "Creo que es fácil."
+     ]
+    }
+   },
+   {
+    "say": "Comparen 'Creo que es fácil' y 'No creo que sea fácil'. ¿Qué cambia?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Muy bien! La duda trae el subjuntivo. Esta unidad vamos a reaccionar a noticias, poemas y opiniones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Me alegra que tú ___ (venir).'",
+    "c": [
+     "vienes",
+     "venir",
+     "vengas"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'No creo que ___ (ser) fácil.'",
+    "c": [
+     "sea",
+     "es",
+     "ser"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Creo que ___ (ser) fácil.'",
+    "c": [
+     "sea",
+     "es",
+     "ser"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'A lo mejor' is followed by:",
+    "c": [
+     "the subjunctive",
+     "the infinitive",
+     "the indicative"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g11-language-q3-l1",
+  "subject": "language",
+  "title": "He visto, había visto: los tiempos perfectos",
+  "blurb": "Haber plus a past participle talks about experiences and what had already happened.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish IV",
+  "intro": "Esta unidad habla de lo que hemos hecho y de lo que ya había pasado antes.",
+  "points": [
+   "Present perfect: he, has, ha, hemos, habéis, han + participle: He visto esa película.",
+   "Pluperfect: había, habías, había, habíamos, habíais, habían + participle: Ya había salido.",
+   "Regular participles end in -ado or -ido; leído and oído carry an accent.",
+   "Common irregular participles: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto.",
+   "Present perfect subjunctive: haya + participle after a trigger: Me alegra que hayas venido."
+  ],
+  "examples": [
+   "¿Alguna vez has comido arepas? Sí, las he comido muchas veces. (Have you ever eaten arepas? Yes, I've eaten them many times.)",
+   "Cuando llegamos al cine, la película ya había empezado. (When we got to the movie theater, the movie had already started.)",
+   "Espero que hayas terminado la tarea. (I hope you've finished the homework.)"
+  ],
+  "wrap": "He, había, haya: tres formas de haber con el mismo participio.",
+  "homework": "Write five things you have done this year, three things you had never done before this year, and two hopes with haya.",
+  "glossary": {
+   "el participio": "the past participle",
+   "haber": "to have (helping verb)",
+   "alguna vez": "ever",
+   "todavía no": "not yet",
+   "ya": "already"
+  },
+  "whys": [
+   "Talking about experiences is one of the most common topics in conversation.",
+   "The pluperfect makes stories clear about what came first."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola! ¿Alguna vez han visto un volcán? Levanten la mano.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Yo he visto un volcán en Costa Rica. 'He visto' es el presente perfecto.",
+    "mood": "neutral"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Presente perfecto",
+     "lines": [
+      "he / has / ha visto",
+      "hemos / han visto",
+      "Ya he comido.",
+      "Nunca he volado."
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Pluscuamperfecto",
+     "lines": [
+      "había / habías visto",
+      "habíamos / habían visto",
+      "Ya había salido.",
+      "Nunca había visto la nieve."
+     ]
+    }
+   },
+   {
+    "say": "Cuando llegué, la clase ya había empezado. ¿Qué pasó primero?",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Correcto! La clase empezó primero. Esta unidad vamos a contar experiencias e historias con estos tiempos.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Participle of 'escribir':",
+    "c": [
+     "escrito",
+     "escribido",
+     "escribió"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Nosotros ___ visto la película.'",
+    "c": [
+     "habemos",
+     "hemos",
+     "han"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Ya había salido' means:",
+    "c": [
+     "I have already left",
+     "I will leave",
+     "I had already left"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'Espero que ___ terminado.' (tú)",
+    "c": [
+     "hayas",
+     "has",
+     "habías"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g11-language-q4-l1",
+  "subject": "language",
+  "title": "El arte cuenta quiénes somos",
+  "blurb": "Describing and giving opinions about art, music and murals from the Spanish-speaking world.",
+  "grade": "11",
+  "grades": "11",
+  "band": 3,
+  "unit": "g11-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish IV",
+  "intro": "Esta unidad une el arte y la identidad: poetas, pintoras, muralistas y música de muchos países.",
+  "points": [
+   "Describe a work: en el primer plano, en el fondo, la luz, los colores, los símbolos.",
+   "Tell an artist's life with three past tenses: nació (preterite), vivía (imperfect), había estudiado (pluperfect).",
+   "Give opinions with the subjunctive: Me encanta que use colores vivos; No creo que sea triste.",
+   "We'll meet José Martí (Cuba), Frida Kahlo and Diego Rivera (Mexico), and the music of tango, flamenco, salsa and cumbia.",
+   "The unit ends with your own presentation about an artist."
+  ],
+  "examples": [
+   "En el primer plano, Frida aparece con flores en el pelo; en el fondo hay plantas verdes. (In the foreground, Frida appears with flowers in her hair; in the background there are green plants.)",
+   "Me impresiona que Martí haya escrito tanto durante su exilio. (It impresses me that Martí wrote so much during his exile.)",
+   "El tango nació en el Río de la Plata a finales del siglo XIX. (Tango was born in the Río de la Plata region in the late 19th century.)"
+  ],
+  "wrap": "Mirar, describir, opinar y contar la historia: así se habla de arte.",
+  "homework": "Choose a work of art you love and write a description with an opinion in ten sentences.",
+  "glossary": {
+   "la obra": "the work (of art)",
+   "el primer plano": "the foreground",
+   "el fondo": "the background",
+   "el autorretrato": "the self-portrait",
+   "el mural": "the mural"
+  },
+  "whys": [
+   "Art and music show what a culture values and how people see themselves.",
+   "Describing and opining about art uses everything learned this year."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, artistas! Miren esta pintura. ¿Qué ven primero?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Para describir una obra, hablamos del primer plano, el fondo, la luz y los colores.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Describir",
+     "lines": [
+      "En el primer plano hay...",
+      "En el fondo se ve...",
+      "Los colores son...",
+      "La luz viene de..."
+     ]
+    }
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Opinar",
+     "lines": [
+      "Me encanta que...",
+      "Me parece que...",
+      "No creo que...",
+      "Es impresionante que..."
+     ]
+    }
+   },
+   {
+    "say": "Ahora, una opinión. ¿Qué les gusta de esta obra? Usen 'me gusta que'.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Excelente! Esta unidad vamos a describir, opinar y presentar el arte del mundo hispano.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'El fondo' of a painting is:",
+    "c": [
+     "the frame",
+     "the background",
+     "the foreground"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Me encanta que el artista ___ (usar) colores vivos.'",
+    "c": [
+     "usa",
+     "usar",
+     "use"
+    ],
+    "a": 2
+   },
+   {
+    "q": "José Martí was from:",
+    "c": [
+     "Cuba",
+     "Mexico",
+     "Spain"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Tango was born in:",
+    "c": [
+     "Andalusia",
+     "the Río de la Plata region",
+     "Colombia"
+    ],
+    "a": 1
+   }
+  ]
  }
 ]

@@ -1,2127 +1,2625 @@
 [
- {
-  "id": "g7-math-q1-l1",
-  "subject": "math",
-  "title": "Positive and negative numbers: all four operations",
-  "blurb": "Adding, subtracting, multiplying and dividing integers.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-math-q1",
-  "standards": [
-   "7.NS.1–3"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, mathematicians! Owing money, diving below sea level and freezing temperatures all need negative numbers. Today we learn all four operations with them.",
-  "points": [
-   "A number and its opposite add to zero: 5 + (−5) = 0",
-   "Same signs: add and keep the sign; different signs: subtract and keep the sign of the larger absolute value",
-   "To subtract, add the opposite: 3 − (−4) = 3 + 4 = 7",
-   "Multiplying or dividing two numbers with the same sign gives a positive; different signs give a negative",
-   "Every fraction is also a decimal that terminates or repeats"
-  ],
-  "examples": [
-   "−6 + 4 = −2, because more negatives than positives remain.",
-   "A diver at −30 feet rises 12 feet: −30 + 12 = −18 feet.",
-   "1/3 = 0.333..., a repeating decimal; 3/8 = 0.375, a terminating decimal."
-  ],
-  "wrap": "Add the opposite to subtract, use zero pairs to add, and remember that same signs multiply to positive and different signs to negative.",
-  "homework": "Solve: −8 + 15, −4 − 9, 6 − (−7), (−3)(−5), −24 ÷ 6. Then write one real-life story for one of your answers.",
-  "glossary": {
-   "integer": "A whole number or its opposite, like −3, 0 or 7.",
-   "opposite": "A number the same distance from zero on the other side, like 4 and −4.",
-   "zero pair": "A number and its opposite, which add to zero.",
-   "rational number": "A number that can be written as a fraction of integers.",
-   "terminating decimal": "A decimal that ends, like 0.25.",
-   "repeating decimal": "A decimal with digits that repeat forever, like 0.333..."
+  {
+    "id": "g7-math-q1-l1",
+    "subject": "math",
+    "title": "Positive and negative numbers: all four operations",
+    "blurb": "Adding, subtracting, multiplying and dividing integers.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-math-q1",
+    "standards": [
+      "7.NS.1–3"
+    ],
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, mathematicians! Owing money, diving below sea level and freezing temperatures all need negative numbers. Today we learn all four operations with them.",
+    "points": [
+      "A number and its opposite add to zero: 5 + (−5) = 0",
+      "Same signs: add and keep the sign; different signs: subtract and keep the sign of the larger absolute value",
+      "To subtract, add the opposite: 3 − (−4) = 3 + 4 = 7",
+      "Multiplying or dividing two numbers with the same sign gives a positive; different signs give a negative",
+      "Every fraction is also a decimal that terminates or repeats"
+    ],
+    "examples": [
+      "−6 + 4 = −2, because more negatives than positives remain.",
+      "A diver at −30 feet rises 12 feet: −30 + 12 = −18 feet.",
+      "1/3 = 0.333..., a repeating decimal; 3/8 = 0.375, a terminating decimal."
+    ],
+    "wrap": "Add the opposite to subtract, use zero pairs to add, and remember that same signs multiply to positive and different signs to negative.",
+    "homework": "Solve: −8 + 15, −4 − 9, 6 − (−7), (−3)(−5), −24 ÷ 6. Then write one real-life story for one of your answers.",
+    "glossary": {
+      "integer": "A whole number or its opposite, like −3, 0 or 7.",
+      "opposite": "A number the same distance from zero on the other side, like 4 and −4.",
+      "zero pair": "A number and its opposite, which add to zero.",
+      "rational number": "A number that can be written as a fraction of integers.",
+      "terminating decimal": "A decimal that ends, like 0.25.",
+      "repeating decimal": "A decimal with digits that repeat forever, like 0.333..."
+    },
+    "whys": [
+      "Subtracting a negative is like removing a debt, which leaves you better off.",
+      "Zero pairs cancel out, so only the leftovers count.",
+      "A negative times a negative is positive because it reverses a reversal."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "It's 5 degrees outside, and the temperature drops 8 degrees. What is the new temperature?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Minus 3 degrees. You just added a negative: 5 + (−8) = −3.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Adding integers",
+          "lines": [
+            "Same signs: add, keep the sign",
+            "Different signs: subtract, keep the sign of the bigger absolute value",
+            "−6 + 4 = −2",
+            "−6 + (−4) = −10"
+          ]
+        }
+      },
+      {
+        "say": "Think of zero pairs. Each positive cancels one negative. Whatever is left is the answer.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Subtract and multiply",
+          "lines": [
+            "Subtract: add the opposite",
+            "3 − (−4) = 3 + 4 = 7",
+            "Same signs multiply to positive",
+            "Different signs multiply to negative"
+          ]
+        }
+      },
+      {
+        "say": "If I take away a $4 debt, am I richer or poorer?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Richer! Removing a negative is the same as adding a positive.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Last idea: every fraction becomes a decimal. One-third becomes 0.333 repeating; three-eighths becomes 0.375 and stops.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is −7 + 3?",
+        "c": [
+          "−10",
+          "−4",
+          "4"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What is 5 − (−2)?",
+        "c": [
+          "3",
+          "7",
+          "−7"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What is (−4) × (−6)?",
+        "c": [
+          "−24",
+          "24",
+          "−10"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which fraction becomes a repeating decimal?",
+        "c": [
+          "1/4",
+          "2/3",
+          "3/5"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Subtracting a negative is like removing a debt, which leaves you better off.",
-   "Zero pairs cancel out, so only the leftovers count.",
-   "A negative times a negative is positive because it reverses a reversal."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "It's 5 degrees outside, and the temperature drops 8 degrees. What is the new temperature?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Minus 3 degrees. You just added a negative: 5 + (−8) = −3.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Adding integers",
-     "lines": [
-      "Same signs: add, keep the sign",
-      "Different signs: subtract, keep the sign of the bigger absolute value",
-      "−6 + 4 = −2",
-      "−6 + (−4) = −10"
-     ]
-    }
-   },
-   {
-    "say": "Think of zero pairs. Each positive cancels one negative. Whatever is left is the answer.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Subtract and multiply",
-     "lines": [
-      "Subtract: add the opposite",
-      "3 − (−4) = 3 + 4 = 7",
-      "Same signs multiply to positive",
-      "Different signs multiply to negative"
-     ]
-    }
-   },
-   {
-    "say": "If I take away a $4 debt, am I richer or poorer?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Richer! Removing a negative is the same as adding a positive.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Last idea: every fraction becomes a decimal. One-third becomes 0.333 repeating; three-eighths becomes 0.375 and stops.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What is −7 + 3?",
-    "c": [
-     "−10",
-     "−4",
-     "4"
+  {
+    "id": "g7-ela-q1-l1",
+    "subject": "ela",
+    "title": "Theme and character: what the story is really about",
+    "blurb": "Theme statements, character development and narrative craft.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-ela-q1",
+    "standards": [
+      "RL.7.2–3",
+      "W.7.3"
     ],
-    "a": 1
-   },
-   {
-    "q": "What is 5 − (−2)?",
-    "c": [
-     "3",
-     "7",
-     "−7"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, readers! The topic of a story fits in one word, but its theme takes a whole sentence. Today we track how characters' choices reveal a story's theme.",
+    "points": [
+      "A topic is a subject, like courage; a theme is a message about it, like 'courage means acting even when you are afraid'",
+      "Themes are usually shown, not stated, so readers infer them from what characters do and learn",
+      "Track a theme by noting what a character wants, what they choose and what they learn",
+      "Setting can shape characters' choices and conflicts",
+      "An objective summary of a story leaves out opinions"
     ],
-    "a": 1
-   },
-   {
-    "q": "What is (−4) × (−6)?",
-    "c": [
-     "−24",
-     "24",
-     "−10"
+    "examples": [
+      "Topic: friendship. Theme: 'Real friends tell you the truth even when it is hard to hear.'",
+      "A character who lies to fit in and loses a true friend reveals the theme that honesty matters more than popularity.",
+      "A story set during a drought shapes a family's choices about food and water."
     ],
-    "a": 1
-   },
-   {
-    "q": "Which fraction becomes a repeating decimal?",
-    "c": [
-     "1/4",
-     "2/3",
-     "3/5"
+    "wrap": "Find what a character wants, chooses and learns; turn that lesson into a full-sentence theme and prove it with evidence.",
+    "homework": "Pick a book or movie. Write its theme as a full sentence and support it with two moments where a character's choice shows that theme.",
+    "glossary": {
+      "theme": "The message or insight about life in a story, written as a full sentence.",
+      "topic": "The subject of a story in a word or two.",
+      "infer": "To figure out using clues and what you know.",
+      "motive": "The reason a character does something.",
+      "setting": "When and where a story takes place.",
+      "character development": "How a character grows or changes."
+    },
+    "whys": [
+      "Authors rarely state themes, so inferring them is how we understand the deeper story.",
+      "Characters' choices show what the author believes matters.",
+      "Evidence keeps your theme from being a guess."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-ela-q1-l1",
-  "subject": "ela",
-  "title": "Theme and character: what the story is really about",
-  "blurb": "Theme statements, character development and narrative craft.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-ela-q1",
-  "standards": [
-   "RL.7.2–3",
-   "W.7.3"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, readers! The topic of a story fits in one word, but its theme takes a whole sentence. Today we track how characters' choices reveal a story's theme.",
-  "points": [
-   "A topic is a subject, like courage; a theme is a message about it, like 'courage means acting even when you are afraid'",
-   "Themes are usually shown, not stated, so readers infer them from what characters do and learn",
-   "Track a theme by noting what a character wants, what they choose and what they learn",
-   "Setting can shape characters' choices and conflicts",
-   "An objective summary of a story leaves out opinions"
-  ],
-  "examples": [
-   "Topic: friendship. Theme: 'Real friends tell you the truth even when it is hard to hear.'",
-   "A character who lies to fit in and loses a true friend reveals the theme that honesty matters more than popularity.",
-   "A story set during a drought shapes a family's choices about food and water."
-  ],
-  "wrap": "Find what a character wants, chooses and learns; turn that lesson into a full-sentence theme and prove it with evidence.",
-  "homework": "Pick a book or movie. Write its theme as a full sentence and support it with two moments where a character's choice shows that theme.",
-  "glossary": {
-   "theme": "The message or insight about life in a story, written as a full sentence.",
-   "topic": "The subject of a story in a word or two.",
-   "infer": "To figure out using clues and what you know.",
-   "motive": "The reason a character does something.",
-   "setting": "When and where a story takes place.",
-   "character development": "How a character grows or changes."
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If I say a story is about 'courage', is that the theme?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Not yet! Courage is the topic. A theme says something about courage.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Topic vs. theme",
+          "lines": [
+            "Topic: courage",
+            "Theme: Courage means acting even when you are afraid",
+            "A theme is a complete sentence"
+          ]
+        }
+      },
+      {
+        "say": "To find a theme, follow the main character: what do they want, what do they choose and what do they learn?",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Theme tracker",
+          "lines": [
+            "Wants: to fit in",
+            "Chooses: lies to impress new friends",
+            "Learns: loses a true friend",
+            "Theme: honesty matters more than popularity"
+          ]
+        }
+      },
+      {
+        "say": "Listen to this. Jaden quits the team when he loses his starting spot, then misses it all season. Next year he returns and works harder than anyone. What might the theme be?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Something like 'Giving up feels easier, but sticking with challenges helps you grow.' Great inference!",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Always prove your theme with at least two moments from the text.",
+        "mood": "stern"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is a theme, not a topic?",
+        "c": [
+          "Family",
+          "Families are stronger when members listen to each other",
+          "Brothers"
+        ],
+        "a": 1
+      },
+      {
+        "q": "How do readers usually find a theme?",
+        "c": [
+          "It is printed on the cover",
+          "By inferring from characters' choices and lessons",
+          "By counting the chapters"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What does an objective summary leave out?",
+        "c": [
+          "The main events",
+          "The writer's opinions",
+          "The characters"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Authors rarely state themes, so inferring them is how we understand the deeper story.",
-   "Characters' choices show what the author believes matters.",
-   "Evidence keeps your theme from being a guess."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If I say a story is about 'courage', is that the theme?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Not yet! Courage is the topic. A theme says something about courage.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Topic vs. theme",
-     "lines": [
-      "Topic: courage",
-      "Theme: Courage means acting even when you are afraid",
-      "A theme is a complete sentence"
-     ]
-    }
-   },
-   {
-    "say": "To find a theme, follow the main character: what do they want, what do they choose and what do they learn?",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Theme tracker",
-     "lines": [
-      "Wants: to fit in",
-      "Chooses: lies to impress new friends",
-      "Learns: loses a true friend",
-      "Theme: honesty matters more than popularity"
-     ]
-    }
-   },
-   {
-    "say": "Listen to this. Jaden quits the team when he loses his starting spot, then misses it all season. Next year he returns and works harder than anyone. What might the theme be?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Something like 'Giving up feels easier, but sticking with challenges helps you grow.' Great inference!",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Always prove your theme with at least two moments from the text.",
-    "mood": "stern"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Which is a theme, not a topic?",
-    "c": [
-     "Family",
-     "Families are stronger when members listen to each other",
-     "Brothers"
+  {
+    "id": "g7-history-q1-l1",
+    "subject": "history",
+    "title": "After Rome: the Byzantine and Islamic worlds",
+    "blurb": "The fall of Rome, Byzantium and the Islamic golden age.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-history-q1",
+    "standards": [
+      "D2.His.6-8"
     ],
-    "a": 1
-   },
-   {
-    "q": "How do readers usually find a theme?",
-    "c": [
-     "It is printed on the cover",
-     "By inferring from characters' choices and lessons",
-     "By counting the chapters"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, historians! When the Western Roman Empire fell, the story did not end. In the east, two great civilizations kept learning alive and added new ideas.",
+    "points": [
+      "The Western Roman Empire fell in 476 CE after invasions, weak leaders and money problems",
+      "The Eastern Roman Empire continued as the Byzantine Empire, with its capital at Constantinople",
+      "Emperor Justinian organized Roman law into Justinian's Code",
+      "Islam began in the 600s in Arabia with the Prophet Muhammad; Muslims follow the Five Pillars",
+      "Scholars in the Islamic world advanced algebra, astronomy and medicine and preserved Greek writings"
     ],
-    "a": 1
-   },
-   {
-    "q": "What does an objective summary leave out?",
-    "c": [
-     "The main events",
-     "The writer's opinions",
-     "The characters"
+    "examples": [
+      "Constantinople's location between Europe and Asia made it a rich trading city.",
+      "The word 'algebra' comes from a book by the Baghdad mathematician al-Khwarizmi.",
+      "The physician Ibn Sina wrote 'The Canon of Medicine', used in Europe for centuries."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-science-q1-l1",
-  "subject": "science",
-  "title": "Cells: the building blocks of every living thing",
-  "blurb": "Cell theory, organelles and levels of organization.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-science-q1",
-  "standards": [
-   "MS-LS1-1 to MS-LS1-3"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, biologists! You are made of roughly 30 trillion cells, and each one is busier than a city. Today we tour a cell and see how cells build a body.",
-  "points": [
-   "The cell theory: all living things are made of cells, cells are the basic unit of life, and new cells come from existing cells",
-   "The nucleus holds DNA and controls the cell; mitochondria release energy from food",
-   "The cell membrane controls what enters and leaves the cell",
-   "Plant cells also have a cell wall, chloroplasts and a large central vacuole",
-   "Cells form tissues, tissues form organs, and organs form organ systems"
-  ],
-  "examples": [
-   "Bacteria are unicellular: one cell does everything.",
-   "Heart muscle cells form muscle tissue, which forms the heart, which is part of the circulatory system.",
-   "When you exercise, your respiratory and circulatory systems work together to bring oxygen to your muscles."
-  ],
-  "wrap": "Cells are the units of life, their organelles each do a job, and cells organize into tissues, organs and systems that work together.",
-  "homework": "Build or draw a model of a plant or animal cell with at least five labeled parts and a one-line job for each part.",
-  "glossary": {
-   "cell": "The smallest unit of life.",
-   "organelle": "A tiny structure inside a cell with a special job.",
-   "nucleus": "The control center of the cell that holds DNA.",
-   "mitochondria": "Organelles that release energy from food.",
-   "cell membrane": "The thin layer that controls what enters and leaves a cell.",
-   "chloroplast": "The organelle in plant cells where photosynthesis happens.",
-   "tissue": "A group of similar cells working together."
+    "wrap": "Rome fell in the west but lived on in Byzantium, and the Islamic world built a golden age of learning that later reached Europe.",
+    "homework": "Choose one invention or idea from the Byzantine or Islamic world. Write a paragraph explaining what it was and how we still use it.",
+    "glossary": {
+      "Byzantine Empire": "The eastern part of the Roman Empire that lasted until 1453.",
+      "Constantinople": "The Byzantine capital, today Istanbul.",
+      "Justinian's Code": "A collection of Roman laws organized by Emperor Justinian.",
+      "Islam": "A religion based on the teachings of the Prophet Muhammad.",
+      "Five Pillars": "The five main acts of worship in Islam.",
+      "House of Wisdom": "A center of learning in Baghdad."
+    },
+    "whys": [
+      "Constantinople's strong walls and trade wealth helped the eastern empire survive.",
+      "Translating Greek works preserved knowledge that might have been lost.",
+      "Trade routes carried Islamic learning to Europe, Africa and Asia."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If a library burned down, how could its knowledge survive?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "If someone had copied the books! That is part of today's story.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Why the West fell (476 CE)",
+          "lines": [
+            "Invasions by outside groups",
+            "Weak and short-lived emperors",
+            "Money problems and high taxes",
+            "An empire too large to defend"
+          ]
+        }
+      },
+      {
+        "say": "The eastern half kept going for almost a thousand more years as the Byzantine Empire.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Two eastern powers",
+          "lines": [
+            "Byzantium: Constantinople, Justinian's Code, Orthodox Church",
+            "Islamic world: Five Pillars, Baghdad, House of Wisdom",
+            "Both: trade, preserved Greek learning"
+          ]
+        }
+      },
+      {
+        "say": "The word algebra comes from Arabic. What does that tell us about where some math ideas came from?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Scholars in the Islamic world developed them! Al-Khwarizmi's book gave algebra its name.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Ideas travel along trade routes, and learning from Baghdad and Córdoba later helped spark Europe's Renaissance.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "When did the Western Roman Empire fall?",
+        "c": [
+          "476 CE",
+          "1453 CE",
+          "27 BCE"
+        ],
+        "a": 0
+      },
+      {
+        "q": "What was the capital of the Byzantine Empire?",
+        "c": [
+          "Rome",
+          "Constantinople",
+          "Baghdad"
+        ],
+        "a": 1
+      },
+      {
+        "q": "The word algebra comes from the work of which scholar?",
+        "c": [
+          "Justinian",
+          "al-Khwarizmi",
+          "Augustus"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Every organism needs cells because cells carry out all life functions.",
-   "Plant cells need walls for support because plants have no skeleton.",
-   "Organ systems working together keep the whole body balanced."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If a cell were a city, what part might be the power plant?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "The mitochondria! They release energy from food so the cell can work.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Cell theory",
-     "lines": [
-      "All living things are made of cells",
-      "Cells are the basic unit of life",
-      "New cells come from existing cells"
-     ]
-    }
-   },
-   {
-    "say": "Scientists could only build this theory after the microscope let them see cells.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Cell parts",
-     "lines": [
-      "Nucleus: control center with DNA",
-      "Membrane: gatekeeper",
-      "Mitochondria: energy",
-      "Plant cells add: cell wall, chloroplasts, big vacuole"
-     ]
-    }
-   },
-   {
-    "say": "Why do you think plant cells have chloroplasts but animal cells do not?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Plants make their own food from sunlight. Animals eat for energy instead.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Cells build up: cells make tissues, tissues make organs, organs make systems, and systems make you.",
-    "mood": "smile",
-    "gesture": "point"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Which part controls the cell and holds DNA?",
-    "c": [
-     "Cell membrane",
-     "Nucleus",
-     "Vacuole"
+  {
+    "id": "g7-math-q2-l1",
+    "subject": "math",
+    "title": "Two-step equations and inequalities",
+    "blurb": "Simplifying expressions and solving two-step problems.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-math-q2",
+    "standards": [
+      "7.EE.1–4"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which structure is found in plant cells but not animal cells?",
-    "c": [
-     "Cell wall",
-     "Mitochondria",
-     "Cell membrane"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome back, problem solvers! Last year you solved one-step equations. Today you unlock two locks at once: two-step equations and inequalities.",
+    "points": [
+      "Like terms have the same variable part and can be combined: 3x + 2x = 5x",
+      "The distributive property rewrites 4(x − 3) as 4x − 12",
+      "To solve a two-step equation, undo addition or subtraction first, then multiplication or division",
+      "When you multiply or divide an inequality by a negative number, flip the inequality sign",
+      "Check a solution by substituting it back into the original equation"
     ],
-    "a": 0
-   },
-   {
-    "q": "What is the correct order from smallest to largest?",
-    "c": [
-     "Organ, tissue, cell, system",
-     "Cell, tissue, organ, organ system",
-     "Tissue, cell, system, organ"
+    "examples": [
+      "3x + 5 = 20: subtract 5 to get 3x = 15, then divide by 3 to get x = 5.",
+      "A gym charges $10 to join plus $15 a month. $10 + 15m = $70 gives m = 4 months.",
+      "−2x > 8: divide by −2 and flip the sign to get x < −4."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-history-q1-l1",
-  "subject": "history",
-  "title": "After Rome: the Byzantine and Islamic worlds",
-  "blurb": "The fall of Rome, Byzantium and the Islamic golden age.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-history-q1",
-  "standards": [
-   "D2.His.6-8"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, historians! When the Western Roman Empire fell, the story did not end. In the east, two great civilizations kept learning alive and added new ideas.",
-  "points": [
-   "The Western Roman Empire fell in 476 CE after invasions, weak leaders and money problems",
-   "The Eastern Roman Empire continued as the Byzantine Empire, with its capital at Constantinople",
-   "Emperor Justinian organized Roman law into Justinian's Code",
-   "Islam began in the 600s in Arabia with the Prophet Muhammad; Muslims follow the Five Pillars",
-   "Scholars in the Islamic world advanced algebra, astronomy and medicine and preserved Greek writings"
-  ],
-  "examples": [
-   "Constantinople's location between Europe and Asia made it a rich trading city.",
-   "The word 'algebra' comes from a book by the Baghdad mathematician al-Khwarizmi.",
-   "The physician Ibn Sina wrote 'The Canon of Medicine', used in Europe for centuries."
-  ],
-  "wrap": "Rome fell in the west but lived on in Byzantium, and the Islamic world built a golden age of learning that later reached Europe.",
-  "homework": "Choose one invention or idea from the Byzantine or Islamic world. Write a paragraph explaining what it was and how we still use it.",
-  "glossary": {
-   "Byzantine Empire": "The eastern part of the Roman Empire that lasted until 1453.",
-   "Constantinople": "The Byzantine capital, today Istanbul.",
-   "Justinian's Code": "A collection of Roman laws organized by Emperor Justinian.",
-   "Islam": "A religion based on the teachings of the Prophet Muhammad.",
-   "Five Pillars": "The five main acts of worship in Islam.",
-   "House of Wisdom": "A center of learning in Baghdad."
+    "wrap": "Simplify first, undo operations in reverse order, flip inequality signs when multiplying or dividing by a negative, and always check.",
+    "homework": "Solve 4x − 7 = 21, 2(x + 3) = 18 and −3x ≤ 12. Then write a word problem that matches one of the equations.",
+    "glossary": {
+      "like terms": "Terms with the same variable raised to the same power.",
+      "two-step equation": "An equation that takes two inverse operations to solve.",
+      "inequality": "A statement using <, >, ≤ or ≥ to compare amounts.",
+      "solution": "A value that makes an equation or inequality true.",
+      "inverse operations": "Operations that undo each other."
+    },
+    "whys": [
+      "We undo addition and subtraction first because it is the last thing done to the variable.",
+      "Flipping the sign keeps the inequality true, since multiplying by a negative reverses order.",
+      "Checking catches mistakes before they cost you."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "A taxi charges $3 plus $2 per mile. Your ride costs $15. How many miles did you ride?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Six miles! 3 plus 2 times 6 is 15. That was a two-step equation.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Solving 3x + 5 = 20",
+          "lines": [
+            "Subtract 5 from both sides: 3x = 15",
+            "Divide both sides by 3: x = 5",
+            "Check: 3(5) + 5 = 20 ✓"
+          ]
+        }
+      },
+      {
+        "say": "We work backwards, undoing the last operation first, like taking off your shoes before your socks.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Inequalities",
+          "lines": [
+            "x + 4 > 9 means x > 5",
+            "−2x > 8 → x < −4",
+            "Multiply or divide by a negative: FLIP the sign"
+          ]
+        }
+      },
+      {
+        "say": "Why do you think the sign flips? Try it: 2 is less than 5. Multiply both by −1. Which is bigger now, −2 or −5?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "−2 is bigger! The order reversed, so the sign has to flip too.",
+        "mood": "surprised",
+        "gesture": "clap"
+      },
+      {
+        "say": "Before solving, simplify: combine like terms and use the distributive property.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Solve 2x + 7 = 19.",
+        "c": [
+          "x = 6",
+          "x = 13",
+          "x = 4"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Which is equivalent to 5(x − 2)?",
+        "c": [
+          "5x − 2",
+          "5x − 10",
+          "x − 10"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Solve −3x < 12.",
+        "c": [
+          "x < −4",
+          "x > −4",
+          "x > 4"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Constantinople's strong walls and trade wealth helped the eastern empire survive.",
-   "Translating Greek works preserved knowledge that might have been lost.",
-   "Trade routes carried Islamic learning to Europe, Africa and Asia."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If a library burned down, how could its knowledge survive?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "If someone had copied the books! That is part of today's story.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Why the West fell (476 CE)",
-     "lines": [
-      "Invasions by outside groups",
-      "Weak and short-lived emperors",
-      "Money problems and high taxes",
-      "An empire too large to defend"
-     ]
-    }
-   },
-   {
-    "say": "The eastern half kept going for almost a thousand more years as the Byzantine Empire.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Two eastern powers",
-     "lines": [
-      "Byzantium: Constantinople, Justinian's Code, Orthodox Church",
-      "Islamic world: Five Pillars, Baghdad, House of Wisdom",
-      "Both: trade, preserved Greek learning"
-     ]
-    }
-   },
-   {
-    "say": "The word algebra comes from Arabic. What does that tell us about where some math ideas came from?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Scholars in the Islamic world developed them! Al-Khwarizmi's book gave algebra its name.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Ideas travel along trade routes, and learning from Baghdad and Córdoba later helped spark Europe's Renaissance.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "When did the Western Roman Empire fall?",
-    "c": [
-     "476 CE",
-     "1453 CE",
-     "27 BCE"
+  {
+    "id": "g7-ela-q2-l1",
+    "subject": "ela",
+    "title": "How people, ideas and events shape each other",
+    "blurb": "Analyzing interactions in nonfiction and informative writing.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-ela-q2",
+    "standards": [
+      "RI.7.3",
+      "W.7.2"
     ],
-    "a": 0
-   },
-   {
-    "q": "What was the capital of the Byzantine Empire?",
-    "c": [
-     "Rome",
-     "Constantinople",
-     "Baghdad"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, readers! In real life one person can spark an event, and one event can change what people believe. Today we trace those connections in nonfiction.",
+    "points": [
+      "Informational texts show how people, ideas and events affect one another",
+      "Cause and effect chains link one event to the next",
+      "Authors use evidence, quotes and dates to show these connections",
+      "An informative essay explains a topic with facts, definitions and examples",
+      "Transitions such as as a result, meanwhile and in addition connect ideas"
     ],
-    "a": 1
-   },
-   {
-    "q": "The word algebra comes from the work of which scholar?",
-    "c": [
-     "Justinian",
-     "al-Khwarizmi",
-     "Augustus"
+    "examples": [
+      "Rosa Parks's arrest in 1955 led to the Montgomery Bus Boycott, which helped make Martin Luther King Jr. a national leader.",
+      "The idea that germs cause disease changed how doctors washed their hands and saved lives.",
+      "Transition: 'As a result of the boycott, the Supreme Court case on bus segregation drew national attention.'"
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-math-q2-l1",
-  "subject": "math",
-  "title": "Two-step equations and inequalities",
-  "blurb": "Simplifying expressions and solving two-step problems.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-math-q2",
-  "standards": [
-   "7.EE.1–4"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome back, problem solvers! Last year you solved one-step equations. Today you unlock two locks at once: two-step equations and inequalities.",
-  "points": [
-   "Like terms have the same variable part and can be combined: 3x + 2x = 5x",
-   "The distributive property rewrites 4(x − 3) as 4x − 12",
-   "To solve a two-step equation, undo addition or subtraction first, then multiplication or division",
-   "When you multiply or divide an inequality by a negative number, flip the inequality sign",
-   "Check a solution by substituting it back into the original equation"
-  ],
-  "examples": [
-   "3x + 5 = 20: subtract 5 to get 3x = 15, then divide by 3 to get x = 5.",
-   "A gym charges $10 to join plus $15 a month. $10 + 15m = $70 gives m = 4 months.",
-   "−2x > 8: divide by −2 and flip the sign to get x < −4."
-  ],
-  "wrap": "Simplify first, undo operations in reverse order, flip inequality signs when multiplying or dividing by a negative, and always check.",
-  "homework": "Solve 4x − 7 = 21, 2(x + 3) = 18 and −3x ≤ 12. Then write a word problem that matches one of the equations.",
-  "glossary": {
-   "like terms": "Terms with the same variable raised to the same power.",
-   "two-step equation": "An equation that takes two inverse operations to solve.",
-   "inequality": "A statement using <, >, ≤ or ≥ to compare amounts.",
-   "solution": "A value that makes an equation or inequality true.",
-   "inverse operations": "Operations that undo each other."
+    "wrap": "Trace how one person or idea leads to events and how events change ideas, then explain those links clearly with facts and transitions.",
+    "homework": "Read a short article about an inventor or leader. Draw a three-link chain showing how a person, an idea and an event affected each other.",
+    "glossary": {
+      "informational text": "Writing that gives facts about a real topic.",
+      "cause": "Why something happens.",
+      "effect": "What happens as a result.",
+      "transition": "A word or phrase that connects ideas.",
+      "informative essay": "An essay that explains a topic using facts.",
+      "precise language": "Exact words that say what you mean."
+    },
+    "whys": [
+      "Seeing connections helps you understand why history unfolded as it did.",
+      "Transitions guide readers so they do not get lost.",
+      "Precise words make an explanation clear and trustworthy."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Can one person change history? Give me an example.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Great examples. Today we look at how people, ideas and events push on each other.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Interaction chain",
+          "lines": [
+            "Person: Rosa Parks refuses to give up her seat (1955)",
+            "Event: Montgomery Bus Boycott",
+            "Idea: nonviolent protest gains national attention",
+            "Event: bus segregation ruled unconstitutional (1956)"
+          ]
+        }
+      },
+      {
+        "say": "Each link causes the next. Readers trace these chains to understand history.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "say": "Here is another: doctors once did not wash their hands between patients. When the idea that germs spread disease caught on, what changed?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Doctors started washing hands and cleaning tools, and far fewer patients got sick. An idea changed actions.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Informative essay tools",
+          "lines": [
+            "Introduction with a clear topic",
+            "Body paragraphs with facts and examples",
+            "Transitions: as a result, meanwhile, in addition",
+            "Conclusion that sums up"
+          ]
+        }
+      },
+      {
+        "say": "When you write, use precise words. 'Many people' is vague; '40,000 people' is precise.",
+        "mood": "stern"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What does a cause and effect chain show?",
+        "c": [
+          "How events lead to other events",
+          "The order of chapters",
+          "A character's feelings"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Which is a transition that shows effect?",
+        "c": [
+          "For example",
+          "As a result",
+          "First"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which is more precise?",
+        "c": [
+          "Lots of people marched",
+          "About 250,000 people marched",
+          "Some people marched"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "We undo addition and subtraction first because it is the last thing done to the variable.",
-   "Flipping the sign keeps the inequality true, since multiplying by a negative reverses order.",
-   "Checking catches mistakes before they cost you."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "A taxi charges $3 plus $2 per mile. Your ride costs $15. How many miles did you ride?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Six miles! 3 plus 2 times 6 is 15. That was a two-step equation.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Solving 3x + 5 = 20",
-     "lines": [
-      "Subtract 5 from both sides: 3x = 15",
-      "Divide both sides by 3: x = 5",
-      "Check: 3(5) + 5 = 20 ✓"
-     ]
-    }
-   },
-   {
-    "say": "We work backwards, undoing the last operation first, like taking off your shoes before your socks.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Inequalities",
-     "lines": [
-      "x + 4 > 9 means x > 5",
-      "−2x > 8 → x < −4",
-      "Multiply or divide by a negative: FLIP the sign"
-     ]
-    }
-   },
-   {
-    "say": "Why do you think the sign flips? Try it: 2 is less than 5. Multiply both by −1. Which is bigger now, −2 or −5?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "−2 is bigger! The order reversed, so the sign has to flip too.",
-    "mood": "surprised",
-    "gesture": "clap"
-   },
-   {
-    "say": "Before solving, simplify: combine like terms and use the distributive property.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Solve 2x + 7 = 19.",
-    "c": [
-     "x = 6",
-     "x = 13",
-     "x = 4"
+  {
+    "id": "g7-history-q2-l1",
+    "subject": "history",
+    "title": "Medieval worlds: West Africa, Asia and Europe",
+    "blurb": "Gold and salt kingdoms, Chinese dynasties and feudal societies.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-history-q2",
+    "standards": [
+      "D2.His.6-8",
+      "D2.Geo.6-8"
     ],
-    "a": 0
-   },
-   {
-    "q": "Which is equivalent to 5(x − 2)?",
-    "c": [
-     "5x − 2",
-     "5x − 10",
-     "x − 10"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, historians! While knights rode in Europe, West African kings grew rich from gold and Chinese inventors printed books. Let's travel the medieval world.",
+    "points": [
+      "Ghana, Mali and Songhai grew rich by controlling the trans-Saharan gold and salt trade",
+      "Mansa Musa of Mali made a famous pilgrimage to Mecca in 1324 and made Timbuktu a center of learning",
+      "The Tang and Song dynasties of China invented printing and gunpowder and improved the compass",
+      "Japan was ruled by shoguns and samurai warriors in a feudal system",
+      "European feudalism traded land for loyalty: kings, lords, knights and peasants"
     ],
-    "a": 1
-   },
-   {
-    "q": "Solve −3x < 12.",
-    "c": [
-     "x < −4",
-     "x > −4",
-     "x > 4"
+    "examples": [
+      "Salt was so valuable in West Africa that it was traded for gold, at times weight for weight.",
+      "Mansa Musa gave away so much gold in Cairo that its value fell there for years.",
+      "A knight swore loyalty to a lord in exchange for land called a fief."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-ela-q2-l1",
-  "subject": "ela",
-  "title": "How people, ideas and events shape each other",
-  "blurb": "Analyzing interactions in nonfiction and informative writing.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-ela-q2",
-  "standards": [
-   "RI.7.3",
-   "W.7.2"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, readers! In real life one person can spark an event, and one event can change what people believe. Today we trace those connections in nonfiction.",
-  "points": [
-   "Informational texts show how people, ideas and events affect one another",
-   "Cause and effect chains link one event to the next",
-   "Authors use evidence, quotes and dates to show these connections",
-   "An informative essay explains a topic with facts, definitions and examples",
-   "Transitions such as as a result, meanwhile and in addition connect ideas"
-  ],
-  "examples": [
-   "Rosa Parks's arrest in 1955 led to the Montgomery Bus Boycott, which helped make Martin Luther King Jr. a national leader.",
-   "The idea that germs cause disease changed how doctors washed their hands and saved lives.",
-   "Transition: 'As a result of the boycott, the Supreme Court case on bus segregation drew national attention.'"
-  ],
-  "wrap": "Trace how one person or idea leads to events and how events change ideas, then explain those links clearly with facts and transitions.",
-  "homework": "Read a short article about an inventor or leader. Draw a three-link chain showing how a person, an idea and an event affected each other.",
-  "glossary": {
-   "informational text": "Writing that gives facts about a real topic.",
-   "cause": "Why something happens.",
-   "effect": "What happens as a result.",
-   "transition": "A word or phrase that connects ideas.",
-   "informative essay": "An essay that explains a topic using facts.",
-   "precise language": "Exact words that say what you mean."
+    "wrap": "Trade made West African kingdoms rich, Chinese inventions changed the world, and feudal systems in Europe and Japan traded land for loyalty.",
+    "homework": "Make a comparison chart of Mali, Song China and feudal Europe: leaders, economy, one achievement and one problem.",
+    "glossary": {
+      "feudalism": "A system where land is exchanged for loyalty and service.",
+      "fief": "Land given by a lord to a vassal.",
+      "samurai": "Japanese warriors who served lords.",
+      "shogun": "The top military ruler of Japan.",
+      "trans-Saharan trade": "Trade across the Sahara Desert by camel caravans.",
+      "pilgrimage": "A journey to a holy place."
+    },
+    "whys": [
+      "People needed salt to preserve food and stay healthy in hot climates.",
+      "Feudalism kept order when kings could not protect large lands alone.",
+      "Printing spread knowledge faster than copying by hand."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If you lived in a hot desert, what would be worth as much as gold?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Salt! You need it to stay healthy and to keep food from spoiling.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "West African kingdoms",
+          "lines": [
+            "Ghana: taxed gold and salt trade",
+            "Mali: Mansa Musa, Timbuktu",
+            "Songhai: largest empire, trade cities"
+          ]
+        }
+      },
+      {
+        "say": "In 1324, Mansa Musa traveled to Mecca with thousands of people and so much gold that its value dropped in Cairo.",
+        "mood": "surprised",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Feudal systems",
+          "lines": [
+            "Europe: king, lords, knights, peasants",
+            "Japan: emperor, shogun, daimyo, samurai",
+            "Both: land and protection in exchange for loyalty"
+          ]
+        }
+      },
+      {
+        "say": "Europe and Japan were thousands of miles apart but built similar systems. Why might that be?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Both had weak central governments, so local leaders traded land for protection.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Meanwhile in China, the Song dynasty used printing, gunpowder and the compass, which later changed the whole world.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What two goods made West African kingdoms rich?",
+        "c": [
+          "Silk and tea",
+          "Gold and salt",
+          "Spices and iron"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Who made a famous pilgrimage to Mecca in 1324?",
+        "c": [
+          "Mansa Musa",
+          "Justinian",
+          "Charlemagne"
+        ],
+        "a": 0
+      },
+      {
+        "q": "In European feudalism, what did a knight receive for loyalty?",
+        "c": [
+          "Land",
+          "Gunpowder",
+          "A shogunate"
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Seeing connections helps you understand why history unfolded as it did.",
-   "Transitions guide readers so they do not get lost.",
-   "Precise words make an explanation clear and trustworthy."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "Can one person change history? Give me an example.",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Great examples. Today we look at how people, ideas and events push on each other.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Interaction chain",
-     "lines": [
-      "Person: Rosa Parks refuses to give up her seat (1955)",
-      "Event: Montgomery Bus Boycott",
-      "Idea: nonviolent protest gains national attention",
-      "Event: bus segregation ruled unconstitutional (1956)"
-     ]
-    }
-   },
-   {
-    "say": "Each link causes the next. Readers trace these chains to understand history.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "say": "Here is another: doctors once did not wash their hands between patients. When the idea that germs spread disease caught on, what changed?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Doctors started washing hands and cleaning tools, and far fewer patients got sick. An idea changed actions.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Informative essay tools",
-     "lines": [
-      "Introduction with a clear topic",
-      "Body paragraphs with facts and examples",
-      "Transitions: as a result, meanwhile, in addition",
-      "Conclusion that sums up"
-     ]
-    }
-   },
-   {
-    "say": "When you write, use precise words. 'Many people' is vague; '40,000 people' is precise.",
-    "mood": "stern"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What does a cause and effect chain show?",
-    "c": [
-     "How events lead to other events",
-     "The order of chapters",
-     "A character's feelings"
+  {
+    "id": "g7-math-q3-l1",
+    "subject": "math",
+    "title": "Proportional relationships and percent",
+    "blurb": "Constant of proportionality, y = kx and percent problems.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-math-q3",
+    "standards": [
+      "7.RP.1–3"
     ],
-    "a": 0
-   },
-   {
-    "q": "Which is a transition that shows effect?",
-    "c": [
-     "For example",
-     "As a result",
-     "First"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, mathematicians! When you buy three times as many tacos you pay three times as much. That steady pattern is a proportional relationship, and today we master it.",
+    "points": [
+      "In a proportional relationship, y/x is the same every time; that constant is k",
+      "Proportional relationships fit the equation y = kx",
+      "Their graphs are straight lines through the origin (0, 0)",
+      "Percent means per hundred; to find a percent of a number, multiply by the decimal",
+      "Percent change = amount of change ÷ original amount"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which is more precise?",
-    "c": [
-     "Lots of people marched",
-     "About 250,000 people marched",
-     "Some people marched"
+    "examples": [
+      "Tacos cost $2.50 each: y = 2.50x is proportional.",
+      "A $40 shirt is 25% off: 0.25 × 40 = $10 off, so it costs $30.",
+      "A price rises from $50 to $60: the change is 10 ÷ 50 = 0.20, a 20% increase."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-science-q2-l1",
-  "subject": "science",
-  "title": "Photosynthesis, respiration and energy flow",
-  "blurb": "How energy from the sun moves through living things.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-science-q2",
-  "standards": [
-   "MS-LS1-6",
-   "MS-LS1-7",
-   "MS-LS2-3"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, scientists! The energy in your breakfast started in the sun. Today we follow that energy from sunlight to plants to you.",
-  "points": [
-   "In photosynthesis, plants use light energy to turn carbon dioxide and water into glucose and oxygen",
-   "In cellular respiration, cells use oxygen to break down glucose and release energy, carbon dioxide and water",
-   "Producers make food; consumers eat other organisms; decomposers break down dead matter",
-   "Food webs show many connected food chains",
-   "Only about 10 percent of energy passes from one level of a food web to the next"
-  ],
-  "examples": [
-   "Grass → grasshopper → frog → snake → hawk is one food chain.",
-   "If grass has 10,000 units of energy, the grasshoppers get about 1,000 and the frogs about 100.",
-   "Mushrooms decompose a fallen log, returning nutrients to the soil."
-  ],
-  "wrap": "Plants capture the sun's energy in sugar, every living thing releases it through respiration, and food webs pass energy along while matter cycles.",
-  "homework": "Draw a food web of at least six organisms from the Lowcountry marsh or your area. Label producers, consumers and decomposers.",
-  "glossary": {
-   "photosynthesis": "How plants use light, water and carbon dioxide to make glucose and oxygen.",
-   "cellular respiration": "How cells break down glucose with oxygen to release energy.",
-   "producer": "An organism that makes its own food.",
-   "consumer": "An organism that eats other organisms.",
-   "decomposer": "An organism that breaks down dead matter.",
-   "food web": "Many connected food chains in an ecosystem."
+    "wrap": "Proportional relationships have a constant ratio k, fit y = kx and graph through the origin, and percent problems are proportions out of 100.",
+    "homework": "Find a store ad. Calculate the sale price of two items and the percent saved. Then decide if the store's pricing is proportional.",
+    "glossary": {
+      "proportional relationship": "A relationship where two quantities have a constant ratio.",
+      "constant of proportionality": "The constant ratio k in y = kx.",
+      "origin": "The point (0, 0) on a graph.",
+      "percent": "A ratio out of 100.",
+      "percent change": "How much an amount grows or shrinks compared to the original.",
+      "markup": "An amount added to the cost to set a selling price."
+    },
+    "whys": [
+      "If you buy zero items you pay zero, so proportional graphs pass through the origin.",
+      "A constant ratio means every unit costs the same.",
+      "Comparing changes to the original amount makes percent change fair."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "One taco costs $2.50. How much do four cost? How about zero tacos?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "$10 and $0. The cost per taco never changes. That is proportional.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Proportional?",
+          "lines": [
+            "Tacos | Cost",
+            "1 | $2.50",
+            "2 | $5.00",
+            "4 | $10.00",
+            "y = 2.5x, k = 2.5"
+          ]
+        }
+      },
+      {
+        "say": "A gym that charges $20 to join plus $10 a month is NOT proportional. Zero months still costs $20.",
+        "mood": "stern",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Percent tools",
+          "lines": [
+            "Percent of: 25% of $40 = 0.25 × 40 = $10",
+            "Sale price: $40 − $10 = $30",
+            "Percent change = change ÷ original"
+          ]
+        }
+      },
+      {
+        "say": "A game goes from $50 to $60. What is the percent increase?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "20 percent. The change is $10, and $10 out of the original $50 is 20 percent.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Always divide by the ORIGINAL amount when you find a percent change.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which equation is proportional?",
+        "c": [
+          "y = 3x",
+          "y = 3x + 2",
+          "y = x + 3"
+        ],
+        "a": 0
+      },
+      {
+        "q": "What is 15% of $80?",
+        "c": [
+          "$12",
+          "$15",
+          "$8"
+        ],
+        "a": 0
+      },
+      {
+        "q": "A price drops from $40 to $30. What is the percent decrease?",
+        "c": [
+          "10%",
+          "25%",
+          "33%"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Photosynthesis and respiration are opposites, so their inputs and outputs swap.",
-   "Most energy is used for living or lost as heat, so only about 10 percent passes on.",
-   "Decomposers recycle matter so producers can use it again."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "Where did the energy in your breakfast come from? Trace it back as far as you can.",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "All the way back to the sun! Plants captured it first.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Photosynthesis",
-     "lines": [
-      "carbon dioxide + water + light → glucose + oxygen",
-      "Happens in chloroplasts",
-      "Plants store the sun's energy in sugar"
-     ]
-    }
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Cellular respiration",
-     "lines": [
-      "glucose + oxygen → carbon dioxide + water + energy",
-      "Happens in mitochondria",
-      "Plants AND animals do it"
-     ]
-    }
-   },
-   {
-    "say": "Notice the two equations are mirror images. The outputs of one are the inputs of the other.",
-    "mood": "surprised",
-    "gesture": "point"
-   },
-   {
-    "say": "If grass captures 10,000 units of energy, about how much reaches the grasshoppers that eat it?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "About 1,000, roughly 10 percent. Most energy is used to live or lost as heat.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Energy flows in one direction, but matter cycles. Decomposers make sure nothing is wasted.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What do plants produce in photosynthesis?",
-    "c": [
-     "Carbon dioxide and water",
-     "Glucose and oxygen",
-     "Only energy"
+  {
+    "id": "g7-ela-q3-l1",
+    "subject": "ela",
+    "title": "Judging arguments: is the reasoning sound?",
+    "blurb": "Evaluating evidence, counterclaims and writing arguments.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-ela-q3",
+    "standards": [
+      "RI.7.8",
+      "W.7.1"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which organism is a decomposer?",
-    "c": [
-     "Mushroom",
-     "Hawk",
-     "Grass"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, critical thinkers! Ads, posts and speeches try to persuade you every day. Today you become a judge who decides whether an argument really holds up.",
+    "points": [
+      "Sound reasoning means the evidence actually supports the claim",
+      "Relevant evidence connects to the claim; sufficient evidence is enough to convince",
+      "Credible sources come from experts, are recent and can be checked",
+      "A counterclaim is an opposing view; a rebuttal explains why your claim still holds",
+      "Watch for weak reasoning, such as 'everyone is doing it'"
     ],
-    "a": 0
-   },
-   {
-    "q": "About what percent of energy passes to the next level of a food web?",
-    "c": [
-     "100 percent",
-     "50 percent",
-     "10 percent"
+    "examples": [
+      "Weak: 'Everyone has this phone, so it must be the best.' This is a bandwagon appeal.",
+      "Counterclaim: 'Some say homework causes stress.' Rebuttal: 'But short, focused homework builds study habits.'",
+      "Credible: a government health agency report. Less credible: an anonymous post with no sources."
     ],
-    "a": 2
-   }
-  ]
- },
- {
-  "id": "g7-history-q2-l1",
-  "subject": "history",
-  "title": "Medieval worlds: West Africa, Asia and Europe",
-  "blurb": "Gold and salt kingdoms, Chinese dynasties and feudal societies.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-history-q2",
-  "standards": [
-   "D2.His.6-8",
-   "D2.Geo.6-8"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, historians! While knights rode in Europe, West African kings grew rich from gold and Chinese inventors printed books. Let's travel the medieval world.",
-  "points": [
-   "Ghana, Mali and Songhai grew rich by controlling the trans-Saharan gold and salt trade",
-   "Mansa Musa of Mali made a famous pilgrimage to Mecca in 1324 and made Timbuktu a center of learning",
-   "The Tang and Song dynasties of China invented printing and gunpowder and improved the compass",
-   "Japan was ruled by shoguns and samurai warriors in a feudal system",
-   "European feudalism traded land for loyalty: kings, lords, knights and peasants"
-  ],
-  "examples": [
-   "Salt was so valuable in West Africa that it was traded for gold, at times weight for weight.",
-   "Mansa Musa gave away so much gold in Cairo that its value fell there for years.",
-   "A knight swore loyalty to a lord in exchange for land called a fief."
-  ],
-  "wrap": "Trade made West African kingdoms rich, Chinese inventions changed the world, and feudal systems in Europe and Japan traded land for loyalty.",
-  "homework": "Make a comparison chart of Mali, Song China and feudal Europe: leaders, economy, one achievement and one problem.",
-  "glossary": {
-   "feudalism": "A system where land is exchanged for loyalty and service.",
-   "fief": "Land given by a lord to a vassal.",
-   "samurai": "Japanese warriors who served lords.",
-   "shogun": "The top military ruler of Japan.",
-   "trans-Saharan trade": "Trade across the Sahara Desert by camel caravans.",
-   "pilgrimage": "A journey to a holy place."
+    "wrap": "Judge an argument by its evidence and reasoning, check your sources, and make your own argument stronger by answering the other side.",
+    "homework": "Find an ad or opinion piece. Identify the claim, one piece of evidence and whether the reasoning is sound. Explain your judgment in a paragraph.",
+    "glossary": {
+      "sound reasoning": "Logic that correctly connects evidence to a claim.",
+      "sufficient": "Enough to support the claim.",
+      "credible": "Trustworthy and believable.",
+      "counterclaim": "A claim that opposes your argument.",
+      "rebuttal": "A response that explains why the counterclaim is weaker.",
+      "bandwagon": "Arguing something is right because many people do it."
+    },
+    "whys": [
+      "Judging arguments protects you from being misled.",
+      "Answering counterclaims shows readers you thought fairly.",
+      "Credible sources make your argument harder to doubt."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "A commercial says: 'Nine out of ten kids love SuperCereal!' Does that prove it is healthy?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "No! Liking it and it being healthy are different claims. The evidence does not match.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Judge the argument",
+          "lines": [
+            "Is the evidence relevant?",
+            "Is there enough of it?",
+            "Is the source credible?",
+            "Does the reasoning connect?"
+          ]
+        }
+      },
+      {
+        "say": "Watch for tricks like the bandwagon: 'Everyone does it, so you should too.'",
+        "mood": "stern",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Counterclaim and rebuttal",
+          "lines": [
+            "Claim: schools should start later",
+            "Counterclaim: buses and sports schedules would change",
+            "Rebuttal: studies show teens learn better with more sleep, so it is worth adjusting"
+          ]
+        }
+      },
+      {
+        "say": "Why would including the other side make your argument stronger, not weaker?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "It shows you were fair and lets you answer doubts before readers raise them.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "When you write, choose credible sources and explain how each one proves your point.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is an example of bandwagon reasoning?",
+        "c": [
+          "Studies show sleep improves memory",
+          "Everyone is buying it, so it must be good",
+          "An expert explains the data"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What is a rebuttal?",
+        "c": [
+          "Your main claim",
+          "A response to an opposing view",
+          "A list of sources"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which source is most credible?",
+        "c": [
+          "An anonymous social media post",
+          "A report from a national science agency",
+          "A friend's guess"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "People needed salt to preserve food and stay healthy in hot climates.",
-   "Feudalism kept order when kings could not protect large lands alone.",
-   "Printing spread knowledge faster than copying by hand."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If you lived in a hot desert, what would be worth as much as gold?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Salt! You need it to stay healthy and to keep food from spoiling.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "West African kingdoms",
-     "lines": [
-      "Ghana: taxed gold and salt trade",
-      "Mali: Mansa Musa, Timbuktu",
-      "Songhai: largest empire, trade cities"
-     ]
-    }
-   },
-   {
-    "say": "In 1324, Mansa Musa traveled to Mecca with thousands of people and so much gold that its value dropped in Cairo.",
-    "mood": "surprised",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Feudal systems",
-     "lines": [
-      "Europe: king, lords, knights, peasants",
-      "Japan: emperor, shogun, daimyo, samurai",
-      "Both: land and protection in exchange for loyalty"
-     ]
-    }
-   },
-   {
-    "say": "Europe and Japan were thousands of miles apart but built similar systems. Why might that be?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Both had weak central governments, so local leaders traded land for protection.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Meanwhile in China, the Song dynasty used printing, gunpowder and the compass, which later changed the whole world.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What two goods made West African kingdoms rich?",
-    "c": [
-     "Silk and tea",
-     "Gold and salt",
-     "Spices and iron"
+  {
+    "id": "g7-history-q3-l1",
+    "subject": "history",
+    "title": "Renaissance, Reformation and a connected world",
+    "blurb": "New art and ideas, the printing press and the Columbian Exchange.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-history-q3",
+    "standards": [
+      "D2.His.6-8",
+      "D2.Eco.6-8"
     ],
-    "a": 1
-   },
-   {
-    "q": "Who made a famous pilgrimage to Mecca in 1324?",
-    "c": [
-     "Mansa Musa",
-     "Justinian",
-     "Charlemagne"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, historians! Between about 1400 and 1600, new ideas spread faster than ever before. Today we find out what changed and what tool made it possible.",
+    "points": [
+      "The Renaissance, a 'rebirth' of learning, began in Italy and celebrated human achievement",
+      "Artists like Leonardo da Vinci and Michelangelo used realism and perspective",
+      "Johannes Gutenberg's printing press, around 1450, made books cheaper and faster to produce",
+      "In 1517 Martin Luther's 95 Theses challenged the Catholic Church and began the Reformation",
+      "The Columbian Exchange moved crops, animals and diseases between the Americas and the rest of the world"
     ],
-    "a": 0
-   },
-   {
-    "q": "In European feudalism, what did a knight receive for loyalty?",
-    "c": [
-     "Land",
-     "Gunpowder",
-     "A shogunate"
+    "examples": [
+      "Leonardo da Vinci studied anatomy to paint the human body realistically.",
+      "Printed copies of Luther's ideas spread across Germany within weeks.",
+      "Potatoes and corn traveled from the Americas to Europe; horses and wheat traveled to the Americas; smallpox devastated Indigenous peoples."
     ],
-    "a": 0
-   }
-  ]
- },
- {
-  "id": "g7-math-q3-l1",
-  "subject": "math",
-  "title": "Proportional relationships and percent",
-  "blurb": "Constant of proportionality, y = kx and percent problems.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-math-q3",
-  "standards": [
-   "7.RP.1–3"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, mathematicians! When you buy three times as many tacos you pay three times as much. That steady pattern is a proportional relationship, and today we master it.",
-  "points": [
-   "In a proportional relationship, y/x is the same every time; that constant is k",
-   "Proportional relationships fit the equation y = kx",
-   "Their graphs are straight lines through the origin (0, 0)",
-   "Percent means per hundred; to find a percent of a number, multiply by the decimal",
-   "Percent change = amount of change ÷ original amount"
-  ],
-  "examples": [
-   "Tacos cost $2.50 each: y = 2.50x is proportional.",
-   "A $40 shirt is 25% off: 0.25 × 40 = $10 off, so it costs $30.",
-   "A price rises from $50 to $60: the change is 10 ÷ 50 = 0.20, a 20% increase."
-  ],
-  "wrap": "Proportional relationships have a constant ratio k, fit y = kx and graph through the origin, and percent problems are proportions out of 100.",
-  "homework": "Find a store ad. Calculate the sale price of two items and the percent saved. Then decide if the store's pricing is proportional.",
-  "glossary": {
-   "proportional relationship": "A relationship where two quantities have a constant ratio.",
-   "constant of proportionality": "The constant ratio k in y = kx.",
-   "origin": "The point (0, 0) on a graph.",
-   "percent": "A ratio out of 100.",
-   "percent change": "How much an amount grows or shrinks compared to the original.",
-   "markup": "An amount added to the cost to set a selling price."
+    "wrap": "The Renaissance renewed learning, the printing press spread ideas fast, the Reformation split the Church, and the Columbian Exchange reshaped life on every continent.",
+    "homework": "Choose one item from the Columbian Exchange. Write a paragraph explaining where it came from, where it went and how it changed lives.",
+    "glossary": {
+      "Renaissance": "A period of renewed interest in art and learning, about 1300 to 1600.",
+      "humanism": "A focus on human potential and classical learning.",
+      "perspective": "An art technique that makes flat pictures look three-dimensional.",
+      "Reformation": "A movement that challenged the Catholic Church and created Protestant churches.",
+      "printing press": "A machine that prints pages using movable type.",
+      "Columbian Exchange": "The transfer of plants, animals and diseases between the hemispheres after 1492."
+    },
+    "whys": [
+      "Wealth from trade let Italian cities pay artists and scholars.",
+      "The printing press let ideas reach thousands of people instead of a few.",
+      "The exchange changed diets everywhere; for example, tomatoes came to Italy from the Americas."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Before printing, a book had to be copied by hand. How long do you think one Bible took?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Many months, even years! So books were rare and expensive.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Renaissance (rebirth)",
+          "lines": [
+            "Began in Italy around 1300-1400",
+            "Humanism: human potential",
+            "Artists: Leonardo, Michelangelo",
+            "Realism and perspective"
+          ]
+        }
+      },
+      {
+        "say": "Around 1450, Gutenberg's printing press changed everything. Books could be made quickly and cheaply.",
+        "mood": "surprised",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "The Columbian Exchange",
+          "lines": [
+            "Americas to Europe: potatoes, corn, tomatoes, cacao",
+            "Europe to Americas: horses, wheat, cattle",
+            "Diseases: smallpox killed millions of Indigenous people"
+          ]
+        }
+      },
+      {
+        "say": "Martin Luther posted his 95 Theses in 1517. Why did the printing press help his ideas spread so fast?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Printers made thousands of copies, and his ideas spread across Europe in weeks.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "New tools, new ideas and new connections made this one of the biggest turning points in history.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Where did the Renaissance begin?",
+        "c": [
+          "England",
+          "Italy",
+          "China"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Who invented the printing press in Europe around 1450?",
+        "c": [
+          "Martin Luther",
+          "Johannes Gutenberg",
+          "Leonardo da Vinci"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which crop traveled from the Americas to Europe?",
+        "c": [
+          "Wheat",
+          "Potatoes",
+          "Rice"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "If you buy zero items you pay zero, so proportional graphs pass through the origin.",
-   "A constant ratio means every unit costs the same.",
-   "Comparing changes to the original amount makes percent change fair."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "One taco costs $2.50. How much do four cost? How about zero tacos?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "$10 and $0. The cost per taco never changes. That is proportional.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Proportional?",
-     "lines": [
-      "Tacos | Cost",
-      "1 | $2.50",
-      "2 | $5.00",
-      "4 | $10.00",
-      "y = 2.5x, k = 2.5"
-     ]
-    }
-   },
-   {
-    "say": "A gym that charges $20 to join plus $10 a month is NOT proportional. Zero months still costs $20.",
-    "mood": "stern",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Percent tools",
-     "lines": [
-      "Percent of: 25% of $40 = 0.25 × 40 = $10",
-      "Sale price: $40 − $10 = $30",
-      "Percent change = change ÷ original"
-     ]
-    }
-   },
-   {
-    "say": "A game goes from $50 to $60. What is the percent increase?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "20 percent. The change is $10, and $10 out of the original $50 is 20 percent.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Always divide by the ORIGINAL amount when you find a percent change.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Which equation is proportional?",
-    "c": [
-     "y = 3x",
-     "y = 3x + 2",
-     "y = x + 3"
+  {
+    "id": "g7-math-q4-l1",
+    "subject": "math",
+    "title": "Circles, angles and the chance of things",
+    "blurb": "Scale drawings, angle rules, circles and probability.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-math-q4",
+    "standards": [
+      "7.G.1–6",
+      "7.SP.1–8"
     ],
-    "a": 0
-   },
-   {
-    "q": "What is 15% of $80?",
-    "c": [
-     "$12",
-     "$15",
-     "$8"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, mathematicians! Today we measure round things, solve angle puzzles and calculate the chances of winning a game.",
+    "points": [
+      "In a scale drawing, every length is multiplied by the same scale factor",
+      "Complementary angles add to 90°, supplementary angles add to 180°, and vertical angles are equal",
+      "Circumference = π × diameter; area of a circle = π × radius²",
+      "Probability = favorable outcomes ÷ total outcomes, from 0 (impossible) to 1 (certain)",
+      "A random sample helps us make predictions about a whole population"
     ],
-    "a": 0
-   },
-   {
-    "q": "A price drops from $40 to $30. What is the percent decrease?",
-    "c": [
-     "10%",
-     "25%",
-     "33%"
+    "examples": [
+      "On a map with scale 1 inch = 50 miles, 3 inches is 150 miles.",
+      "A circle with radius 5 cm has area about 3.14 × 25 = 78.5 square cm.",
+      "The probability of rolling a 4 on a fair six-sided number cube is 1/6."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-ela-q3-l1",
-  "subject": "ela",
-  "title": "Judging arguments: is the reasoning sound?",
-  "blurb": "Evaluating evidence, counterclaims and writing arguments.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-ela-q3",
-  "standards": [
-   "RI.7.8",
-   "W.7.1"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, critical thinkers! Ads, posts and speeches try to persuade you every day. Today you become a judge who decides whether an argument really holds up.",
-  "points": [
-   "Sound reasoning means the evidence actually supports the claim",
-   "Relevant evidence connects to the claim; sufficient evidence is enough to convince",
-   "Credible sources come from experts, are recent and can be checked",
-   "A counterclaim is an opposing view; a rebuttal explains why your claim still holds",
-   "Watch for weak reasoning, such as 'everyone is doing it'"
-  ],
-  "examples": [
-   "Weak: 'Everyone has this phone, so it must be the best.' This is a bandwagon appeal.",
-   "Counterclaim: 'Some say homework causes stress.' Rebuttal: 'But short, focused homework builds study habits.'",
-   "Credible: a government health agency report. Less credible: an anonymous post with no sources."
-  ],
-  "wrap": "Judge an argument by its evidence and reasoning, check your sources, and make your own argument stronger by answering the other side.",
-  "homework": "Find an ad or opinion piece. Identify the claim, one piece of evidence and whether the reasoning is sound. Explain your judgment in a paragraph.",
-  "glossary": {
-   "sound reasoning": "Logic that correctly connects evidence to a claim.",
-   "sufficient": "Enough to support the claim.",
-   "credible": "Trustworthy and believable.",
-   "counterclaim": "A claim that opposes your argument.",
-   "rebuttal": "A response that explains why the counterclaim is weaker.",
-   "bandwagon": "Arguing something is right because many people do it."
+    "wrap": "Scale factors resize drawings, angle relationships find missing angles, π connects a circle's parts, and probability measures how likely an event is.",
+    "homework": "Measure the diameter of three round objects at home, find each circumference and area, and roll a number cube 30 times to compare your results with the expected probability.",
+    "glossary": {
+      "scale factor": "The number every length is multiplied by in a scale drawing.",
+      "complementary angles": "Two angles that add up to 90 degrees.",
+      "supplementary angles": "Two angles that add up to 180 degrees.",
+      "circumference": "The distance around a circle.",
+      "pi": "The ratio of a circle's circumference to its diameter, about 3.14.",
+      "probability": "A number from 0 to 1 that tells how likely an event is."
+    },
+    "whys": [
+      "Using one scale factor keeps a drawing's shape the same.",
+      "Every circle has the same circumference-to-diameter ratio, π.",
+      "Random samples represent the whole group fairly."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If you wrap a string around a can and then lay it across the top, about how many times longer is the string than the can is wide?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "A little more than 3 times. That number is pi, about 3.14, and it is the same for every circle.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Circle formulas",
+          "lines": [
+            "Circumference = π × d",
+            "Area = π × r²",
+            "r = 5 cm: area ≈ 3.14 × 25 = 78.5 cm²"
+          ]
+        }
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Angle rules",
+          "lines": [
+            "Complementary: add to 90°",
+            "Supplementary: add to 180°",
+            "Vertical angles: equal"
+          ]
+        }
+      },
+      {
+        "say": "Two angles are supplementary and one is 65 degrees. What is the other?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "115 degrees, because 180 minus 65 is 115.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Now probability: a bag has 3 red and 7 blue marbles. The chance of red is 3 out of 10.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "say": "Remember, probability predicts what happens over many tries. One roll can surprise you.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the circumference of a circle with diameter 10 (use 3.14)?",
+        "c": [
+          "31.4",
+          "78.5",
+          "314"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Two angles are complementary. One is 30°. What is the other?",
+        "c": [
+          "150°",
+          "60°",
+          "90°"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What is the probability of flipping heads on a fair coin?",
+        "c": [
+          "1/4",
+          "1/2",
+          "1"
+        ],
+        "a": 1
+      }
+    ]
   },
-  "whys": [
-   "Judging arguments protects you from being misled.",
-   "Answering counterclaims shows readers you thought fairly.",
-   "Credible sources make your argument harder to doubt."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "A commercial says: 'Nine out of ten kids love SuperCereal!' Does that prove it is healthy?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "No! Liking it and it being healthy are different claims. The evidence does not match.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Judge the argument",
-     "lines": [
-      "Is the evidence relevant?",
-      "Is there enough of it?",
-      "Is the source credible?",
-      "Does the reasoning connect?"
-     ]
-    }
-   },
-   {
-    "say": "Watch for tricks like the bandwagon: 'Everyone does it, so you should too.'",
-    "mood": "stern",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Counterclaim and rebuttal",
-     "lines": [
-      "Claim: schools should start later",
-      "Counterclaim: buses and sports schedules would change",
-      "Rebuttal: studies show teens learn better with more sleep, so it is worth adjusting"
-     ]
-    }
-   },
-   {
-    "say": "Why would including the other side make your argument stronger, not weaker?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "It shows you were fair and lets you answer doubts before readers raise them.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "When you write, choose credible sources and explain how each one proves your point.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Which is an example of bandwagon reasoning?",
-    "c": [
-     "Studies show sleep improves memory",
-     "Everyone is buying it, so it must be good",
-     "An expert explains the data"
+  {
+    "id": "g7-ela-q4-l1",
+    "subject": "ela",
+    "title": "Fiction meets history: research and comparison",
+    "blurb": "Comparing historical fiction with historical accounts.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-ela-q4",
+    "standards": [
+      "W.7.7",
+      "RL.7.9"
     ],
-    "a": 1
-   },
-   {
-    "q": "What is a rebuttal?",
-    "c": [
-     "Your main claim",
-     "A response to an opposing view",
-     "A list of sources"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, researchers! A novel can bring the past to life, but how true is it? Today we compare a story with the real history behind it.",
+    "points": [
+      "Historical fiction mixes real events with invented characters and details",
+      "Authors may change facts to make a story more dramatic",
+      "Research means using several credible sources to check the facts",
+      "Compare by asking what the novel keeps, changes and adds",
+      "Present findings with clear evidence from both texts"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which source is most credible?",
-    "c": [
-     "An anonymous social media post",
-     "A report from a national science agency",
-     "A friend's guess"
+    "examples": [
+      "A novel about a girl on the Underground Railroad may invent her, but the routes, risks and helpers can be real.",
+      "A movie may shorten a two-year war into a few weeks for drama.",
+      "A research question: 'How accurate is the novel's picture of a 1920s factory?'"
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-science-q3-l1",
-  "subject": "science",
-  "title": "Ecosystems: who eats whom and who helps whom",
-  "blurb": "Populations, interactions and protecting biodiversity.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-science-q3",
-  "standards": [
-   "MS-LS2-1",
-   "MS-LS2-2",
-   "MS-LS2-4",
-   "MS-LS2-5"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, ecologists! In a salt marsh, crabs, birds, grass and oysters all depend on each other. Today we discover the rules of these living networks.",
-  "points": [
-   "Ecosystems have living (biotic) and nonliving (abiotic) parts",
-   "Limiting factors such as food, water and space control population size",
-   "Predation, competition and symbiosis are the main interactions",
-   "Mutualism helps both partners; parasitism helps one and harms the other",
-   "A change to one population can ripple through the whole ecosystem"
-  ],
-  "examples": [
-   "Oysters filter water, which helps marsh grass and fish; that is part of why oyster reefs matter in the Lowcountry.",
-   "When wolves returned to Yellowstone, elk moved more, and some streamside trees recovered.",
-   "Bees and flowers are mutualists: bees get nectar and flowers get pollinated."
-  ],
-  "wrap": "Populations are shaped by resources and interactions, and because everything is connected, protecting biodiversity keeps ecosystems stable.",
-  "homework": "Pick an ecosystem near you. List three biotic and three abiotic factors, and describe one predator-prey and one mutualistic relationship.",
-  "glossary": {
-   "ecosystem": "All the living and nonliving things in an area interacting together.",
-   "biotic": "Living parts of an ecosystem.",
-   "abiotic": "Nonliving parts, like water, sunlight and soil.",
-   "limiting factor": "Something that limits how large a population can grow.",
-   "mutualism": "A relationship that helps both organisms.",
-   "biodiversity": "The variety of living things in an area."
+    "wrap": "Historical fiction can teach the feel of a time, but research shows which parts are fact and which are invented.",
+    "homework": "Pick a historical movie or book. Find two facts from credible sources and say whether the story kept, changed or invented each one.",
+    "glossary": {
+      "historical fiction": "A made-up story set in a real time and place.",
+      "historical account": "A factual record of past events.",
+      "accuracy": "How closely something matches the facts.",
+      "primary source": "A record from someone who was there.",
+      "secondary source": "An account written later by someone studying the past.",
+      "research": "A careful search for information from reliable sources."
+    },
+    "whys": [
+      "Comparing helps you enjoy stories while knowing the facts.",
+      "Authors change history for drama, so readers should check.",
+      "Using several sources shows whether a fact is reliable."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Have you ever watched a movie 'based on a true story'? How true do you think it was?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Usually some parts are real and some are invented. Today we become fact-checkers.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Fiction vs. history",
+          "lines": [
+            "Real: dates, places, major events",
+            "Often invented: some characters, dialogue, small details",
+            "Sometimes changed: timelines for drama"
+          ]
+        }
+      },
+      {
+        "say": "We compare by asking three questions: what did the author keep, change and add?",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Research steps",
+          "lines": [
+            "Write a focused question",
+            "Find at least two credible sources",
+            "Take notes with citations",
+            "Compare with the novel"
+          ]
+        }
+      },
+      {
+        "say": "If a novel shows a battle lasting one day but history says it lasted three, why might the author change it?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "To keep the story moving and the tension high. That is a choice, and our job is to notice it.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "When you present, quote the novel and your sources side by side so the audience can judge.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is historical fiction?",
+        "c": [
+          "A textbook",
+          "A made-up story set in a real time and place",
+          "A diary from the past"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which is a primary source?",
+        "c": [
+          "A letter written by a Civil War soldier",
+          "A modern textbook chapter",
+          "A novel published last year"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Why might an author change a historical fact?",
+        "c": [
+          "To add drama or simplify the story",
+          "Because history has no facts",
+          "To make the book longer"
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Resources are limited, so populations cannot grow forever.",
-   "Relationships form because organisms need each other for food, shelter or reproduction.",
-   "More biodiversity means an ecosystem can recover from changes more easily."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If all the oysters disappeared from a marsh, what else might change?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "The water would get cloudier, fish would lose shelter, and birds that eat fish would struggle. Everything is connected.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Interactions",
-     "lines": [
-      "Predation: one eats another",
-      "Competition: both need the same resource",
-      "Mutualism: both benefit",
-      "Parasitism: one benefits, one is harmed"
-     ]
-    }
-   },
-   {
-    "say": "Populations grow until a limiting factor, like food or space, holds them back.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Predator and prey",
-     "lines": [
-      "Rabbits increase → foxes have more food",
-      "Foxes increase → rabbits decrease",
-      "Fewer rabbits → foxes decrease",
-      "The cycle repeats"
-     ]
-    }
-   },
-   {
-    "say": "Look at that cycle. Why do the fox numbers rise a little after the rabbit numbers?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "The foxes need time to have more young once food is plentiful. Their numbers follow their prey.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Protecting biodiversity keeps these webs strong, which is why scientists build oyster reefs and protect habitats.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Which is an abiotic factor?",
-    "c": [
-     "Sunlight",
-     "Shrimp",
-     "Marsh grass"
+  {
+    "id": "g7-history-q4-l1",
+    "subject": "history",
+    "title": "Exploration and the age of empires",
+    "blurb": "Why Europeans explored and how it changed the world.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-history-q4",
+    "standards": [
+      "D2.His.6-8",
+      "D2.Geo.6-8"
     ],
-    "a": 0
-   },
-   {
-    "q": "Bees and flowers both benefit from each other. This is:",
-    "c": [
-     "Parasitism",
-     "Mutualism",
-     "Competition"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, historians! In the 1400s and 1500s, ships crossed oceans and connected the whole world for the first time. Today we look at why, and at the people whose worlds were changed forever.",
+    "points": [
+      "Europeans explored for goods, God and glory: trade, spreading religion and fame",
+      "New tools like the caravel, the magnetic compass and the astrolabe made long voyages possible",
+      "The Aztec and Inca built large, advanced empires before the Spanish conquest",
+      "Spanish conquest and diseases like smallpox caused enormous loss of life among Indigenous peoples",
+      "The Atlantic slave trade forcibly carried about 12.5 million Africans across the ocean"
     ],
-    "a": 1
-   },
-   {
-    "q": "What usually happens to predators when prey decreases?",
-    "c": [
-     "Predators increase",
-     "Predators decrease",
-     "Nothing changes"
+    "examples": [
+      "Tenochtitlan, the Aztec capital, was built on a lake and was larger than most European cities of the time.",
+      "The Inca built about 25,000 miles of roads through the Andes.",
+      "Ottoman Turks captured Constantinople in 1453, which pushed Europeans to find sea routes to Asia."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-history-q3-l1",
-  "subject": "history",
-  "title": "Renaissance, Reformation and a connected world",
-  "blurb": "New art and ideas, the printing press and the Columbian Exchange.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-history-q3",
-  "standards": [
-   "D2.His.6-8",
-   "D2.Eco.6-8"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, historians! Between about 1400 and 1600, new ideas spread faster than ever before. Today we find out what changed and what tool made it possible.",
-  "points": [
-   "The Renaissance, a 'rebirth' of learning, began in Italy and celebrated human achievement",
-   "Artists like Leonardo da Vinci and Michelangelo used realism and perspective",
-   "Johannes Gutenberg's printing press, around 1450, made books cheaper and faster to produce",
-   "In 1517 Martin Luther's 95 Theses challenged the Catholic Church and began the Reformation",
-   "The Columbian Exchange moved crops, animals and diseases between the Americas and the rest of the world"
-  ],
-  "examples": [
-   "Leonardo da Vinci studied anatomy to paint the human body realistically.",
-   "Printed copies of Luther's ideas spread across Germany within weeks.",
-   "Potatoes and corn traveled from the Americas to Europe; horses and wheat traveled to the Americas; smallpox devastated Indigenous peoples."
-  ],
-  "wrap": "The Renaissance renewed learning, the printing press spread ideas fast, the Reformation split the Church, and the Columbian Exchange reshaped life on every continent.",
-  "homework": "Choose one item from the Columbian Exchange. Write a paragraph explaining where it came from, where it went and how it changed lives.",
-  "glossary": {
-   "Renaissance": "A period of renewed interest in art and learning, about 1300 to 1600.",
-   "humanism": "A focus on human potential and classical learning.",
-   "perspective": "An art technique that makes flat pictures look three-dimensional.",
-   "Reformation": "A movement that challenged the Catholic Church and created Protestant churches.",
-   "printing press": "A machine that prints pages using movable type.",
-   "Columbian Exchange": "The transfer of plants, animals and diseases between the hemispheres after 1492."
+    "wrap": "Exploration connected the world but brought conquest, disease and the slave trade, and powerful empires rose in Europe, the Americas and Asia.",
+    "homework": "Write a journal entry from the point of view of someone living in Tenochtitlan when the Spanish arrived in 1519. Use three real facts.",
+    "glossary": {
+      "caravel": "A small, fast sailing ship used by explorers.",
+      "astrolabe": "A tool for finding latitude by measuring the sun or stars.",
+      "conquistador": "A Spanish conqueror in the Americas.",
+      "empire": "Many lands and peoples ruled by one government.",
+      "Atlantic slave trade": "The forced transport of enslaved Africans to the Americas.",
+      "Indigenous": "The first peoples to live in a place."
+    },
+    "whys": [
+      "Europeans wanted spices and silk without paying middlemen.",
+      "Diseases spread so fast because Indigenous peoples had no immunity to them.",
+      "Studying many points of view gives a truer picture of history."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If you wanted spices from Asia but someone blocked the road, what would you do?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Find another route! Europeans did that by sea.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Why explore?",
+          "lines": [
+            "Goods: spices, silk, gold",
+            "God: spreading Christianity",
+            "Glory: fame for explorers and kings",
+            "Tools: caravel, compass, astrolabe"
+          ]
+        }
+      },
+      {
+        "say": "When the Spanish arrived, they met great civilizations. Tenochtitlan was larger than most cities in Europe.",
+        "mood": "surprised",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Effects of exploration",
+          "lines": [
+            "Conquest of the Aztec and Inca",
+            "Smallpox and other diseases",
+            "Atlantic slave trade",
+            "Columbian Exchange of goods"
+          ]
+        }
+      },
+      {
+        "say": "Historians tell this story from many points of view. Why does it matter whose voice we hear?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Because explorers, conquered peoples and enslaved Africans experienced the same events very differently.",
+        "mood": "stern"
+      },
+      {
+        "say": "Around 12.5 million Africans were forced onto slave ships. Their stories are a central part of this history.",
+        "mood": "stern"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What were the 'three Gs' of exploration?",
+        "c": [
+          "Gold, guns, grain",
+          "Goods, God, glory",
+          "Gates, grass, glass"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What was the capital of the Aztec Empire?",
+        "c": [
+          "Cuzco",
+          "Tenochtitlan",
+          "Lima"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Why did diseases like smallpox spread so quickly among Indigenous peoples?",
+        "c": [
+          "They had no immunity to them",
+          "They lived only in cold places",
+          "They refused medicine"
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Wealth from trade let Italian cities pay artists and scholars.",
-   "The printing press let ideas reach thousands of people instead of a few.",
-   "The exchange changed diets everywhere; for example, tomatoes came to Italy from the Americas."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "Before printing, a book had to be copied by hand. How long do you think one Bible took?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Many months, even years! So books were rare and expensive.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Renaissance (rebirth)",
-     "lines": [
-      "Began in Italy around 1300-1400",
-      "Humanism: human potential",
-      "Artists: Leonardo, Michelangelo",
-      "Realism and perspective"
-     ]
-    }
-   },
-   {
-    "say": "Around 1450, Gutenberg's printing press changed everything. Books could be made quickly and cheaply.",
-    "mood": "surprised",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "The Columbian Exchange",
-     "lines": [
-      "Americas to Europe: potatoes, corn, tomatoes, cacao",
-      "Europe to Americas: horses, wheat, cattle",
-      "Diseases: smallpox killed millions of Indigenous people"
-     ]
-    }
-   },
-   {
-    "say": "Martin Luther posted his 95 Theses in 1517. Why did the printing press help his ideas spread so fast?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Printers made thousands of copies, and his ideas spread across Europe in weeks.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "New tools, new ideas and new connections made this one of the biggest turning points in history.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "Where did the Renaissance begin?",
-    "c": [
-     "England",
-     "Italy",
-     "China"
+  {
+    "id": "g7-language-q1-l1",
+    "subject": "language",
+    "title": "¡Hola! Meeting people in Spanish",
+    "blurb": "Greetings, introductions and the sounds of Spanish.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-language-q1",
+    "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.1"
     ],
-    "a": 1
-   },
-   {
-    "q": "Who invented the printing press in Europe around 1450?",
-    "c": [
-     "Martin Luther",
-     "Johannes Gutenberg",
-     "Leonardo da Vinci"
+    "source": "homoleen-schoolwork",
+    "intro": "¡Hola, clase! Spanish is spoken by more than 500 million people. This unit you'll learn to meet any of them.",
+    "points": [
+      "Greet by time of day: buenos días, buenas tardes, buenas noches",
+      "Introduce yourself with me llamo, soy and soy de",
+      "Ask how someone is with ¿cómo estás? and answer with estoy + a feeling",
+      "Use tú with friends and usted with adults you don't know well",
+      "Spanish vowels are short and clear, and ¿ ¡ open questions and exclamations"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which crop traveled from the Americas to Europe?",
-    "c": [
-     "Wheat",
-     "Potatoes",
-     "Rice"
+    "examples": [
+      "—Buenos días. Me llamo Lucía. ¿Cómo te llamas? —Me llamo Ben. Mucho gusto.",
+      "—¿Cómo está usted, señora? —Estoy bien, gracias.",
+      "Se escribe jota-o-ese-e con acento: José."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-math-q4-l1",
-  "subject": "math",
-  "title": "Circles, angles and the chance of things",
-  "blurb": "Scale drawings, angle rules, circles and probability.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-math-q4",
-  "standards": [
-   "7.G.1–6",
-   "7.SP.1–8"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, mathematicians! Today we measure round things, solve angle puzzles and calculate the chances of winning a game.",
-  "points": [
-   "In a scale drawing, every length is multiplied by the same scale factor",
-   "Complementary angles add to 90°, supplementary angles add to 180°, and vertical angles are equal",
-   "Circumference = π × diameter; area of a circle = π × radius²",
-   "Probability = favorable outcomes ÷ total outcomes, from 0 (impossible) to 1 (certain)",
-   "A random sample helps us make predictions about a whole population"
-  ],
-  "examples": [
-   "On a map with scale 1 inch = 50 miles, 3 inches is 150 miles.",
-   "A circle with radius 5 cm has area about 3.14 × 25 = 78.5 square cm.",
-   "The probability of rolling a 4 on a fair six-sided number cube is 1/6."
-  ],
-  "wrap": "Scale factors resize drawings, angle relationships find missing angles, π connects a circle's parts, and probability measures how likely an event is.",
-  "homework": "Measure the diameter of three round objects at home, find each circumference and area, and roll a number cube 30 times to compare your results with the expected probability.",
-  "glossary": {
-   "scale factor": "The number every length is multiplied by in a scale drawing.",
-   "complementary angles": "Two angles that add up to 90 degrees.",
-   "supplementary angles": "Two angles that add up to 180 degrees.",
-   "circumference": "The distance around a circle.",
-   "pi": "The ratio of a circle's circumference to its diameter, about 3.14.",
-   "probability": "A number from 0 to 1 that tells how likely an event is."
+    "wrap": "Greeting, name, feeling and goodbye: that's a whole conversation in Spanish.",
+    "homework": "Record a 30-second introduction: greeting, your name, where you're from, how you feel and a goodbye.",
+    "glossary": {
+      "hola": "hello",
+      "me llamo": "my name is",
+      "mucho gusto": "nice to meet you",
+      "usted": "you (formal)",
+      "¿cómo estás?": "how are you?"
+    },
+    "whys": [
+      "Greetings and introductions are the first Spanish you'll use with real people.",
+      "Choosing tú or usted shows respect, which matters in Spanish-speaking cultures."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "¡Hola, clase! Spanish is spoken by more than 500 million people. This unit you'll learn to meet any of them.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Meeting someone",
+          "lines": [
+            "Buenos días / Buenas tardes",
+            "Me llamo... ¿Cómo te llamas?",
+            "Mucho gusto. — Igualmente.",
+            "¡Adiós! ¡Hasta luego!"
+          ]
+        }
+      },
+      {
+        "say": "Greet by time of day: buenos días, buenas tardes, buenas noches Introduce yourself with me llamo, soy and soy de",
+        "mood": "thinking",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Tú or usted?",
+          "lines": [
+            "tú: friends, family, kids",
+            "usted: teachers, adults, elders",
+            "¿Cómo estás? / ¿Cómo está usted?"
+          ]
+        }
+      },
+      {
+        "say": "Now you try it with a partner. —Buenos días. Me llamo Lucía. ¿Cómo te llamas? —Me llamo Ben. Mucho gusto.",
+        "mood": "joy"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Greeting, name, feeling and goodbye: that's a whole conversation in Spanish.",
+        "mood": "smile",
+        "gesture": "clap"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which greeting fits 4 p.m.?",
+        "c": [
+          "Buenos días",
+          "Buenas tardes",
+          "Buenas noches"
+        ],
+        "a": 1
+      },
+      {
+        "q": "How do you ask an adult's name politely?",
+        "c": [
+          "¿Cómo se llama usted?",
+          "¿Cómo te llamas?",
+          "¿Qué tal?"
+        ],
+        "a": 0
+      },
+      {
+        "q": "A girl who is tired says...",
+        "c": [
+          "Estoy cansado.",
+          "Soy cansada.",
+          "Estoy cansada."
+        ],
+        "a": 2
+      }
+    ]
   },
-  "whys": [
-   "Using one scale factor keeps a drawing's shape the same.",
-   "Every circle has the same circumference-to-diameter ratio, π.",
-   "Random samples represent the whole group fairly."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If you wrap a string around a can and then lay it across the top, about how many times longer is the string than the can is wide?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "A little more than 3 times. That number is pi, about 3.14, and it is the same for every circle.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Circle formulas",
-     "lines": [
-      "Circumference = π × d",
-      "Area = π × r²",
-      "r = 5 cm: area ≈ 3.14 × 25 = 78.5 cm²"
-     ]
-    }
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Angle rules",
-     "lines": [
-      "Complementary: add to 90°",
-      "Supplementary: add to 180°",
-      "Vertical angles: equal"
-     ]
-    }
-   },
-   {
-    "say": "Two angles are supplementary and one is 65 degrees. What is the other?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "115 degrees, because 180 minus 65 is 115.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Now probability: a bag has 3 red and 7 blue marbles. The chance of red is 3 out of 10.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "say": "Remember, probability predicts what happens over many tries. One roll can surprise you.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What is the circumference of a circle with diameter 10 (use 3.14)?",
-    "c": [
-     "31.4",
-     "78.5",
-     "314"
+  {
+    "id": "g7-language-q2-l1",
+    "subject": "language",
+    "title": "Números, fechas y el tiempo",
+    "blurb": "Numbers, dates, time and weather.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-language-q2",
+    "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.2.2",
+      "WL.3.1",
+      "WL.4.2"
     ],
-    "a": 0
-   },
-   {
-    "q": "Two angles are complementary. One is 30°. What is the other?",
-    "c": [
-     "150°",
-     "60°",
-     "90°"
+    "source": "homoleen-schoolwork",
+    "intro": "¿Qué hora es? ¿Qué tiempo hace? This unit gives you the numbers and words to answer.",
+    "points": [
+      "Numbers 0-100, with y from 31 on: treinta y uno",
+      "Dates go day, de, month: el cinco de mayo",
+      "Es la una, but son las dos, las tres...",
+      "Weather uses hace: hace calor, hace frío, hace sol; plus llueve and nieva",
+      "South of the equator, the seasons are opposite"
     ],
-    "a": 1
-   },
-   {
-    "q": "What is the probability of flipping heads on a fair coin?",
-    "c": [
-     "1/4",
-     "1/2",
-     "1"
+    "examples": [
+      "—¿Cuántos años tienes? —Tengo trece años.",
+      "Hoy es el diez de octubre. Son las ocho y media.",
+      "En diciembre hace calor en Buenos Aires."
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-ela-q4-l1",
-  "subject": "ela",
-  "title": "Fiction meets history: research and comparison",
-  "blurb": "Comparing historical fiction with historical accounts.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-ela-q4",
-  "standards": [
-   "W.7.7",
-   "RL.7.9"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, researchers! A novel can bring the past to life, but how true is it? Today we compare a story with the real history behind it.",
-  "points": [
-   "Historical fiction mixes real events with invented characters and details",
-   "Authors may change facts to make a story more dramatic",
-   "Research means using several credible sources to check the facts",
-   "Compare by asking what the novel keeps, changes and adds",
-   "Present findings with clear evidence from both texts"
-  ],
-  "examples": [
-   "A novel about a girl on the Underground Railroad may invent her, but the routes, risks and helpers can be real.",
-   "A movie may shorten a two-year war into a few weeks for drama.",
-   "A research question: 'How accurate is the novel's picture of a 1920s factory?'"
-  ],
-  "wrap": "Historical fiction can teach the feel of a time, but research shows which parts are fact and which are invented.",
-  "homework": "Pick a historical movie or book. Find two facts from credible sources and say whether the story kept, changed or invented each one.",
-  "glossary": {
-   "historical fiction": "A made-up story set in a real time and place.",
-   "historical account": "A factual record of past events.",
-   "accuracy": "How closely something matches the facts.",
-   "primary source": "A record from someone who was there.",
-   "secondary source": "An account written later by someone studying the past.",
-   "research": "A careful search for information from reliable sources."
+    "wrap": "Numbers power ages, dates, times and temperatures in every country.",
+    "homework": "Write a weather report for a Spanish-speaking city with the date, time, temperature and weather.",
+    "glossary": {
+      "el número": "number",
+      "la fecha": "date",
+      "¿qué hora es?": "what time is it?",
+      "hace calor": "it's hot",
+      "la estación": "season"
+    },
+    "whys": [
+      "You'll use numbers and times every day when you travel or make plans.",
+      "Comparing climates connects Spanish with geography and science."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "¿Qué hora es? ¿Qué tiempo hace? This unit gives you the numbers and words to answer.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Time and dates",
+          "lines": [
+            "Es la una / Son las dos",
+            "y cuarto, y media, menos cuarto",
+            "el + day + de + month"
+          ]
+        }
+      },
+      {
+        "say": "Numbers 0-100, with y from 31 on: treinta y uno Dates go day, de, month: el cinco de mayo",
+        "mood": "thinking",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Weather",
+          "lines": [
+            "hace calor / frío / sol / viento",
+            "llueve, nieva, está nublado",
+            "invierno, primavera, verano, otoño"
+          ]
+        }
+      },
+      {
+        "say": "Now you try it with a partner. —¿Cuántos años tienes? —Tengo trece años.",
+        "mood": "joy"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Numbers power ages, dates, times and temperatures in every country.",
+        "mood": "smile",
+        "gesture": "clap"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How do you say 45?",
+        "c": [
+          "cuarenta y cinco",
+          "cincuenta y cuatro",
+          "cuatro y cinco"
+        ],
+        "a": 0
+      },
+      {
+        "q": "3:30 is...",
+        "c": [
+          "Es la tres y media.",
+          "Son las tres y cuarto.",
+          "Son las tres y media."
+        ],
+        "a": 2
+      },
+      {
+        "q": "In July in Chile it is...",
+        "c": [
+          "winter",
+          "summer",
+          "spring"
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Comparing helps you enjoy stories while knowing the facts.",
-   "Authors change history for drama, so readers should check.",
-   "Using several sources shows whether a fact is reliable."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "Have you ever watched a movie 'based on a true story'? How true do you think it was?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Usually some parts are real and some are invented. Today we become fact-checkers.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Fiction vs. history",
-     "lines": [
-      "Real: dates, places, major events",
-      "Often invented: some characters, dialogue, small details",
-      "Sometimes changed: timelines for drama"
-     ]
-    }
-   },
-   {
-    "say": "We compare by asking three questions: what did the author keep, change and add?",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Research steps",
-     "lines": [
-      "Write a focused question",
-      "Find at least two credible sources",
-      "Take notes with citations",
-      "Compare with the novel"
-     ]
-    }
-   },
-   {
-    "say": "If a novel shows a battle lasting one day but history says it lasted three, why might the author change it?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "To keep the story moving and the tension high. That is a choice, and our job is to notice it.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "When you present, quote the novel and your sources side by side so the audience can judge.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What is historical fiction?",
-    "c": [
-     "A textbook",
-     "A made-up story set in a real time and place",
-     "A diary from the past"
+  {
+    "id": "g7-language-q3-l1",
+    "subject": "language",
+    "title": "En la escuela",
+    "blurb": "Classroom objects, classes and schedules.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-language-q3",
+    "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.3.1",
+      "WL.4.1",
+      "WL.4.2",
+      "WL.5.1"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which is a primary source?",
-    "c": [
-     "A letter written by a Civil War soldier",
-     "A modern textbook chapter",
-     "A novel published last year"
+    "source": "homoleen-schoolwork",
+    "intro": "Look around: almost everything in this room has a Spanish name. This unit is all about school.",
+    "points": [
+      "Every noun is masculine or feminine: el libro, la mesa",
+      "Articles and adjectives match the noun in gender and number",
+      "Classroom commands: escuchen, abran el libro, siéntense",
+      "Ask for help: ¿cómo se dice...?, tengo una pregunta",
+      "Talk about classes and times: a las nueve tengo ciencias"
     ],
-    "a": 0
-   },
-   {
-    "q": "Why might an author change a historical fact?",
-    "c": [
-     "To add drama or simplify the story",
-     "Because history has no facts",
-     "To make the book longer"
+    "examples": [
+      "En mi mochila hay dos cuadernos y un lápiz.",
+      "—¿A qué hora es la clase de arte? —Es a la una.",
+      "Me gusta la clase de música porque es divertida."
     ],
-    "a": 0
-   }
-  ]
- },
- {
-  "id": "g7-science-q4-l1",
-  "subject": "science",
-  "title": "Heredity and natural selection",
-  "blurb": "Genes, Punnett squares and how species change.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-science-q4",
-  "standards": [
-   "MS-LS1-4",
-   "MS-LS1-5",
-   "MS-LS3-1",
-   "MS-LS3-2",
-   "MS-LS4-1 to MS-LS4-6"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, scientists! Why do you have your grandmother's dimples or your father's hair color? And how can a species change over thousands of years? Today we answer both.",
-  "points": [
-   "Genes on chromosomes carry instructions for traits; offspring get one copy of each gene from each parent",
-   "A dominant allele shows its trait when present; a recessive allele shows only when there are two copies",
-   "Punnett squares predict the chances of offspring traits",
-   "Sexual reproduction mixes genes from two parents; asexual reproduction copies one parent",
-   "Natural selection: individuals with helpful traits survive and reproduce more, so those traits become more common"
-  ],
-  "examples": [
-   "Two Bb parents (brown eyes dominant) have a 1 in 4 chance of a bb child with blue eyes.",
-   "Peppered moths: dark moths survived better on soot-darkened trees in industrial England.",
-   "Fossils of early whales with tiny back legs are evidence that whales evolved from land mammals."
-  ],
-  "wrap": "Genes from both parents decide traits, Punnett squares predict chances, and natural selection explains how helpful traits spread over generations.",
-  "homework": "Make a Punnett square for two parents who are both Tt for tallness (T is dominant). Write the chances of tall and short offspring.",
-  "glossary": {
-   "gene": "A section of DNA that carries instructions for a trait.",
-   "allele": "A version of a gene.",
-   "dominant": "An allele that shows its trait when present.",
-   "recessive": "An allele that shows only when two copies are present.",
-   "Punnett square": "A chart that predicts possible offspring traits.",
-   "natural selection": "The process where helpful traits become more common because those individuals survive and reproduce."
+    "wrap": "With school vocabulary, articles and times, you can describe your whole school day.",
+    "homework": "Write your class schedule in Spanish with a time and an opinion for each class.",
+    "glossary": {
+      "la mochila": "backpack",
+      "el horario": "schedule",
+      "la clase": "class",
+      "hay": "there is / there are",
+      "¿dónde está?": "where is?"
+    },
+    "whys": [
+      "School is where you'll use Spanish most this year.",
+      "Comparing schools shows how students around the world live and learn."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Look around: almost everything in this room has a Spanish name. This unit is all about school.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Articles",
+          "lines": [
+            "el libro → los libros",
+            "la mesa → las mesas",
+            "un lápiz → unos lápices",
+            "una regla → unas reglas"
+          ]
+        }
+      },
+      {
+        "say": "Every noun is masculine or feminine: el libro, la mesa Articles and adjectives match the noun in gender and number",
+        "mood": "thinking",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "My schedule",
+          "lines": [
+            "A las ocho tengo matemáticas.",
+            "Es difícil, pero interesante.",
+            "A las diez y media es el recreo."
+          ]
+        }
+      },
+      {
+        "say": "Now you try it with a partner. En mi mochila hay dos cuadernos y un lápiz.",
+        "mood": "joy"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "With school vocabulary, articles and times, you can describe your whole school day.",
+        "mood": "smile",
+        "gesture": "clap"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The plural of 'el lápiz' is...",
+        "c": [
+          "los lápizs",
+          "los lápices",
+          "las lápices"
+        ],
+        "a": 1
+      },
+      {
+        "q": "'Abran el libro' means...",
+        "c": [
+          "Open the book.",
+          "Close the book.",
+          "Read the book."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Which noun is masculine?",
+        "c": [
+          "el mapa",
+          "la mapa",
+          "una mapa"
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Each parent gives one allele, so offspring have two of each gene.",
-   "Recessive traits can skip generations because they can hide behind dominant ones.",
-   "Helpful traits spread because individuals with them leave more offspring."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "Look at a family photo. Why might a child have blue eyes when both parents have brown eyes?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Both parents can carry a hidden recessive allele for blue eyes. Let's prove it.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Punnett square: Bb × Bb",
-     "lines": [
-      "BB: brown",
-      "Bb: brown",
-      "Bb: brown",
-      "bb: blue",
-      "Chance of blue: 1 in 4"
-     ]
-    }
-   },
-   {
-    "say": "Each parent gives one allele. B is dominant, so only bb shows blue.",
-    "mood": "smile",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Natural selection",
-     "lines": [
-      "Variation: individuals differ",
-      "Competition: not all survive",
-      "Survival: helpful traits win",
-      "Reproduction: traits spread"
-     ]
-    }
-   },
-   {
-    "say": "In polluted England, tree bark turned dark from soot. Which moths survived better, light or dark?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Dark moths! Birds could not see them as easily, so more dark moths survived and had offspring.",
-    "mood": "joy",
-    "gesture": "clap"
-   },
-   {
-    "say": "Over many generations, small advantages add up. That is how species change.",
-    "mood": "smile"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What are the chances of a bb child from two Bb parents?",
-    "c": [
-     "1 in 2",
-     "1 in 4",
-     "3 in 4"
+  {
+    "id": "g7-language-q4-l1",
+    "subject": "language",
+    "title": "Mi familia y mis amigos",
+    "blurb": "Describing people, likes and what we do.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-language-q4",
+    "standards": [
+      "WL.1.1",
+      "WL.1.2",
+      "WL.1.3",
+      "WL.2.1",
+      "WL.4.1",
+      "WL.5.2"
     ],
-    "a": 1
-   },
-   {
-    "q": "A recessive trait shows when an organism has:",
-    "c": [
-     "One recessive allele",
-     "Two recessive alleles",
-     "One dominant allele"
+    "source": "homoleen-schoolwork",
+    "intro": "Who are the people in your life, and what do they like to do? This unit you'll describe them in Spanish.",
+    "points": [
+      "Family words: madre, padre, hermanos, abuelos, tíos, primos",
+      "Ser tells identity, origin and description: Mi tía es española",
+      "Adjectives match the person: Es alto, es alta, son altos",
+      "Gustar: me gusta + one thing or an activity, me gustan + plural things",
+      "-ar verbs: drop -ar and add -o, -as, -a, -amos, -áis, -an"
     ],
-    "a": 1
-   },
-   {
-    "q": "Which is a step of natural selection?",
-    "c": [
-     "All individuals are identical",
-     "Individuals with helpful traits survive and reproduce more",
-     "Traits never change"
+    "examples": [
+      "Mi hermana es baja y muy cómica. Le gusta bailar.",
+      "Nosotros escuchamos música y mis primos practican fútbol.",
+      "—Me gusta nadar. —¡A mí también!"
     ],
-    "a": 1
-   }
-  ]
- },
- {
-  "id": "g7-history-q4-l1",
-  "subject": "history",
-  "title": "Exploration and the age of empires",
-  "blurb": "Why Europeans explored and how it changed the world.",
-  "grade": "7",
-  "grades": "7",
-  "band": 2,
-  "unit": "g7-history-q4",
-  "standards": [
-   "D2.His.6-8",
-   "D2.Geo.6-8"
-  ],
-  "source": "homoleen-schoolwork",
-  "intro": "Welcome, historians! In the 1400s and 1500s, ships crossed oceans and connected the whole world for the first time. Today we look at why, and at the people whose worlds were changed forever.",
-  "points": [
-   "Europeans explored for goods, God and glory: trade, spreading religion and fame",
-   "New tools like the caravel, the magnetic compass and the astrolabe made long voyages possible",
-   "The Aztec and Inca built large, advanced empires before the Spanish conquest",
-   "Spanish conquest and diseases like smallpox caused enormous loss of life among Indigenous peoples",
-   "The Atlantic slave trade forcibly carried about 12.5 million Africans across the ocean"
-  ],
-  "examples": [
-   "Tenochtitlan, the Aztec capital, was built on a lake and was larger than most European cities of the time.",
-   "The Inca built about 25,000 miles of roads through the Andes.",
-   "Ottoman Turks captured Constantinople in 1453, which pushed Europeans to find sea routes to Asia."
-  ],
-  "wrap": "Exploration connected the world but brought conquest, disease and the slave trade, and powerful empires rose in Europe, the Americas and Asia.",
-  "homework": "Write a journal entry from the point of view of someone living in Tenochtitlan when the Spanish arrived in 1519. Use three real facts.",
-  "glossary": {
-   "caravel": "A small, fast sailing ship used by explorers.",
-   "astrolabe": "A tool for finding latitude by measuring the sun or stars.",
-   "conquistador": "A Spanish conqueror in the Americas.",
-   "empire": "Many lands and peoples ruled by one government.",
-   "Atlantic slave trade": "The forced transport of enslaved Africans to the Americas.",
-   "Indigenous": "The first peoples to live in a place."
+    "wrap": "Ser, adjectives, gustar and -ar verbs let you describe anyone and what they do.",
+    "homework": "Make a poster of three family members or friends with a description, a like and an activity for each.",
+    "glossary": {
+      "la familia": "family",
+      "ser": "to be",
+      "me gusta": "I like",
+      "hablar": "to speak",
+      "simpático/simpática": "nice"
+    },
+    "whys": [
+      "Talking about people you care about makes Spanish personal.",
+      "The -ar pattern lets you use hundreds of verbs right away."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Who are the people in your life, and what do they like to do? This unit you'll describe them in Spanish.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "-ar verbs: hablar",
+          "lines": [
+            "hablo / hablamos",
+            "hablas / habláis",
+            "habla / hablan"
+          ]
+        }
+      },
+      {
+        "say": "Family words: madre, padre, hermanos, abuelos, tíos, primos Ser tells identity, origin and description: Mi tía es española",
+        "mood": "thinking",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Gustar",
+          "lines": [
+            "Me gusta el fútbol.",
+            "Me gustan los perros.",
+            "Le gusta cantar."
+          ]
+        }
+      },
+      {
+        "say": "Now you try it with a partner. Mi hermana es baja y muy cómica. Le gusta bailar.",
+        "mood": "joy"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Ser, adjectives, gustar and -ar verbs let you describe anyone and what they do.",
+        "mood": "smile",
+        "gesture": "clap"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "'Me ___ los gatos.'",
+        "c": [
+          "gusta",
+          "gustan",
+          "gusto"
+        ],
+        "a": 1
+      },
+      {
+        "q": "'Nosotros ___ (bailar).'",
+        "c": [
+          "bailan",
+          "bailo",
+          "bailamos"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Which is correct?",
+        "c": [
+          "Mis primas son simpáticas.",
+          "Mis primas es simpática.",
+          "Mis primas son simpáticos."
+        ],
+        "a": 0
+      }
+    ]
   },
-  "whys": [
-   "Europeans wanted spices and silk without paying middlemen.",
-   "Diseases spread so fast because Indigenous peoples had no immunity to them.",
-   "Studying many points of view gives a truer picture of history."
-  ],
-  "pics": [],
-  "videos": [],
-  "script": [
-   {
-    "say": "If you wanted spices from Asia but someone blocked the road, what would you do?",
-    "mood": "smile",
-    "gesture": "wave"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Find another route! Europeans did that by sea.",
-    "mood": "joy"
-   },
-   {
-    "board": {
-     "side": "left",
-     "title": "Why explore?",
-     "lines": [
-      "Goods: spices, silk, gold",
-      "God: spreading Christianity",
-      "Glory: fame for explorers and kings",
-      "Tools: caravel, compass, astrolabe"
-     ]
-    }
-   },
-   {
-    "say": "When the Spanish arrived, they met great civilizations. Tenochtitlan was larger than most cities in Europe.",
-    "mood": "surprised",
-    "gesture": "point"
-   },
-   {
-    "board": {
-     "side": "right",
-     "title": "Effects of exploration",
-     "lines": [
-      "Conquest of the Aztec and Inca",
-      "Smallpox and other diseases",
-      "Atlantic slave trade",
-      "Columbian Exchange of goods"
-     ]
-    }
-   },
-   {
-    "say": "Historians tell this story from many points of view. Why does it matter whose voice we hear?",
-    "mood": "thinking"
-   },
-   {
-    "ask": true
-   },
-   {
-    "say": "Because explorers, conquered peoples and enslaved Africans experienced the same events very differently.",
-    "mood": "stern"
-   },
-   {
-    "say": "Around 12.5 million Africans were forced onto slave ships. Their stories are a central part of this history.",
-    "mood": "stern"
-   }
-  ],
-  "quiz": [
-   {
-    "q": "What were the 'three Gs' of exploration?",
-    "c": [
-     "Gold, guns, grain",
-     "Goods, God, glory",
-     "Gates, grass, glass"
+  {
+    "id": "g7-science-q3-l1",
+    "subject": "science",
+    "title": "Rocks, plates and Earth's long history",
+    "blurb": "The rock cycle, plate tectonics and reading rock layers.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-science-q3",
+    "standards": [
+      "MS-ESS1-4",
+      "MS-ESS2-1 to MS-ESS2-3"
     ],
-    "a": 1
-   },
-   {
-    "q": "What was the capital of the Aztec Empire?",
-    "c": [
-     "Cuzco",
-     "Tenochtitlan",
-     "Lima"
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, geologists! The ground under your feet feels still, but it is moving about as fast as your fingernails grow. Today we read Earth's story in its rocks.",
+    "points": [
+      "Igneous rock forms when melted rock cools; sedimentary rock forms from pressed layers of sediment; metamorphic rock forms under heat and pressure",
+      "The rock cycle shows how any rock can change into another type",
+      "Earth's crust is broken into plates that move a few centimeters a year",
+      "Earthquakes, volcanoes and mountains form mostly at plate boundaries",
+      "In undisturbed rock layers, the oldest layers are at the bottom"
     ],
-    "a": 1
-   },
-   {
-    "q": "Why did diseases like smallpox spread so quickly among Indigenous peoples?",
-    "c": [
-     "They had no immunity to them",
-     "They lived only in cold places",
-     "They refused medicine"
+    "examples": [
+      "Granite is igneous, sandstone is sedimentary and marble is metamorphic (it forms from limestone).",
+      "The Himalayas formed when the Indian plate collided with the Eurasian plate.",
+      "Fossils of the same reptile, Mesosaurus, are found in both South America and Africa, evidence the continents were once joined."
     ],
-    "a": 0
-   }
-  ]
- }
+    "wrap": "Rocks change through the rock cycle, plates move and reshape the surface, and rock layers record Earth's history from the bottom up.",
+    "homework": "Find three rocks or photos of rocks. Describe each one and predict whether it is igneous, sedimentary or metamorphic and why.",
+    "glossary": {
+      "igneous rock": "Rock formed when magma or lava cools.",
+      "sedimentary rock": "Rock formed from layers of sediment pressed together.",
+      "metamorphic rock": "Rock changed by heat and pressure.",
+      "plate tectonics": "The theory that Earth's crust is made of moving plates.",
+      "fossil": "Preserved remains or traces of an ancient living thing.",
+      "superposition": "In undisturbed layers, older rock lies below younger rock."
+    },
+    "whys": [
+      "Rocks change because heat, pressure and weathering keep acting on them.",
+      "Heat flowing from deep inside Earth drives the movement of the plates.",
+      "Layers settle on top of each other, so lower layers were laid down first."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If you stack homework papers every day for a week, which page is at the bottom?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Monday's! Rock layers work the same way. The oldest layers are usually at the bottom.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Three rock types",
+          "lines": [
+            "Igneous: cooled magma or lava (granite)",
+            "Sedimentary: pressed layers (sandstone)",
+            "Metamorphic: changed by heat and pressure (marble)"
+          ]
+        }
+      },
+      {
+        "say": "Any rock can become any other rock over time. We call that the rock cycle.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Moving plates",
+          "lines": [
+            "Plates move a few centimeters a year",
+            "Collide: mountains",
+            "Pull apart: new crust, rift valleys",
+            "Slide past: earthquakes"
+          ]
+        }
+      },
+      {
+        "say": "Here is a clue. The same ancient reptile fossil is found in South America and in Africa. It could not swim across an ocean. What does that suggest?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "The continents were once joined! That was one of the first pieces of evidence for moving plates.",
+        "mood": "surprised",
+        "gesture": "clap"
+      },
+      {
+        "say": "Most change is slow, but some is fast. An earthquake or eruption can change the land in minutes.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which rock forms from cooled lava?",
+        "c": [
+          "Sedimentary",
+          "Igneous",
+          "Metamorphic"
+        ],
+        "a": 1
+      },
+      {
+        "q": "In undisturbed rock layers, where are the oldest rocks?",
+        "c": [
+          "At the top",
+          "In the middle",
+          "At the bottom"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Where do most earthquakes happen?",
+        "c": [
+          "At plate boundaries",
+          "In the middle of oceans only",
+          "Only near the equator"
+        ],
+        "a": 0
+      }
+    ]
+  },
+  {
+    "id": "g7-science-q2-l1",
+    "subject": "science",
+    "title": "Photosynthesis, respiration and energy flow",
+    "blurb": "How energy from the sun moves through living things.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-science-q2",
+    "standards": [
+      "MS-LS1-6",
+      "MS-LS1-7",
+      "MS-LS2-3"
+    ],
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, scientists! The energy in your breakfast started in the sun. Today we follow that energy from sunlight to plants to you.",
+    "points": [
+      "In photosynthesis, plants use light energy to turn carbon dioxide and water into glucose and oxygen",
+      "In cellular respiration, cells use oxygen to break down glucose and release energy, carbon dioxide and water",
+      "Producers make food; consumers eat other organisms; decomposers break down dead matter",
+      "Food webs show many connected food chains",
+      "Only about 10 percent of energy passes from one level of a food web to the next"
+    ],
+    "examples": [
+      "Grass → grasshopper → frog → snake → hawk is one food chain.",
+      "If grass has 10,000 units of energy, the grasshoppers get about 1,000 and the frogs about 100.",
+      "Mushrooms decompose a fallen log, returning nutrients to the soil."
+    ],
+    "wrap": "Plants capture the sun's energy in sugar, every living thing releases it through respiration, and food webs pass energy along while matter cycles.",
+    "homework": "Draw a food web of at least six organisms from the Lowcountry marsh or your area. Label producers, consumers and decomposers.",
+    "glossary": {
+      "photosynthesis": "How plants use light, water and carbon dioxide to make glucose and oxygen.",
+      "cellular respiration": "How cells break down glucose with oxygen to release energy.",
+      "producer": "An organism that makes its own food.",
+      "consumer": "An organism that eats other organisms.",
+      "decomposer": "An organism that breaks down dead matter.",
+      "food web": "Many connected food chains in an ecosystem."
+    },
+    "whys": [
+      "Photosynthesis and respiration are opposites, so their inputs and outputs swap.",
+      "Most energy is used for living or lost as heat, so only about 10 percent passes on.",
+      "Decomposers recycle matter so producers can use it again."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "Where did the energy in your breakfast come from? Trace it back as far as you can.",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "All the way back to the sun! Plants captured it first.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Photosynthesis",
+          "lines": [
+            "carbon dioxide + water + light → glucose + oxygen",
+            "Happens in chloroplasts",
+            "Plants store the sun's energy in sugar"
+          ]
+        }
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Cellular respiration",
+          "lines": [
+            "glucose + oxygen → carbon dioxide + water + energy",
+            "Happens in mitochondria",
+            "Plants AND animals do it"
+          ]
+        }
+      },
+      {
+        "say": "Notice the two equations are mirror images. The outputs of one are the inputs of the other.",
+        "mood": "surprised",
+        "gesture": "point"
+      },
+      {
+        "say": "If grass captures 10,000 units of energy, about how much reaches the grasshoppers that eat it?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "About 1,000, roughly 10 percent. Most energy is used to live or lost as heat.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Energy flows in one direction, but matter cycles. Decomposers make sure nothing is wasted.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What do plants produce in photosynthesis?",
+        "c": [
+          "Carbon dioxide and water",
+          "Glucose and oxygen",
+          "Only energy"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which organism is a decomposer?",
+        "c": [
+          "Mushroom",
+          "Hawk",
+          "Grass"
+        ],
+        "a": 0
+      },
+      {
+        "q": "About what percent of energy passes to the next level of a food web?",
+        "c": [
+          "100 percent",
+          "50 percent",
+          "10 percent"
+        ],
+        "a": 2
+      }
+    ]
+  },
+  {
+    "id": "g7-science-q4-l1",
+    "subject": "science",
+    "title": "Ecosystems: who eats whom and who helps whom",
+    "blurb": "Populations, interactions and protecting biodiversity.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-science-q4",
+    "standards": [
+      "MS-LS2-1",
+      "MS-LS2-2",
+      "MS-LS2-4",
+      "MS-LS2-5"
+    ],
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, ecologists! In a salt marsh, crabs, birds, grass and oysters all depend on each other. Today we discover the rules of these living networks.",
+    "points": [
+      "Ecosystems have living (biotic) and nonliving (abiotic) parts",
+      "Limiting factors such as food, water and space control population size",
+      "Predation, competition and symbiosis are the main interactions",
+      "Mutualism helps both partners; parasitism helps one and harms the other",
+      "A change to one population can ripple through the whole ecosystem"
+    ],
+    "examples": [
+      "Oysters filter water, which helps marsh grass and fish; that is part of why oyster reefs matter in the Lowcountry.",
+      "When wolves returned to Yellowstone, elk moved more, and some streamside trees recovered.",
+      "Bees and flowers are mutualists: bees get nectar and flowers get pollinated."
+    ],
+    "wrap": "Populations are shaped by resources and interactions, and because everything is connected, protecting biodiversity keeps ecosystems stable.",
+    "homework": "Pick an ecosystem near you. List three biotic and three abiotic factors, and describe one predator-prey and one mutualistic relationship.",
+    "glossary": {
+      "ecosystem": "All the living and nonliving things in an area interacting together.",
+      "biotic": "Living parts of an ecosystem.",
+      "abiotic": "Nonliving parts, like water, sunlight and soil.",
+      "limiting factor": "Something that limits how large a population can grow.",
+      "mutualism": "A relationship that helps both organisms.",
+      "biodiversity": "The variety of living things in an area."
+    },
+    "whys": [
+      "Resources are limited, so populations cannot grow forever.",
+      "Relationships form because organisms need each other for food, shelter or reproduction.",
+      "More biodiversity means an ecosystem can recover from changes more easily."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If all the oysters disappeared from a marsh, what else might change?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "The water would get cloudier, fish would lose shelter, and birds that eat fish would struggle. Everything is connected.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Interactions",
+          "lines": [
+            "Predation: one eats another",
+            "Competition: both need the same resource",
+            "Mutualism: both benefit",
+            "Parasitism: one benefits, one is harmed"
+          ]
+        }
+      },
+      {
+        "say": "Populations grow until a limiting factor, like food or space, holds them back.",
+        "mood": "smile",
+        "gesture": "point"
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Predator and prey",
+          "lines": [
+            "Rabbits increase → foxes have more food",
+            "Foxes increase → rabbits decrease",
+            "Fewer rabbits → foxes decrease",
+            "The cycle repeats"
+          ]
+        }
+      },
+      {
+        "say": "Look at that cycle. Why do the fox numbers rise a little after the rabbit numbers?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "The foxes need time to have more young once food is plentiful. Their numbers follow their prey.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "Protecting biodiversity keeps these webs strong, which is why scientists build oyster reefs and protect habitats.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is an abiotic factor?",
+        "c": [
+          "Sunlight",
+          "Shrimp",
+          "Marsh grass"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Bees and flowers both benefit from each other. This is:",
+        "c": [
+          "Parasitism",
+          "Mutualism",
+          "Competition"
+        ],
+        "a": 1
+      },
+      {
+        "q": "What usually happens to predators when prey decreases?",
+        "c": [
+          "Predators increase",
+          "Predators decrease",
+          "Nothing changes"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  {
+    "id": "g7-science-q1-l1",
+    "subject": "science",
+    "title": "Matter and chemical reactions",
+    "blurb": "Atoms, molecules and how substances change.",
+    "grade": "7",
+    "grades": "7",
+    "band": 2,
+    "unit": "g7-science-q1",
+    "standards": [
+      "MS-PS1-1 to MS-PS1-6"
+    ],
+    "source": "homoleen-schoolwork",
+    "intro": "Welcome, chemists! When you bake a cake or watch iron rust, atoms rearrange into new substances. Today we learn how to tell when that has happened.",
+    "points": [
+      "All matter is made of atoms; elements are made of one kind of atom",
+      "Atoms bond to form molecules and compounds, like H₂O",
+      "In a physical change, the substance stays the same; in a chemical change, new substances form",
+      "Signs of a chemical reaction include a color change, gas bubbles, a new solid, light, or a temperature change",
+      "Mass is conserved: atoms are rearranged, not created or destroyed"
+    ],
+    "examples": [
+      "Ice melting is physical: it is still water.",
+      "Baking soda and vinegar make carbon dioxide gas bubbles, a chemical change.",
+      "If 10 grams of reactants react in a sealed bag, the products also weigh 10 grams."
+    ],
+    "wrap": "Atoms rearrange in chemical reactions to make new substances, we spot reactions by their signs, and the total mass always stays the same.",
+    "homework": "Find three changes at home, such as cooking, melting or rusting. Classify each as physical or chemical and give your evidence.",
+    "glossary": {
+      "atom": "The smallest unit of an element.",
+      "element": "A substance made of only one kind of atom.",
+      "molecule": "Two or more atoms bonded together.",
+      "compound": "A substance made of two or more different elements bonded together.",
+      "chemical change": "A change that makes new substances.",
+      "conservation of mass": "Mass is not created or destroyed in a reaction."
+    },
+    "whys": [
+      "New properties mean new substances, which is how we know a reaction happened.",
+      "Mass stays the same because the same atoms are still there.",
+      "A sealed container keeps gases in, so the mass can be measured fairly."
+    ],
+    "pics": [],
+    "videos": [],
+    "script": [
+      {
+        "say": "If you burn a log, the ashes weigh much less. Did matter disappear?",
+        "mood": "smile",
+        "gesture": "wave"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "No! Most of it went into the air as gases like carbon dioxide and water vapor. Matter is never lost.",
+        "mood": "joy"
+      },
+      {
+        "board": {
+          "side": "left",
+          "title": "Building blocks",
+          "lines": [
+            "Atom: smallest unit of an element",
+            "Element: one kind of atom (O, C, Fe)",
+            "Molecule: bonded atoms (H₂O, CO₂)"
+          ]
+        }
+      },
+      {
+        "board": {
+          "side": "right",
+          "title": "Signs of a chemical change",
+          "lines": [
+            "Color change",
+            "Gas bubbles",
+            "A new solid forms",
+            "Light or temperature change"
+          ]
+        }
+      },
+      {
+        "say": "Melting butter: physical or chemical? Toasting bread?",
+        "mood": "thinking"
+      },
+      {
+        "ask": true
+      },
+      {
+        "say": "Melting butter is physical; it is still butter. Toasting bread is chemical; the brown crust is a new substance.",
+        "mood": "joy",
+        "gesture": "clap"
+      },
+      {
+        "say": "In a sealed bag, baking soda and vinegar fizz, but the scale reading stays the same. Atoms rearranged; none vanished.",
+        "mood": "surprised",
+        "gesture": "point"
+      },
+      {
+        "say": "That is the law of conservation of mass, one of the big ideas of chemistry.",
+        "mood": "smile"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is a chemical change?",
+        "c": [
+          "Ice melting",
+          "Iron rusting",
+          "Cutting paper"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Which is a compound?",
+        "c": [
+          "O₂",
+          "H₂O",
+          "Fe"
+        ],
+        "a": 1
+      },
+      {
+        "q": "In a sealed container, 25 g of reactants react. What is the mass of the products?",
+        "c": [
+          "Less than 25 g",
+          "25 g",
+          "More than 25 g"
+        ],
+        "a": 1
+      }
+    ]
+  }
 ]
