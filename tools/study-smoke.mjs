@@ -136,7 +136,7 @@ console.log("visual kinds:", Object.entries(kinds).sort((a, b) => b[1] - a[1]).m
 console.log(`songs: ${S.SONGS.length}`);
 rmSync(OUT, { recursive: true, force: true });
 if (errors.length) {
-  console.error(`${errors.length} problem(s):\n` + errors.filter((e) => !/no unit song|no song yet/.test(e)).slice(0, 40).join("\n"));
+  console.error(`${errors.length} problem(s):\n` + errors.slice(0, 60).join("\n"));
   process.exit(1);
 }
 console.log("study tools: OK");

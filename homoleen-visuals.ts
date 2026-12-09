@@ -838,10 +838,10 @@ function vCards(parts: { label: string; body: string }[], caption: string): Visu
 
 /* ---------------- science and social studies diagrams ---------------- */
 const CYCLES: { re: RegExp; title: string; steps: string[] }[] = [
-  { re: /water cycle|evaporat|condens|precipitat/i, title: "The water cycle", steps: ["evaporation: the sun warms water into vapor", "condensation: vapor cools into clouds", "precipitation: rain or snow falls", "collection: water gathers in oceans, lakes and rivers"] },
-  { re: /butterfly|caterpillar|chrysalis|monarch/i, title: "Life cycle of a butterfly", steps: ["egg", "caterpillar (larva)", "chrysalis (pupa)", "adult butterfly"] },
-  { re: /frog|tadpole/i, title: "Life cycle of a frog", steps: ["egg", "tadpole", "froglet", "adult frog"] },
-  { re: /chick|hen\b|chicken/i, title: "Life cycle of a chicken", steps: ["egg", "chick", "young chicken", "adult hen or rooster"] },
+  { re: /water cycle|(evaporat|condens|precipitat).*(cloud|rain|ocean|lake|puddle|sky)|(cloud|rain|ocean|lake|puddle|sky).*(evaporat|condens|precipitat)/i, title: "The water cycle", steps: ["evaporation: the sun warms water into vapor", "condensation: vapor cools into clouds", "precipitation: rain or snow falls", "collection: water gathers in oceans, lakes and rivers"] },
+  { re: /(butterfl|caterpillar|chrysalis|monarch).*(life cycle|egg|larva|pupa|hatch|grows?|turns? into)|(life cycle|egg|larva|pupa|hatch).*(butterfl|caterpillar|chrysalis)/i, title: "Life cycle of a butterfly", steps: ["egg", "caterpillar (larva)", "chrysalis (pupa)", "adult butterfly"] },
+  { re: /tadpole|(frog).*(life cycle|egg|hatch|grows?|turns? into)|(life cycle|egg|hatch).*frog/i, title: "Life cycle of a frog", steps: ["egg", "tadpole", "froglet", "adult frog"] },
+  { re: /\b(chicks?|hens?|chickens?)\b.*(life cycle|egg|hatch|grows?)|(life cycle|egg|hatch).*\b(chicks?|hens?|chickens?)\b/i, title: "Life cycle of a chicken", steps: ["egg", "chick", "young chicken", "adult hen or rooster"] },
   { re: /seed.*(sprout|grow|plant)|sprout|seedling|life cycle of a plant|germinat/i, title: "Life cycle of a plant", steps: ["seed", "sprout", "young plant", "adult plant with flowers and new seeds"] },
   { re: /rock cycle|igneous|sedimentary|metamorphic/i, title: "The rock cycle", steps: ["igneous rock forms from cooled magma", "weathering breaks rock into sediment", "sediment presses into sedimentary rock", "heat and pressure make metamorphic rock", "melting makes magma again"] },
   { re: /moon phase|new moon|full moon|crescent|quarter moon/i, title: "Phases of the moon", steps: ["new moon", "first quarter", "full moon", "third quarter"] },
@@ -1098,7 +1098,7 @@ export function visualFor(textIn: string, ctx: VisualContext = {}): Visual | nul
     if ((m = s.match(/(?:(\d)\s+hundreds?,?\s+(?:and\s+)?)?(\d{1,2})\s+(?:tens?|rods?)\s+and\s+(\d{1,2})\s+(?:ones?|cubes?|units?)/i)) && Number(m[2]) <= 12 && Number(m[3]) <= 19) return vBaseTen(Number(m[2]), Number(m[3]), Number(m[1] ?? 0));
     if ((m = s.match(/start at (\d{1,4}),?\s*(?:and\s+)?(?:jump|count|hop|go)\s+(forward|back|backward|on|up|down)\s+(\d{1,4})/i))) { const back = /back|down/.test(m[2].toLowerCase()); if (!back || Number(m[1]) >= Number(m[3])) return vJump(Number(m[1]), Number(m[3]), back ? "-" : "+"); }
     if ((m = s.match(/(\d{1,3}0?)\s+(more|less|fewer)\s+than\s+(\d{1,4})/i)) && /^(1|10|100|1000)$/.test(m[1]) && (m[2] === "more" || Number(m[3]) >= Number(m[1]))) return vJump(Number(m[3]), Number(m[1]), m[2] === "more" ? "+" : "-");
-    if ((m = s.match(/(?<![\d.,])(\d{1,2})\s*(?:÷|\/)\s*(\d)(?![\d.\/])/)) && Number(m[1]) <= 48 && Number(m[2]) >= 2 && Number(m[2]) <= 8 && g <= 5) return vShare(Number(m[1]), Number(m[2]));
+    if ((m = s.match(/(?<![\d.,\/])(\d{1,2})(?:\s*÷\s*|\s+\/\s+)(\d)(?![\d.\/])/)) && Number(m[1]) <= 48 && Number(m[2]) >= 2 && Number(m[2]) <= 8 && g <= 5 && !/fraction|numerator|denominator/.test(lower + around)) return vShare(Number(m[1]), Number(m[2]));
     if ((m = s.match(/(?<![\d.])(\d{1,2})\s+([a-z]+),\s*(\d{1,2})\s+(?:[a-z]+\s+){0,2}(?:fly away|flew away|jumped|hopped|ran|went|left|ate|popped|melted|rolled away|swam away|took|gave)/i)) && Number(m[3]) <= Number(m[1]) && Number(m[1]) <= 20) return vTakeAway(Number(m[1]), Number(m[3]));
     if ((m = s.match(/(\d{2,4})\s+(?:rounds?|rounded)\s+to\s+(?:the nearest (?:ten|hundred)\s+)?(?:is\s+)?(\d{2,4})/i))) { const n = Number(m[1]), to = Number(m[2]), step = Math.abs(to - Math.round(n / 100) * 100) < 1 && to % 100 === 0 ? 100 : 10, lo = Math.floor(n / step) * step; if (Number.isInteger(n) && n !== lo) return vRound(n, lo, lo + step); }
     if ((m = s.match(/(\d+)\s+degree/i)) && Number(m[1]) <= 360) return vAngle(Number(m[1]));
