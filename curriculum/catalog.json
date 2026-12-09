@@ -3605,6 +3605,11 @@
  "gapModules": "curriculum/gap-modules.json",
  "electives": "curriculum/electives.json",
  "lessonFiles": [
+  "curriculum/lessons/gap-e1.json",
+  "curriculum/lessons/gap-m1.json",
+  "curriculum/lessons/gap-m2.json",
+  "curriculum/lessons/gap-m3.json",
+  "curriculum/lessons/gap-m5.json",
   "curriculum/lessons/grade-1.json",
   "curriculum/lessons/grade-10.json",
   "curriculum/lessons/grade-11.json",
