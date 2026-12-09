@@ -18,6 +18,7 @@ The educational layer for Homoleen World: a full K-12 curriculum, lessons with t
 | `homoleen-curriculum.ts` | Core module: types, the whole curriculum, `lessonsForGrade`, `unitsFor`, `unitForWeek`, profiles, progress, `explainLesson`. |
 | `homoleen-packs.ts` | Import packs (JSON or Markdown), electives, `gradeBook()` textbooks. |
 | `homoleen-schedule.ts` | Bell schedule, school-year weeks, `whereToBe()` and `classPull()` for NPC crowds. |
+| `homoleen-homework.ts` | Homework tied to the textbook section and workbook page of every lesson, weekly assignments and a unit project for every unit, and the key details the teacher writes on the board for learners to copy (`noteCuesFor`, `scriptWithCues`). |
 | `homoleen-pathways.ts` | Schedule choices (quarters, semesters, year-round, part-time), adult refreshers placement, and the ways to move up (steps, tests, testing out, grade placement). |
 | `homoleen-browser.ts` | A small curriculum browser with read-aloud, and `bindLessonAnchors()`. |
 | `sources/` | The original files, unchanged, so the import can be rerun. |
@@ -111,3 +112,12 @@ All lesson files were brought in from these projects and converted to one format
 ## Open access for agents
 
 Public repo, same policy as homoleen-npc-share: any agent may read and propose changes via pull request. See `REMAINING.md` for what is still open.
+
+## Homework, assignments and notes
+
+`homoleen-homework.ts` works these out from the curriculum, so every lesson has them without extra data:
+
+- **Textbook and workbook:** each grade and subject has one textbook and one workbook. `textbookRef(lesson)` gives the chapter (the unit), the section (the lesson's place in the unit, 1-36; 0 is the chapter opener) and two pages. `workbookRef(lesson)` gives one workbook page per lesson, numbered through the year (1-144).
+- **Homework:** `homeworkFor(lesson)` sends the learner to the textbook section, then to the workbook page for the lesson's own task. K-2 homework is done with a grown-up.
+- **Assignments:** `assignmentsFor(unitId)` gives a weekly assignment for each of the unit's 8 weeks (that week's workbook pages) and the unit project, or a study guide where the unit ends in a test only.
+- **Note cues:** `noteCuesFor(lesson)` picks the key details to copy: the lesson's words to know, then its teaching points. `scriptWithCues(lesson)` marks every board step `note: true`, adds a "Write this down" board before the closing question, and has the teacher give the homework at the end. The projector and board can show any step with `note: true` with a write-this-down mark.

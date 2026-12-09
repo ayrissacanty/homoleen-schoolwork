@@ -2,8 +2,9 @@
 // A small curriculum browser (grade -> subject -> units -> lesson, with read-aloud) and the lesson-anchor hook for the campus.
 // No framework: plain DOM, so it drops into the three.js campus or any page.
 import { GRADES, lessonById, unitsFor, Progress, type Grade, type LessonDef, type Subject } from "./homoleen-curriculum";
+import { homeworkFor, noteCuesFor } from "./homoleen-homework";
 
-const SUBJECT_NAME: Record<string, string> = { math: "Math", ela: "English", science: "Science", history: "Social studies" };
+const SUBJECT_NAME: Record<string, string> = { math: "Math", ela: "English", science: "Science", history: "Social studies", language: "Spanish" };
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
 /** Read text aloud with the browser's speech voice, if there is one. */
@@ -20,7 +21,8 @@ function lessonHtml(l: LessonDef): string {
     <p>${esc(l.intro)}</p><h3>Key points</h3>${list(l.points)}<h3>Examples</h3>${list(l.examples)}
     ${Object.keys(l.glossary).length ? `<h3>Words to know</h3><dl>${Object.entries(l.glossary).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
     ${l.quiz?.length ? `<h3>Check yourself</h3><ol>${l.quiz.map((q) => `<li>${esc(q.q)}<br>${q.c.map((c, i) => `<label><input type="radio" name="${esc(l.id + q.q)}" data-ok="${i === q.a}"> ${esc(c)}</label>`).join(" ")}</li>`).join("")}</ol>` : ""}
-    <h3>Homework</h3><p>${esc(l.homework)}</p><p>${esc(l.wrap)}</p>`;
+    ${noteCuesFor(l).length ? `<h3>&#9998; Write this down</h3>${list(noteCuesFor(l))}` : ""}
+    <h3>Homework</h3><p>${esc(homeworkFor(l)?.text ?? l.homework)}</p><p>${esc(l.wrap)}</p>`;
 }
 
 /** Open the curriculum browser inside `host`. Returns a function that closes it. */
