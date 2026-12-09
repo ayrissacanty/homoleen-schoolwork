@@ -4259,7 +4259,260 @@
    "grades": "6-12",
    "closes": "Building a claim from sources and writing it up (C3 Inquiry Arc, dimensions 3 and 4); taught together with E5",
    "handsBackTo": "Current grade social studies",
-   "lessons": []
+   "lessons": [
+    "gap-ss4-w1s1",
+    "gap-ss4-w1s2",
+    "gap-ss4-w1s3",
+    "gap-ss4-w2s1",
+    "gap-ss4-w2s2",
+    "gap-ss4-w2s3",
+    "gap-ss4-w3s1",
+    "gap-ss4-w3s2",
+    "gap-ss4-w3s3",
+    "gap-ss4-w4s1",
+    "gap-ss4-w4s2",
+    "gap-ss4-w4s3",
+    "gap-ss4-w5s1",
+    "gap-ss4-w5s2",
+    "gap-ss4-w5s3",
+    "gap-ss4-w6s1",
+    "gap-ss4-w6s2",
+    "gap-ss4-w6s3",
+    "gap-ss4-w7s1",
+    "gap-ss4-w7s2",
+    "gap-ss4-w7s3",
+    "gap-ss4-w8s1",
+    "gap-ss4-w8s2",
+    "gap-ss4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Compelling and supporting questions",
+    "Gathering sources and sourcing them",
+    "Credibility, bias and corroboration",
+    "From evidence to a claim",
+    "Reasoning, counterclaims and rebuttals",
+    "Writing the argument (with E5)",
+    "Presenting and critiquing arguments",
+    "Taking informed action and the capstone inquiry"
+   ],
+   "preCheck": [
+    {
+     "q": "Which is a compelling question?",
+     "c": [
+      "In what year did Reconstruction end?",
+      "Who was president in 1865?",
+      "Was Reconstruction a success?"
+     ],
+     "a": 2,
+     "lesson": "gap-ss4-w1s1"
+    },
+    {
+     "q": "A primary source is",
+     "c": [
+      "created at the time by someone involved",
+      "a textbook written much later",
+      "an encyclopedia summary"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w2s2"
+    },
+    {
+     "q": "Checking whether several sources agree is called",
+     "c": [
+      "corroboration",
+      "summarizing",
+      "paraphrasing"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w3s3"
+    },
+    {
+     "q": "A claim is",
+     "c": [
+      "an arguable statement you can support with evidence",
+      "a fact everyone agrees on",
+      "a question"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w4s1"
+    },
+    {
+     "q": "Reasoning in an argument explains",
+     "c": [
+      "the title of the essay",
+      "how the evidence supports the claim",
+      "where the sources came from"
+     ],
+     "a": 1,
+     "lesson": "gap-ss4-w4s3"
+    },
+    {
+     "q": "A counterclaim is",
+     "c": [
+      "an opposing position you respond to",
+      "your main claim repeated",
+      "a citation"
+     ],
+     "a": 0,
+     "lesson": "gap-ss4-w5s1"
+    },
+    {
+     "q": "Citing a source means",
+     "c": [
+      "copying it without credit",
+      "summarizing it",
+      "telling where the information came from"
+     ],
+     "a": 2,
+     "lesson": "gap-ss4-w6s2"
+    }
+   ],
+   "preCheckRule": "Give all seven items. Review the weeks whose items were missed; teach weeks 6 and 8 to everyone alongside E5, since the capstone needs both. All right goes straight to the week 8 capstone.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Supporting questions help you",
+      "c": [
+       "answer the compelling question piece by piece",
+       "avoid research",
+       "pick a title"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a secondary source?",
+      "c": [
+       "a historian's book about the Civil War",
+       "a soldier's 1863 letter",
+       "a photo taken at Gettysburg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sourcing a document means asking",
+      "c": [
+       "who made it, when, why and for whom",
+       "how long it is",
+       "what color the paper is"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A source written to persuade may be",
+      "c": [
+       "automatically false",
+       "always neutral",
+       "biased toward one side"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A credible website is more likely to",
+      "c": [
+       "have no date",
+       "hide who runs it",
+       "name an author and cite its evidence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When two sources disagree, you should",
+      "c": [
+       "pick the first you read",
+       "ignore both",
+       "look for a third source and weigh each one's reliability"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a strong claim?",
+      "c": [
+       "Beaufort has marshes.",
+       "Laws are interesting.",
+       "The marsh protection law helped Beaufort more than it hurt local builders."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Evidence is",
+      "c": [
+       "your opinion",
+       "the conclusion",
+       "facts, quotes or data from sources"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A rebuttal",
+      "c": [
+       "answers a counterclaim with reasoning and evidence",
+       "agrees with every objection",
+       "restates the title"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Paraphrasing is",
+      "c": [
+       "copying word for word without quotes",
+       "making up evidence",
+       "restating a source's idea in your own words, with credit"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A conclusion in an argument should",
+      "c": [
+       "restate the claim and why it matters",
+       "add brand-new evidence",
+       "change the claim"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Critiquing an argument means",
+      "c": [
+       "agreeing politely",
+       "judging its claim, evidence and reasoning",
+       "attacking the speaker"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Taking informed action begins with",
+      "c": [
+       "posting an opinion right away",
+       "waiting for others",
+       "understanding the problem and the options"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which shows audience awareness?",
+      "c": [
+       "using a formal tone for a letter to a council member",
+       "using slang in a policy brief",
+       "leaving out the main point"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The C3 Inquiry Arc ends with",
+      "c": [
+       "choosing a source",
+       "communicating conclusions and taking informed action",
+       "memorizing dates"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-ss4.json"
   }
  ]
 }
