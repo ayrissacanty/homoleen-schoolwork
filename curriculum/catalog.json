@@ -1736,14 +1736,16 @@
     "math": "Math",
     "ela": "ELA",
     "science": "Science (Life science)",
-    "history": "Social studies (Medieval to early modern world)"
+    "history": "Social studies (Medieval to early modern world)",
+    "language": "Spanish I, part 1"
    },
    "endOfYear": "solves proportional and two-step equation problems, analyzes theme across a novel, explains a model of an ecosystem.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g7-math.json",
     "ela": "curriculum/lessons/daily/g7-ela.json",
     "science": "curriculum/lessons/daily/g7-science.json",
-    "history": "curriculum/lessons/daily/g7-history.json"
+    "history": "curriculum/lessons/daily/g7-history.json",
+    "language": "curriculum/lessons/daily/g7-language.json"
    },
    "units": [
     {
@@ -1968,6 +1970,38 @@
      "lessons": [
       "g7-history-q4-l1"
      ]
+    },
+    {
+     "id": "g7-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g7-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g7-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g7-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   },
@@ -1979,14 +2013,16 @@
     "math": "Math",
     "ela": "ELA",
     "science": "Science (Physical science)",
-    "history": "Social studies (US History to 1877)"
+    "history": "Social studies (US History to 1877)",
+    "language": "Spanish I, part 2"
    },
    "endOfYear": "writes and graphs linear functions, writes a research paper with citations, ready for Algebra I and Biology.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g8-math.json",
     "ela": "curriculum/lessons/daily/g8-ela.json",
     "science": "curriculum/lessons/daily/g8-science.json",
-    "history": "curriculum/lessons/daily/g8-history.json"
+    "history": "curriculum/lessons/daily/g8-history.json",
+    "language": "curriculum/lessons/daily/g8-language.json"
    },
    "units": [
     {
@@ -2201,6 +2237,38 @@
       "seed-g8-history",
       "campus-m_ss_1"
      ]
+    },
+    {
+     "id": "g8-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g8-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g8-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g8-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   },
@@ -2212,14 +2280,16 @@
     "math": "Algebra I",
     "ela": "English I",
     "science": "Biology",
-    "history": "World Geography"
+    "history": "World Geography",
+    "language": "Spanish II"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g9-math.json",
     "ela": "curriculum/lessons/daily/g9-ela.json",
     "science": "curriculum/lessons/daily/g9-science.json",
-    "history": "curriculum/lessons/daily/g9-history.json"
+    "history": "curriculum/lessons/daily/g9-history.json",
+    "language": "curriculum/lessons/daily/g9-language.json"
    },
    "units": [
     {
@@ -2451,6 +2521,38 @@
       "g9-history-q4-l1",
       "seed-912-geography-46"
      ]
+    },
+    {
+     "id": "g9-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g9-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g9-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g9-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   },
@@ -2462,14 +2564,16 @@
     "math": "Geometry",
     "ela": "English II (World literature)",
     "science": "Chemistry",
-    "history": "World History"
+    "history": "World History",
+    "language": "Spanish III"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g10-math.json",
     "ela": "curriculum/lessons/daily/g10-ela.json",
     "science": "curriculum/lessons/daily/g10-science.json",
-    "history": "curriculum/lessons/daily/g10-history.json"
+    "history": "curriculum/lessons/daily/g10-history.json",
+    "language": "curriculum/lessons/daily/g10-language.json"
    },
    "units": [
     {
@@ -2687,6 +2791,38 @@
      "lessons": [
       "g10-history-q4-l1"
      ]
+    },
+    {
+     "id": "g10-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g10-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g10-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g10-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   },
@@ -2698,14 +2834,16 @@
     "math": "Algebra II",
     "ela": "English III (American literature)",
     "science": "Physics",
-    "history": "US History"
+    "history": "US History",
+    "language": "Spanish IV"
    },
    "endOfYear": "",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g11-math.json",
     "ela": "curriculum/lessons/daily/g11-ela.json",
     "science": "curriculum/lessons/daily/g11-science.json",
-    "history": "curriculum/lessons/daily/g11-history.json"
+    "history": "curriculum/lessons/daily/g11-history.json",
+    "language": "curriculum/lessons/daily/g11-language.json"
    },
    "units": [
     {
@@ -2920,6 +3058,38 @@
       "g11-history-q4-l1",
       "campus-hs_hist_1"
      ]
+    },
+    {
+     "id": "g11-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g11-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g11-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g11-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   },
@@ -2931,14 +3101,16 @@
     "math": "Precalculus",
     "ela": "English IV (British and world literature, senior capstone)",
     "science": "Earth and Space Science",
-    "history": "Government and Economics"
+    "history": "Government and Economics",
+    "language": "Spanish V"
    },
    "endOfYear": "four years of each core subject, a senior research paper, a science capstone and a civics inquiry project.",
    "dailyLessons": {
     "math": "curriculum/lessons/daily/g12-math.json",
     "ela": "curriculum/lessons/daily/g12-ela.json",
     "science": "curriculum/lessons/daily/g12-science.json",
-    "history": "curriculum/lessons/daily/g12-history.json"
+    "history": "curriculum/lessons/daily/g12-history.json",
+    "language": "curriculum/lessons/daily/g12-language.json"
    },
    "units": [
     {
@@ -3143,6 +3315,38 @@
      "lessons": [
       "g12-history-q4-l1"
      ]
+    },
+    {
+     "id": "g12-language-q1",
+     "subject": "language",
+     "quarter": 1,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g12-language-q2",
+     "subject": "language",
+     "quarter": 2,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g12-language-q3",
+     "subject": "language",
+     "quarter": 3,
+     "title": "",
+     "standards": [],
+     "lessons": []
+    },
+    {
+     "id": "g12-language-q4",
+     "subject": "language",
+     "quarter": 4,
+     "title": "",
+     "standards": [],
+     "lessons": []
     }
    ]
   }

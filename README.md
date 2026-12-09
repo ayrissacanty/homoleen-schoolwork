@@ -80,6 +80,14 @@ Packs.reloadProfile();
 
 Progress saved before profiles existed is kept for the `default` profile.
 
+## Schedules and moving up
+
+`homoleen-pathways.ts` lays the same units onto the calendar a family picks and tracks how a learner moves up.
+
+- **Schedules:** `buildSchedule({ mode, grade })` returns every week with its kind (teaching, review, exam, intersession) and, for each class, the unit, the unit week and which lessons or checks fall on which weekday. `mode` is `"quarters"` (36 weeks, the default calendar), `"semesters"` (two 18-week halves, each with a review week and an exam week), `"year-round"` (four 9-week terms, each followed by a 3-week intersession) or `"part-time"`. Part-time takes `classes`, any mix of whole courses (`{ grade, subject }`) or single units (`{ unitId }`) from any grades, and `daysPerWeek` (1-5, default 3). `scheduleSummary(mode)` gives a plain-language description for parents, and `scheduleDates(schedule, startDate)` the Monday and Friday of every week.
+- **Adult refreshers:** `placeByAge(age)` places a learner in a grade (age 5 is K). Anyone older than `MAX_SCHOOL_AGE` (18) goes to the Adult refreshers program in the GED building, which takes any class from any grade, part-time, in the adult sessions. `adultSchedule(classes, daysPerWeek)` builds that schedule.
+- **Moving up:** the bar is `MASTERY` (80%). `recordLesson`, `recordCheck` (pre-check, mid-unit check, end-of-unit assessment), `recordCourseFinal` and `recordPlacement` save results per family profile under `profileKey("advancement")`; retakes keep the best score. A unit is complete when its 36 lessons are done and the end-of-unit assessment is 80%+; a mid-unit check under 80% suggests review but blocks nothing. Passing the end-of-unit assessment before finishing the lessons tests out of the unit, and a course final of 80%+ (or testing out of every unit) tests out of the class. A grade is done when every class is complete or tested out, or when the grade placement assessment is 80%+ in every core subject. Read progress with `unitStatus`, `courseStatus`, `gradeStatus`, `nextStep(grade, subject)` and `gradesCanMoveTo(grade)`.
+
 ## Checking it
 
 ```bash

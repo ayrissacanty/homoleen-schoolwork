@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => JSON.parse(readFileSync(path.join(ROOT, p), "utf8"));
 const errors = [];
 const err = (m) => errors.push(m);
-const SUBJECTS = new Set(["math", "ela", "science", "history", "careers", "life", "art", "tech"]);
+const SUBJECTS = new Set(["math", "ela", "science", "history", "language", "careers", "life", "art", "tech"]);
 
 // lessons
 const lessons = new Map();
@@ -69,7 +69,9 @@ let units = 0;
 for (const g of GRADES) {
   let doc;
   try { doc = read(`curriculum/grades/grade-${g.toLowerCase()}.json`); } catch { err(`grade ${g}: no grade file`); continue; }
-  if (doc.units.length !== 16) err(`grade ${g}: expected 16 units (4 subjects x 4 quarters), found ${doc.units.length}`);
+  // four core subjects x four quarters, plus a world language (four units) in grades 7-12
+  const expected = g !== "K" && +g >= 7 ? 20 : 16;
+  if (doc.units.length !== expected) err(`grade ${g}: expected ${expected} units, found ${doc.units.length}`);
   for (const u of doc.units) {
     units++;
     const where = `grade ${g} ${u.id}`;

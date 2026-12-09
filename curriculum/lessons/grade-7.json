@@ -2123,5 +2123,510 @@
     "a": 0
    }
   ]
+ },
+ {
+  "id": "g7-language-q1-l1",
+  "subject": "language",
+  "title": "¡Hola! Meeting people in Spanish",
+  "blurb": "Greetings, introductions and the sounds of Spanish.",
+  "grade": "7",
+  "grades": "7",
+  "band": 2,
+  "unit": "g7-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.4.1",
+   "WL.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¡Hola, clase! Spanish is spoken by more than 500 million people. This unit you'll learn to meet any of them.",
+  "points": [
+   "Greet by time of day: buenos días, buenas tardes, buenas noches",
+   "Introduce yourself with me llamo, soy and soy de",
+   "Ask how someone is with ¿cómo estás? and answer with estoy + a feeling",
+   "Use tú with friends and usted with adults you don't know well",
+   "Spanish vowels are short and clear, and ¿ ¡ open questions and exclamations"
+  ],
+  "examples": [
+   "—Buenos días. Me llamo Lucía. ¿Cómo te llamas? —Me llamo Ben. Mucho gusto.",
+   "—¿Cómo está usted, señora? —Estoy bien, gracias.",
+   "Se escribe jota-o-ese-e con acento: José."
+  ],
+  "wrap": "Greeting, name, feeling and goodbye: that's a whole conversation in Spanish.",
+  "homework": "Record a 30-second introduction: greeting, your name, where you're from, how you feel and a goodbye.",
+  "glossary": {
+   "hola": "hello",
+   "me llamo": "my name is",
+   "mucho gusto": "nice to meet you",
+   "usted": "you (formal)",
+   "¿cómo estás?": "how are you?"
+  },
+  "whys": [
+   "Greetings and introductions are the first Spanish you'll use with real people.",
+   "Choosing tú or usted shows respect, which matters in Spanish-speaking cultures."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola, clase! Spanish is spoken by more than 500 million people. This unit you'll learn to meet any of them.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Meeting someone",
+     "lines": [
+      "Buenos días / Buenas tardes",
+      "Me llamo... ¿Cómo te llamas?",
+      "Mucho gusto. — Igualmente.",
+      "¡Adiós! ¡Hasta luego!"
+     ]
+    }
+   },
+   {
+    "say": "Greet by time of day: buenos días, buenas tardes, buenas noches Introduce yourself with me llamo, soy and soy de",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Tú or usted?",
+     "lines": [
+      "tú: friends, family, kids",
+      "usted: teachers, adults, elders",
+      "¿Cómo estás? / ¿Cómo está usted?"
+     ]
+    }
+   },
+   {
+    "say": "Now you try it with a partner. —Buenos días. Me llamo Lucía. ¿Cómo te llamas? —Me llamo Ben. Mucho gusto.",
+    "mood": "joy"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Greeting, name, feeling and goodbye: that's a whole conversation in Spanish.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which greeting fits 4 p.m.?",
+    "c": [
+     "Buenos días",
+     "Buenas tardes",
+     "Buenas noches"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How do you ask an adult's name politely?",
+    "c": [
+     "¿Cómo se llama usted?",
+     "¿Cómo te llamas?",
+     "¿Qué tal?"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A girl who is tired says...",
+    "c": [
+     "Estoy cansado.",
+     "Soy cansada.",
+     "Estoy cansada."
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g7-language-q2-l1",
+  "subject": "language",
+  "title": "Números, fechas y el tiempo",
+  "blurb": "Numbers, dates, time and weather.",
+  "grade": "7",
+  "grades": "7",
+  "band": 2,
+  "unit": "g7-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.3.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¿Qué hora es? ¿Qué tiempo hace? This unit gives you the numbers and words to answer.",
+  "points": [
+   "Numbers 0-100, with y from 31 on: treinta y uno",
+   "Dates go day, de, month: el cinco de mayo",
+   "Es la una, but son las dos, las tres...",
+   "Weather uses hace: hace calor, hace frío, hace sol; plus llueve and nieva",
+   "South of the equator, the seasons are opposite"
+  ],
+  "examples": [
+   "—¿Cuántos años tienes? —Tengo trece años.",
+   "Hoy es el diez de octubre. Son las ocho y media.",
+   "En diciembre hace calor en Buenos Aires."
+  ],
+  "wrap": "Numbers power ages, dates, times and temperatures in every country.",
+  "homework": "Write a weather report for a Spanish-speaking city with the date, time, temperature and weather.",
+  "glossary": {
+   "el número": "number",
+   "la fecha": "date",
+   "¿qué hora es?": "what time is it?",
+   "hace calor": "it's hot",
+   "la estación": "season"
+  },
+  "whys": [
+   "You'll use numbers and times every day when you travel or make plans.",
+   "Comparing climates connects Spanish with geography and science."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¿Qué hora es? ¿Qué tiempo hace? This unit gives you the numbers and words to answer.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Time and dates",
+     "lines": [
+      "Es la una / Son las dos",
+      "y cuarto, y media, menos cuarto",
+      "el + day + de + month"
+     ]
+    }
+   },
+   {
+    "say": "Numbers 0-100, with y from 31 on: treinta y uno Dates go day, de, month: el cinco de mayo",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Weather",
+     "lines": [
+      "hace calor / frío / sol / viento",
+      "llueve, nieva, está nublado",
+      "invierno, primavera, verano, otoño"
+     ]
+    }
+   },
+   {
+    "say": "Now you try it with a partner. —¿Cuántos años tienes? —Tengo trece años.",
+    "mood": "joy"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Numbers power ages, dates, times and temperatures in every country.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How do you say 45?",
+    "c": [
+     "cuarenta y cinco",
+     "cincuenta y cuatro",
+     "cuatro y cinco"
+    ],
+    "a": 0
+   },
+   {
+    "q": "3:30 is...",
+    "c": [
+     "Es la tres y media.",
+     "Son las tres y cuarto.",
+     "Son las tres y media."
+    ],
+    "a": 2
+   },
+   {
+    "q": "In July in Chile it is...",
+    "c": [
+     "winter",
+     "summer",
+     "spring"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g7-language-q3-l1",
+  "subject": "language",
+  "title": "En la escuela",
+  "blurb": "Classroom objects, classes and schedules.",
+  "grade": "7",
+  "grades": "7",
+  "band": 2,
+  "unit": "g7-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.3.1",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Look around: almost everything in this room has a Spanish name. This unit is all about school.",
+  "points": [
+   "Every noun is masculine or feminine: el libro, la mesa",
+   "Articles and adjectives match the noun in gender and number",
+   "Classroom commands: escuchen, abran el libro, siéntense",
+   "Ask for help: ¿cómo se dice...?, tengo una pregunta",
+   "Talk about classes and times: a las nueve tengo ciencias"
+  ],
+  "examples": [
+   "En mi mochila hay dos cuadernos y un lápiz.",
+   "—¿A qué hora es la clase de arte? —Es a la una.",
+   "Me gusta la clase de música porque es divertida."
+  ],
+  "wrap": "With school vocabulary, articles and times, you can describe your whole school day.",
+  "homework": "Write your class schedule in Spanish with a time and an opinion for each class.",
+  "glossary": {
+   "la mochila": "backpack",
+   "el horario": "schedule",
+   "la clase": "class",
+   "hay": "there is / there are",
+   "¿dónde está?": "where is?"
+  },
+  "whys": [
+   "School is where you'll use Spanish most this year.",
+   "Comparing schools shows how students around the world live and learn."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look around: almost everything in this room has a Spanish name. This unit is all about school.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Articles",
+     "lines": [
+      "el libro → los libros",
+      "la mesa → las mesas",
+      "un lápiz → unos lápices",
+      "una regla → unas reglas"
+     ]
+    }
+   },
+   {
+    "say": "Every noun is masculine or feminine: el libro, la mesa Articles and adjectives match the noun in gender and number",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "My schedule",
+     "lines": [
+      "A las ocho tengo matemáticas.",
+      "Es difícil, pero interesante.",
+      "A las diez y media es el recreo."
+     ]
+    }
+   },
+   {
+    "say": "Now you try it with a partner. En mi mochila hay dos cuadernos y un lápiz.",
+    "mood": "joy"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "With school vocabulary, articles and times, you can describe your whole school day.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The plural of 'el lápiz' is...",
+    "c": [
+     "los lápizs",
+     "los lápices",
+     "las lápices"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Abran el libro' means...",
+    "c": [
+     "Open the book.",
+     "Close the book.",
+     "Read the book."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which noun is masculine?",
+    "c": [
+     "el mapa",
+     "la mapa",
+     "una mapa"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g7-language-q4-l1",
+  "subject": "language",
+  "title": "Mi familia y mis amigos",
+  "blurb": "Describing people, likes and what we do.",
+  "grade": "7",
+  "grades": "7",
+  "band": 2,
+  "unit": "g7-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.4.1",
+   "WL.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "Who are the people in your life, and what do they like to do? This unit you'll describe them in Spanish.",
+  "points": [
+   "Family words: madre, padre, hermanos, abuelos, tíos, primos",
+   "Ser tells identity, origin and description: Mi tía es española",
+   "Adjectives match the person: Es alto, es alta, son altos",
+   "Gustar: me gusta + one thing or an activity, me gustan + plural things",
+   "-ar verbs: drop -ar and add -o, -as, -a, -amos, -áis, -an"
+  ],
+  "examples": [
+   "Mi hermana es baja y muy cómica. Le gusta bailar.",
+   "Nosotros escuchamos música y mis primos practican fútbol.",
+   "—Me gusta nadar. —¡A mí también!"
+  ],
+  "wrap": "Ser, adjectives, gustar and -ar verbs let you describe anyone and what they do.",
+  "homework": "Make a poster of three family members or friends with a description, a like and an activity for each.",
+  "glossary": {
+   "la familia": "family",
+   "ser": "to be",
+   "me gusta": "I like",
+   "hablar": "to speak",
+   "simpático/simpática": "nice"
+  },
+  "whys": [
+   "Talking about people you care about makes Spanish personal.",
+   "The -ar pattern lets you use hundreds of verbs right away."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Who are the people in your life, and what do they like to do? This unit you'll describe them in Spanish.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "-ar verbs: hablar",
+     "lines": [
+      "hablo / hablamos",
+      "hablas / habláis",
+      "habla / hablan"
+     ]
+    }
+   },
+   {
+    "say": "Family words: madre, padre, hermanos, abuelos, tíos, primos Ser tells identity, origin and description: Mi tía es española",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Gustar",
+     "lines": [
+      "Me gusta el fútbol.",
+      "Me gustan los perros.",
+      "Le gusta cantar."
+     ]
+    }
+   },
+   {
+    "say": "Now you try it with a partner. Mi hermana es baja y muy cómica. Le gusta bailar.",
+    "mood": "joy"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Ser, adjectives, gustar and -ar verbs let you describe anyone and what they do.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "'Me ___ los gatos.'",
+    "c": [
+     "gusta",
+     "gustan",
+     "gusto"
+    ],
+    "a": 1
+   },
+   {
+    "q": "'Nosotros ___ (bailar).'",
+    "c": [
+     "bailan",
+     "bailo",
+     "bailamos"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is correct?",
+    "c": [
+     "Mis primas son simpáticas.",
+     "Mis primas es simpática.",
+     "Mis primas son simpáticos."
+    ],
+    "a": 0
+   }
+  ]
  }
 ]

@@ -9,7 +9,7 @@ import { CURRICULUM, lessonsForGrade, unitsFor, profileKey, type Emotion, type G
 
 export const MOODS: Emotion[] = ["neutral", "smile", "joy", "frown", "upset", "frustrated", "surprised", "thinking", "stern"];
 export const GESTURES = ["wave", "point", "clap", "nod", "shrug", "think", "write"];
-const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "careers", "life", "art", "tech"];
+const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "language", "careers", "life", "art", "tech"];
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "x";
 const str = (v: unknown, max = 4000) => (typeof v === "string" ? v.slice(0, max) : "");

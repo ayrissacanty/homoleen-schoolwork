@@ -2166,5 +2166,588 @@
     "a": 2
    }
   ]
+ },
+ {
+  "id": "g12-language-q1-l1",
+  "subject": "language",
+  "title": "El imperfecto de subjuntivo: contar deseos, dudas y emociones del pasado",
+  "blurb": "How to form the past subjunctive and when the past calls for it.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish V",
+  "intro": "Mis padres querían que yo aprendiera español. ¿Por qué 'aprendiera' y no 'aprenda'? Hoy descubrimos el imperfecto de subjuntivo, el tiempo que usamos para contar deseos, consejos, emociones y dudas del pasado.",
+  "points": [
+   "Se forma con la forma 'ellos' del pretérito sin -ron, más -ra, -ras, -ra, -ramos, -rais, -ran: hablaron → hablara.",
+   "Los irregulares del pretérito siguen la regla: tuvieron → tuviera, fueron → fuera, dijeron → dijera.",
+   "Lo usamos cuando el verbo principal está en el pasado y expresa deseo, influencia, emoción, juicio o duda: Quería que vinieras.",
+   "Ojalá + imperfecto de subjuntivo expresa un deseo improbable; como si + imperfecto de subjuntivo, una comparación irreal.",
+   "Con certeza (era cierto que, estaba seguro de que) se usa el indicativo."
+  ],
+  "examples": [
+   "Mi abuela me pidió que la llamara todos los domingos.",
+   "Me sorprendió que mis primos no vinieran a la boda.",
+   "Ojalá mi abuelo estuviera aquí para verme."
+  ],
+  "wrap": "El imperfecto de subjuntivo nace del pretérito y aparece cuando contamos deseos, emociones y dudas en el pasado.",
+  "homework": "Escribe diez oraciones sobre lo que tu familia quería que hicieras de niño, con cinco verbos irregulares.",
+  "glossary": {
+   "imperfecto de subjuntivo": "past subjunctive",
+   "verbo principal": "main verb",
+   "ojalá": "I hope / if only",
+   "como si": "as if"
+  },
+  "whys": [
+   "Family stories, history and literature are full of past wishes and doubts.",
+   "It is the key to hypothetical si clauses in the next unit.",
+   "Using it correctly is a hallmark of intermediate-high Spanish."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Piensen en una regla que tenían de niños. ¿Qué querían sus padres que hicieran?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "'Querían que yo me acostara temprano.' Fíjense: el verbo principal está en el pasado y el subjuntivo también.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Cómo se forma",
+     "lines": [
+      "hablaron → hablara",
+      "comieron → comiera",
+      "tuvieron → tuviera",
+      "fueron → fuera"
+     ]
+    }
+   },
+   {
+    "say": "Ojo con nosotros: lleva tilde. Habláramos, comiéramos, fuéramos.",
+    "mood": "stern"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Cuándo se usa",
+     "lines": [
+      "Quería que... (deseo)",
+      "Me pidió que... (influencia)",
+      "Me alegró que... (emoción)",
+      "No creía que... (duda)",
+      "como si + imperfecto de subjuntivo"
+     ]
+    }
+   },
+   {
+    "say": "¿Cuál es correcto: 'Dudaba que era verdad' o 'Dudaba que fuera verdad'?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Fuera! La duda pide subjuntivo. Pero 'Estaba seguro de que era verdad' lleva indicativo.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Ahora ustedes: escriban tres deseos de su familia en el pasado.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Cuál es el imperfecto de subjuntivo de 'tener' (yo)?",
+    "c": [
+     "tuviera",
+     "teniera",
+     "tendría"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Completa: Mis padres querían que nosotros ___ (aprender) español.",
+    "c": [
+     "aprendemos",
+     "aprendiéramos",
+     "aprendamos"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Completa: Estaba seguro de que ella ___ (decir) la verdad.",
+    "c": [
+     "dijera",
+     "diga",
+     "decía"
+    ],
+    "a": 2
+   },
+   {
+    "q": "¿Qué expresa 'Habla como si fuera el jefe'?",
+    "c": [
+     "An unreal comparison",
+     "A past fact",
+     "A likely future"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "g12-language-q2-l1",
+  "subject": "language",
+  "title": "Oraciones con si: lo probable, lo hipotético y lo que pudo ser",
+  "blurb": "The three kinds of Spanish conditional sentences.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.2",
+   "WL.3.2",
+   "WL.4.1",
+   "WL.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish V",
+  "intro": "Si reciclamos, ayudamos. Si recicláramos más, ayudaríamos más. Si hubiéramos reciclado antes, habríamos ayudado más. Tres oraciones, tres mundos. Hoy aprendemos a elegir el correcto.",
+  "points": [
+   "Condición real o probable: si + presente de indicativo → presente, futuro o mandato.",
+   "Condición hipotética en el presente: si + imperfecto de subjuntivo → condicional.",
+   "Condición irreal en el pasado: si + pluscuamperfecto de subjuntivo → condicional perfecto.",
+   "Nunca se usa el presente de subjuntivo ni el futuro ni el condicional después de 'si' en una condición.",
+   "La cláusula con si puede ir al principio (con coma) o al final (sin coma)."
+  ],
+  "examples": [
+   "Si llueve, la cosecha mejora.",
+   "Si fuera presidenta, invertiría en energía solar.",
+   "Si hubieran construido diques, la ciudad no se habría inundado."
+  ],
+  "wrap": "El tiempo después de 'si' nos dice si la condición es real, hipotética o ya imposible.",
+  "homework": "Escribe tres oraciones de cada tipo sobre un desafío mundial que te importe.",
+  "glossary": {
+   "condición": "condition",
+   "hipotético": "hypothetical",
+   "condicional perfecto": "conditional perfect",
+   "pluscuamperfecto de subjuntivo": "pluperfect subjunctive"
+  },
+  "whys": [
+   "Si clauses let you predict, imagine and regret, which is the core of argument.",
+   "They are among the most tested structures in advanced Spanish.",
+   "Mastering them makes your opinions sound precise and mature."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Una pregunta: ¿Qué harían si fueran líderes del mundo por un día?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Usaron 'si fuera' y un condicional. Esa es una hipótesis. Hoy vemos las tres clases de condiciones.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Tres tipos",
+     "lines": [
+      "Real: si + presente → futuro",
+      "Hipotética: si + imperfecto de subj. → condicional",
+      "Pasado irreal: si + hubiera + participio → habría + participio"
+     ]
+    }
+   },
+   {
+    "say": "Si plantamos árboles, habrá más sombra: es real. Si plantáramos mil árboles, el barrio cambiaría: es una hipótesis.",
+    "mood": "neutral"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Nunca después de si",
+     "lines": [
+      "presente de subjuntivo",
+      "futuro",
+      "condicional"
+     ]
+    }
+   },
+   {
+    "say": "¿Cuál es correcto: 'Si tendría tiempo' o 'Si tuviera tiempo'?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Si tuviera tiempo! El condicional va en el resultado, nunca después de si.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "Ahora escriban una oración de cada tipo sobre el medio ambiente.",
+    "mood": "smile",
+    "gesture": "point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Completa: Si ___ (tener) dinero, viajaría.",
+    "c": [
+     "tendría",
+     "tuviera",
+     "tenga"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Completa: Si llueve mañana, ___ (quedarse, nosotros) en casa.",
+    "c": [
+     "nos quedaríamos",
+     "nos quedáramos",
+     "nos quedaremos"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Completa: Si me ___ (avisar), te habría ayudado.",
+    "c": [
+     "hubieras avisado",
+     "habrías avisado",
+     "avisas"
+    ],
+    "a": 0
+   },
+   {
+    "q": "¿Qué expresa 'Si fuera rico, viajaría'?",
+    "c": [
+     "The speaker will be rich",
+     "The speaker is not rich now",
+     "The speaker was rich before"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "g12-language-q3-l1",
+  "subject": "language",
+  "title": "La concordancia de tiempos y la belleza de las palabras",
+  "blurb": "Matching tenses and reading Bécquer, Sor Juana and Cervantes.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.2",
+   "WL.3.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish V",
+  "intro": "'El científico pide que repitamos el experimento.' 'El científico pidió que repitiéramos el experimento.' Cuando cambia el verbo principal, cambia el subjuntivo. Hoy unimos esa regla con la lectura de grandes autores.",
+  "points": [
+   "Verbo principal en presente, futuro o mandato → presente de subjuntivo (o pretérito perfecto de subjuntivo).",
+   "Verbo principal en pasado o condicional → imperfecto de subjuntivo (o pluscuamperfecto de subjuntivo).",
+   "Para acciones anteriores en el pasado: No creía que hubieran llegado.",
+   "En el estilo indirecto, el futuro pasa a condicional y los mandatos pasan a imperfecto de subjuntivo.",
+   "En literatura usamos el presente para describir lo que ocurre en el texto: Don Quijote ataca los molinos."
+  ],
+  "examples": [
+   "Me alegra que hayan encontrado una cura / Me alegró que hubieran encontrado una cura.",
+   "'Volveré' → Dijo que volvería.",
+   "Bécquer responde: «Poesía... eres tú»."
+  ],
+  "wrap": "La concordancia de tiempos ordena el subjuntivo, y el presente literario nos ayuda a analizar textos.",
+  "homework": "Transforma un párrafo del presente al pasado y escribe dos oraciones de análisis sobre una rima de Bécquer.",
+  "glossary": {
+   "concordancia de tiempos": "sequence of tenses",
+   "estilo indirecto": "reported speech",
+   "presente literario": "literary present",
+   "rima": "rhyme; also a poem by Bécquer"
+  },
+  "whys": [
+   "Tense agreement makes long texts sound natural and correct.",
+   "Reported speech is needed for summaries, news and literary analysis.",
+   "Reading great authors gives you models of beautiful Spanish."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Escuchen: 'Quiero que vengas' y 'Quería que vinieras'. ¿Qué cambió?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Exacto: el verbo principal pasó al pasado y el subjuntivo lo siguió.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Concordancia",
+     "lines": [
+      "presente / futuro → presente de subj.",
+      "pasado / condicional → imperfecto de subj.",
+      "acción anterior → hubiera + participio"
+     ]
+    }
+   },
+   {
+    "say": "En el estilo indirecto también cambian los tiempos: 'Iré' se convierte en 'dijo que iría'.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "read": "¿Qué es poesía?, dices mientras clavas / en mi pupila tu pupila azul. / ¿Qué es poesía? ¿Y tú me lo preguntas? / Poesía... eres tú."
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Analizar con el presente",
+     "lines": [
+      "Bécquer identifica la poesía con el amor",
+      "Sor Juana critica la doble moral",
+      "Don Quijote confunde molinos con gigantes"
+     ]
+    }
+   },
+   {
+    "say": "¿Por qué usamos el presente para hablar de un poema escrito en el siglo XIX?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Porque el texto sigue diciendo lo mismo cada vez que lo leemos. Ahora, a escribir su primer análisis.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Completa: El profesor pidió que nosotros ___ (leer) la rima.",
+    "c": [
+     "leamos",
+     "leemos",
+     "leyéramos"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'Iré mañana' en estilo indirecto es...",
+    "c": [
+     "Dijo que iría al día siguiente",
+     "Dijo que irá mañana",
+     "Dijo que fuera mañana"
+    ],
+    "a": 0
+   },
+   {
+    "q": "¿Qué tiempo se usa para analizar lo que ocurre en un texto?",
+    "c": [
+     "The future",
+     "The present",
+     "The conditional"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Según Bécquer en la Rima XXI, ¿qué es poesía?",
+    "c": [
+     "The sea",
+     "Nature",
+     "The person he loves"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g12-language-q4-l1",
+  "subject": "language",
+  "title": "El proyecto final: investigar, entrevistar y presentar en español",
+  "blurb": "Planning the senior capstone that brings all four years together.",
+  "grade": "12",
+  "grades": "12",
+  "band": 3,
+  "unit": "g12-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.3.2",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1",
+   "WL.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish V",
+  "intro": "Este es tu momento: vas a investigar un tema que te importa, entrevistar a una persona de tu comunidad, escribir un ensayo y presentarlo en español. Hoy vemos el mapa completo del proyecto.",
+  "points": [
+   "El tema une el mundo hispano con tu comunidad o tus metas, y se guía con una pregunta de investigación abierta.",
+   "La investigación usa fuentes confiables en español, parafraseadas y citadas.",
+   "La entrevista usa el registro formal (usted) y preguntas de seguimiento.",
+   "El ensayo usa todos los tiempos y modos con naturalidad e incluye una comparación cultural (productos, prácticas y perspectivas).",
+   "La presentación dura unos ocho minutos, con apoyos visuales, notas breves y respuestas a preguntas del público."
+  ],
+  "examples": [
+   "Pregunta de investigación: ¿Cómo ha influido la comunidad cubana en la cultura de nuestra ciudad?",
+   "Entrevista: ¿Le importaría contarme cómo era el barrio cuando usted llegó?",
+   "Cierre: Si todos conociéramos estas historias, nuestra comunidad estaría más unida."
+  ],
+  "wrap": "El proyecto final reúne la comunicación interpersonal, interpretativa y de presentación en un trabajo propio.",
+  "homework": "Escribe tres temas posibles y una pregunta de investigación para cada uno.",
+  "glossary": {
+   "proyecto final": "capstone project",
+   "pregunta de investigación": "research question",
+   "fuente": "source",
+   "rúbrica": "rubric"
+  },
+  "whys": [
+   "A capstone shows what you can truly do with Spanish.",
+   "Interviewing connects you to Spanish speakers in your community.",
+   "Research, writing and presenting are skills you will use in college and work."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Imaginen que dentro de ocho semanas presentan, en español, un tema que les apasiona. ¿Qué tema elegirían?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Muy buenas ideas. Ahora veamos el mapa del proyecto.",
+    "mood": "joy"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Las etapas",
+     "lines": [
+      "1. Tema y pregunta",
+      "2. Investigación en español",
+      "3. Entrevista",
+      "4. Ensayo",
+      "5. Presentación"
+     ]
+    }
+   },
+   {
+    "say": "Cada etapa tiene fechas. Si planifican bien, el trabajo será mucho más fácil.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "La rúbrica",
+     "lines": [
+      "Contenido",
+      "Uso del idioma",
+      "Fuentes",
+      "Comparación cultural",
+      "Presentación"
+     ]
+    }
+   },
+   {
+    "say": "¿Qué etapa les parece más difícil y por qué?",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Lo trabajaremos paso a paso. Hoy empiezan con tres temas posibles.",
+    "mood": "smile",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "¿Qué incluye el proyecto final?",
+    "c": [
+     "Research, an interview, an essay and a presentation",
+     "Only a test",
+     "Only a poster"
+    ],
+    "a": 0
+   },
+   {
+    "q": "¿Qué pronombre usas con un adulto que entrevistas?",
+    "c": [
+     "tú",
+     "usted",
+     "vosotros"
+    ],
+    "a": 1
+   },
+   {
+    "q": "¿Cuánto dura la presentación?",
+    "c": [
+     "Two minutes",
+     "One hour",
+     "About eight minutes"
+    ],
+    "a": 2
+   },
+   {
+    "q": "¿Qué es una buena pregunta de investigación?",
+    "c": [
+     "An open question that guides research",
+     "A yes or no question",
+     "A question with no answer possible"
+    ],
+    "a": 0
+   }
+  ]
  }
 ]

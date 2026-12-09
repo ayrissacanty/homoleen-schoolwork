@@ -2096,5 +2096,530 @@
     "a": 1
    }
   ]
+ },
+ {
+  "id": "g8-language-q1-l1",
+  "subject": "language",
+  "title": "La comida: eating and ordering in Spanish",
+  "blurb": "-er and -ir verbs, meals and ordering in a restaurant.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.3.2",
+   "WL.4.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¡Bienvenidos, estudiantes! This quarter we eat our way through the Spanish-speaking world: new verb families, foods for every meal, and ordering like a local.",
+  "points": [
+   "-er verbs end in -o, -es, -e, -emos, -éis, -en: como, comes, come.",
+   "-ir verbs end in -o, -es, -e, -imos, -ís, -en: vivo, vives, vive.",
+   "Meals are el desayuno, el almuerzo and la cena; in Spain and Mexico the big meal is often midday.",
+   "Order politely with quisiera and por favor, and ask for la cuenta at the end.",
+   "Dishes like arepas, tacos, paella and empanadas show how food varies from country to country."
+  ],
+  "examples": [
+   "Comemos arepas en el desayuno.",
+   "Quisiera el arroz con pollo, por favor.",
+   "Mis primos viven en Madrid y cenan a las diez."
+  ],
+  "wrap": "With -er and -ir verbs, food words and restaurant phrases, you can talk about meals anywhere Spanish is spoken.",
+  "homework": "Write a six-line restaurant dialogue between a mesero and a cliente that uses two -er verbs, one -ir verb and quisiera.",
+  "glossary": {
+   "comer": "to eat",
+   "vivir": "to live",
+   "el desayuno": "breakfast",
+   "la cuenta": "the check",
+   "quisiera": "I would like"
+  },
+  "whys": [
+   "Food is part of every culture, so food language opens real conversations.",
+   "The -er and -ir patterns unlock hundreds of verbs at once.",
+   "Polite phrases like quisiera show respect wherever you travel."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Bienvenidos, estudiantes! This quarter we eat our way through the Spanish-speaking world: new verb families, foods for every meal, and ordering like a local.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "La comida: eating and ordering in Spanish",
+     "lines": [
+      "-er verbs end in -o, -es, -e, -emos, -éis, -en: como, comes, come.",
+      "-ir verbs end in -o, -es, -e, -imos, -ís, -en: vivo, vives, vive.",
+      "Meals are el desayuno, el almuerzo and la cena; in Spain and Mexico the big meal is often midday.",
+      "Order politely with quisiera and por favor, and ask for la cuenta at the end.",
+      "Dishes like arepas, tacos, paella and empanadas show how food varies from country to country."
+     ]
+    }
+   },
+   {
+    "say": "-er verbs end in -o, -es, -e, -emos, -éis, -en: como, comes, come.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "say": "Here's an example. Comemos arepas en el desayuno.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Dishes like arepas, tacos, paella and empanadas show how food varies from country to country.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Ejemplos",
+     "lines": [
+      "Comemos arepas en el desayuno.",
+      "Quisiera el arroz con pollo, por favor.",
+      "Mis primos viven en Madrid y cenan a las diez."
+     ]
+    }
+   },
+   {
+    "say": "With -er and -ir verbs, food words and restaurant phrases, you can talk about meals anywhere Spanish is spoken.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the nosotros form of vivir?",
+    "c": [
+     "vivimos",
+     "vivemos",
+     "viven"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How do you order politely?",
+    "c": [
+     "¡Sopa!",
+     "Quisiera una sopa, por favor.",
+     "Como sopa."
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where is paella from?",
+    "c": [
+     "Mexico",
+     "Argentina",
+     "Spain"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g8-language-q2-l1",
+  "subject": "language",
+  "title": "Mi casa: home, estar and tener",
+  "blurb": "Rooms, location with estar, tener expressions and chores.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.3.1",
+   "WL.4.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¡Hola de nuevo! This quarter we come home: you'll name every room, say where things are, talk about how you feel and negotiate chores, all in Spanish.",
+  "points": [
+   "Rooms and furniture: la cocina, la sala, el dormitorio, la cama, el sofá.",
+   "Estar gives location and feelings: El libro está encima de la mesa; estoy cansado.",
+   "Ser gives traits and origin: La casa es grande; soy de Texas.",
+   "Tener gives possessions, age and expressions: tengo hambre, tengo catorce años, tengo que barrer.",
+   "Homes differ across the Spanish-speaking world, from colonial patios to city apartments."
+  ],
+  "examples": [
+   "La lámpara está al lado del sofá.",
+   "Tengo mucha sed y estoy cansada.",
+   "Mi casa es pequeña, pero tiene un patio bonito."
+  ],
+  "wrap": "With ser, estar, tener and home vocabulary, you can describe any home and the people in it.",
+  "homework": "Write eight sentences about your home: two with ser, two with estar for location, two with estar for feelings and two with tener expressions.",
+  "glossary": {
+   "estar": "to be (location, feelings)",
+   "tener que": "to have to",
+   "la sala": "living room",
+   "debajo de": "under",
+   "los quehaceres": "chores"
+  },
+  "whys": [
+   "Ser and estar is one of the most important choices in Spanish.",
+   "Tener expressions show how Spanish describes feelings differently from English.",
+   "Home is a topic in nearly every first conversation."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Hola de nuevo! This quarter we come home: you'll name every room, say where things are, talk about how you feel and negotiate chores, all in Spanish.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Mi casa: home, estar and tener",
+     "lines": [
+      "Rooms and furniture: la cocina, la sala, el dormitorio, la cama, el sofá.",
+      "Estar gives location and feelings: El libro está encima de la mesa; estoy cansado.",
+      "Ser gives traits and origin: La casa es grande; soy de Texas.",
+      "Tener gives possessions, age and expressions: tengo hambre, tengo catorce años, tengo que barrer.",
+      "Homes differ across the Spanish-speaking world, from colonial patios to city apartments."
+     ]
+    }
+   },
+   {
+    "say": "Rooms and furniture: la cocina, la sala, el dormitorio, la cama, el sofá.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "say": "Here's an example. La lámpara está al lado del sofá.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Homes differ across the Spanish-speaking world, from colonial patios to city apartments.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Ejemplos",
+     "lines": [
+      "La lámpara está al lado del sofá.",
+      "Tengo mucha sed y estoy cansada.",
+      "Mi casa es pequeña, pero tiene un patio bonito."
+     ]
+    }
+   },
+   {
+    "say": "With ser, estar, tener and home vocabulary, you can describe any home and the people in it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Choose: El gato ___ debajo de la cama.",
+    "c": [
+     "está",
+     "es",
+     "tiene"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How do you say 'I am hungry'?",
+    "c": [
+     "Estoy hambre.",
+     "Tengo hambre.",
+     "Soy hambre."
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does tengo que barrer mean?",
+    "c": [
+     "I like to sweep.",
+     "I swept.",
+     "I have to sweep."
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g8-language-q3-l1",
+  "subject": "language",
+  "title": "En la ciudad: getting around and making plans",
+  "blurb": "Places in town, ir, transport, directions and invitations.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.3.1",
+   "WL.3.2",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¡Vamos a la ciudad! This quarter you'll explore towns and cities across the Spanish-speaking world: naming places, getting around, giving directions and making plans with friends.",
+  "points": [
+   "Places: el banco, la biblioteca, el mercado, la panadería, la plaza.",
+   "Ir is irregular: voy, vas, va, vamos, vais, van; a + el = al.",
+   "Transport uses en: en autobús, en metro; walking is a pie.",
+   "Ir a + infinitive talks about plans: Voy a visitar el museo.",
+   "Invite with querer and answer with poder: ¿Quieres ir? Lo siento, no puedo."
+  ],
+  "examples": [
+   "Voy al mercado en autobús.",
+   "Mañana vamos a ir a la plaza.",
+   "Dobla a la derecha y sigue derecho dos cuadras."
+  ],
+  "wrap": "With ir, places, directions and invitations, you can get around and make plans in any Spanish-speaking city.",
+  "homework": "Write a plan for a Saturday in a Spanish-speaking city: where you'll go, how you'll travel and what you're going to do, in eight sentences.",
+  "glossary": {
+   "ir": "to go",
+   "al": "to the (a + el)",
+   "a pie": "on foot",
+   "doblar": "to turn",
+   "¿quieres ir?": "do you want to go?"
+  },
+  "whys": [
+   "Getting around is the most practical skill for travel.",
+   "Ir a + infinitive lets you talk about the future right away.",
+   "Invitations build friendships in any language."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Vamos a la ciudad! This quarter you'll explore towns and cities across the Spanish-speaking world: naming places, getting around, giving directions and making plans with friends.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "En la ciudad: getting around and making plans",
+     "lines": [
+      "Places: el banco, la biblioteca, el mercado, la panadería, la plaza.",
+      "Ir is irregular: voy, vas, va, vamos, vais, van; a + el = al.",
+      "Transport uses en: en autobús, en metro; walking is a pie.",
+      "Ir a + infinitive talks about plans: Voy a visitar el museo.",
+      "Invite with querer and answer with poder: ¿Quieres ir? Lo siento, no puedo."
+     ]
+    }
+   },
+   {
+    "say": "Places: el banco, la biblioteca, el mercado, la panadería, la plaza.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "say": "Here's an example. Voy al mercado en autobús.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Invite with querer and answer with poder: ¿Quieres ir? Lo siento, no puedo.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Ejemplos",
+     "lines": [
+      "Voy al mercado en autobús.",
+      "Mañana vamos a ir a la plaza.",
+      "Dobla a la derecha y sigue derecho dos cuadras."
+     ]
+    }
+   },
+   {
+    "say": "With ir, places, directions and invitations, you can get around and make plans in any Spanish-speaking city.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Choose: Vamos ___ parque.",
+    "c": [
+     "al",
+     "a el",
+     "en el"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How do you say 'I'm going to eat'?",
+    "c": [
+     "Voy comer.",
+     "Voy a comer.",
+     "Voy al comer."
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does a la izquierda mean?",
+    "c": [
+     "to the right",
+     "straight ahead",
+     "to the left"
+    ],
+    "a": 2
+   }
+  ]
+ },
+ {
+  "id": "g8-language-q4-l1",
+  "subject": "language",
+  "title": "De compras y repaso: shopping and Spanish I review",
+  "blurb": "Clothing, numbers to 1,000, shopping and a review of all of Spanish I.",
+  "grade": "8",
+  "grades": "8",
+  "band": 2,
+  "unit": "g8-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.3.1",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1",
+   "WL.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "intro": "¡Último trimestre! This quarter you'll shop for clothes, count to mil, explore markets and currencies, and pull all of Spanish I together into a portfolio.",
+  "points": [
+   "Clothing words with llevar and colors that agree: la camisa roja, los zapatos negros.",
+   "Numbers to 1,000: cien, ciento uno, quinientos, setecientos, novecientos, mil.",
+   "Shop with ¿Cuánto cuesta?, este/ese/aquel and Me lo llevo.",
+   "Currencies and crafts differ across countries: pesos, euros, quetzales, soles.",
+   "The Spanish I review covers regular and irregular verbs, ser and estar, tener, gustar and ir a."
+  ],
+  "examples": [
+   "Busco una chaqueta azul en talla mediana.",
+   "Esta camisa cuesta trescientos cincuenta pesos.",
+   "El quetzal es la moneda de Guatemala."
+  ],
+  "wrap": "By the end of this quarter you can shop, handle prices and show everything you learned in Spanish I.",
+  "homework": "Write a ten-line shopping dialogue that uses a demonstrative, a price over 100 and a size.",
+  "glossary": {
+   "la ropa": "clothing",
+   "cuesta": "it costs",
+   "este": "this",
+   "la talla": "size",
+   "me lo llevo": "I'll take it"
+  },
+  "whys": [
+   "Shopping uses numbers, descriptions and polite requests together.",
+   "Knowing currencies and customs makes travel smoother.",
+   "Reviewing all of Spanish I prepares you for Spanish II."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Último trimestre! This quarter you'll shop for clothes, count to mil, explore markets and currencies, and pull all of Spanish I together into a portfolio.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "De compras y repaso: shopping and Spanish I review",
+     "lines": [
+      "Clothing words with llevar and colors that agree: la camisa roja, los zapatos negros.",
+      "Numbers to 1,000: cien, ciento uno, quinientos, setecientos, novecientos, mil.",
+      "Shop with ¿Cuánto cuesta?, este/ese/aquel and Me lo llevo.",
+      "Currencies and crafts differ across countries: pesos, euros, quetzales, soles.",
+      "The Spanish I review covers regular and irregular verbs, ser and estar, tener, gustar and ir a."
+     ]
+    }
+   },
+   {
+    "say": "Clothing words with llevar and colors that agree: la camisa roja, los zapatos negros.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "say": "Here's an example. Busco una chaqueta azul en talla mediana.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The Spanish I review covers regular and irregular verbs, ser and estar, tener, gustar and ir a.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Ejemplos",
+     "lines": [
+      "Busco una chaqueta azul en talla mediana.",
+      "Esta camisa cuesta trescientos cincuenta pesos.",
+      "El quetzal es la moneda de Guatemala."
+     ]
+    }
+   },
+   {
+    "say": "By the end of this quarter you can shop, handle prices and show everything you learned in Spanish I.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How do you say 500?",
+    "c": [
+     "quinientos",
+     "cincocientos",
+     "cincuenta"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Choose: ___ zapatos (those)",
+    "c": [
+     "esas",
+     "esos",
+     "ese"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What currency does Spain use?",
+    "c": [
+     "the peso",
+     "the sol",
+     "the euro"
+    ],
+    "a": 2
+   }
+  ]
  }
 ]

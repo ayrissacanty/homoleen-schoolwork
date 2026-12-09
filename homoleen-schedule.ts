@@ -64,7 +64,8 @@ export function whereToBe(grade: Grade, h: number, dow: number, week: number): D
   if (p.lunch) return { kind: "lunch", period: p };
   if (p.club) return { kind: "club", period: p };
   if (!p.cls) return { kind: "class", period: p };
-  const subject = PERIOD_SUBJECT[p.cls];
+  // grades 7-12 take their world language (Spanish) in the elective period
+  const subject = p.cls === 5 && grade !== "K" && +grade >= 7 ? "language" : PERIOD_SUBJECT[p.cls];
   const unit = subject === "elective" || subject === "intervention" ? null : unitForWeek(grade, subject, week);
   return { kind: "class", period: p, subject, unit };
 }

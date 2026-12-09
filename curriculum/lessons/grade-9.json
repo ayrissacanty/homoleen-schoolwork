@@ -2273,5 +2273,546 @@
     "a": 1
    }
   ]
+ },
+ {
+  "id": "g9-language-q1-l1",
+  "subject": "language",
+  "title": "Mi rutina diaria: reflexive verbs",
+  "blurb": "Describe your day from the alarm clock to bedtime.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-language-q1",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.4.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish II",
+  "intro": "Buenos días, clase. Every day tells a little story: you wake up, get up, shower, get dressed and head out. This unit you learn to tell that story in Spanish, and to compare it with teens' days in Quito, Madrid and Buenos Aires.",
+  "points": [
+   "A reflexive verb shows you do the action to yourself: me levanto, te duchas, se viste.",
+   "The pronoun matches the subject and goes before the conjugated verb or attaches to an infinitive.",
+   "Many routine verbs change their stem: me despierto (e to ie), me acuesto (o to ue), me visto (e to i).",
+   "Sequence words (primero, luego, después, por fin) and times (a las seis) turn a list into a routine.",
+   "Routines differ across cultures: school shifts in Argentina, la comida at 2 p.m. in Spain."
+  ],
+  "examples": [
+   "Primero me despierto a las seis, luego me ducho y después me visto.",
+   "Mi hermana se acuesta a las diez, pero yo me acuesto a las once.",
+   "Antes de acostarme, me cepillo los dientes."
+  ],
+  "wrap": "Reflexive verbs, stem changes, time and sequence words let you describe your whole day in Spanish.",
+  "homework": "Write your weekday routine in eight sentences with at least five reflexive verbs, three times and three sequence words.",
+  "glossary": {
+   "levantarse": "to get up",
+   "despertarse": "to wake up",
+   "acostarse": "to go to bed",
+   "vestirse": "to get dressed",
+   "primero": "first"
+  },
+  "whys": [
+   "Daily routine is one of the first real topics people talk about when they meet.",
+   "Reflexive verbs and stem changes come back in every later unit, including the past tense."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Buenos días. Think about this morning. What was the very first thing you did?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In Spanish, waking up is despertarse, and I say me despierto. The me shows I wake myself up.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Mi rutina",
+     "lines": [
+      "me despierto",
+      "me levanto",
+      "me ducho",
+      "me visto",
+      "me acuesto"
+     ]
+    }
+   },
+   {
+    "say": "Listen: Primero me despierto a las seis, luego me ducho y después me visto.",
+    "mood": "smile"
+   },
+   {
+    "say": "Your turn. Tell me two things you do in the morning, in order.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Muy bien! Primero and luego put your actions in order. This unit, your whole day goes into Spanish.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Complete: Yo me ___ a las siete.",
+    "c": [
+     "levanto",
+     "levanta",
+     "levantas",
+     "levantamos"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which pronoun goes with nosotros?",
+    "c": [
+     "se",
+     "nos",
+     "me",
+     "te"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Complete: Mi papá se ___ (despertarse) temprano.",
+    "c": [
+     "desperta",
+     "despiertan",
+     "despierta",
+     "despierto"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which word means \"finally\"?",
+    "c": [
+     "luego",
+     "primero",
+     "después",
+     "por fin"
+    ],
+    "a": 3
+   }
+  ]
+ },
+ {
+  "id": "g9-language-q2-l1",
+  "subject": "language",
+  "title": "¿Qué pasó? The preterite",
+  "blurb": "Tell what you did yesterday, last weekend and last year.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-language-q2",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.3.2",
+   "WL.4.1",
+   "WL.4.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish II",
+  "intro": "Hola, clase. So far you can talk about now and about plans. Today we open the door to the past: what you did yesterday, last weekend and on your best day ever. The tense is the preterite, and stories live inside it.",
+  "points": [
+   "The preterite tells about finished actions in the past, often with ayer, anoche or el año pasado.",
+   "Regular -ar verbs end in -é, -aste, -ó, -amos, -asteis, -aron.",
+   "Regular -er and -ir verbs end in -í, -iste, -ió, -imos, -isteis, -ieron.",
+   "Common verbs are irregular: fui (ir and ser), hice, tuve, estuve, vine, dije.",
+   "Stories need connectors: primero, después, de repente, al final."
+  ],
+  "examples": [
+   "Ayer estudié dos horas y después comí con mi familia.",
+   "El sábado fuimos al cine y la película fue muy divertida.",
+   "De repente empezó a llover, pero al final llegamos a casa."
+  ],
+  "wrap": "With regular endings, a few irregular verbs and connectors, you can tell any story in the past.",
+  "homework": "Write ten sentences about last weekend using at least four regular and three irregular preterite verbs.",
+  "glossary": {
+   "ayer": "yesterday",
+   "anoche": "last night",
+   "fui": "I went / I was",
+   "hice": "I did, I made",
+   "de repente": "suddenly"
+  },
+  "whys": [
+   "Telling what happened is how we share news and stories with friends and family.",
+   "The preterite is one of the most used tenses in everyday Spanish."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Hola, clase. What did you do yesterday after school? Think of one thing.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "In Spanish, I studied is estudié. The é at the end tells you it happened and finished.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "El pretérito",
+     "lines": [
+      "-ar: -é, -aste, -ó, -amos, -aron",
+      "-er/-ir: -í, -iste, -ió, -imos, -ieron",
+      "ir/ser: fui, fue",
+      "hacer: hice, hizo"
+     ]
+    }
+   },
+   {
+    "say": "Listen: Ayer estudié, comí con mi familia y fui al parque.",
+    "mood": "smile"
+   },
+   {
+    "say": "Your turn. Tell me one thing you did yesterday in Spanish.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Excelente! Now you are telling stories in the past. This whole unit is about that.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Complete: Ayer yo ___ (hablar) con mi abuela.",
+    "c": [
+     "hablé",
+     "hablo",
+     "habló",
+     "hablaste"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Complete: Nosotros ___ (comer) pizza anoche.",
+    "c": [
+     "comieron",
+     "comimos",
+     "comí",
+     "comemos"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In Fui a la playa, fui comes from:",
+    "c": [
+     "ser",
+     "hacer",
+     "ir",
+     "tener"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Complete: ¿Qué ___ tú el sábado?",
+    "c": [
+     "hice",
+     "hizo",
+     "hacíste",
+     "hiciste"
+    ],
+    "a": 3
+   }
+  ]
+ },
+ {
+  "id": "g9-language-q3-l1",
+  "subject": "language",
+  "title": "De viaje: travel in Spanish",
+  "blurb": "Airports, hotels, directions and destinations.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-language-q3",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.2.2",
+   "WL.3.1",
+   "WL.4.1",
+   "WL.5.1",
+   "WL.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish II",
+  "intro": "¡Bienvenidos a bordo! This unit you travel: through airports and train stations, into hotels, around city plazas and on to Cusco, Madrid, Buenos Aires and San Juan. Then you tell the story of a trip in the past.",
+  "points": [
+   "Travel situations need polite requests: Disculpe, quisiera, ¿me puede ayudar?",
+   "Departure boards use salidas, llegadas, puerta and the 24-hour clock.",
+   "Directions use estar for location and phrases like sigues derecho and doblas a la derecha.",
+   "Each destination has its own culture and even its own Spanish, like vos in Buenos Aires.",
+   "Trips are told in the preterite with day-order words: el primer día, el último día."
+  ],
+  "examples": [
+   "Disculpe, ¿de qué puerta sale el vuelo a Lima?",
+   "Quisiera una habitación doble para tres noches.",
+   "El primer día fuimos a la Plaza Mayor y el último día compré recuerdos."
+  ],
+  "wrap": "Polite requests, travel vocabulary and the preterite let you take a trip and tell about it.",
+  "homework": "Plan a three-day trip to a Spanish-speaking city: transportation, hotel, three activities and one phrase you will need.",
+  "glossary": {
+   "el vuelo": "flight",
+   "la maleta": "suitcase",
+   "quisiera": "I would like",
+   "la habitación": "room",
+   "doblar": "to turn"
+  },
+  "whys": [
+   "Travel Spanish is useful the moment you land in another country.",
+   "Telling about a trip combines new vocabulary with the preterite from unit 2."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "¡Bienvenidos a bordo! If you could fly anywhere in the Spanish-speaking world tomorrow, where would you go?",
+    "mood": "joy",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "To get there, you will need polite words like disculpe and quisiera.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "De viaje",
+     "lines": [
+      "el aeropuerto: el vuelo, la puerta",
+      "el hotel: la habitación, la llave",
+      "la ciudad: la plaza, doblar",
+      "el pasado: fui, visité, comí"
+     ]
+    }
+   },
+   {
+    "say": "Listen: Disculpe, quisiera un billete de ida y vuelta a Sevilla.",
+    "mood": "smile"
+   },
+   {
+    "say": "Your turn. Ask me politely for a hotel room.",
+    "mood": "thinking"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Perfecto! With quisiera, every request sounds polite. Let's go explore.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which is the most polite request?",
+    "c": [
+     "Quisiera una habitación.",
+     "Dame una habitación.",
+     "Habitación.",
+     "Quiero habitación ya."
+    ],
+    "a": 0
+   },
+   {
+    "q": "Las salidas on a board are:",
+    "c": [
+     "arrivals",
+     "departures",
+     "gates",
+     "delays"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Doblas a la izquierda means:",
+    "c": [
+     "You go straight.",
+     "You turn right.",
+     "You turn left.",
+     "You cross the street."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Where do people use vos instead of tú?",
+    "c": [
+     "Madrid",
+     "Mexico City",
+     "San Juan",
+     "Buenos Aires"
+    ],
+    "a": 3
+   }
+  ]
+ },
+ {
+  "id": "g9-language-q4-l1",
+  "subject": "language",
+  "title": "La salud: the body and the doctor",
+  "blurb": "Say what hurts, understand the doctor and stay healthy.",
+  "grade": "9",
+  "grades": "9",
+  "band": 3,
+  "unit": "g9-language-q4",
+  "standards": [
+   "WL.1.1",
+   "WL.1.2",
+   "WL.1.3",
+   "WL.2.1",
+   "WL.3.1",
+   "WL.4.1",
+   "WL.4.2",
+   "WL.5.1",
+   "WL.5.2"
+  ],
+  "source": "homoleen-schoolwork",
+  "course": "Spanish II",
+  "intro": "Hola, clase. Health Spanish might be the most useful Spanish you ever learn. This unit you name the body, say what hurts, explain what happened at the doctor and give friends healthy advice.",
+  "points": [
+   "Body parts take el or la: la cabeza, el brazo, la mano (feminine).",
+   "Doler works like gustar: me duele la cabeza, me duelen los pies.",
+   "Doctors ask about the past, so you answer in the preterite: me caí, comí, empezó anoche.",
+   "Direct object pronouns (lo, la, los, las) and indirect ones (le, les) avoid repeating words.",
+   "Give advice with debes, tienes que or te recomiendo plus an infinitive."
+  ],
+  "examples": [
+   "Me duele la garganta y tengo fiebre desde ayer.",
+   "La doctora me dio una receta y la tomé por la noche.",
+   "Te recomiendo beber agua y descansar."
+  ],
+  "wrap": "Body words, doler, the preterite and object pronouns let you explain a health problem and help others.",
+  "homework": "Write a dialogue between a patient and a doctor with three symptoms, one past event and two pieces of advice.",
+  "glossary": {
+   "la cabeza": "head",
+   "doler": "to hurt",
+   "la fiebre": "fever",
+   "la receta": "prescription",
+   "sano": "healthy"
+  },
+  "whys": [
+   "Explaining symptoms clearly can matter for your safety and your family's.",
+   "Spanish-speaking health workers are needed in every community."
+  ],
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Hola, clase. Imagine you are traveling and wake up with a sore throat. What would you need to say?",
+    "mood": "thinking",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "You would say: Me duele la garganta. Doler works just like gustar.",
+    "mood": "neutral",
+    "gesture": "point"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "¿Qué te duele?",
+     "lines": [
+      "me duele la cabeza",
+      "me duelen los pies",
+      "tengo fiebre",
+      "me caí"
+     ]
+    }
+   },
+   {
+    "say": "Listen: Me duele la garganta desde anoche y tengo un poco de fiebre.",
+    "mood": "neutral"
+   },
+   {
+    "say": "Your turn. Tell me one thing that hurts you after a long day.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "¡Muy bien! Now you can tell a doctor what is wrong. Let's learn to stay healthy too.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Complete: Me ___ los ojos.",
+    "c": [
+     "duelen",
+     "duele",
+     "dolen",
+     "duelo"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is correct?",
+    "c": [
+     "el mano",
+     "la mano",
+     "los mano",
+     "las mano"
+    ],
+    "a": 1
+   },
+   {
+    "q": "¿La medicina? Sí, ___ tomé.",
+    "c": [
+     "le",
+     "lo",
+     "la",
+     "les"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which sentence gives advice?",
+    "c": [
+     "Comí fruta.",
+     "Me duele.",
+     "Fui al médico.",
+     "Debes descansar."
+    ],
+    "a": 3
+   }
+  ]
  }
 ]

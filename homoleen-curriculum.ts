@@ -38,7 +38,7 @@ import plan10 from "./curriculum/grades/grade-10.json";
 import plan11 from "./curriculum/grades/grade-11.json";
 import plan12 from "./curriculum/grades/grade-12.json";
 
-export type Subject = "math" | "ela" | "science" | "history" | "careers" | "life" | "art" | "tech";
+export type Subject = "math" | "ela" | "science" | "history" | "language" | "careers" | "life" | "art" | "tech";
 export type Grade = "K" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12";
 
 export interface LabRef { id: string; cfg?: string; title: string; intro: string; }
@@ -77,7 +77,7 @@ export interface UnitDef {
 }
 export interface UnitDay {
   week: number; day: number;
-  kind: "lesson" | "pre-check" | "mid-unit" | "review" | "end-of-unit";
+  kind: "lesson" | "pre-check" | "mid-unit check" | "review" | "end-of-unit assessment";
   /** Daily lesson id (only on lesson days), found in curriculum/lessons/daily/g<grade>-<subject>.json. */
   lesson?: string;
 }
@@ -318,7 +318,7 @@ export const ALL_LESSONS: LessonDef[] = (() => {
     .filter((l) => (seen.has(l.id) ? false : (seen.add(l.id), true)));
 })();
 
-const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "careers", "life", "art", "tech"];
+const SUBJECTS: Subject[] = ["math", "ela", "science", "history", "language", "careers", "life", "art", "tech"];
 export const CURRICULUM: Record<Subject, LessonDef[]> = Object.fromEntries(
   SUBJECTS.map((s) => [s, ALL_LESSONS.filter((l) => l.subject === s)])) as Record<Subject, LessonDef[]>;
 
