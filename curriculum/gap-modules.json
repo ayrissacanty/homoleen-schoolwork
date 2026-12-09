@@ -17,7 +17,265 @@
    "grades": "K-2",
    "closes": "Counting and cardinality (K.CC); adding and subtracting within 20 fluently (1.OA, 2.OA.2); place value to 1,000 (1.NBT, 2.NBT)",
    "handsBackTo": "Grade 3, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m1-w1s1",
+    "gap-m1-w1s2",
+    "gap-m1-w1s3",
+    "gap-m1-w2s1",
+    "gap-m1-w2s2",
+    "gap-m1-w2s3",
+    "gap-m1-w3s1",
+    "gap-m1-w3s2",
+    "gap-m1-w3s3",
+    "gap-m1-w4s1",
+    "gap-m1-w4s2",
+    "gap-m1-w4s3",
+    "gap-m1-w5s1",
+    "gap-m1-w5s2",
+    "gap-m1-w5s3",
+    "gap-m1-w6s1",
+    "gap-m1-w6s2",
+    "gap-m1-w6s3",
+    "gap-m1-w7s1",
+    "gap-m1-w7s2",
+    "gap-m1-w7s3",
+    "gap-m1-w8s1",
+    "gap-m1-w8s2",
+    "gap-m1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Counting to 120, one-to-one counting and how many",
+    "Comparing numbers and the meaning of adding and taking away",
+    "Making 10 and facts within 10",
+    "Addition and subtraction strategies within 20",
+    "Story problems and the equal sign",
+    "Place value: tens and ones",
+    "Adding and subtracting within 100",
+    "Place value to 1,000 and comparing three-digit numbers"
+   ],
+   "preCheck": [
+    {
+     "q": "Count the dots: 7 dots in a row. How many?",
+     "c": [
+      "7",
+      "8",
+      "6"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w1s2"
+    },
+    {
+     "q": "Which is more, 8 or 5?",
+     "c": [
+      "8",
+      "5"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w2s1"
+    },
+    {
+     "q": "6 + 4 =",
+     "c": [
+      "11",
+      "10",
+      "9"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w3s1"
+    },
+    {
+     "q": "8 + 7 =",
+     "c": [
+      "15",
+      "16",
+      "14"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w4s1"
+    },
+    {
+     "q": "Is 5 + 2 = 7 true or false?",
+     "c": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w5s3"
+    },
+    {
+     "q": "In 46, what does the 4 mean?",
+     "c": [
+      "4 hundreds",
+      "4 ones",
+      "4 tens"
+     ],
+     "a": 2,
+     "lesson": "gap-m1-w6s1"
+    },
+    {
+     "q": "35 + 27 =",
+     "c": [
+      "62",
+      "512",
+      "52"
+     ],
+     "a": 0,
+     "lesson": "gap-m1-w7s2"
+    },
+    {
+     "q": "Which is greater, 409 or 490?",
+     "c": [
+      "409",
+      "490"
+     ],
+     "a": 1,
+     "lesson": "gap-m1-w8s3"
+    }
+   ],
+   "preCheckRule": "Give items one to one with counters on the table. A learner starts at the first lesson whose item they missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "What number comes after 109?",
+      "c": [
+       "110",
+       "200",
+       "100"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Count: 5 cubes, then 3 more. How many in all?",
+      "c": [
+       "8",
+       "9",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is less, 13 or 31?",
+      "c": [
+       "13",
+       "31"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many more to make 10 from 7?",
+      "c": [
+       "4",
+       "2",
+       "3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "9 + 6 =",
+      "c": [
+       "16",
+       "14",
+       "15"
+      ],
+      "a": 2
+     },
+     {
+      "q": "13 - 5 =",
+      "c": [
+       "8",
+       "9",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sam had 12 stickers and gave away 4. How many are left?",
+      "c": [
+       "8",
+       "16",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "8 + ? = 15",
+      "c": [
+       "6",
+       "7",
+       "23"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which makes the equation true? 6 + 3 = ? + 5",
+      "c": [
+       "9",
+       "14",
+       "4"
+      ],
+      "a": 2
+     },
+     {
+      "q": "4 tens and 7 ones is",
+      "c": [
+       "11",
+       "47",
+       "74"
+      ],
+      "a": 1
+     },
+     {
+      "q": "58 + 10 =",
+      "c": [
+       "59",
+       "68",
+       "158"
+      ],
+      "a": 1
+     },
+     {
+      "q": "73 - 28 =",
+      "c": [
+       "55",
+       "51",
+       "45"
+      ],
+      "a": 2
+     },
+     {
+      "q": "3 hundreds, 0 tens, 6 ones is",
+      "c": [
+       "360",
+       "36",
+       "306"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is greater, 562 or 526?",
+      "c": [
+       "562",
+       "526"
+      ],
+      "a": 0
+     },
+     {
+      "q": "100 more than 245 is",
+      "c": [
+       "255",
+       "345",
+       "246"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m1.json"
   },
   {
    "id": "M2",
@@ -26,7 +284,270 @@
    "grades": "3-4",
    "closes": "Meaning of multiplication and division and facts to 10 x 10 (3.OA); multi-digit multiplication and division (4.NBT.5-6)",
    "handsBackTo": "Grade 4, Q2 or Grade 5, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m2-w1s1",
+    "gap-m2-w1s2",
+    "gap-m2-w1s3",
+    "gap-m2-w2s1",
+    "gap-m2-w2s2",
+    "gap-m2-w2s3",
+    "gap-m2-w3s1",
+    "gap-m2-w3s2",
+    "gap-m2-w3s3",
+    "gap-m2-w4s1",
+    "gap-m2-w4s2",
+    "gap-m2-w4s3",
+    "gap-m2-w5s1",
+    "gap-m2-w5s2",
+    "gap-m2-w5s3",
+    "gap-m2-w6s1",
+    "gap-m2-w6s2",
+    "gap-m2-w6s3",
+    "gap-m2-w7s1",
+    "gap-m2-w7s2",
+    "gap-m2-w7s3",
+    "gap-m2-w8s1",
+    "gap-m2-w8s2",
+    "gap-m2-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Equal groups, arrays and the meaning of multiplication",
+    "Division as sharing and grouping; facts for 2, 5 and 10",
+    "Properties of multiplication and facts for 3, 4 and 6",
+    "Facts for 7, 8 and 9; fact families and unknowns",
+    "Word problems with multiplication and division, and remainders",
+    "Multiplying by tens and hundreds, and the area model",
+    "Multi-digit multiplication (up to 4 digits by 1, and 2 by 2)",
+    "Dividing up to 4 digits by 1 digit, with and without remainders"
+   ],
+   "preCheck": [
+    {
+     "q": "3 bags with 4 apples each. Which shows it?",
+     "c": [
+      "3 + 4",
+      "3 x 4",
+      "4 - 3"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w1s1"
+    },
+    {
+     "q": "15 pencils shared by 3 kids. How many each?",
+     "c": [
+      "12",
+      "18",
+      "5"
+     ],
+     "a": 2,
+     "lesson": "gap-m2-w2s1"
+    },
+    {
+     "q": "6 x 4 =",
+     "c": [
+      "10",
+      "24",
+      "28"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w3s3"
+    },
+    {
+     "q": "7 x 8 =",
+     "c": [
+      "56",
+      "64",
+      "54"
+     ],
+     "a": 0,
+     "lesson": "gap-m2-w4s1"
+    },
+    {
+     "q": "? x 6 = 42",
+     "c": [
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w4s3"
+    },
+    {
+     "q": "40 x 3 =",
+     "c": [
+      "12",
+      "120",
+      "1,200"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w6s1"
+    },
+    {
+     "q": "23 x 14 =",
+     "c": [
+      "312",
+      "322",
+      "92"
+     ],
+     "a": 1,
+     "lesson": "gap-m2-w7s3"
+    },
+    {
+     "q": "84 / 4 =",
+     "c": [
+      "21",
+      "24",
+      "20"
+     ],
+     "a": 0,
+     "lesson": "gap-m2-w8s1"
+    }
+   ],
+   "preCheckRule": "Give items in order with counters and grid paper available. A learner starts at the first lesson whose item they missed.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "5 rows of 6 chairs. How many chairs?",
+      "c": [
+       "11",
+       "30",
+       "56"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is the same as 4 x 7?",
+      "c": [
+       "7 x 4",
+       "4 + 7",
+       "47"
+      ],
+      "a": 0
+     },
+     {
+      "q": "20 / 5 =",
+      "c": [
+       "4",
+       "5",
+       "15"
+      ],
+      "a": 0
+     },
+     {
+      "q": "9 x 6 =",
+      "c": [
+       "45",
+       "54",
+       "63"
+      ],
+      "a": 1
+     },
+     {
+      "q": "8 x 7 =",
+      "c": [
+       "54",
+       "56",
+       "63"
+      ],
+      "a": 1
+     },
+     {
+      "q": "63 / 9 =",
+      "c": [
+       "6",
+       "7",
+       "8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is true?",
+      "c": [
+       "8 / 8 = 0",
+       "0 x 8 = 8",
+       "1 x 8 = 8"
+      ],
+      "a": 2
+     },
+     {
+      "q": "4 boxes hold 32 crayons in all, the same in each. How many in one box?",
+      "c": [
+       "28",
+       "128",
+       "8"
+      ],
+      "a": 2
+     },
+     {
+      "q": "29 students, 4 to a table. How many tables are needed?",
+      "c": [
+       "6",
+       "7",
+       "8"
+      ],
+      "a": 2
+     },
+     {
+      "q": "60 x 7 =",
+      "c": [
+       "42",
+       "420",
+       "4,200"
+      ],
+      "a": 1
+     },
+     {
+      "q": "300 x 4 =",
+      "c": [
+       "1,200",
+       "12,000",
+       "120"
+      ],
+      "a": 0
+     },
+     {
+      "q": "256 x 3 =",
+      "c": [
+       "748",
+       "768",
+       "658"
+      ],
+      "a": 1
+     },
+     {
+      "q": "34 x 25 =",
+      "c": [
+       "750",
+       "238",
+       "850"
+      ],
+      "a": 2
+     },
+     {
+      "q": "96 / 6 =",
+      "c": [
+       "17",
+       "15",
+       "16"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1,435 / 7 =",
+      "c": [
+       "25",
+       "205",
+       "250"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m2.json"
   },
   {
    "id": "M3",
@@ -35,7 +556,270 @@
    "grades": "3-5",
    "closes": "Fractions on a number line and equivalence (3.NF, 4.NF.1-2); all four operations with fractions (4.NF.3-4, 5.NF); decimal place value and operations (4.NF.5-7, 5.NBT)",
    "handsBackTo": "Grade 6, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m3-w1s1",
+    "gap-m3-w1s2",
+    "gap-m3-w1s3",
+    "gap-m3-w2s1",
+    "gap-m3-w2s2",
+    "gap-m3-w2s3",
+    "gap-m3-w3s1",
+    "gap-m3-w3s2",
+    "gap-m3-w3s3",
+    "gap-m3-w4s1",
+    "gap-m3-w4s2",
+    "gap-m3-w4s3",
+    "gap-m3-w5s1",
+    "gap-m3-w5s2",
+    "gap-m3-w5s3",
+    "gap-m3-w6s1",
+    "gap-m3-w6s2",
+    "gap-m3-w6s3",
+    "gap-m3-w7s1",
+    "gap-m3-w7s2",
+    "gap-m3-w7s3",
+    "gap-m3-w8s1",
+    "gap-m3-w8s2",
+    "gap-m3-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Fractions as equal parts, unit fractions and fractions on a number line",
+    "Equivalent fractions and comparing fractions",
+    "Adding and subtracting fractions and mixed numbers with like denominators",
+    "Multiplying a fraction by a whole number; adding and subtracting with unlike denominators",
+    "Fraction word problems, fractions as division, multiplying fractions",
+    "Multiplication as scaling, mixed-number products, dividing with unit fractions",
+    "Decimal fractions: tenths, hundredths, thousandths and comparing decimals",
+    "Rounding, adding, subtracting, multiplying and dividing decimals"
+   ],
+   "preCheck": [
+    {
+     "q": "Which fraction shows 3 of 8 equal parts shaded?",
+     "c": [
+      "8/3",
+      "3/8",
+      "3/5"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w1s2"
+    },
+    {
+     "q": "Which fraction is equal to 1/2?",
+     "c": [
+      "3/6",
+      "2/5",
+      "2/3"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w2s1"
+    },
+    {
+     "q": "Which is greater, 3/4 or 5/8?",
+     "c": [
+      "5/8",
+      "They are equal",
+      "3/4"
+     ],
+     "a": 2,
+     "lesson": "gap-m3-w2s3"
+    },
+    {
+     "q": "2/5 + 1/5 =",
+     "c": [
+      "3/10",
+      "3/5",
+      "2/25"
+     ],
+     "a": 1,
+     "lesson": "gap-m3-w3s2"
+    },
+    {
+     "q": "1/2 + 1/3 =",
+     "c": [
+      "5/6",
+      "1/6",
+      "2/5"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w4s3"
+    },
+    {
+     "q": "2/3 x 3/4 =",
+     "c": [
+      "6/12, which is 1/2",
+      "5/7",
+      "8/9"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w5s3"
+    },
+    {
+     "q": "Which decimal is greater, 0.4 or 0.35?",
+     "c": [
+      "0.4",
+      "They are equal",
+      "0.35"
+     ],
+     "a": 0,
+     "lesson": "gap-m3-w7s2"
+    },
+    {
+     "q": "2.5 + 1.75 =",
+     "c": [
+      "1.00",
+      "3.80",
+      "4.25"
+     ],
+     "a": 2,
+     "lesson": "gap-m3-w8s2"
+    }
+   ],
+   "preCheckRule": "Each item points to the lesson that teaches it. A learner starts at the first lesson whose item they missed and skips any later lesson whose item they got right, unless the checkpoint shows the gap again.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "Where does 2/3 go on a number line from 0 to 1 cut into thirds?",
+      "c": [
+       "At the first mark",
+       "At the second mark",
+       "At 1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which fraction equals 4/6?",
+      "c": [
+       "2/3",
+       "4/12",
+       "6/4"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Put in order from least to greatest: 1/2, 3/8, 5/6",
+      "c": [
+       "3/8, 1/2, 5/6",
+       "1/2, 3/8, 5/6",
+       "5/6, 1/2, 3/8"
+      ],
+      "a": 0
+     },
+     {
+      "q": "3 1/4 - 1 3/4 =",
+      "c": [
+       "1 1/4",
+       "2 2/4",
+       "1 2/4"
+      ],
+      "a": 2
+     },
+     {
+      "q": "5 x 2/3 =",
+      "c": [
+       "7/3",
+       "10/15",
+       "10/3, which is 3 1/3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "3/4 - 1/6 =",
+      "c": [
+       "7/12",
+       "1/2",
+       "2/2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Four friends share 3 pizzas equally. How much does each get?",
+      "c": [
+       "1/7 pizza",
+       "4/3 pizza",
+       "3/4 pizza"
+      ],
+      "a": 2
+     },
+     {
+      "q": "2/5 x 3/4 =",
+      "c": [
+       "8/15",
+       "6/20, which is 3/10",
+       "5/9"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Without multiplying, is 3/4 x 12 more or less than 12?",
+      "c": [
+       "Less",
+       "The same",
+       "More"
+      ],
+      "a": 0
+     },
+     {
+      "q": "1/3 divided by 4 =",
+      "c": [
+       "3/4",
+       "4/3",
+       "1/12"
+      ],
+      "a": 2
+     },
+     {
+      "q": "6 divided by 1/2 =",
+      "c": [
+       "12",
+       "1/12",
+       "3"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which decimal is 47/100?",
+      "c": [
+       "4.7",
+       "0.47",
+       "0.047"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is greatest: 0.6, 0.58, 0.605?",
+      "c": [
+       "0.58",
+       "0.605",
+       "0.6"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Round 3.468 to the nearest hundredth.",
+      "c": [
+       "3.5",
+       "3.46",
+       "3.47"
+      ],
+      "a": 2
+     },
+     {
+      "q": "4.2 - 1.75 =",
+      "c": [
+       "2.45",
+       "3.53",
+       "2.55"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m3.json"
   },
   {
    "id": "M4",
@@ -53,7 +837,270 @@
    "grades": "9-12",
    "closes": "Multi-step equations and inequalities (8.EE.7, A-REI.3); slope and linear functions (8.F); exponent rules (8.EE.1); factoring readiness (A-SSE.2)",
    "handsBackTo": "Algebra I, Q1, or Algebra II, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-m5-w1s1",
+    "gap-m5-w1s2",
+    "gap-m5-w1s3",
+    "gap-m5-w2s1",
+    "gap-m5-w2s2",
+    "gap-m5-w2s3",
+    "gap-m5-w3s1",
+    "gap-m5-w3s2",
+    "gap-m5-w3s3",
+    "gap-m5-w4s1",
+    "gap-m5-w4s2",
+    "gap-m5-w4s3",
+    "gap-m5-w5s1",
+    "gap-m5-w5s2",
+    "gap-m5-w5s3",
+    "gap-m5-w6s1",
+    "gap-m5-w6s2",
+    "gap-m5-w6s3",
+    "gap-m5-w7s1",
+    "gap-m5-w7s2",
+    "gap-m5-w7s3",
+    "gap-m5-w8s1",
+    "gap-m5-w8s2",
+    "gap-m5-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 50,
+   "weekPlan": [
+    "Integers, order of operations and combining like terms",
+    "The distributive property and one- and two-step equations",
+    "Multi-step equations, variables on both sides, special solutions",
+    "Literal equations and inequalities",
+    "Slope from graphs, tables and two points",
+    "Linear functions: slope-intercept form, graphing and writing equations",
+    "Exponent rules and scientific notation",
+    "Factoring readiness: GCF, multiplying binomials and simple trinomials"
+   ],
+   "preCheck": [
+    {
+     "q": "-7 + 3 =",
+     "c": [
+      "-4",
+      "4",
+      "-10"
+     ],
+     "a": 0,
+     "lesson": "gap-m5-w1s1"
+    },
+    {
+     "q": "Simplify 3x + 5 - x + 2",
+     "c": [
+      "4x + 7",
+      "9x",
+      "2x + 7"
+     ],
+     "a": 2,
+     "lesson": "gap-m5-w1s3"
+    },
+    {
+     "q": "Solve 2x + 5 = 17",
+     "c": [
+      "x = 7",
+      "x = 6",
+      "x = 11"
+     ],
+     "a": 1,
+     "lesson": "gap-m5-w2s3"
+    },
+    {
+     "q": "Solve 5x - 4 = 2x + 11",
+     "c": [
+      "x = 5",
+      "x = 7",
+      "x = 3"
+     ],
+     "a": 0,
+     "lesson": "gap-m5-w3s2"
+    },
+    {
+     "q": "Solve -3x > 12",
+     "c": [
+      "x < -4",
+      "x < 4",
+      "x > -4"
+     ],
+     "a": 0,
+     "lesson": "gap-m5-w4s3"
+    },
+    {
+     "q": "Slope through (1, 2) and (3, 8)",
+     "c": [
+      "3",
+      "1/3",
+      "6"
+     ],
+     "a": 0,
+     "lesson": "gap-m5-w5s3"
+    },
+    {
+     "q": "x^3 * x^4 =",
+     "c": [
+      "x^12",
+      "2x^7",
+      "x^7"
+     ],
+     "a": 2,
+     "lesson": "gap-m5-w7s1"
+    },
+    {
+     "q": "Factor x^2 + 5x + 6",
+     "c": [
+      "(x + 1)(x + 6)",
+      "(x + 5)(x + 1)",
+      "(x + 2)(x + 3)"
+     ],
+     "a": 2,
+     "lesson": "gap-m5-w8s3"
+    }
+   ],
+   "preCheckRule": "Give the eight items without a calculator. A learner starts at the first lesson whose item they missed; a learner who gets all eight right skips the module.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "-4 - (-9) =",
+      "c": [
+       "-5",
+       "-13",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "2 + 3 x 4^2 =",
+      "c": [
+       "50",
+       "80",
+       "196"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Simplify 4(2x - 3) - x",
+      "c": [
+       "7x - 3",
+       "7x - 12",
+       "8x - 3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve 3(x + 2) = 21",
+      "c": [
+       "x = 6.3",
+       "x = 5",
+       "x = 7"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve 4x - 7 = 2x + 9",
+      "c": [
+       "x = 8",
+       "x = 1",
+       "x = 16"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many solutions does 2(x + 3) = 2x + 6 have?",
+      "c": [
+       "One",
+       "Infinitely many",
+       "None"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve A = lw for w",
+      "c": [
+       "w = A - l",
+       "w = A/l",
+       "w = Al"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve -2x + 1 <= 9",
+      "c": [
+       "x >= 4",
+       "x >= -4",
+       "x <= -4"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Slope of y = -3x + 5",
+      "c": [
+       "5",
+       "-3",
+       "3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Line with slope 2 through (0, -1)",
+      "c": [
+       "y = 2x + 1",
+       "y = 2x - 1",
+       "y = -x + 2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Slope through (-2, 5) and (2, -3)",
+      "c": [
+       "-2",
+       "2",
+       "-1/2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "(2x^3)^2 =",
+      "c": [
+       "4x^6",
+       "2x^6",
+       "4x^5"
+      ],
+      "a": 0
+     },
+     {
+      "q": "5^0 + 2^-1 =",
+      "c": [
+       "0.5",
+       "3",
+       "1.5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "(x + 4)(x - 2) =",
+      "c": [
+       "x^2 - 8",
+       "x^2 + 6x - 8",
+       "x^2 + 2x - 8"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Factor x^2 - 7x + 12",
+      "c": [
+       "(x - 3)(x - 4)",
+       "(x + 3)(x + 4)",
+       "(x - 2)(x - 6)"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m5.json"
   },
   {
    "id": "E1",
@@ -62,7 +1109,270 @@
    "grades": "K-3, and any older non-decoder",
    "closes": "Phonemic awareness; letter sounds; CVC words, blends and digraphs; vowel teams; multisyllable words (RF.K.2-3 to RF.3.3)",
    "handsBackTo": "Grade 2 or Grade 3 ELA, Q1",
-   "lessons": []
+   "lessons": [
+    "gap-e1-w1s1",
+    "gap-e1-w1s2",
+    "gap-e1-w1s3",
+    "gap-e1-w2s1",
+    "gap-e1-w2s2",
+    "gap-e1-w2s3",
+    "gap-e1-w3s1",
+    "gap-e1-w3s2",
+    "gap-e1-w3s3",
+    "gap-e1-w4s1",
+    "gap-e1-w4s2",
+    "gap-e1-w4s3",
+    "gap-e1-w5s1",
+    "gap-e1-w5s2",
+    "gap-e1-w5s3",
+    "gap-e1-w6s1",
+    "gap-e1-w6s2",
+    "gap-e1-w6s3",
+    "gap-e1-w7s1",
+    "gap-e1-w7s2",
+    "gap-e1-w7s3",
+    "gap-e1-w8s1",
+    "gap-e1-w8s2",
+    "gap-e1-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 40,
+   "weekPlan": [
+    "Phonemic awareness: syllables, rhyme, first sounds, blending and segmenting",
+    "Letter sounds: consonants and the five short vowels",
+    "CVC words, high-frequency words and first decodable sentences",
+    "Digraphs and consonant blends",
+    "Long vowels: silent e and vowel teams",
+    "R-controlled vowels, diphthongs and inflected endings",
+    "Syllables, prefixes and suffixes",
+    "Multisyllable words, irregular words and reading connected text"
+   ],
+   "olderReaders": "Learners in grades 4 to 12 take the same lessons in the intervention block with age-appropriate word lists and passages (sports, jobs, news, science) in place of picture-book words. The teacher swaps the example words; the skill order stays the same.",
+   "preCheck": [
+    {
+     "q": "Which word rhymes with 'cap'? (said aloud)",
+     "c": [
+      "map",
+      "cup",
+      "cat"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w1s1"
+    },
+    {
+     "q": "Blend the sounds /s/ /u/ /n/. What word?",
+     "c": [
+      "nut",
+      "sun",
+      "sin"
+     ],
+     "a": 1,
+     "lesson": "gap-e1-w1s3"
+    },
+    {
+     "q": "What sound does the letter i make in 'pig'?",
+     "c": [
+      "the short i in 'it'",
+      "the long i in 'ice'",
+      "the e in 'egg'"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w2s2"
+    },
+    {
+     "q": "Read: ship. Which picture?",
+     "c": [
+      "a chip",
+      "a boat",
+      "a sheep"
+     ],
+     "a": 1,
+     "lesson": "gap-e1-w4s1"
+    },
+    {
+     "q": "Read: stamp. How many sounds?",
+     "c": [
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "lesson": "gap-e1-w4s3"
+    },
+    {
+     "q": "Read: cake. Is the a long or short?",
+     "c": [
+      "Long",
+      "Short"
+     ],
+     "a": 0,
+     "lesson": "gap-e1-w5s1"
+    },
+    {
+     "q": "Read: boat. Which sound does 'oa' make?",
+     "c": [
+      "the oo in 'moon'",
+      "the o in 'go'",
+      "the o in 'hot'"
+     ],
+     "a": 1,
+     "lesson": "gap-e1-w5s3"
+    },
+    {
+     "q": "Read: unhelpful. What does it mean?",
+     "c": [
+      "very helpful",
+      "not helpful",
+      "helpful again"
+     ],
+     "a": 1,
+     "lesson": "gap-e1-w7s2"
+    }
+   ],
+   "preCheckRule": "Give items aloud one to one. A learner starts at the first lesson whose item they missed. Older learners who read the week 5 to 8 items correctly skip weeks 1 to 4.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "How many syllables in 'basketball'?",
+      "c": [
+       "3",
+       "4",
+       "2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Change the /m/ in 'mat' to /s/. New word?",
+      "c": [
+       "sat",
+       "mast",
+       "tam"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: chop. First sound?",
+      "c": [
+       "/k/",
+       "/sh/",
+       "/ch/"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Read: frog. Which letters make a blend?",
+      "c": [
+       "og",
+       "ro",
+       "fr"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Read: kite. Why is the i long?",
+      "c": [
+       "It is always long",
+       "The silent e at the end",
+       "The t"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which word has the same vowel sound as 'rain'?",
+      "c": [
+       "play",
+       "ran",
+       "read"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: night. Which letters spell the long i?",
+      "c": [
+       "igh",
+       "ni",
+       "ht"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: farm. The 'ar' sounds like",
+      "c": [
+       "the a in 'cat'",
+       "the a in 'make'",
+       "the ar in 'car'"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Read: coin. Which word has the same vowel sound?",
+      "c": [
+       "boy",
+       "cone",
+       "can"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: jumped. The -ed sounds like",
+      "c": [
+       "/d/",
+       "/ed/",
+       "/t/"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Split 'rabbit' into syllables.",
+      "c": [
+       "rabb-it",
+       "rab-bit",
+       "ra-bbit"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Read: replay. What does it mean?",
+      "c": [
+       "play again",
+       "not play",
+       "a good player"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Read: careless. What does it mean?",
+      "c": [
+       "without care",
+       "full of care",
+       "care again"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is a word you have to know by sight because it breaks the rules?",
+      "c": [
+       "sat",
+       "said",
+       "sad"
+      ],
+      "a": 1
+     },
+     {
+      "q": "You read 'The dog barked at the cat' as 'The dog barked at the car'. What should you do?",
+      "c": [
+       "Go back and fix it because 'car' doesn't fit the picture or sentence",
+       "Keep going",
+       "Skip the sentence"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-e1.json"
   },
   {
    "id": "E2",

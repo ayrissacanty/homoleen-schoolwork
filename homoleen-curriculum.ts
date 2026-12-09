@@ -383,3 +383,30 @@ export const DailyLessons = {
     return (await DailyLessons.load(grade, subject, base)).find((l) => l.id === d.lesson) ?? null;
   },
 };
+
+// ---------------- gap module lessons (fetched, not bundled) ----------------
+/** A gap module lesson: three 40-minute sessions a week for the module's weeks (curriculum/gap-modules.json). */
+export interface GapLessonDef extends LessonDef { module: string; week: number; session: number; practice?: string; misconception?: string; }
+
+const GAP_CACHE = new Map<string, Promise<GapLessonDef[]>>();
+
+export const GapLessons = {
+  /** Load one gap module's lessons (for example "M3" or "E1") from `base`. Cached per file. */
+  load(moduleId: string, base = "curriculum/lessons/"): Promise<GapLessonDef[]> {
+    const url = `${base}gap-${moduleId.toLowerCase()}.json`;
+    let p = GAP_CACHE.get(url);
+    if (!p) {
+      p = fetch(url).then((r) => {
+        if (!r.ok) throw new Error(`gap lessons ${url}: ${r.status}`);
+        return r.json() as Promise<GapLessonDef[]>;
+      });
+      p.catch(() => GAP_CACHE.delete(url));
+      GAP_CACHE.set(url, p);
+    }
+    return p;
+  },
+  /** The lesson for a module week (1-based) and session (1-3), or null if the module has none there. */
+  async forSession(moduleId: string, week: number, session: number, base?: string): Promise<GapLessonDef | null> {
+    return (await GapLessons.load(moduleId, base)).find((l) => l.week === week && l.session === session) ?? null;
+  },
+};

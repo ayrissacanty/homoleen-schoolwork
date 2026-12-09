@@ -1,0 +1,2792 @@
+[
+ {
+  "id": "gap-m2-w1s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 1,
+  "session": 1,
+  "standards": [
+   "3.OA.1"
+  ],
+  "title": "Equal groups",
+  "blurb": "Multiplication counts equal groups fast.",
+  "intro": "A pack of gum has 5 sticks. How many sticks in 3 packs?",
+  "points": [
+   "Equal groups all have the same number",
+   "Multiplication: number of groups x number in each",
+   "3 x 5 means 3 groups of 5",
+   "We can add 5 + 5 + 5 or multiply"
+  ],
+  "examples": [
+   "3 packs x 5 sticks = 15 sticks.",
+   "4 groups of 2 = 4 x 2 = 8.",
+   "Not equal groups: 3, 5 and 2 can't be multiplied as one fact."
+  ],
+  "practice": "Make equal groups with counters and write the repeated addition and the multiplication.",
+  "wrap": "Groups times how many in each.",
+  "homework": "Find three things at home that come in equal groups and write the multiplication.",
+  "glossary": {
+   "equal groups": "groups with the same number",
+   "factor": "a number being multiplied",
+   "product": "the answer to a multiplication"
+  },
+  "whys": [
+   "Multiplying is faster than adding the same number many times.",
+   "It's the base for division, fractions and area."
+  ],
+  "misconception": "If you got 9, you added 6 and 3. We need 6 groups of 3: 3 + 3 + 3 + 3 + 3 + 3 = 18.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A pack of gum has 5 sticks. How many sticks in 3 packs?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Equal groups",
+     "lines": [
+      "Equal groups all have the same number",
+      "Multiplication: number of groups x number in each",
+      "3 x 5 means 3 groups of 5",
+      "We can add 5 + 5 + 5 or multiply"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 packs x 5 sticks = 15 sticks.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 6 groups of 3. Write it and solve.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 6 x 3 = 18.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 9, you added 6 and 3. We need 6 groups of 3: 3 + 3 + 3 + 3 + 3 + 3 = 18.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Groups times how many in each.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2 groups of 7 =",
+    "c": [
+     "27",
+     "9",
+     "14"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which means 4 groups of 6?",
+    "c": [
+     "4 x 6",
+     "6 - 4",
+     "4 + 6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5 + 5 + 5 + 5 is the same as",
+    "c": [
+     "54",
+     "5 x 4",
+     "5 + 4"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w1s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 1,
+  "session": 2,
+  "standards": [
+   "3.OA.1",
+   "3.OA.3"
+  ],
+  "title": "Arrays",
+  "blurb": "Rows and columns show multiplication.",
+  "intro": "An egg carton has 2 rows of 6. How many eggs?",
+  "points": [
+   "An array has equal rows",
+   "Rows x columns = total",
+   "Turning an array gives the same total",
+   "Arrays help us see facts"
+  ],
+  "examples": [
+   "2 rows of 6 = 2 x 6 = 12 eggs.",
+   "A 3 by 4 array has 12 squares.",
+   "4 rows of 3 also has 12."
+  ],
+  "practice": "Draw arrays on grid paper for eight facts and label rows, columns and total.",
+  "wrap": "Rows times columns.",
+  "homework": "Find an array at home (a muffin pan, a window) and write its fact.",
+  "glossary": {
+   "array": "objects in equal rows and columns",
+   "row": "a line going across",
+   "column": "a line going down"
+  },
+  "whys": [
+   "Arrays turn into area in grade 3 and 4.",
+   "They make the commutative property easy to see."
+  ],
+  "misconception": "If you got 9, you added rows and columns. Multiply them: 5 x 4 = 20.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "An egg carton has 2 rows of 6. How many eggs?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Arrays",
+     "lines": [
+      "An array has equal rows",
+      "Rows x columns = total",
+      "Turning an array gives the same total",
+      "Arrays help us see facts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2 rows of 6 = 2 x 6 = 12 eggs.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. An array has 5 rows of 4. How many?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 20.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 9, you added rows and columns. Multiply them: 5 x 4 = 20.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Rows times columns.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3 rows of 7 =",
+    "c": [
+     "21",
+     "37",
+     "10"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A 6 by 2 array has",
+    "c": [
+     "12",
+     "62",
+     "8"
+    ],
+    "a": 0
+   },
+   {
+    "q": "4 rows of 5 has the same total as",
+    "c": [
+     "5 rows of 4",
+     "4 rows of 4",
+     "9 rows"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w1s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 1,
+  "session": 3,
+  "standards": [
+   "3.OA.1",
+   "2.OA.4"
+  ],
+  "title": "Skip counting to multiply",
+  "blurb": "Count by the group size.",
+  "intro": "How can we find 4 x 5 without counting every dot?",
+  "points": [
+   "Skip count by the number in each group",
+   "Stop after as many counts as there are groups",
+   "Keep track on your fingers",
+   "This works for any fact"
+  ],
+  "examples": [
+   "4 x 5: 5, 10, 15, 20.",
+   "6 x 2: 2, 4, 6, 8, 10, 12.",
+   "3 x 10: 10, 20, 30."
+  ],
+  "practice": "Skip-count on a number line for six facts and mark the jumps.",
+  "wrap": "Skip count, and count the jumps.",
+  "homework": "Skip count by 5s to 50 and by 10s to 100 out loud.",
+  "glossary": {
+   "skip count": "count by the same number each time",
+   "jump": "one step on a number line",
+   "multiple": "a product of a number and a whole number"
+  },
+  "whys": [
+   "Skip counting bridges counting and multiplying.",
+   "Multiples show up in time, money and patterns."
+  ],
+  "misconception": "If you got 30, count the jumps again. 7 x 5 needs seven fives.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "How can we find 4 x 5 without counting every dot?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Skip counting to multiply",
+     "lines": [
+      "Skip count by the number in each group",
+      "Stop after as many counts as there are groups",
+      "Keep track on your fingers",
+      "This works for any fact"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4 x 5: 5, 10, 15, 20.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Skip count to find 7 x 5.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 35: 5, 10, 15, 20, 25, 30, 35.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 30, count the jumps again. 7 x 5 needs seven fives.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Skip count, and count the jumps.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "8 x 2 by skip counting:",
+    "c": [
+     "18",
+     "14",
+     "16"
+    ],
+    "a": 2
+   },
+   {
+    "q": "5 x 10 =",
+    "c": [
+     "15",
+     "50",
+     "500"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is a multiple of 5?",
+    "c": [
+     "35",
+     "41",
+     "23"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w2s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 2,
+  "session": 1,
+  "standards": [
+   "3.OA.2"
+  ],
+  "title": "Division as sharing",
+  "blurb": "Split a total into equal groups.",
+  "intro": "12 cookies, 3 friends, everyone gets the same. How many each?",
+  "points": [
+   "Division splits a total into equal parts",
+   "Sharing: we know the number of groups; find how many in each",
+   "12 / 3 = 4",
+   "The / sign means divide"
+  ],
+  "examples": [
+   "12 cookies / 3 friends = 4 each.",
+   "20 cards dealt to 4 players: 5 each.",
+   "18 / 2 = 9."
+  ],
+  "practice": "Deal counters into cups to solve six sharing problems.",
+  "wrap": "Share fairly; count one group.",
+  "homework": "Share a snack fairly with your family and write the division.",
+  "glossary": {
+   "divide": "split into equal groups",
+   "dividend": "the total being divided",
+   "quotient": "the answer to a division"
+  },
+  "whys": [
+   "Fair shares happen every day.",
+   "Division undoes multiplication."
+  ],
+  "misconception": "If you said 20, you subtracted. Sharing means splitting into 4 equal groups: 24 / 4 = 6.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "12 cookies, 3 friends, everyone gets the same. How many each?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Division as sharing",
+     "lines": [
+      "Division splits a total into equal parts",
+      "Sharing: we know the number of groups; find how many in each",
+      "12 / 3 = 4",
+      "The / sign means divide"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 12 cookies / 3 friends = 4 each.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 24 stickers shared by 4 kids. How many each?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 6.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 20, you subtracted. Sharing means splitting into 4 equal groups: 24 / 4 = 6.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Share fairly; count one group.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "10 / 2 =",
+    "c": [
+     "12",
+     "5",
+     "8"
+    ],
+    "a": 1
+   },
+   {
+    "q": "15 shared among 5 =",
+    "c": [
+     "10",
+     "20",
+     "3"
+    ],
+    "a": 2
+   },
+   {
+    "q": "16 / 4 =",
+    "c": [
+     "4",
+     "12",
+     "20"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w2s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 2,
+  "session": 2,
+  "standards": [
+   "3.OA.2",
+   "3.OA.6"
+  ],
+  "title": "Division as grouping",
+  "blurb": "How many groups can we make?",
+  "intro": "We have 18 wheels. Each wagon needs 3. How many wagons?",
+  "points": [
+   "Grouping: we know how many in each group; find the number of groups",
+   "18 / 3 = 6 wagons",
+   "Division is a missing factor: 3 x ? = 18",
+   "Both kinds of division use the same sign"
+  ],
+  "examples": [
+   "18 wheels / 3 = 6 wagons.",
+   "30 eggs in cartons of 10: 3 cartons.",
+   "3 x 6 = 18, so 18 / 3 = 6."
+  ],
+  "practice": "Make groups of a given size with counters for six problems.",
+  "wrap": "Division asks for a missing factor.",
+  "homework": "Group 20 coins into piles of 5 and write the division.",
+  "glossary": {
+   "missing factor": "the unknown number in a multiplication",
+   "divisor": "the number you divide by",
+   "group size": "how many in each group"
+  },
+  "whys": [
+   "Packing, seating and teams use grouping.",
+   "Seeing division as a missing factor makes facts easy."
+  ],
+  "misconception": "If you got 30, you subtracted only once. How many 5s fit in 35? 5 x 7 = 35.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "We have 18 wheels. Each wagon needs 3. How many wagons?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Division as grouping",
+     "lines": [
+      "Grouping: we know how many in each group; find the number of groups",
+      "18 / 3 = 6 wagons",
+      "Division is a missing factor: 3 x ? = 18",
+      "Both kinds of division use the same sign"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 18 wheels / 3 = 6 wagons.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 35 apples in bags of 5. How many bags?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 7.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 30, you subtracted only once. How many 5s fit in 35? 5 x 7 = 35.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Division asks for a missing factor.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "12 / 2 =",
+    "c": [
+     "24",
+     "6",
+     "10"
+    ],
+    "a": 1
+   },
+   {
+    "q": "40 / 10 =",
+    "c": [
+     "4",
+     "30",
+     "400"
+    ],
+    "a": 0
+   },
+   {
+    "q": "5 x ? = 45",
+    "c": [
+     "9",
+     "40",
+     "8"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w2s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 2,
+  "session": 3,
+  "standards": [
+   "3.OA.7"
+  ],
+  "title": "Facts for 2, 5 and 10",
+  "blurb": "The easiest facts first.",
+  "intro": "What do you notice about 5 x 6 and 10 x 6?",
+  "points": [
+   "x 2 is a double",
+   "x 10 puts a zero on the end",
+   "x 5 is half of x 10",
+   "Products of 5 end in 0 or 5"
+  ],
+  "examples": [
+   "2 x 8 = 8 + 8 = 16.",
+   "10 x 7 = 70.",
+   "5 x 7 = half of 70 = 35."
+  ],
+  "practice": "Fact race: twenty x2, x5 and x10 facts with division partners.",
+  "wrap": "Double, half of ten, or add a zero.",
+  "homework": "Practise x2, x5 and x10 facts for five minutes with flash cards.",
+  "glossary": {
+   "double": "times two",
+   "half": "one of two equal parts",
+   "fact": "a basic multiplication or division"
+  },
+  "whys": [
+   "These facts unlock the harder ones.",
+   "Money uses 5s and 10s."
+  ],
+  "misconception": "If you got 90, that's 10 x 9. Five is half of ten, so take half of 90: 45.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "What do you notice about 5 x 6 and 10 x 6?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Facts for 2, 5 and 10",
+     "lines": [
+      "x 2 is a double",
+      "x 10 puts a zero on the end",
+      "x 5 is half of x 10",
+      "Products of 5 end in 0 or 5"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 2 x 8 = 8 + 8 = 16.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 5 x 9 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 45.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 90, that's 10 x 9. Five is half of ten, so take half of 90: 45.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Double, half of ten, or add a zero.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2 x 9 =",
+    "c": [
+     "11",
+     "18",
+     "29"
+    ],
+    "a": 1
+   },
+   {
+    "q": "10 x 4 =",
+    "c": [
+     "14",
+     "40",
+     "400"
+    ],
+    "a": 1
+   },
+   {
+    "q": "5 x 8 =",
+    "c": [
+     "35",
+     "40",
+     "45"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w3s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 3,
+  "session": 1,
+  "standards": [
+   "3.OA.5"
+  ],
+  "title": "The turnaround rule and the zero and one rules",
+  "blurb": "Order doesn't matter; zero and one are special.",
+  "intro": "Is 3 x 8 the same as 8 x 3? Let's turn an array.",
+  "points": [
+   "Commutative: a x b = b x a",
+   "Any number x 1 is itself",
+   "Any number x 0 is 0",
+   "These rules cut the facts to learn by half"
+  ],
+  "examples": [
+   "3 x 8 = 8 x 3 = 24.",
+   "1 x 9 = 9.",
+   "0 x 7 = 0: zero groups of 7 is nothing."
+  ],
+  "practice": "Sort fact cards into turnaround pairs, then circle the 0 and 1 facts.",
+  "wrap": "Turn it around if it helps.",
+  "homework": "Explain to a grown-up why 0 x 50 is 0.",
+  "glossary": {
+   "commutative property": "changing the order of factors keeps the product",
+   "identity": "x 1 leaves a number unchanged",
+   "zero property": "x 0 makes 0"
+  },
+  "whys": [
+   "Half the facts come free.",
+   "Properties are rules used in algebra."
+  ],
+  "misconception": "If you started over, remember the order of factors doesn't change the product.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is 3 x 8 the same as 8 x 3? Let's turn an array.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The turnaround rule and the zero and one rules",
+     "lines": [
+      "Commutative: a x b = b x a",
+      "Any number x 1 is itself",
+      "Any number x 0 is 0",
+      "These rules cut the facts to learn by half"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 x 8 = 8 x 3 = 24.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. If 6 x 9 = 54, what is 9 x 6?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 54.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you started over, remember the order of factors doesn't change the product.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Turn it around if it helps.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "1 x 12 =",
+    "c": [
+     "12",
+     "13",
+     "1"
+    ],
+    "a": 0
+   },
+   {
+    "q": "0 x 100 =",
+    "c": [
+     "100",
+     "1",
+     "0"
+    ],
+    "a": 2
+   },
+   {
+    "q": "7 x 3 = 3 x ?",
+    "c": [
+     "10",
+     "3",
+     "7"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w3s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 3,
+  "session": 2,
+  "standards": [
+   "3.OA.5",
+   "3.OA.7"
+  ],
+  "title": "Breaking apart: facts for 3 and 4",
+  "blurb": "Use facts you know to build new ones.",
+  "intro": "We don't know 4 x 7 yet. Do we know 2 x 7?",
+  "points": [
+   "x 4 is double the x 2 fact",
+   "x 3 is x 2 plus one more group",
+   "Break a factor into easier parts",
+   "This is the distributive property"
+  ],
+  "examples": [
+   "4 x 7 = double 2 x 7 = double 14 = 28.",
+   "3 x 8 = 2 x 8 + 8 = 16 + 8 = 24.",
+   "3 x 6 = 18."
+  ],
+  "practice": "Split arrays with a line to solve eight x3 and x4 facts.",
+  "wrap": "Break it apart, then put it together.",
+  "homework": "Write how you'd solve 4 x 9 by doubling.",
+  "glossary": {
+   "distributive property": "split a factor, multiply each part, add",
+   "decompose": "break into parts",
+   "double": "multiply by two"
+  },
+  "whys": [
+   "You never need to memorize alone; you can rebuild.",
+   "This idea is how multi-digit multiplication works."
+  ],
+  "misconception": "If you got 24, that's 3 x 8. Four groups is one more 8.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "We don't know 4 x 7 yet. Do we know 2 x 7?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Breaking apart: facts for 3 and 4",
+     "lines": [
+      "x 4 is double the x 2 fact",
+      "x 3 is x 2 plus one more group",
+      "Break a factor into easier parts",
+      "This is the distributive property"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4 x 7 = double 2 x 7 = double 14 = 28.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 4 x 8 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 32: 2 x 8 = 16, doubled is 32.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 24, that's 3 x 8. Four groups is one more 8.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Break it apart, then put it together.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3 x 7 =",
+    "c": [
+     "21",
+     "24",
+     "10"
+    ],
+    "a": 0
+   },
+   {
+    "q": "4 x 6 =",
+    "c": [
+     "24",
+     "28",
+     "20"
+    ],
+    "a": 0
+   },
+   {
+    "q": "4 x 9 =",
+    "c": [
+     "45",
+     "32",
+     "36"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w3s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 3,
+  "session": 3,
+  "standards": [
+   "3.OA.7"
+  ],
+  "title": "Facts for 6",
+  "blurb": "Use 5 x n plus one more group.",
+  "intro": "6 x 7: I know 5 x 7. What's one more 7?",
+  "points": [
+   "6 x n = 5 x n + n",
+   "Or double the x 3 fact",
+   "Products of 6 with even numbers end in that number: 6 x 4 = 24",
+   "Check with the turnaround"
+  ],
+  "examples": [
+   "6 x 7 = 35 + 7 = 42.",
+   "6 x 4 = double 3 x 4 = 24.",
+   "6 x 8 = 48."
+  ],
+  "practice": "Solve the x6 facts two ways and compare.",
+  "wrap": "Five groups and one more.",
+  "homework": "Practise x6 facts with a partner, each solving it a different way.",
+  "glossary": {
+   "strategy": "a plan for solving",
+   "even number": "a number ending in 0, 2, 4, 6 or 8",
+   "known fact": "a fact you remember"
+  },
+  "whys": [
+   "Sixes connect fives and threes.",
+   "More ways to check means fewer mistakes."
+  ],
+  "misconception": "If you got 45, that's 5 x 9. Add one more 9: 54.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "6 x 7: I know 5 x 7. What's one more 7?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Facts for 6",
+     "lines": [
+      "6 x n = 5 x n + n",
+      "Or double the x 3 fact",
+      "Products of 6 with even numbers end in that number: 6 x 4 = 24",
+      "Check with the turnaround"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 6 x 7 = 35 + 7 = 42.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 6 x 9 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 54.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 45, that's 5 x 9. Add one more 9: 54.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Five groups and one more.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "6 x 6 =",
+    "c": [
+     "30",
+     "42",
+     "36"
+    ],
+    "a": 2
+   },
+   {
+    "q": "6 x 8 =",
+    "c": [
+     "42",
+     "48",
+     "54"
+    ],
+    "a": 1
+   },
+   {
+    "q": "6 x 3 =",
+    "c": [
+     "24",
+     "9",
+     "18"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w4s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 4,
+  "session": 1,
+  "standards": [
+   "3.OA.7"
+  ],
+  "title": "Facts for 7 and 8",
+  "blurb": "The hardest facts, broken into easy ones.",
+  "intro": "7 x 8 is the fact people miss most. Let's take it apart.",
+  "points": [
+   "8 x n is double, double, double",
+   "7 x n = 5 x n + 2 x n",
+   "Only a few new facts: 7 x 7, 7 x 8, 8 x 8",
+   "Say them until they're quick"
+  ],
+  "examples": [
+   "8 x 6: 6, 12, 24, 48.",
+   "7 x 8 = 40 + 16 = 56.",
+   "7 x 7 = 49; 8 x 8 = 64."
+  ],
+  "practice": "Fact sprint with the 7s and 8s, then a strategy check on any misses.",
+  "wrap": "Split 7 into 5 and 2; double 8 three times.",
+  "homework": "Make a card for 7 x 8 = 56 and stick it somewhere you'll see.",
+  "glossary": {
+   "double double double": "times two three times = times eight",
+   "fluency": "knowing facts quickly",
+   "split": "break a factor apart"
+  },
+  "whys": [
+   "Sevens and eights finish the facts table.",
+   "Fluent facts are needed for long multiplication."
+  ],
+  "misconception": "If you got 48, that's 8 x 6. Seven sixes is 30 + 12 = 42.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "7 x 8 is the fact people miss most. Let's take it apart.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Facts for 7 and 8",
+     "lines": [
+      "8 x n is double, double, double",
+      "7 x n = 5 x n + 2 x n",
+      "Only a few new facts: 7 x 7, 7 x 8, 8 x 8",
+      "Say them until they're quick"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 8 x 6: 6, 12, 24, 48.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 7 x 6 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 42.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 48, that's 8 x 6. Seven sixes is 30 + 12 = 42.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Split 7 into 5 and 2; double 8 three times.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "7 x 8 =",
+    "c": [
+     "56",
+     "64",
+     "54"
+    ],
+    "a": 0
+   },
+   {
+    "q": "8 x 4 =",
+    "c": [
+     "36",
+     "24",
+     "32"
+    ],
+    "a": 2
+   },
+   {
+    "q": "7 x 9 =",
+    "c": [
+     "63",
+     "72",
+     "56"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w4s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 4,
+  "session": 2,
+  "standards": [
+   "3.OA.7",
+   "3.OA.9"
+  ],
+  "title": "Facts for 9",
+  "blurb": "The nines pattern.",
+  "intro": "Look at 9 x 1 through 9 x 10. What patterns do you see?",
+  "points": [
+   "9 x n = 10 x n - n",
+   "The digits of a nines product add to 9",
+   "The tens digit is one less than the other factor",
+   "Finger trick works too"
+  ],
+  "examples": [
+   "9 x 7 = 70 - 7 = 63.",
+   "9 x 6 = 54: 5 + 4 = 9.",
+   "9 x 8: tens digit 7, so 72."
+  ],
+  "practice": "Find the nines patterns in a table, then solve twelve nines facts.",
+  "wrap": "Ten groups minus one group.",
+  "homework": "Teach a grown-up one nines trick.",
+  "glossary": {
+   "pattern": "something that repeats in a rule",
+   "digit sum": "the digits added together",
+   "check": "test an answer"
+  },
+  "whys": [
+   "Patterns make memorizing easier.",
+   "Checking digit sums catches mistakes."
+  ],
+  "misconception": "If you got 40, that's 10 x 4. Take away one 4: 36.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Look at 9 x 1 through 9 x 10. What patterns do you see?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Facts for 9",
+     "lines": [
+      "9 x n = 10 x n - n",
+      "The digits of a nines product add to 9",
+      "The tens digit is one less than the other factor",
+      "Finger trick works too"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 9 x 7 = 70 - 7 = 63.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 9 x 4 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 36.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 40, that's 10 x 4. Take away one 4: 36.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ten groups minus one group.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "9 x 9 =",
+    "c": [
+     "72",
+     "99",
+     "81"
+    ],
+    "a": 2
+   },
+   {
+    "q": "9 x 5 =",
+    "c": [
+     "45",
+     "50",
+     "54"
+    ],
+    "a": 0
+   },
+   {
+    "q": "9 x 3 =",
+    "c": [
+     "33",
+     "27",
+     "30"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w4s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 4,
+  "session": 3,
+  "standards": [
+   "3.OA.4",
+   "3.OA.6"
+  ],
+  "title": "Fact families and unknowns",
+  "blurb": "Use multiplication to divide.",
+  "intro": "If 7 x 6 = 42, what is 42 / 7?",
+  "points": [
+   "A fact family: two multiplications and two divisions",
+   "To divide, think of the missing factor",
+   "The unknown can be in any spot",
+   "Check by multiplying"
+  ],
+  "examples": [
+   "Family 6, 7, 42: 6 x 7, 7 x 6, 42 / 6, 42 / 7.",
+   "56 / 8 = ? : 8 x 7 = 56, so 7.",
+   "? x 9 = 72: 8."
+  ],
+  "practice": "Solve twelve unknown-factor and division problems, writing the fact used.",
+  "wrap": "Every division is a multiplication fact.",
+  "homework": "Write the fact families for 3, 8, 24 and 9, 4, 36.",
+  "glossary": {
+   "fact family": "related facts using the same three numbers",
+   "unknown": "a number we don't know yet",
+   "inverse": "an operation that undoes another"
+  },
+  "whys": [
+   "Division facts come free from multiplication facts.",
+   "Unknowns are early algebra."
+  ],
+  "misconception": "If you got 42, you subtracted. Think: 6 x ? = 48.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If 7 x 6 = 42, what is 42 / 7?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Fact families and unknowns",
+     "lines": [
+      "A fact family: two multiplications and two divisions",
+      "To divide, think of the missing factor",
+      "The unknown can be in any spot",
+      "Check by multiplying"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. Family 6, 7, 42: 6 x 7, 7 x 6, 42 / 6, 42 / 7.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 48 / 6 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 8.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 42, you subtracted. Think: 6 x ? = 48.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every division is a multiplication fact.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "63 / 7 =",
+    "c": [
+     "9",
+     "7",
+     "8"
+    ],
+    "a": 0
+   },
+   {
+    "q": "? x 4 = 28",
+    "c": [
+     "6",
+     "7",
+     "24"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which is in the family of 5, 8, 40?",
+    "c": [
+     "40 / 8 = 5",
+     "40 - 8 = 32",
+     "5 + 8 = 13"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w5s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 5,
+  "session": 1,
+  "standards": [
+   "3.OA.3"
+  ],
+  "title": "Multiplication and division word problems",
+  "blurb": "Decide: groups, sharing or comparing?",
+  "intro": "A ticket costs $6. How much for 7 tickets? What kind of problem is this?",
+  "points": [
+   "Find the total from equal groups: multiply",
+   "Split a total equally: divide",
+   "Times as many: multiply (4.OA.1)",
+   "Draw a model, then write an equation"
+  ],
+  "examples": [
+   "7 tickets x $6 = $42.",
+   "36 chairs in 4 equal rows: 36 / 4 = 9.",
+   "Jo has 3 times as many cards as Ty's 8: 24."
+  ],
+  "practice": "Sort ten word problems by operation, then solve.",
+  "wrap": "Draw it, then decide multiply or divide.",
+  "homework": "Write one multiply and one divide story about food.",
+  "glossary": {
+   "times as many": "multiply to compare",
+   "equation": "a math sentence with =",
+   "model": "a drawing that shows the problem"
+  },
+  "whys": [
+   "Real questions don't say 'multiply'.",
+   "Choosing the operation is the main skill."
+  ],
+  "misconception": "If you got 225, you multiplied. The total is split, so divide: 45 / 5 = 9.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "A ticket costs $6. How much for 7 tickets? What kind of problem is this?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiplication and division word problems",
+     "lines": [
+      "Find the total from equal groups: multiply",
+      "Split a total equally: divide",
+      "Times as many: multiply (4.OA.1)",
+      "Draw a model, then write an equation"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 7 tickets x $6 = $42.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. There are 45 crayons in 5 equal boxes. How many in each?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 9 crayons.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 225, you multiplied. The total is split, so divide: 45 / 5 = 9.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Draw it, then decide multiply or divide.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "8 teams of 4 players. Players?",
+    "c": [
+     "12",
+     "32",
+     "2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A dog is 4 times as old as a 2-year-old cat. Dog's age?",
+    "c": [
+     "2",
+     "6",
+     "8"
+    ],
+    "a": 2
+   },
+   {
+    "q": "54 beads, 6 per bracelet. Bracelets?",
+    "c": [
+     "48",
+     "60",
+     "9"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w5s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 5,
+  "session": 2,
+  "standards": [
+   "4.OA.3"
+  ],
+  "title": "Remainders",
+  "blurb": "What's left over, and what it means.",
+  "intro": "17 kids, teams of 5. How many teams? Is anyone left?",
+  "points": [
+   "Sometimes a total doesn't split evenly",
+   "The leftover is the remainder",
+   "17 / 5 = 3 R2",
+   "The remainder must be less than the divisor"
+  ],
+  "examples": [
+   "17 / 5 = 3 teams, 2 kids left.",
+   "25 / 4 = 6 R1.",
+   "30 / 7 = 4 R2."
+  ],
+  "practice": "Solve with counters; record quotient and remainder.",
+  "wrap": "Leftovers are smaller than the divisor.",
+  "homework": "Share 13 items into 3 groups and write the remainder.",
+  "glossary": {
+   "remainder": "what is left after dividing",
+   "R": "short for remainder",
+   "evenly": "with nothing left over"
+  },
+  "whys": [
+   "Real sharing often leaves extras.",
+   "Remainders lead to fractions and decimals."
+  ],
+  "misconception": "If you wrote 4 R7, the remainder is too big. Another 4 fits: 5 R3.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "17 kids, teams of 5. How many teams? Is anyone left?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Remainders",
+     "lines": [
+      "Sometimes a total doesn't split evenly",
+      "The leftover is the remainder",
+      "17 / 5 = 3 R2",
+      "The remainder must be less than the divisor"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 17 / 5 = 3 teams, 2 kids left.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 23 / 4 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5 R3.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you wrote 4 R7, the remainder is too big. Another 4 fits: 5 R3.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Leftovers are smaller than the divisor.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "19 / 3 =",
+    "c": [
+     "5 R4",
+     "6",
+     "6 R1"
+    ],
+    "a": 2
+   },
+   {
+    "q": "40 / 6 =",
+    "c": [
+     "6 R4",
+     "7 R2",
+     "6"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Can a remainder be bigger than the divisor?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w5s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 5,
+  "session": 3,
+  "standards": [
+   "4.OA.3"
+  ],
+  "title": "What to do with a remainder",
+  "blurb": "Round up, drop it, or share it.",
+  "intro": "26 people, 4 to a car. How many cars do we need?",
+  "points": [
+   "Read what the question asks",
+   "Round up when everyone must fit",
+   "Drop the remainder when only full groups count",
+   "Sometimes the remainder is the answer"
+  ],
+  "examples": [
+   "26 / 4 = 6 R2: we need 7 cars.",
+   "26 cents buys how many 4-cent stickers? 6.",
+   "26 cookies in bags of 4: 2 left over."
+  ],
+  "practice": "Solve eight problems and explain each remainder choice.",
+  "wrap": "The question decides what the remainder means.",
+  "homework": "Plan how many tables for 30 guests at 4 per table.",
+  "glossary": {
+   "round up": "use the next whole number",
+   "interpret": "decide what a number means",
+   "full group": "a group with nothing missing"
+  },
+  "whys": [
+   "Wrong remainder choices leave people behind.",
+   "Thinking about meaning beats only computing."
+  ],
+  "misconception": "If you said 4, two students would be left at school. Round up when everyone must ride.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "26 people, 4 to a car. How many cars do we need?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "What to do with a remainder",
+     "lines": [
+      "Read what the question asks",
+      "Round up when everyone must fit",
+      "Drop the remainder when only full groups count",
+      "Sometimes the remainder is the answer"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 26 / 4 = 6 R2: we need 7 cars.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 50 students ride buses holding 12 each. How many buses?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 5 buses: 50 / 12 = 4 R2, so round up.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 4, two students would be left at school. Round up when everyone must ride.",
+    "mood": "thinking"
+   },
+   {
+    "say": "The question decides what the remainder means.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "31 eggs, 6 per carton. Full cartons?",
+    "c": [
+     "5",
+     "6",
+     "1"
+    ],
+    "a": 0
+   },
+   {
+    "q": "31 eggs, 6 per carton. Cartons to hold all?",
+    "c": [
+     "5",
+     "6",
+     "7"
+    ],
+    "a": 1
+   },
+   {
+    "q": "31 eggs, 6 per carton. Eggs left over?",
+    "c": [
+     "6",
+     "1",
+     "5"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w6s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 6,
+  "session": 1,
+  "standards": [
+   "3.NBT.3",
+   "4.NBT.1"
+  ],
+  "title": "Multiplying by tens and hundreds",
+  "blurb": "Use basic facts with place value.",
+  "intro": "If 3 x 4 = 12, what's 3 x 40? 3 x 400?",
+  "points": [
+   "3 x 40 = 3 x 4 tens = 12 tens = 120",
+   "3 x 400 = 12 hundreds = 1,200",
+   "Multiply the basic fact, then count the zeros",
+   "Watch facts that already end in 0: 5 x 40 = 200"
+  ],
+  "examples": [
+   "7 x 30 = 21 tens = 210.",
+   "6 x 500 = 3,000.",
+   "40 x 20 = 800."
+  ],
+  "practice": "Fill a pattern chart: 3 x 4, 3 x 40, 3 x 400, 30 x 40.",
+  "wrap": "Basic fact, then place value.",
+  "homework": "Solve 8 x 60 and 9 x 300 and explain.",
+  "glossary": {
+   "multiple of ten": "10, 20, 30 and so on",
+   "place value": "what a digit is worth by its place",
+   "zeros": "placeholders"
+  },
+  "whys": [
+   "This is the base of multi-digit multiplication.",
+   "Estimates use it constantly."
+  ],
+  "misconception": "If you got 30, you dropped the ten. 5 tens x 6 is 30 tens: 300.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "If 3 x 4 = 12, what's 3 x 40? 3 x 400?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiplying by tens and hundreds",
+     "lines": [
+      "3 x 40 = 3 x 4 tens = 12 tens = 120",
+      "3 x 400 = 12 hundreds = 1,200",
+      "Multiply the basic fact, then count the zeros",
+      "Watch facts that already end in 0: 5 x 40 = 200"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 7 x 30 = 21 tens = 210.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 50 x 6 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 300.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 30, you dropped the ten. 5 tens x 6 is 30 tens: 300.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Basic fact, then place value.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4 x 70 =",
+    "c": [
+     "28",
+     "280",
+     "2,800"
+    ],
+    "a": 1
+   },
+   {
+    "q": "200 x 3 =",
+    "c": [
+     "600",
+     "6,000",
+     "60"
+    ],
+    "a": 0
+   },
+   {
+    "q": "20 x 30 =",
+    "c": [
+     "6,000",
+     "60",
+     "600"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w6s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 6,
+  "session": 2,
+  "standards": [
+   "4.NBT.5"
+  ],
+  "title": "The area model",
+  "blurb": "Split a factor by place value.",
+  "intro": "4 x 23: let's draw a rectangle and split 23 into 20 and 3.",
+  "points": [
+   "Draw a rectangle for the product",
+   "Split each factor by place value",
+   "Multiply each part",
+   "Add the parts"
+  ],
+  "examples": [
+   "4 x 23 = 4 x 20 + 4 x 3 = 80 + 12 = 92.",
+   "6 x 145 = 600 + 240 + 30 = 870.",
+   "12 x 15 = 100 + 50 + 20 + 10 = 180."
+  ],
+  "practice": "Solve six products with area models on grid paper.",
+  "wrap": "Split, multiply each part, add.",
+  "homework": "Draw an area model for 3 x 47.",
+  "glossary": {
+   "area model": "a rectangle split into parts to multiply",
+   "partial product": "the product of one part",
+   "expanded form": "a number written as the sum of its place values"
+  },
+  "whys": [
+   "Area models show why the steps work.",
+   "They connect to algebra later."
+  ],
+  "misconception": "If you got 153, you multiplied only the tens. 5 x 6 = 30 must be added too.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "4 x 23: let's draw a rectangle and split 23 into 20 and 3.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The area model",
+     "lines": [
+      "Draw a rectangle for the product",
+      "Split each factor by place value",
+      "Multiply each part",
+      "Add the parts"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 4 x 23 = 4 x 20 + 4 x 3 = 80 + 12 = 92.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 5 x 36 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 180: 150 + 30.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 153, you multiplied only the tens. 5 x 6 = 30 must be added too.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Split, multiply each part, add.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3 x 42 =",
+    "c": [
+     "126",
+     "92",
+     "120"
+    ],
+    "a": 0
+   },
+   {
+    "q": "7 x 18 =",
+    "c": [
+     "126",
+     "76",
+     "56"
+    ],
+    "a": 0
+   },
+   {
+    "q": "2 x 315 =",
+    "c": [
+     "630",
+     "620",
+     "317"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w6s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 6,
+  "session": 3,
+  "standards": [
+   "4.NBT.5",
+   "4.NBT.3"
+  ],
+  "title": "Estimating products",
+  "blurb": "Round, then multiply to check.",
+  "intro": "Is 6 x 48 closer to 250 or 300?",
+  "points": [
+   "Round a factor to a friendly number",
+   "Multiply the rounded numbers",
+   "Compare your answer to the estimate",
+   "If they're far apart, recheck"
+  ],
+  "examples": [
+   "6 x 48 is about 6 x 50 = 300.",
+   "4 x 312 is about 4 x 300 = 1,200.",
+   "29 x 31 is about 30 x 30 = 900."
+  ],
+  "practice": "Estimate, then calculate, eight products; mark any that look wrong.",
+  "wrap": "Estimate first, then check against it.",
+  "homework": "Estimate the cost of 4 items at $19 each.",
+  "glossary": {
+   "estimate": "a close answer",
+   "round": "change to a nearby friendly number",
+   "reasonable": "makes sense"
+  },
+  "whys": [
+   "Estimates catch big mistakes.",
+   "Shoppers estimate all the time."
+  ],
+  "misconception": "If you said 3,500, check the place value. 7 x 50 = 350.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Is 6 x 48 closer to 250 or 300?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Estimating products",
+     "lines": [
+      "Round a factor to a friendly number",
+      "Multiply the rounded numbers",
+      "Compare your answer to the estimate",
+      "If they're far apart, recheck"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 6 x 48 is about 6 x 50 = 300.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Estimate 7 x 52.",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: About 350.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you said 3,500, check the place value. 7 x 50 = 350.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Estimate first, then check against it.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Estimate 3 x 98",
+    "c": [
+     "about 3,000",
+     "about 30",
+     "about 300"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Estimate 8 x 21",
+    "c": [
+     "about 16",
+     "about 1,600",
+     "about 160"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Is 5 x 49 = 2,450 reasonable?",
+    "c": [
+     "Yes",
+     "No"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w7s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 7,
+  "session": 1,
+  "standards": [
+   "4.NBT.5"
+  ],
+  "title": "Multiplying 2- and 3-digit numbers by 1 digit",
+  "blurb": "Partial products in columns.",
+  "intro": "Let's do 3 x 246 with partial products.",
+  "points": [
+   "Multiply the ones, the tens, then the hundreds",
+   "Write each partial product on its own line",
+   "Add the partial products",
+   "Check with an estimate"
+  ],
+  "examples": [
+   "3 x 246: 18 + 120 + 600 = 738.",
+   "4 x 57: 28 + 200 = 228.",
+   "5 x 309: 45 + 0 + 1,500 = 1,545."
+  ],
+  "practice": "Solve six products with partial products; estimate each first.",
+  "wrap": "Ones, tens, hundreds, then add.",
+  "homework": "Solve 6 x 125 and 8 x 64.",
+  "glossary": {
+   "partial products": "products of each place, added",
+   "column": "numbers lined up by place",
+   "check": "compare to the estimate"
+  },
+  "whys": [
+   "It's the area model written in columns.",
+   "It leads straight into the standard method."
+  ],
+  "misconception": "If you got 412, the 3 tens make 120, not 12. Keep place value.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Let's do 3 x 246 with partial products.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Multiplying 2- and 3-digit numbers by 1 digit",
+     "lines": [
+      "Multiply the ones, the tens, then the hundreds",
+      "Write each partial product on its own line",
+      "Add the partial products",
+      "Check with an estimate"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 x 246: 18 + 120 + 600 = 738.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 4 x 138 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 552: 32 + 120 + 400.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 412, the 3 tens make 120, not 12. Keep place value.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Ones, tens, hundreds, then add.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2 x 324 =",
+    "c": [
+     "628",
+     "326",
+     "648"
+    ],
+    "a": 2
+   },
+   {
+    "q": "7 x 45 =",
+    "c": [
+     "52",
+     "315",
+     "285"
+    ],
+    "a": 1
+   },
+   {
+    "q": "6 x 207 =",
+    "c": [
+     "122",
+     "1,242",
+     "1,202"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w7s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 7,
+  "session": 2,
+  "standards": [
+   "4.NBT.5"
+  ],
+  "title": "The standard method with regrouping",
+  "blurb": "Carry tens up and add them in.",
+  "intro": "Same problem, 3 x 246, but written the short way.",
+  "points": [
+   "Multiply the ones; write the ones digit and carry the tens",
+   "Multiply the tens; add the carried number",
+   "Keep going left",
+   "Compare with partial products"
+  ],
+  "examples": [
+   "3 x 246: 3 x 6 = 18, write 8 carry 1; 3 x 4 = 12 + 1 = 13, write 3 carry 1; 3 x 2 = 6 + 1 = 7. Answer 738.",
+   "5 x 63 = 315.",
+   "4 x 1,325 = 5,300."
+  ],
+  "practice": "Solve the same six problems both ways and compare.",
+  "wrap": "Multiply, then add what you carried.",
+  "homework": "Solve 8 x 247 the standard way and check with an estimate.",
+  "glossary": {
+   "carry": "move extra tens to the next place",
+   "regroup": "trade ten of one place for one of the next",
+   "standard algorithm": "the short written method"
+  },
+  "whys": [
+   "It's quick for big numbers.",
+   "Carrying is just regrouping."
+  ],
+  "misconception": "If you got 424, you forgot to add the carried 2 to 6 x 7 = 42. It's 44 tens.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "Same problem, 3 x 246, but written the short way.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "The standard method with regrouping",
+     "lines": [
+      "Multiply the ones; write the ones digit and carry the tens",
+      "Multiply the tens; add the carried number",
+      "Keep going left",
+      "Compare with partial products"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 3 x 246: 3 x 6 = 18, write 8 carry 1; 3 x 4 = 12 + 1 = 13, write 3 carry 1; 3 x 2 = 6 + 1 = 7. Answer 738.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 6 x 74 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 444.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 424, you forgot to add the carried 2 to 6 x 7 = 42. It's 44 tens.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Multiply, then add what you carried.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "3 x 58 =",
+    "c": [
+     "154",
+     "1524",
+     "174"
+    ],
+    "a": 2
+   },
+   {
+    "q": "9 x 123 =",
+    "c": [
+     "1,007",
+     "1,117",
+     "1,107"
+    ],
+    "a": 2
+   },
+   {
+    "q": "4 x 2,506 =",
+    "c": [
+     "10,024",
+     "8,024",
+     "10,204"
+    ],
+    "a": 0
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w7s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 7,
+  "session": 3,
+  "standards": [
+   "4.NBT.5"
+  ],
+  "title": "Two-digit by two-digit",
+  "blurb": "Four partial products.",
+  "intro": "23 x 14: two numbers, each with tens and ones.",
+  "points": [
+   "Split both numbers: 20 + 3 and 10 + 4",
+   "Multiply each pair: four partial products",
+   "Add them all",
+   "Use an area model with four boxes"
+  ],
+  "examples": [
+   "23 x 14 = 200 + 80 + 30 + 12 = 322.",
+   "32 x 21 = 600 + 30 + 40 + 2 = 672.",
+   "45 x 12 = 400 + 50 + 80 + 10 = 540."
+  ],
+  "practice": "Draw four-box area models for five products.",
+  "wrap": "Every part times every part.",
+  "homework": "Solve 16 x 25 with an area model.",
+  "glossary": {
+   "two-digit": "a number from 10 to 99",
+   "area model": "a rectangle split into parts",
+   "sum": "the total of the parts"
+  },
+  "whys": [
+   "Long multiplication grows from this.",
+   "It works for any size of number."
+  ],
+  "misconception": "If you got 62, you multiplied the ones only and the tens only. Four parts: 600 + 20 + 60 + 2.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "23 x 14: two numbers, each with tens and ones.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Two-digit by two-digit",
+     "lines": [
+      "Split both numbers: 20 + 3 and 10 + 4",
+      "Multiply each pair: four partial products",
+      "Add them all",
+      "Use an area model with four boxes"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 23 x 14 = 200 + 80 + 30 + 12 = 322.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 31 x 22 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 682.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 62, you multiplied the ones only and the tens only. Four parts: 600 + 20 + 60 + 2.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Every part times every part.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "12 x 13 =",
+    "c": [
+     "136",
+     "26",
+     "156"
+    ],
+    "a": 2
+   },
+   {
+    "q": "40 x 25 =",
+    "c": [
+     "1,000",
+     "100",
+     "800"
+    ],
+    "a": 0
+   },
+   {
+    "q": "34 x 25 =",
+    "c": [
+     "750",
+     "820",
+     "850"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w8s1",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 8,
+  "session": 1,
+  "standards": [
+   "4.NBT.6"
+  ],
+  "title": "Dividing by place value",
+  "blurb": "Share hundreds, then tens, then ones.",
+  "intro": "84 / 4: share 8 tens and 4 ones among 4 groups.",
+  "points": [
+   "Share the biggest place first",
+   "Each group gets a fair share of each place",
+   "Combine the shares",
+   "Check by multiplying"
+  ],
+  "examples": [
+   "84 / 4 = 20 + 1 = 21.",
+   "639 / 3 = 200 + 10 + 3 = 213.",
+   "Check: 4 x 21 = 84."
+  ],
+  "practice": "Use base-ten blocks to divide six numbers fairly.",
+  "wrap": "Biggest place first.",
+  "homework": "Divide 96 by 3 with blocks or drawings.",
+  "glossary": {
+   "share": "give each group the same",
+   "check": "multiply the quotient by the divisor",
+   "base-ten blocks": "blocks for hundreds, tens and ones"
+  },
+  "whys": [
+   "Blocks show why long division works.",
+   "Checking with multiplication proves the answer."
+  ],
+  "misconception": "If you got 42, you swapped the places. 4 tens / 2 = 2 tens, 8 ones / 2 = 4 ones: 24.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "84 / 4: share 8 tens and 4 ones among 4 groups.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Dividing by place value",
+     "lines": [
+      "Share the biggest place first",
+      "Each group gets a fair share of each place",
+      "Combine the shares",
+      "Check by multiplying"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 84 / 4 = 20 + 1 = 21.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 48 / 2 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 24.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 42, you swapped the places. 4 tens / 2 = 2 tens, 8 ones / 2 = 4 ones: 24.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Biggest place first.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "69 / 3 =",
+    "c": [
+     "23",
+     "32",
+     "21"
+    ],
+    "a": 0
+   },
+   {
+    "q": "88 / 4 =",
+    "c": [
+     "22",
+     "24",
+     "21"
+    ],
+    "a": 0
+   },
+   {
+    "q": "505 / 5 =",
+    "c": [
+     "110",
+     "11",
+     "101"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w8s2",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 8,
+  "session": 2,
+  "standards": [
+   "4.NBT.6"
+  ],
+  "title": "Dividing with regrouping",
+  "blurb": "Break a ten when it won't share evenly.",
+  "intro": "72 / 3: 7 tens don't share evenly into 3. What now?",
+  "points": [
+   "Share what you can: 7 tens / 3 = 2 tens each, 1 ten left",
+   "Break the leftover ten into 10 ones",
+   "Add them to the ones: 12 ones / 3 = 4",
+   "Answer 24; check 3 x 24 = 72"
+  ],
+  "examples": [
+   "72 / 3 = 24.",
+   "96 / 6 = 16.",
+   "135 / 5 = 27."
+  ],
+  "practice": "Solve six divisions with blocks, trading a ten for ones when needed.",
+  "wrap": "Leftover tens become ones.",
+  "homework": "Solve 84 / 6 and check by multiplying.",
+  "glossary": {
+   "regroup": "trade 1 ten for 10 ones",
+   "leftover": "what can't be shared yet",
+   "quotient": "the answer"
+  },
+  "whys": [
+   "Most real divisions need regrouping.",
+   "It's the step most learners miss."
+  ],
+  "misconception": "If you got 14, check: 5 x 14 = 70. One more 5 fits: 15.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "72 / 3: 7 tens don't share evenly into 3. What now?",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Dividing with regrouping",
+     "lines": [
+      "Share what you can: 7 tens / 3 = 2 tens each, 1 ten left",
+      "Break the leftover ten into 10 ones",
+      "Add them to the ones: 12 ones / 3 = 4",
+      "Answer 24; check 3 x 24 = 72"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 72 / 3 = 24.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 75 / 5 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 15.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 14, check: 5 x 14 = 70. One more 5 fits: 15.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Leftover tens become ones.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "52 / 4 =",
+    "c": [
+     "12",
+     "14",
+     "13"
+    ],
+    "a": 2
+   },
+   {
+    "q": "91 / 7 =",
+    "c": [
+     "13",
+     "12",
+     "17"
+    ],
+    "a": 0
+   },
+   {
+    "q": "144 / 6 =",
+    "c": [
+     "26",
+     "24",
+     "22"
+    ],
+    "a": 1
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ },
+ {
+  "id": "gap-m2-w8s3",
+  "subject": "math",
+  "grades": "3-4",
+  "band": 1,
+  "module": "M2",
+  "week": 8,
+  "session": 3,
+  "standards": [
+   "4.NBT.6"
+  ],
+  "title": "Four-digit division and remainders",
+  "blurb": "Same steps, bigger numbers.",
+  "intro": "1,435 / 7: let's divide place by place and check.",
+  "points": [
+   "Divide, multiply, subtract, bring down",
+   "Write a 0 when a place won't divide",
+   "Any leftover at the end is the remainder",
+   "Check: quotient x divisor + remainder = dividend"
+  ],
+  "examples": [
+   "1,435 / 7 = 205.",
+   "2,519 / 4 = 629 R3.",
+   "Check: 4 x 629 + 3 = 2,519."
+  ],
+  "practice": "Solve five divisions and check each by multiplying.",
+  "wrap": "Divide, multiply, subtract, bring down.",
+  "homework": "Solve 3,248 / 8 and check.",
+  "glossary": {
+   "bring down": "move the next digit down",
+   "placeholder zero": "a zero in the quotient where a place won't divide",
+   "dividend": "the number being divided"
+  },
+  "whys": [
+   "Long division handles any size.",
+   "The check makes it trustworthy."
+  ],
+  "misconception": "If you got 34, you skipped the zero. 6 won't divide 2 tens, so write 0 in the tens place.",
+  "pics": [],
+  "videos": [],
+  "script": [
+   {
+    "say": "1,435 / 7: let's divide place by place and check.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Four-digit division and remainders",
+     "lines": [
+      "Divide, multiply, subtract, bring down",
+      "Write a 0 when a place won't divide",
+      "Any leftover at the end is the remainder",
+      "Check: quotient x divisor + remainder = dividend"
+     ]
+    }
+   },
+   {
+    "say": "Watch me first. 1,435 / 7 = 205.",
+    "mood": "thinking",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. 1,824 / 6 =",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Here's the answer: 304.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "If you got 34, you skipped the zero. 6 won't divide 2 tens, so write 0 in the tens place.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Divide, multiply, subtract, bring down.",
+    "mood": "joy",
+    "gesture": "clap"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "2,408 / 4 =",
+    "c": [
+     "62",
+     "620",
+     "602"
+    ],
+    "a": 2
+   },
+   {
+    "q": "1,000 / 8 =",
+    "c": [
+     "120",
+     "12",
+     "125"
+    ],
+    "a": 2
+   },
+   {
+    "q": "1,027 / 5 =",
+    "c": [
+     "205",
+     "250 R2",
+     "205 R2"
+    ],
+    "a": 2
+   }
+  ],
+  "source": "homoleen-schoolwork gap"
+ }
+]
