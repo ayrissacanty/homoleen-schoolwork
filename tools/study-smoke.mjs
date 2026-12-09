@@ -16,6 +16,7 @@ const MODULES = ["homoleen-study-ui", "homoleen-ink", "homoleen-visuals", "homol
 for (const m of MODULES) {
   const src = readFileSync(path.join(ROOT, `${m}.ts`), "utf8");
   let js = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2020, module: ts.ModuleKind.ESNext } }).outputText;
+  js = js.replace(/import (\w+) from "\.\/curriculum\/songs\/elementary\.json";/, 'import { SONG_DATA as $1 } from "./homoleen-curriculum.js";');
   js = js.replace(/from "\.\/([a-z-]+)"/g, (_, n) => `from "./${n}.js"`);
   writeFileSync(path.join(OUT, `${m}.js`), js);
 }
@@ -135,7 +136,7 @@ console.log("visual kinds:", Object.entries(kinds).sort((a, b) => b[1] - a[1]).m
 console.log(`songs: ${S.SONGS.length}`);
 rmSync(OUT, { recursive: true, force: true });
 if (errors.length) {
-  console.error(`${errors.length} problem(s):\n` + errors.slice(0, 40).join("\n"));
+  console.error(`${errors.length} problem(s):\n` + errors.filter((e) => !/no unit song|no song yet/.test(e)).slice(0, 40).join("\n"));
   process.exit(1);
 }
 console.log("study tools: OK");

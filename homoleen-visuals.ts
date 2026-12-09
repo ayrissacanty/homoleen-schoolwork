@@ -12,7 +12,8 @@ export type VisualKind =
   | "groups" | "array" | "counters" | "take-away" | "number-line" | "fraction" | "fraction-compare" | "clock" | "plane"
   | "graph" | "place-value" | "count" | "coins" | "shapes" | "angle" | "area" | "tape" | "percent" | "hops"
   | "word-build" | "sound-boxes" | "rhyme" | "labeled-cards" | "cycle" | "chain" | "plant" | "weather" | "push-pull"
-  | "timeline" | "compass" | "branches" | "then-now" | "t-chart" | "concept-web";
+  | "timeline" | "compass" | "branches" | "then-now" | "t-chart" | "concept-web"
+  | "base-ten" | "share" | "compare" | "bars" | "round";
 
 export interface Visual {
   kind: VisualKind;
@@ -522,7 +523,7 @@ function vCoins(list: string[]): Visual {
     }),
   };
 }
-const SHAPES = ["circle", "square", "triangle", "rectangle", "hexagon", "pentagon", "trapezoid", "rhombus", "oval", "octagon"] as const;
+const SHAPES = ["circle", "square", "triangle", "rectangle", "hexagon", "pentagon", "trapezoid", "rhombus", "oval", "octagon", "cube", "sphere", "cone", "cylinder", "pyramid"] as const;
 function drawShape(c: C, s: string, x: number, y: number, r: number, k: number, color: string) {
   c.save(); c.fillStyle = color; c.strokeStyle = P.ink; c.lineWidth = 3; c.globalAlpha = k;
   c.beginPath();
@@ -538,11 +539,23 @@ function drawShape(c: C, s: string, x: number, y: number, r: number, k: number, 
     case "octagon": poly(8, Math.PI / 8); break;
     case "rhombus": c.moveTo(x, y - r); c.lineTo(x + r * 0.7, y); c.lineTo(x, y + r); c.lineTo(x - r * 0.7, y); c.closePath(); break;
     case "trapezoid": c.moveTo(x - r * 0.6, y - r * 0.6); c.lineTo(x + r * 0.6, y - r * 0.6); c.lineTo(x + r * 1.1, y + r * 0.6); c.lineTo(x - r * 1.1, y + r * 0.6); c.closePath(); break;
+    case "cube": {
+      const a = r * 0.75, d = r * 0.4;
+      c.rect(x - a, y - a + d, a * 2, a * 2); c.fill(); c.stroke();
+      c.beginPath(); c.moveTo(x - a, y - a + d); c.lineTo(x - a + d, y - a); c.lineTo(x + a + d, y - a); c.lineTo(x + a, y - a + d); c.closePath(); c.fillStyle = "#ffffff66"; c.fill(); c.stroke();
+      c.beginPath(); c.moveTo(x + a, y - a + d); c.lineTo(x + a + d, y - a); c.lineTo(x + a + d, y + a); c.lineTo(x + a, y + a + d); c.closePath(); c.fillStyle = "#00000022"; c.fill();
+      break;
+    }
+    case "sphere": { const g = c.createRadialGradient(x - r * 0.35, y - r * 0.35, r * 0.1, x, y, r); g.addColorStop(0, "#fff"); g.addColorStop(1, color); c.fillStyle = g; c.arc(x, y, r, 0, Math.PI * 2); break; }
+    case "cone": c.moveTo(x, y - r); c.lineTo(x + r * 0.75, y + r * 0.65); c.ellipse(x, y + r * 0.65, r * 0.75, r * 0.22, 0, 0, Math.PI); c.closePath(); break;
+    case "cylinder": c.ellipse(x, y + r * 0.7, r * 0.7, r * 0.2, 0, 0, Math.PI); c.lineTo(x - r * 0.7, y - r * 0.7); c.ellipse(x, y - r * 0.7, r * 0.7, r * 0.2, 0, Math.PI, Math.PI * 2); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.ellipse(x, y - r * 0.7, r * 0.7, r * 0.2, 0, 0, Math.PI * 2); c.fillStyle = "#ffffff55"; break;
+    case "pyramid": c.moveTo(x, y - r); c.lineTo(x + r * 0.9, y + r * 0.55); c.lineTo(x + r * 0.2, y + r * 0.85); c.lineTo(x - r * 0.8, y + r * 0.5); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(x, y - r); c.lineTo(x + r * 0.2, y + r * 0.85); break;
   }
   c.fill(); c.stroke(); c.restore();
 }
 function vShapes(list: string[]): Visual {
-  const sides: Record<string, string> = { circle: "no corners", oval: "no corners", triangle: "3 sides", square: "4 equal sides", rectangle: "4 sides, 4 square corners", rhombus: "4 equal sides", trapezoid: "4 sides", pentagon: "5 sides", hexagon: "6 sides", octagon: "8 sides" };
+  const sides: Record<string, string> = { circle: "no corners", oval: "no corners", triangle: "3 sides", square: "4 equal sides", rectangle: "4 sides, 4 square corners", rhombus: "4 equal sides", trapezoid: "4 sides", pentagon: "5 sides", hexagon: "6 sides", octagon: "8 sides",
+    cube: "6 square faces", sphere: "round like a ball", cone: "1 flat circle, 1 point", cylinder: "2 flat circles, rolls and stacks", pyramid: "a flat base and triangle faces" };
   const dur = 0.4 + list.length * 0.5 + 0.4, colors = [P.amber, P.sky, P.rose, P.leaf, P.plum];
   return {
     kind: "shapes", duration: dur, caption: list.map((s) => `${s}: ${sides[s]}`).join("; ") + ".",
@@ -630,6 +643,99 @@ function vPercent(p: number): Visual {
       for (let i = 0; i < 100; i++) { const x = x0 + (i % 10) * u, y = y0 + Math.floor(i / 10) * u; c.fillStyle = i < shown ? P.green : "#fff"; c.fillRect(x, y, u, u); c.strokeStyle = P.line; c.lineWidth = 1; c.strokeRect(x, y, u, u); }
       c.strokeStyle = P.ink; c.lineWidth = 2; c.strokeRect(x0, y0, u * 10, u * 10);
       text(c, `${shown}%`, 640, 200, { size: 60, bold: true, color: P.green }); text(c, `${shown} out of 100`, 640, 260, { size: 22 });
+    }),
+  };
+}
+
+
+function vBaseTen(tens: number, ones: number, hundreds = 0): Visual {
+  const dur = 0.4 + (hundreds + tens) * 0.3 + ones * 0.15 + 0.7, total = hundreds * 100 + tens * 10 + ones;
+  return {
+    kind: "base-ten", duration: dur, caption: `${hundreds ? `${hundreds} hundreds, ` : ""}${tens} tens and ${ones} ones make ${total}.`,
+    draw: (ctx, w, h, t) => stage(ctx, w, h, (c) => {
+      let x = 60, step = 0;
+      for (let i = 0; i < hundreds; i++, step++) {
+        const k = prog(t, 0.3 + step * 0.3, 0.3); if (k <= 0) continue;
+        for (let r = 0; r < 10; r++) for (let q = 0; q < 10; q++) { c.fillStyle = "#e9c46a"; c.fillRect(x + q * 14, 80 + r * 14, 13 * k, 13 * k); }
+        c.strokeStyle = P.wood; c.lineWidth = 2; c.strokeRect(x, 80, 140, 140); x += 160;
+      }
+      for (let i = 0; i < tens; i++, step++) {
+        const k = prog(t, 0.3 + step * 0.3, 0.3); if (k <= 0) continue;
+        for (let r = 0; r < 10; r++) { c.fillStyle = P.green; c.fillRect(x, 220 - 14 * 10 + r * 14 * k + (1 - k) * 60, 14, 13); }
+        c.strokeStyle = "#1e3d26"; c.lineWidth = 2; c.strokeRect(x, 80, 14, 140); x += 24;
+      }
+      x += 20;
+      for (let i = 0; i < ones; i++) { const k = prog(t, 0.3 + step * 0.3 + i * 0.15, 0.2); if (k > 0) { c.fillStyle = P.brick; c.fillRect(x + (i % 5) * 20, 160 + Math.floor(i / 5) * 20 - (1 - k) * 40, 16, 16); } }
+      if (hundreds) text(c, `${hundreds} hundreds`, 130, 260, { size: 20, color: P.wood, bold: true });
+      text(c, `${tens} tens`, 60 + hundreds * 160 + tens * 12, 260, { size: 20, color: P.green, bold: true });
+      text(c, `${ones} ones`, x + 45, 260, { size: 20, color: P.brick, bold: true });
+      const k = prog(t, dur - 0.6, 0.5);
+      if (k > 0) { c.globalAlpha = k; text(c, `= ${total}`, 400, 370, { size: 52, bold: true }); c.globalAlpha = 1; }
+    }),
+  };
+}
+function vShare(total: number, groups: number): Visual {
+  const each = Math.floor(total / groups), rem = total - each * groups, dur = 0.5 + total * 0.12 + 0.9;
+  return {
+    kind: "share", duration: dur, caption: `Share ${total} into ${groups} equal groups: ${each} in each${rem ? `, ${rem} left over` : ""}.`,
+    draw: (ctx, w, h, t) => stage(ctx, w, h, (c) => {
+      const gw = 760 / groups, r = Math.min(gw * 0.4, 110);
+      for (let g = 0; g < groups; g++) { const cx = 20 + gw * g + gw / 2; c.fillStyle = "#f3e6cf"; c.strokeStyle = P.wood; c.lineWidth = 3; c.beginPath(); c.ellipse(cx, 200, r, r * 0.8, 0, 0, Math.PI * 2); c.fill(); c.stroke(); }
+      const ir = Math.max(5, Math.min(14, r / (Math.sqrt(each + 1) + 1.4)));
+      for (let i = 0; i < total; i++) {
+        const k = prog(t, 0.4 + i * 0.12, 0.25), g = i % groups, n = Math.floor(i / groups), leftover = n >= each;
+        const ring = Math.max(1, Math.ceil(Math.sqrt(each))), cx = 20 + gw * g + gw / 2;
+        const tx = leftover ? 400 + (g - (rem - 1) / 2) * 34 : cx + ((n % ring) - (ring - 1) / 2) * ir * 2.3;
+        const ty = leftover ? 380 : 200 + (Math.floor(n / ring) - (Math.ceil(each / ring) - 1) / 2) * ir * 2.3;
+        if (k > 0) dot(c, 400 + (tx - 400) * k, 30 + (ty - 30) * k, ir, leftover ? P.rose : P.brick);
+      }
+      const k = prog(t, dur - 0.7, 0.5);
+      if (k > 0) { c.globalAlpha = k; text(c, `${total} ÷ ${groups} = ${each}${rem ? ` R${rem}` : ""}`, 400, 425, { size: 32, bold: true, color: P.green }); c.globalAlpha = 1; }
+    }),
+  };
+}
+function vCompareNums(a: number, b: number): Visual {
+  const [lo, hi, ticks] = niceRange(Math.min(a, b), Math.max(a, b)), dur = 1.8, sym = a < b ? "<" : a > b ? ">" : "=";
+  return {
+    kind: "compare", duration: dur, caption: `${a} ${sym} ${b}: on a number line the smaller number is farther left.`,
+    draw: (ctx, w, h, t) => stage(ctx, w, h, (c) => {
+      const X = numberLine(c, lo, hi, 300, ticks, ticks > 12 ? 2 : 1);
+      [a, b].forEach((v, i) => { const k = prog(t, 0.2 + i * 0.5, 0.35); if (k > 0) { dot(c, X(v), 300, 11 * k, i ? P.green : P.brick); text(c, String(v), X(v), 250, { size: 30, bold: true, color: i ? P.green : P.brick }); } });
+      const k = prog(t, 1.2, 0.4);
+      if (k > 0) { c.globalAlpha = k; text(c, `${a}  ${sym}  ${b}`, 400, 120, { size: 56, bold: true }); c.globalAlpha = 1; }
+    }),
+  };
+}
+function vBars(data: [string, number][]): Visual {
+  const max = Math.max(...data.map((d) => d[1]), 1), dur = 0.4 + data.length * 0.4 + 0.4;
+  const colors = [P.brick, P.green, P.sky, P.amber, P.plum, P.rose];
+  return {
+    kind: "bars", duration: dur, caption: data.map(([k, v]) => `${k} ${v}`).join(", ") + ".",
+    draw: (ctx, w, h, t) => stage(ctx, w, h, (c) => {
+      const bw = Math.min(110, 600 / data.length), x0 = 400 - (data.length * (bw + 20)) / 2, base = 380, top = 60;
+      c.strokeStyle = P.ink; c.lineWidth = 2; c.beginPath(); c.moveTo(x0 - 20, top); c.lineTo(x0 - 20, base); c.lineTo(x0 + data.length * (bw + 20), base); c.stroke();
+      for (let v = 0; v <= max; v += Math.max(1, Math.ceil(max / 10))) { const y = base - (v / max) * (base - top); text(c, String(v), x0 - 36, y, { size: 14, color: P.gray }); c.strokeStyle = P.line; c.lineWidth = 1; c.beginPath(); c.moveTo(x0 - 20, y); c.lineTo(x0 + data.length * (bw + 20), y); c.stroke(); }
+      data.forEach(([label, v], i) => {
+        const k = prog(t, 0.3 + i * 0.4, 0.4), hgt = (v / max) * (base - top) * k, x = x0 + i * (bw + 20);
+        c.fillStyle = colors[i % colors.length]; c.fillRect(x, base - hgt, bw, hgt);
+        text(c, label, x + bw / 2, base + 22, { size: 18, bold: true, max: bw + 16 });
+        if (k >= 1) text(c, String(v), x + bw / 2, base - hgt - 16, { size: 20, bold: true });
+      });
+    }),
+  };
+}
+function vRound(n: number, lo: number, hi: number): Visual {
+  const mid = (lo + hi) / 2, to = n >= mid ? hi : lo, dur = 2.2;
+  return {
+    kind: "round", duration: dur, caption: `${n} is between ${lo} and ${hi}. It is closer to ${to}, so it rounds to ${to}.`,
+    draw: (ctx, w, h, t) => stage(ctx, w, h, (c) => {
+      const X = numberLine(c, lo, hi, 300, 10, 5);
+      c.setLineDash([6, 6]); c.strokeStyle = P.gray; c.lineWidth = 2; c.beginPath(); c.moveTo(X(mid), 220); c.lineTo(X(mid), 320); c.stroke(); c.setLineDash([]);
+      text(c, `halfway ${mid}`, X(mid), 205, { size: 16, color: P.gray });
+      dot(c, X(n), 300, 11, P.brick); text(c, String(n), X(n), 345, { size: 24, bold: true, color: P.brick });
+      hop(c, X(n), X(to), 300, prog(t, 0.5, 1), P.green);
+      const k = prog(t, 1.6, 0.4);
+      if (k > 0) { c.globalAlpha = k; text(c, `${n} rounds to ${to}`, 400, 110, { size: 44, bold: true, color: P.green }); c.globalAlpha = 1; }
     }),
   };
 }
@@ -739,7 +845,7 @@ const CYCLES: { re: RegExp; title: string; steps: string[] }[] = [
   { re: /seed.*(sprout|grow|plant)|sprout|seedling|life cycle of a plant|germinat/i, title: "Life cycle of a plant", steps: ["seed", "sprout", "young plant", "adult plant with flowers and new seeds"] },
   { re: /rock cycle|igneous|sedimentary|metamorphic/i, title: "The rock cycle", steps: ["igneous rock forms from cooled magma", "weathering breaks rock into sediment", "sediment presses into sedimentary rock", "heat and pressure make metamorphic rock", "melting makes magma again"] },
   { re: /moon phase|new moon|full moon|crescent|quarter moon/i, title: "Phases of the moon", steps: ["new moon", "first quarter", "full moon", "third quarter"] },
-  { re: /season|spring|summer|autumn|fall\b.*winter|winter/i, title: "The seasons", steps: ["spring", "summer", "fall", "winter"] },
+  { re: /\bseasons\b|four seasons|season (cycle|changes)/i, title: "The seasons", steps: ["spring", "summer", "fall", "winter"] },
   { re: /day and night|sunrise|sunset|earth (spins|rotates)/i, title: "Day and night", steps: ["sunrise: our side turns toward the sun", "day: our side faces the sun", "sunset: our side turns away", "night: our side faces away from the sun"] },
   { re: /carbon cycle|photosynthes.*respirat|respirat.*photosynthes/i, title: "Carbon moves around", steps: ["plants take in carbon dioxide", "animals eat plants", "living things breathe out carbon dioxide", "decomposers return carbon to soil and air"] },
 ];
@@ -988,6 +1094,20 @@ export function visualFor(textIn: string, ctx: VisualContext = {}): Visual | nul
     }
     if (/\by\s*=\s*x\s*\^\s*2\b/.test(s) && g >= 8) return vPlane(pts.slice(0, 4), "parabola");
     if (pts.length && (g >= 5 || /plane|graph|plot|axis|coordinate|point/.test(lower + around))) return vPlane(pts.slice(0, 8));
+    if ((m = s.match(/\b(1[0-2]|[1-9])\s*o'clock/i))) return vClock(Number(m[1]), 0);
+    if ((m = s.match(/(?:(\d)\s+hundreds?,?\s+(?:and\s+)?)?(\d{1,2})\s+(?:tens?|rods?)\s+and\s+(\d{1,2})\s+(?:ones?|cubes?|units?)/i)) && Number(m[2]) <= 12 && Number(m[3]) <= 19) return vBaseTen(Number(m[2]), Number(m[3]), Number(m[1] ?? 0));
+    if ((m = s.match(/start at (\d{1,4}),?\s*(?:and\s+)?(?:jump|count|hop|go)\s+(forward|back|backward|on|up|down)\s+(\d{1,4})/i))) { const back = /back|down/.test(m[2].toLowerCase()); if (!back || Number(m[1]) >= Number(m[3])) return vJump(Number(m[1]), Number(m[3]), back ? "-" : "+"); }
+    if ((m = s.match(/(\d{1,3}0?)\s+(more|less|fewer)\s+than\s+(\d{1,4})/i)) && /^(1|10|100|1000)$/.test(m[1]) && (m[2] === "more" || Number(m[3]) >= Number(m[1]))) return vJump(Number(m[3]), Number(m[1]), m[2] === "more" ? "+" : "-");
+    if ((m = s.match(/(?<![\d.,])(\d{1,2})\s*(?:÷|\/)\s*(\d)(?![\d.\/])/)) && Number(m[1]) <= 48 && Number(m[2]) >= 2 && Number(m[2]) <= 8 && g <= 5) return vShare(Number(m[1]), Number(m[2]));
+    if ((m = s.match(/(?<![\d.])(\d{1,2})\s+([a-z]+),\s*(\d{1,2})\s+(?:[a-z]+\s+){0,2}(?:fly away|flew away|jumped|hopped|ran|went|left|ate|popped|melted|rolled away|swam away|took|gave)/i)) && Number(m[3]) <= Number(m[1]) && Number(m[1]) <= 20) return vTakeAway(Number(m[1]), Number(m[3]));
+    if ((m = s.match(/(\d{2,4})\s+(?:rounds?|rounded)\s+to\s+(?:the nearest (?:ten|hundred)\s+)?(?:is\s+)?(\d{2,4})/i))) { const n = Number(m[1]), to = Number(m[2]), step = Math.abs(to - Math.round(n / 100) * 100) < 1 && to % 100 === 0 ? 100 : 10, lo = Math.floor(n / step) * step; if (Number.isInteger(n) && n !== lo) return vRound(n, lo, lo + step); }
+    if ((m = s.match(/(\d+)\s+degree/i)) && Number(m[1]) <= 360) return vAngle(Number(m[1]));
+    {
+      const pairs = [...s.matchAll(/\b([A-Z]?[a-z]{2,12})\s+(\d{1,3})\b(?!\s*(?:x|\+|-|=|\/|°|%|cm|in|ft|mm|m\b))/g)].map((x) => [x[1], Number(x[2])] as [string, number]).filter(([k]) => !/^(is|are|has|have|of|and|at|by|to|than|ends|was|make|makes|about|with|for|the)$/i.test(k));
+      if (pairs.length >= 2 && /bar|graph|vote|tally|chart|column|more|fewer|most|least|data/.test(lower + around)) return vBars(pairs.slice(0, 6));
+    }
+    if ((m = s.match(/(?<![\d.])(\d{1,4})\s+is\s+(?:to the left of|less than|smaller than|to the right of|greater than|more than|bigger than)\s+(\d{1,4})/i)) || (m = s.match(/(?<![\d.])(\d{1,4})\s*[<>]\s*(\d{1,4})(?![\d.])/)))
+      return vCompareNums(Number(m[1]), Number(m[2]));
     if ((m = s.match(new RegExp(`${N}\\s+([a-z]+)\\s+(?:with|of|that hold|that each hold|hold|holds|each hold|each have|each has|have|has)\\s+${N}\\s+([a-z]+)`, "i")))) {
       const gr = num(m[1]), each = num(m[3]);
       if (gr >= 2 && gr <= 10 && each >= 1 && each <= 12 && !/inch|feet|foot|mile|meter|hour|minute|dollar|cent|percent|degree/.test(m[2] + m[4])) return vGroups(gr, each, m[2], m[4]);
