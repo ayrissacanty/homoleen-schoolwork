@@ -828,7 +828,271 @@
    "grades": "6-8",
    "closes": "The existing seven-unit course: rational numbers, ratios and percent, integers, equations, linear functions, geometry, data",
    "handsBackTo": "Grade 8 or Algebra I",
-   "lessons": []
+   "lessons": [
+    "gap-m4-w1s1",
+    "gap-m4-w1s2",
+    "gap-m4-w1s3",
+    "gap-m4-w2s1",
+    "gap-m4-w2s2",
+    "gap-m4-w2s3",
+    "gap-m4-w3s1",
+    "gap-m4-w3s2",
+    "gap-m4-w3s3",
+    "gap-m4-w4s1",
+    "gap-m4-w4s2",
+    "gap-m4-w4s3",
+    "gap-m4-w5s1",
+    "gap-m4-w5s2",
+    "gap-m4-w5s3",
+    "gap-m4-w6s1",
+    "gap-m4-w6s2",
+    "gap-m4-w6s3",
+    "gap-m4-w7s1",
+    "gap-m4-w7s2",
+    "gap-m4-w7s3",
+    "gap-m4-w8s1",
+    "gap-m4-w8s2",
+    "gap-m4-w8s3"
+   ],
+   "weeks": 8,
+   "sessionsPerWeek": 3,
+   "minutes": 45,
+   "weekPlan": [
+    "Rational numbers: fraction and decimal operations",
+    "Ratios, rates and proportional relationships",
+    "Percent and its real-life uses",
+    "Integers and operations with signed numbers",
+    "Expressions, equations and inequalities",
+    "Slope and linear functions",
+    "Geometry: area, volume, angles and the Pythagorean theorem",
+    "Data, probability and handing back"
+   ],
+   "olderReaders": "Grade 8 learners can move fast through weeks 1-3 and spend the saved sessions on weeks 6-7.",
+   "preCheck": [
+    {
+     "q": "3/4 ÷ 1/2 =",
+     "c": [
+      "3/8",
+      "2/3",
+      "1 1/2"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w1s2"
+    },
+    {
+     "q": "5.6 ÷ 0.7 =",
+     "c": [
+      "8",
+      "0.8",
+      "80"
+     ],
+     "a": 0,
+     "lesson": "gap-m4-w1s3"
+    },
+    {
+     "q": "A reader reads 180 words in 3 minutes. Words per minute?",
+     "c": [
+      "60",
+      "540",
+      "183"
+     ],
+     "a": 0,
+     "lesson": "gap-m4-w2s2"
+    },
+    {
+     "q": "30% of 90 =",
+     "c": [
+      "30",
+      "3",
+      "27"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w3s1"
+    },
+    {
+     "q": "-8 - (-3) =",
+     "c": [
+      "-11",
+      "5",
+      "-5"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w4s2"
+    },
+    {
+     "q": "Solve 3x + 4 = 19",
+     "c": [
+      "x = 7.67",
+      "x = 15",
+      "x = 5"
+     ],
+     "a": 2,
+     "lesson": "gap-m4-w5s2"
+    },
+    {
+     "q": "Slope of the line through (0, 1) and (2, 7)",
+     "c": [
+      "1/3",
+      "3",
+      "4"
+     ],
+     "a": 1,
+     "lesson": "gap-m4-w6s1"
+    },
+    {
+     "q": "Volume of a box 2 by 5 by 6 units",
+     "c": [
+      "62 cubic units",
+      "60 cubic units",
+      "13 cubic units"
+     ],
+     "a": 1,
+     "lesson": "gap-m4-w7s2"
+    }
+   ],
+   "preCheckRule": "Give all eight items. Teach the weeks whose items were missed, in order; a learner bound for Algebra I always takes weeks 5 and 6. All right goes back to grade 8 or Algebra I.",
+   "checkpoint": {
+    "when": "Quarter week 9 reteach window",
+    "pass": 0.8,
+    "items": [
+     {
+      "q": "2/3 + 1/6 =",
+      "c": [
+       "3/9",
+       "1/2",
+       "5/6"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1 1/2 ÷ 3/4 =",
+      "c": [
+       "1 1/8",
+       "1/2",
+       "2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "0.8 × 0.5 =",
+      "c": [
+       "0.4",
+       "4",
+       "0.04"
+      ],
+      "a": 0
+     },
+     {
+      "q": "12 is to 20 as 3 is to",
+      "c": [
+       "11",
+       "8",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Shrimp costs $7.50 for 3 pounds. Price per pound?",
+      "c": [
+       "$2.50",
+       "$22.50",
+       "$4.50"
+      ],
+      "a": 0
+     },
+     {
+      "q": "40% of 65 =",
+      "c": [
+       "26",
+       "25",
+       "39"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A $60 jacket is 15% off. Sale price?",
+      "c": [
+       "$45",
+       "$9",
+       "$51"
+      ],
+      "a": 2
+     },
+     {
+      "q": "-9 + 4 =",
+      "c": [
+       "-5",
+       "-13",
+       "5"
+      ],
+      "a": 0
+     },
+     {
+      "q": "-5 × -3 × -2 =",
+      "c": [
+       "30",
+       "-10",
+       "-30"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Solve 4x + 6 = 30",
+      "c": [
+       "x = 24",
+       "x = 6",
+       "x = 9"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Solve 2(x - 3) = 10",
+      "c": [
+       "x = 8",
+       "x = 6.5",
+       "x = 2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Slope of y = -2x + 7",
+      "c": [
+       "-2",
+       "7",
+       "2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Area of a circle with radius 3 (use 3.14)",
+      "c": [
+       "about 9.4",
+       "about 28.3",
+       "about 18.8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A right triangle has legs 5 and 12. Hypotenuse?",
+      "c": [
+       "13",
+       "17",
+       "11"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Median of 3, 9, 4, 7, 12, 5",
+      "c": [
+       "6",
+       "7",
+       "5"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "file": "curriculum/lessons/gap-m4.json"
   },
   {
    "id": "M5",
