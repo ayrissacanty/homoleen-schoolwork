@@ -20,7 +20,14 @@ The educational layer for Homoleen World: a full K-12 curriculum, lessons with t
 | `homoleen-schedule.ts` | Bell schedule, school-year weeks, `whereToBe()` and `classPull()` for NPC crowds. |
 | `homoleen-homework.ts` | Homework tied to the textbook section and workbook page of every lesson, weekly assignments and a unit project for every unit, and the key details the teacher writes on the board for learners to copy (`noteCuesFor`, `scriptWithCues`). |
 | `homoleen-pathways.ts` | Schedule choices (quarters, semesters, year-round, part-time), adult refreshers placement, and the ways to move up (steps, tests, testing out, grade placement). |
-| `homoleen-browser.ts` | A small curriculum browser with read-aloud, and `bindLessonAnchors()`. |
+| `homoleen-browser.ts` | A small curriculum browser with read-aloud, `bindLessonAnchors()`, and the study tools on every lesson. |
+| `homoleen-visuals.ts` | Pictures, diagrams and short animations for teaching examples, drawn in code from the lesson text (equal groups, arrays, ten frames, number lines, fractions, clocks, coordinate planes, base-ten blocks, bar graphs, word building, sound boxes, cycles, food chains, timelines, maps and more, with a concept web for every lesson). `visualsFor(lesson)`, `mountVisual()`. |
+| `homoleen-projector.ts` | The classroom projector: `deckFor(lesson)` turns a lesson into slides (points, each example with its animation, practice, the K-5 song, exit ticket) and `Projector` plays them on a canvas the 3D classroom can use as the screen texture. `followScript(step)` keeps the screen in step with the NPC teacher's script. |
+| `homoleen-workbook.ts` | A workbook page for every lesson, made from the lesson so they always match: warm-up, word match, try-it problems with the example's picture, practice, exit ticket, homework, reflection. Learners type on lines or write and draw with finger, stylus or mouse; saved per learner. |
+| `homoleen-textbook.ts` | Textbook reader with highlights (4 colors), notes on highlights, sticky notes and pen marks, saved per learner and book; `dailyBook()` builds a textbook with a chapter per daily lesson, pictures included. |
+| `homoleen-songs.ts`, `curriculum/songs/elementary.json` | 96 K-5 memory songs, one per unit, with new words to public-domain tunes, plus a call-and-response word chant for every K-5 lesson. Plays in the browser and lights up each line. Words are built by `tools/songs/build-songs.py`. |
+| `homoleen-groups.ts` | Study groups and project teams: roles, task board, messages, shared notes and whiteboard, flash cards and quiz-each-other, a project brief from the unit. K-5 learners join outside family and approved friends only after a parent approves. Groups stay on the device unless the app passes a synced store with `setGroupStore()`. |
+| `homoleen-ink.ts`, `homoleen-study-ui.ts` | The shared writing surface and the study tools' styles and per-learner saves. |
 | `sources/` | The original files, unchanged, so the import can be rerun. |
 | `tools/` | `import-sources.mjs`, `build-catalog.mjs`, `validate.mjs`. |
 
@@ -91,11 +98,24 @@ Progress saved before profiles existed is kept for the `default` profile.
 - **Adult refreshers:** `placeByAge(age)` places a learner in a grade (age 5 is K). Anyone older than `MAX_SCHOOL_AGE` (18) goes to the Adult refreshers program in the GED building, which takes any class from any grade, part-time, in the adult sessions. `adultSchedule(classes, daysPerWeek)` builds that schedule.
 - **Moving up:** the bar is `MASTERY` (80%). `recordLesson`, `recordCheck` (pre-check, mid-unit check, end-of-unit assessment), `recordCourseFinal` and `recordPlacement` save results per family profile under `profileKey("advancement")`; retakes keep the best score. A unit is complete when its 36 lessons are done and the end-of-unit assessment is 80%+; a mid-unit check under 80% suggests review but blocks nothing. Passing the end-of-unit assessment before finishing the lessons tests out of the unit, and a course final of 80%+ (or testing out of every unit) tests out of the class. A grade is done when every class is complete or tested out, or when the grade placement assessment is 80%+ in every core subject. Read progress with `unitStatus`, `courseStatus`, `gradeStatus`, `nextStep(grade, subject)` and `gradesCanMoveTo(grade)`.
 
+## Study tools and the classroom screen
+
+```ts
+import { Projector, deckFor } from "./schoolwork/homoleen-projector";
+const pj = new Projector(document.createElement("canvas"), { onFrame: () => (screenTex.needsUpdate = true) });
+const screenTex = new THREE.CanvasTexture(pj.canvas); // put on the classroom projector screen mesh
+pj.load(deckFor(lesson)).play();
+// while the NPC teacher performs script step i:
+pj.followScript(i);
+```
+
+Workbook, textbook, songs and groups open in any element: `openWorkbook(el, lesson)`, `openTextbook(el, await dailyBook("3", "math"))`, `openSong(el, songForLesson(lesson))`, `openGroups(el, { learner, lesson, confirmParent })`. Pass `confirmParent` so a parent PIN is checked before a K-5 group request is approved.
+
 ## Checking it
 
 ```bash
 npm install
-npm run check      # type-check + every grade, unit and lesson is complete
+npm run check      # type-check, every grade, unit and lesson is complete, and the study tools run on every lesson
 npm run import     # re-convert sources/ into curriculum/lessons/imported.json
 npm run catalog    # rebuild catalog.json and electives.json from the grade files
 ```

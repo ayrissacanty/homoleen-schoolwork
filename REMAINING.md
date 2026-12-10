@@ -9,6 +9,6 @@ The four core subjects are complete for every grade K-12 (`npm run check` passes
 | Electives by grade | Art, music, computer science, life skills and careers exist as lesson sets (`curriculum/electives.json`), not as grade-by-grade courses. The K-12 plan's choice 10 (arts, health and PE, world languages, computer science) is still open. | Medium |
 | Teacher scripts in Drive | The 97 K-12 class scripts (PDFs in Google Drive, Homeschool AlleyWay channel) were not read into this repo. | Medium |
 | Accelerated STEM pathway | Algebra I in grade 8 and the STEM syllabus courses are not wired in; the syllabus still has open choices. | Medium |
-| Study mode | The README's desk/study UI state and save format are not built; `homoleen-browser.ts` is the starting point and saves go through `profileKey()`. | Medium |
-| Lesson images and video | `pics` and `videos` are empty on new lessons; campus figures (`sources/campus/textbook_fig.js`) are only linked from imported campus lessons. | Medium |
+| Lesson pictures | Every lesson has a picture (`homoleen-visuals.ts`), and about a quarter of daily lessons have one drawn right from an example; the rest show a concept web. Reading and social studies examples that are plain sentences have no picture yet. `videos` stay empty. | Medium |
+| Synced groups | Study groups work on one device (family profiles). Players on other devices need a `GroupStore` on the campus live-play backend. | Small |
 | Labs | Imported lessons keep their `lab` references, but the lab games themselves live in unify-academy-complete (`labs.ts`, which needs three.js). | Medium |
