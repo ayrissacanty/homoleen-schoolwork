@@ -1,0 +1,1596 @@
+{
+ "songs": [
+  {
+   "id": "song-gk-math-q1",
+   "unit": "gk-math-q1",
+   "grade": "K",
+   "subject": "math",
+   "title": "Count to Ten",
+   "tune": "twinkle",
+   "lines": [
+    "Count with me from one to ten",
+    "Touch each thing, say one, two, three",
+    "Eight and nine and then comes ten",
+    "Circle, square and triangle",
+    "Rectangle has corners four",
+    "Count and name them, then count more"
+   ],
+   "hook": "Touch each thing once as you count it."
+  },
+  {
+   "id": "song-gk-math-q2",
+   "unit": "gk-math-q2",
+   "grade": "K",
+   "subject": "math",
+   "title": "More or Less",
+   "tune": "row",
+   "lines": [
+    "More or less or same?",
+    "Count them and compare",
+    "Add some on for more, and take away for less",
+    "Count on up to twenty"
+   ],
+   "hook": "Adding makes more, taking away makes less."
+  },
+  {
+   "id": "song-gk-math-q3",
+   "unit": "gk-math-q3",
+   "grade": "K",
+   "subject": "math",
+   "title": "Make a Ten",
+   "tune": "mary",
+   "lines": [
+    "Seven and three can make ten",
+    "six and four, five and five",
+    "Break a number into parts, then",
+    "put it back again",
+    "Teen numbers start with a ten",
+    "one full ten and some ones",
+    "Ten and three is thirteen, ten and",
+    "six is sixteen, see?"
+   ],
+   "hook": "Teen numbers are one ten and some ones."
+  },
+  {
+   "id": "song-gk-math-q4",
+   "unit": "gk-math-q4",
+   "grade": "K",
+   "subject": "math",
+   "title": "Count by Tens",
+   "tune": "london",
+   "lines": [
+    "Count by tens to one hundred",
+    "ten, twenty,",
+    "thirty, forty",
+    "Flat shapes, solid shapes we sort",
+    "cube, cone, sphere"
+   ],
+   "hook": "Count by tens: 10, 20, 30, all the way to 100."
+  },
+  {
+   "id": "song-gk-ela-q1",
+   "unit": "gk-ela-q1",
+   "grade": "K",
+   "subject": "ela",
+   "title": "Front to Back",
+   "tune": "twinkle",
+   "lines": [
+    "Hold the book, the front is here",
+    "Read from left to right, my dear",
+    "Every letter has a name",
+    "And a sound, it's not the same",
+    "A says /a/ and B says /b/",
+    "Letters, sounds, for you and me"
+   ],
+   "hook": "Every letter has a name and a sound."
+  },
+  {
+   "id": "song-gk-ela-q2",
+   "unit": "gk-ela-q2",
+   "grade": "K",
+   "subject": "ela",
+   "title": "Rhyme Time",
+   "tune": "mary",
+   "lines": [
+    "Cat and hat and bat all rhyme",
+    "they all end the same way",
+    "Say the sounds and blend them fast:",
+    "c, a, t, cat!"
+   ],
+   "hook": "Words that rhyme end with the same sound."
+  },
+  {
+   "id": "song-gk-ela-q3",
+   "unit": "gk-ela-q3",
+   "grade": "K",
+   "subject": "ela",
+   "title": "Who, Where, What",
+   "tune": "twinkle",
+   "lines": [
+    "Characters are who we meet",
+    "Setting is the where and when",
+    "Events are what happens then",
+    "Sight words we just know by heart",
+    "Like and see and you and go",
+    "Read them fast and now you know"
+   ],
+   "hook": "Characters, setting, events."
+  },
+  {
+   "id": "song-gk-ela-q4",
+   "unit": "gk-ela-q4",
+   "grade": "K",
+   "subject": "ela",
+   "title": "Read and Tell",
+   "tune": "row",
+   "lines": [
+    "Read to learn, for fun",
+    "Ask a question too",
+    "Find the facts together, then we tell it, start to end",
+    "Beginning, middle, end"
+   ],
+   "hook": "A story has a beginning, a middle and an end."
+  },
+  {
+   "id": "song-gk-science-q1",
+   "unit": "gk-science-q1",
+   "grade": "K",
+   "subject": "science",
+   "title": "Weather Watch",
+   "tune": "twinkle",
+   "lines": [
+    "Look outside, what do you see?",
+    "Sun or rain or clouds or breeze",
+    "Write the weather every day",
+    "Patterns help us know the way",
+    "Sunlight warms the Earth so bright",
+    "Shade can block the sun's warm light"
+   ],
+   "hook": "Sunlight warms the Earth."
+  },
+  {
+   "id": "song-gk-science-q2",
+   "unit": "gk-science-q2",
+   "grade": "K",
+   "subject": "science",
+   "title": "Push and Pull",
+   "tune": "frere",
+   "lines": [
+    "Push it away",
+    "Pull it to me",
+    "Push and pull",
+    "Makes things move",
+    "Push it harder, it goes far",
+    "Bump it and it turns",
+    "Push or pull",
+    "That's a force!"
+   ],
+   "hook": "A push or a pull makes things move."
+  },
+  {
+   "id": "song-gk-science-q3",
+   "unit": "gk-science-q3",
+   "grade": "K",
+   "subject": "science",
+   "title": "What Living Things Need",
+   "tune": "mary",
+   "lines": [
+    "Plants need water, air and sun",
+    "animals need food too",
+    "Living things will grow and change, and",
+    "rocks do not, it's true"
+   ],
+   "hook": "Living things need food, water and air, and they grow."
+  },
+  {
+   "id": "song-gk-science-q4",
+   "unit": "gk-science-q4",
+   "grade": "K",
+   "subject": "science",
+   "title": "Care for the Earth",
+   "tune": "twinkle",
+   "lines": [
+    "People change the land and sea",
+    "Help the Earth, it's up to me",
+    "Reuse, recycle, turn off lights",
+    "Pick up trash and treat it right",
+    "Storms and floods and hurricanes",
+    "Get prepared and stay safe, friends"
+   ],
+   "hook": "We can help protect the Earth."
+  },
+  {
+   "id": "song-gk-history-q1",
+   "unit": "gk-history-q1",
+   "grade": "K",
+   "subject": "history",
+   "title": "Our Class Rules",
+   "tune": "london",
+   "lines": [
+    "Class rules help us all be safe",
+    "Take your turn",
+    "Share and learn",
+    "Name your feelings, kind words too",
+    "We're a team!"
+   ],
+   "hook": "Class rules keep us safe and fair."
+  },
+  {
+   "id": "song-gk-history-q2",
+   "unit": "gk-history-q2",
+   "grade": "K",
+   "subject": "history",
+   "title": "Families",
+   "tune": "twinkle",
+   "lines": [
+    "Every family's not the same",
+    "Big or small, they love and care",
+    "Traditions are things we share",
+    "Holidays and food we make",
+    "Long ago, life was different",
+    "Ask your family how it went"
+   ],
+   "hook": "Families are different, and traditions are things we share."
+  },
+  {
+   "id": "song-gk-history-q3",
+   "unit": "gk-history-q3",
+   "grade": "K",
+   "subject": "history",
+   "title": "Maps",
+   "tune": "mary",
+   "lines": [
+    "Maps show places from above",
+    "like a bird flying by",
+    "Near and far and left and right, we",
+    "find our way with maps"
+   ],
+   "hook": "A map shows a place from above."
+  },
+  {
+   "id": "song-gk-history-q4",
+   "unit": "gk-history-q4",
+   "grade": "K",
+   "subject": "history",
+   "title": "Needs and Wants",
+   "tune": "london",
+   "lines": [
+    "Needs are things we have to have",
+    "food and home",
+    "water, clothes",
+    "Wants are things that would be nice",
+    "work earns pay"
+   ],
+   "hook": "Needs come first; wants are nice to have."
+  },
+  {
+   "id": "song-g1-math-q1",
+   "unit": "g1-math-q1",
+   "grade": "1",
+   "subject": "math",
+   "title": "Count On",
+   "tune": "twinkle",
+   "lines": [
+    "Start with the bigger, count on",
+    "Eight, then nine, ten, eleven, done",
+    "Make a ten to add with ease",
+    "Nine plus four is ten plus three",
+    "Add and take away are friends",
+    "Use one fact to check, my friend"
+   ],
+   "hook": "Start with the bigger number and count on."
+  },
+  {
+   "id": "song-g1-math-q2",
+   "unit": "g1-math-q2",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tens and Ones",
+   "tune": "mary",
+   "lines": [
+    "Tens and ones make a number",
+    "three tens, two ones: thirty-two",
+    "Check the tens, then check the ones, to",
+    "see which one is more"
+   ],
+   "hook": "Compare the tens first, then the ones."
+  },
+  {
+   "id": "song-g1-math-q3",
+   "unit": "g1-math-q3",
+   "grade": "1",
+   "subject": "math",
+   "title": "Ten More",
+   "tune": "london",
+   "lines": [
+    "Ten more makes the tens go up",
+    "twenty-three",
+    "thirty-three",
+    "Line them up with no gaps, then",
+    "count the units"
+   ],
+   "hook": "Ten more changes the tens digit by one."
+  },
+  {
+   "id": "song-g1-math-q4",
+   "unit": "g1-math-q4",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tick Tock",
+   "tune": "twinkle",
+   "lines": [
+    "Short hand tells the hour, you see",
+    "Long hand on the twelve: o'clock",
+    "On the six, it's half past, so",
+    "Halves: two equal parts, you know",
+    "Fourths are four, all the same size",
+    "Sort the data, count them, wise"
+   ],
+   "hook": "The short hand tells the hour."
+  },
+  {
+   "id": "song-g1-ela-q1",
+   "unit": "g1-ela-q1",
+   "grade": "1",
+   "subject": "ela",
+   "title": "Short Vowels",
+   "tune": "row",
+   "lines": [
+    "Short a, e, i, o, u",
+    "cat, bed, pig, dog, bug",
+    "sh says shh, and ch says chew, and th says thank you",
+    "Retell what you read"
+   ],
+   "hook": "Two letters can make one sound: sh, ch, th."
+  },
+  {
+   "id": "song-g1-ela-q2",
+   "unit": "g1-ela-q2",
+   "grade": "1",
+   "subject": "ela",
+   "title": "Magic E",
+   "tune": "mary",
+   "lines": [
+    "Magic e is at the end",
+    "it makes cap a cape",
+    "Headings, pictures, captions help us",
+    "find the facts we need"
+   ],
+   "hook": "Silent e at the end makes the vowel say its name."
+  },
+  {
+   "id": "song-g1-ela-q3",
+   "unit": "g1-ela-q3",
+   "grade": "1",
+   "subject": "ela",
+   "title": "Vowel Teams",
+   "tune": "twinkle",
+   "lines": [
+    "Vowel teams work side by side",
+    "Rain and seed and boat, they ride",
+    "Clap the parts: rab-bit, bas-ket",
+    "Two books on one topic: compare",
+    "Tell what you think and why, too",
+    "Give a reason, that's your view"
+   ],
+   "hook": "Two vowels can team up to make one sound."
+  },
+  {
+   "id": "song-g1-ela-q4",
+   "unit": "g1-ela-q4",
+   "grade": "1",
+   "subject": "ela",
+   "title": "Smooth Reading",
+   "tune": "london",
+   "lines": [
+    "Read it smooth and with expression",
+    "not too fast",
+    "fix mistakes",
+    "Ask a question, find the facts",
+    "share what you found"
+   ],
+   "hook": "Read smoothly, like you are talking."
+  },
+  {
+   "id": "song-g1-science-q1",
+   "unit": "g1-science-q1",
+   "grade": "1",
+   "subject": "science",
+   "title": "Light and Sound",
+   "tune": "twinkle",
+   "lines": [
+    "Sound is made when things vibrate",
+    "Pluck a string and feel it shake",
+    "We see things when light shines bright",
+    "No light means we have no sight",
+    "Glass lets light go through, clear",
+    "Wood and walls block light, my dear"
+   ],
+   "hook": "Sound comes from vibrations."
+  },
+  {
+   "id": "song-g1-science-q2",
+   "unit": "g1-science-q2",
+   "grade": "1",
+   "subject": "science",
+   "title": "Parts and Jobs",
+   "tune": "mary",
+   "lines": [
+    "Roots and stems and leaves, flowers",
+    "every part has a job",
+    "Animals have parts that help them",
+    "eat, see, move and hide",
+    "Parents help their babies grow",
+    "feed them and keep them safe",
+    "Birds bring worms and lions guard their",
+    "little cubs from harm"
+   ],
+   "hook": "Every part of a plant or animal has a job."
+  },
+  {
+   "id": "song-g1-science-q3",
+   "unit": "g1-science-q3",
+   "grade": "1",
+   "subject": "science",
+   "title": "Like My Parents",
+   "tune": "london",
+   "lines": [
+    "Babies look like their parents",
+    "not the same",
+    "puppy, dog",
+    "Kittens of one kind can differ",
+    "spots, stripes, fur"
+   ],
+   "hook": "Young animals look like their parents, but not exactly."
+  },
+  {
+   "id": "song-g1-science-q4",
+   "unit": "g1-science-q4",
+   "grade": "1",
+   "subject": "science",
+   "title": "Sky Patterns",
+   "tune": "twinkle",
+   "lines": [
+    "Sun comes up and goes back down",
+    "Every day across our town",
+    "Moon can change its shape we see",
+    "Stars come out at night for me",
+    "Summer days are long and bright",
+    "Winter days have shorter light"
+   ],
+   "hook": "The sun, moon and stars move in patterns."
+  },
+  {
+   "id": "song-g1-history-q1",
+   "unit": "g1-history-q1",
+   "grade": "1",
+   "subject": "history",
+   "title": "Rules Keep Us Safe",
+   "tune": "frere",
+   "lines": [
+    "Rules keep us safe",
+    "Rules keep us fair",
+    "At school, home",
+    "Follow them",
+    "Make my bed and feed the dog",
+    "Those are my jobs at home",
+    "I help out",
+    "Yes I do"
+   ],
+   "hook": "Rules keep us safe and fair."
+  },
+  {
+   "id": "song-g1-history-q2",
+   "unit": "g1-history-q2",
+   "grade": "1",
+   "subject": "history",
+   "title": "Then and Now",
+   "tune": "mary",
+   "lines": [
+    "Long ago, no washing machines",
+    "people washed clothes by hand",
+    "Old photos give us clues about",
+    "how life used to be",
+    "Make a timeline of my life",
+    "baby, walking, then school",
+    "First things first and last things last, in",
+    "order, one by one"
+   ],
+   "hook": "A timeline puts things in order, first to last."
+  },
+  {
+   "id": "song-g1-history-q3",
+   "unit": "g1-history-q3",
+   "grade": "1",
+   "subject": "history",
+   "title": "My Community",
+   "tune": "twinkle",
+   "lines": [
+    "Community is where we live",
+    "Neighbors help and workers give",
+    "A map key shows what symbols mean",
+    "Blue is water, land is green",
+    "On a globe we spin and see",
+    "Land and water, you and me"
+   ],
+   "hook": "A map key tells what the symbols mean."
+  },
+  {
+   "id": "song-g1-history-q4",
+   "unit": "g1-history-q4",
+   "grade": "1",
+   "subject": "history",
+   "title": "Goods and Services",
+   "tune": "london",
+   "lines": [
+    "Goods are things that we can touch",
+    "like a ball",
+    "or a doll",
+    "Services are jobs people do",
+    "Save for later"
+   ],
+   "hook": "Goods are things; services are jobs people do for us."
+  },
+  {
+   "id": "song-g2-math-q1",
+   "unit": "g2-math-q1",
+   "grade": "2",
+   "subject": "math",
+   "title": "Doubles Snap",
+   "tune": "row",
+   "lines": [
+    "Doubles are a snap",
+    "six and six make twelve",
+    "Add the tens, then add the ones, and put them back together",
+    "Check: does it make sense?"
+   ],
+   "hook": "Add tens to tens and ones to ones."
+  },
+  {
+   "id": "song-g2-math-q2",
+   "unit": "g2-math-q2",
+   "grade": "2",
+   "subject": "math",
+   "title": "Hundreds, Tens and Ones",
+   "tune": "twinkle",
+   "lines": [
+    "Hundreds, tens and ones in place",
+    "Every digit has its space",
+    "Count by fives and tens and more",
+    "Hundreds to a thousand, roar!",
+    "Compare hundreds first, then tens",
+    "Then the ones, and that's the end"
+   ],
+   "hook": "Each digit's place tells its value."
+  },
+  {
+   "id": "song-g2-math-q3",
+   "unit": "g2-math-q3",
+   "grade": "2",
+   "subject": "math",
+   "title": "Coins and Graphs",
+   "tune": "mary",
+   "lines": [
+    "Penny one and nickel five",
+    "dime ten, quarter twenty-five",
+    "Inches, feet and meters measure",
+    "length from end to end",
+    "Picture graphs and bar graphs show",
+    "which group has the most",
+    "Read the key and count the bars to",
+    "find out more or less"
+   ],
+   "hook": "Penny 1, nickel 5, dime 10, quarter 25."
+  },
+  {
+   "id": "song-g2-math-q4",
+   "unit": "g2-math-q4",
+   "grade": "2",
+   "subject": "math",
+   "title": "Arrays",
+   "tune": "twinkle",
+   "lines": [
+    "Rows and columns, all the same",
+    "Arrays is their special name",
+    "Three rows of four, twelve, it's fun",
+    "Halves and thirds and fourths, each one",
+    "Equal parts, the same in size",
+    "Triangle, square, count the sides"
+   ],
+   "hook": "An array is equal rows."
+  },
+  {
+   "id": "song-g2-ela-q1",
+   "unit": "g2-ela-q1",
+   "grade": "2",
+   "subject": "ela",
+   "title": "Long Words",
+   "tune": "row",
+   "lines": [
+    "Break the long word up",
+    "Prefix, root, suffix",
+    "Re in front and ing behind, say each part, then blend it",
+    "How did they respond?"
+   ],
+   "hook": "Break a long word into parts, then blend them."
+  },
+  {
+   "id": "song-g2-ela-q2",
+   "unit": "g2-ela-q2",
+   "grade": "2",
+   "subject": "ela",
+   "title": "Main Topic",
+   "tune": "mary",
+   "lines": [
+    "What's the main topic, the big",
+    "idea of the book?",
+    "Key details hold it up like legs",
+    "under a table top"
+   ],
+   "hook": "Key details hold up the main topic, like legs on a table."
+  },
+  {
+   "id": "song-g2-ela-q3",
+   "unit": "g2-ela-q3",
+   "grade": "2",
+   "subject": "ela",
+   "title": "Fables",
+   "tune": "twinkle",
+   "lines": [
+    "Fables teach a lesson, friend",
+    "Find the message at the end",
+    "Folktales passed from long ago",
+    "Compare two versions as you go",
+    "Tell your opinion, reasons too",
+    "Use because to tell them true"
+   ],
+   "hook": "A fable teaches a lesson."
+  },
+  {
+   "id": "song-g2-ela-q4",
+   "unit": "g2-ela-q4",
+   "grade": "2",
+   "subject": "ela",
+   "title": "Poems and Notes",
+   "tune": "london",
+   "lines": [
+    "Poems have a rhythm and rhyme",
+    "beat by beat",
+    "tap your feet",
+    "Research: ask, then read and take notes",
+    "write the facts"
+   ],
+   "hook": "Poems use rhythm and rhyme."
+  },
+  {
+   "id": "song-g2-science-q1",
+   "unit": "g2-science-q1",
+   "grade": "2",
+   "subject": "science",
+   "title": "Materials",
+   "tune": "twinkle",
+   "lines": [
+    "Hard or soft or rough or smooth",
+    "Bendy, stretchy, test and prove",
+    "Wood or metal, glass or clay",
+    "Pick the best for the job today",
+    "Blocks can build a brand new thing",
+    "Take apart, rebuild, and sing"
+   ],
+   "hook": "Choose a material by its properties."
+  },
+  {
+   "id": "song-g2-science-q2",
+   "unit": "g2-science-q2",
+   "grade": "2",
+   "subject": "science",
+   "title": "Habitats",
+   "tune": "mary",
+   "lines": [
+    "Plants need water, light to grow",
+    "soil and air and some space",
+    "Bees move pollen, birds spread seeds, and",
+    "habitats are homes"
+   ],
+   "hook": "Animals help plants spread pollen and seeds."
+  },
+  {
+   "id": "song-g2-science-q3",
+   "unit": "g2-science-q3",
+   "grade": "2",
+   "subject": "science",
+   "title": "Changing Land",
+   "tune": "london",
+   "lines": [
+    "Wind and water change the land",
+    "some are fast",
+    "some are slow",
+    "Plants and walls can stop erosion",
+    "keep the soil"
+   ],
+   "hook": "Wind and water change the land, fast or slow."
+  },
+  {
+   "id": "song-g2-science-q4",
+   "unit": "g2-science-q4",
+   "grade": "2",
+   "subject": "science",
+   "title": "Engineers",
+   "tune": "frere",
+   "lines": [
+    "What's the problem?",
+    "Draw a plan, then",
+    "Build and test",
+    "Try two ways",
+    "Which one works? Make it better",
+    "Engineers improve",
+    "Try again",
+    "Never quit"
+   ],
+   "hook": "Plan, build, test, improve."
+  },
+  {
+   "id": "song-g2-history-q1",
+   "unit": "g2-history-q1",
+   "grade": "2",
+   "subject": "history",
+   "title": "Good Citizens",
+   "tune": "twinkle",
+   "lines": [
+    "Good citizens help and share",
+    "Pick up trash and show you care",
+    "Firefighters, doctors, too",
+    "Community helpers help you",
+    "Leaders make the rules and laws",
+    "We follow them for a good cause"
+   ],
+   "hook": "Good citizens help their community."
+  },
+  {
+   "id": "song-g2-history-q2",
+   "unit": "g2-history-q2",
+   "grade": "2",
+   "subject": "history",
+   "title": "Landforms and Maps",
+   "tune": "mary",
+   "lines": [
+    "Mountains high and valleys low",
+    "plains are flat and so wide",
+    "Seven continents, five oceans",
+    "a globe spinning round",
+    "Title, key and compass rose",
+    "help us read any map",
+    "Grid lines help us find a spot, like",
+    "B four, there it is"
+   ],
+   "hook": "Seven continents and five oceans."
+  },
+  {
+   "id": "song-g2-history-q3",
+   "unit": "g2-history-q3",
+   "grade": "2",
+   "subject": "history",
+   "title": "Long Ago Town",
+   "tune": "london",
+   "lines": [
+    "Long ago our town was small",
+    "dirt roads then",
+    "paved roads now",
+    "Old photos show us how it was",
+    "inventions change things"
+   ],
+   "hook": "Old photos are clues about the past."
+  },
+  {
+   "id": "song-g2-history-q4",
+   "unit": "g2-history-q4",
+   "grade": "2",
+   "subject": "history",
+   "title": "Producers and Consumers",
+   "tune": "twinkle",
+   "lines": [
+    "Producers make or grow the goods",
+    "Bread and corn and other foods",
+    "Consumers buy and use them, too",
+    "That means me and that means you",
+    "Trade is swapping what we've got",
+    "For the things that we have not"
+   ],
+   "hook": "Producers make goods; consumers buy and use them."
+  },
+  {
+   "id": "song-g3-math-q1",
+   "unit": "g3-math-q1",
+   "grade": "3",
+   "subject": "math",
+   "title": "Equal Groups",
+   "tune": "twinkle",
+   "lines": [
+    "Equal groups, the same in each",
+    "Multiply to find them all",
+    "Share them fair and that's divide",
+    "Equal shares on every side",
+    "Round to tens: look at the ones",
+    "Five or more, round up, you're done!"
+   ],
+   "hook": "Multiplication is equal groups; division is fair shares."
+  },
+  {
+   "id": "song-g3-math-q2",
+   "unit": "g3-math-q2",
+   "grade": "3",
+   "subject": "math",
+   "title": "Turn Around Facts",
+   "tune": "mary",
+   "lines": [
+    "Turn the factors, same answer",
+    "four times six, six times four",
+    "Area: squares that fill it, so",
+    "length times width, that's it"
+   ],
+   "hook": "Area is length times width."
+  },
+  {
+   "id": "song-g3-math-q3",
+   "unit": "g3-math-q3",
+   "grade": "3",
+   "subject": "math",
+   "title": "Fractions",
+   "tune": "twinkle",
+   "lines": [
+    "Fractions name the equal parts",
+    "Bottom number: how many parts",
+    "Top: how many parts we take",
+    "On a line the jumps we make",
+    "One half is the same as two fourths",
+    "Equal size, the same amount"
+   ],
+   "hook": "The bottom number tells how many equal parts make the whole."
+  },
+  {
+   "id": "song-g3-math-q4",
+   "unit": "g3-math-q4",
+   "grade": "3",
+   "subject": "math",
+   "title": "All the Way Around",
+   "tune": "london",
+   "lines": [
+    "Perimeter goes all around",
+    "add the sides",
+    "every side",
+    "Area fills the space inside",
+    "tell the time"
+   ],
+   "hook": "Perimeter goes around; area fills inside."
+  },
+  {
+   "id": "song-g3-ela-q1",
+   "unit": "g3-ela-q1",
+   "grade": "3",
+   "subject": "ela",
+   "title": "Character Traits",
+   "tune": "row",
+   "lines": [
+    "What's the character like?",
+    "Why do they act so?",
+    "What they say and do and think will show you who they are",
+    "Traits, motives, feelings"
+   ],
+   "hook": "What characters say, do and think shows their traits."
+  },
+  {
+   "id": "song-g3-ela-q2",
+   "unit": "g3-ela-q2",
+   "grade": "3",
+   "subject": "ela",
+   "title": "Main Idea",
+   "tune": "twinkle",
+   "lines": [
+    "Main idea is the big point",
+    "Details back it up, each one",
+    "Cause and effect, first and next",
+    "Compare, contrast, in the text",
+    "Problem, then a solution",
+    "Text structure, now we're done"
+   ],
+   "hook": "Details support the main idea."
+  },
+  {
+   "id": "song-g3-ela-q3",
+   "unit": "g3-ela-q3",
+   "grade": "3",
+   "subject": "ela",
+   "title": "Point of View",
+   "tune": "mary",
+   "lines": [
+    "Who is telling? Point of view",
+    "is it I or they?",
+    "First person says I; third says",
+    "he, she, they or it",
+    "My opinion, reasons too",
+    "linking words like because",
+    "Two stories by one author, compare",
+    "alike and different"
+   ],
+   "hook": "First person says I; third person says he, she or they."
+  },
+  {
+   "id": "song-g3-ela-q4",
+   "unit": "g3-ela-q4",
+   "grade": "3",
+   "subject": "ela",
+   "title": "Research",
+   "tune": "london",
+   "lines": [
+    "Ask a research question first",
+    "find sources",
+    "take your notes",
+    "Use your own words, sort them out",
+    "Present it clear"
+   ],
+   "hook": "Take notes in your own words."
+  },
+  {
+   "id": "song-g3-science-q1",
+   "unit": "g3-science-q1",
+   "grade": "3",
+   "subject": "science",
+   "title": "Forces and Magnets",
+   "tune": "twinkle",
+   "lines": [
+    "Balanced forces: motion stays",
+    "Unbalanced, it changes ways",
+    "Magnets pull on iron, see",
+    "Opposite poles pull, it's true",
+    "Same poles push away from you",
+    "Patterns help predict what's new"
+   ],
+   "hook": "Opposite poles attract; same poles push apart."
+  },
+  {
+   "id": "song-g3-science-q2",
+   "unit": "g3-science-q2",
+   "grade": "3",
+   "subject": "science",
+   "title": "Life Cycles",
+   "tune": "mary",
+   "lines": [
+    "Egg to larva, pupa, then",
+    "butterfly again",
+    "Seed to sprout to plant with flowers, then",
+    "seeds to start anew",
+    "Traits are passed from parent down",
+    "like eye color or fur",
+    "Some traits come from where you live, like",
+    "plants that lean toward sun"
+   ],
+   "hook": "Living things go through life cycles and get traits from their parents."
+  },
+  {
+   "id": "song-g3-science-q3",
+   "unit": "g3-science-q3",
+   "grade": "3",
+   "subject": "science",
+   "title": "Survival",
+   "tune": "london",
+   "lines": [
+    "Some animals live in groups",
+    "safe in herds",
+    "flocks of birds",
+    "Fossils tell us about the past",
+    "traits help them survive"
+   ],
+   "hook": "Fossils tell us about environments long ago."
+  },
+  {
+   "id": "song-g3-science-q4",
+   "unit": "g3-science-q4",
+   "grade": "3",
+   "subject": "science",
+   "title": "Weather and Climate",
+   "tune": "twinkle",
+   "lines": [
+    "Weather's what it's like today",
+    "Climate is the usual way",
+    "Lowcountry summers, hot and wet",
+    "Hurricanes? Be ready, set",
+    "Data tables, graphs will show",
+    "Patterns in the rain and snow"
+   ],
+   "hook": "Weather is today; climate is the usual pattern over years."
+  },
+  {
+   "id": "song-g3-history-q1",
+   "unit": "g3-history-q1",
+   "grade": "3",
+   "subject": "history",
+   "title": "Local Government",
+   "tune": "frere",
+   "lines": [
+    "Who is the mayor?",
+    "Council votes",
+    "Local leaders",
+    "Help our town",
+    "Taxes pay for parks, roads",
+    "Fire trucks, schools and libraries",
+    "Services",
+    "For us all"
+   ],
+   "hook": "Local government gives services like parks, roads and fire trucks."
+  },
+  {
+   "id": "song-g3-history-q2",
+   "unit": "g3-history-q2",
+   "grade": "3",
+   "subject": "history",
+   "title": "Fifty States",
+   "tune": "twinkle",
+   "lines": [
+    "Fifty states in one big land",
+    "Mountains, rivers, coasts of sand",
+    "Northeast, Southeast, Midwest too",
+    "Southwest and the West for you",
+    "Canada north, Mexico south",
+    "Two oceans hug us, east and west"
+   ],
+   "hook": "Five regions: Northeast, Southeast, Midwest, Southwest, West."
+  },
+  {
+   "id": "song-g3-history-q3",
+   "unit": "g3-history-q3",
+   "grade": "3",
+   "subject": "history",
+   "title": "First Peoples",
+   "tune": "mary",
+   "lines": [
+    "First peoples lived across the land",
+    "long, long before the ships",
+    "Cherokee, Lakota, Hopi, they",
+    "used what the land gave"
+   ],
+   "hook": "American Indian nations lived across the land long before the ships came."
+  },
+  {
+   "id": "song-g3-history-q4",
+   "unit": "g3-history-q4",
+   "grade": "3",
+   "subject": "history",
+   "title": "Resources",
+   "tune": "london",
+   "lines": [
+    "Goods and services we trade",
+    "timber, corn",
+    "fish and oil",
+    "Every region has resources",
+    "choices cost"
+   ],
+   "hook": "Every region has natural resources."
+  },
+  {
+   "id": "song-g4-math-q1",
+   "unit": "g4-math-q1",
+   "grade": "4",
+   "subject": "math",
+   "title": "Ten Times",
+   "tune": "twinkle",
+   "lines": [
+    "Each place is ten times the one",
+    "To its right, now see it run",
+    "Ones and tens and hundreds, then",
+    "Thousands, up to a million, friend",
+    "Line the places, add or take",
+    "Regroup tens for goodness' sake"
+   ],
+   "hook": "Each place is ten times the place to its right."
+  },
+  {
+   "id": "song-g4-math-q2",
+   "unit": "g4-math-q2",
+   "grade": "4",
+   "subject": "math",
+   "title": "Partial Products",
+   "tune": "mary",
+   "lines": [
+    "Break the number into parts",
+    "multiply each part",
+    "Add the partial products up and",
+    "there's your answer, done",
+    "Dividing shares in equal groups",
+    "leftovers? Remainder",
+    "Multiply to check your answer, then",
+    "add what's left to it"
+   ],
+   "hook": "Check division by multiplying, then add the remainder."
+  },
+  {
+   "id": "song-g4-math-q3",
+   "unit": "g4-math-q3",
+   "grade": "4",
+   "subject": "math",
+   "title": "Same Amount",
+   "tune": "twinkle",
+   "lines": [
+    "Times the top and bottom too",
+    "Same amount, but looks brand new",
+    "Same bottom? Just add the top",
+    "Keep the bottom, never swap",
+    "Tenths and hundredths, decimals",
+    "Point five equals one half, pals"
+   ],
+   "hook": "Multiply the top and bottom by the same number to make an equivalent fraction."
+  },
+  {
+   "id": "song-g4-math-q4",
+   "unit": "g4-math-q4",
+   "grade": "4",
+   "subject": "math",
+   "title": "Measure and Angles",
+   "tune": "london",
+   "lines": [
+    "Twelve inches make one foot, friend",
+    "three feet: yard",
+    "not too hard",
+    "Right angles are ninety degrees",
+    "acute, obtuse"
+   ],
+   "hook": "12 inches = 1 foot; a right angle is 90 degrees."
+  },
+  {
+   "id": "song-g4-ela-q1",
+   "unit": "g4-ela-q1",
+   "grade": "4",
+   "subject": "ela",
+   "title": "Theme",
+   "tune": "row",
+   "lines": [
+    "What's the lesson here?",
+    "That's the theme, my dear",
+    "Summarize in your own words, just the most important parts",
+    "Leave the small stuff out"
+   ],
+   "hook": "The theme is the story's big lesson."
+  },
+  {
+   "id": "song-g4-ela-q2",
+   "unit": "g4-ela-q2",
+   "grade": "4",
+   "subject": "ela",
+   "title": "Text Structures",
+   "tune": "twinkle",
+   "lines": [
+    "Chronological: time order",
+    "Compare things, one and the other",
+    "Cause and effect: this made that",
+    "Problem, solution: here's the fact",
+    "Firsthand: I was there, I saw",
+    "Secondhand: I read it all"
+   ],
+   "hook": "Firsthand means I was there; secondhand means I read or heard about it."
+  },
+  {
+   "id": "song-g4-ela-q3",
+   "unit": "g4-ela-q3",
+   "grade": "4",
+   "subject": "ela",
+   "title": "Back It Up",
+   "tune": "mary",
+   "lines": [
+    "State your opinion clearly first",
+    "back it up with some facts",
+    "For instance and in addition link",
+    "reasons to your claim"
+   ],
+   "hook": "Back up your opinion with reasons and facts."
+  },
+  {
+   "id": "song-g4-ela-q4",
+   "unit": "g4-ela-q4",
+   "grade": "4",
+   "subject": "ela",
+   "title": "Poems, Plays and Prose",
+   "tune": "london",
+   "lines": [
+    "Poems have stanzas and lines",
+    "drama: acts",
+    "scenes and casts",
+    "Prose is written in paragraphs",
+    "list your sources"
+   ],
+   "hook": "Poems have stanzas, plays have scenes, prose has paragraphs."
+  },
+  {
+   "id": "song-g4-science-q1",
+   "unit": "g4-science-q1",
+   "grade": "4",
+   "subject": "science",
+   "title": "Energy",
+   "tune": "twinkle",
+   "lines": [
+    "Faster things have more energy",
+    "Energy moves, it travels free",
+    "Sound and light and heat, current too",
+    "Bump! Collisions pass it through",
+    "Energy changes form, not gone",
+    "Light bulbs, motors, carry on"
+   ],
+   "hook": "The faster something moves, the more energy it has."
+  },
+  {
+   "id": "song-g4-science-q2",
+   "unit": "g4-science-q2",
+   "grade": "4",
+   "subject": "science",
+   "title": "Waves",
+   "tune": "mary",
+   "lines": [
+    "Waves go up and down and on",
+    "amplitude is height",
+    "Wavelength: from one peak to the next, and",
+    "patterns send a code"
+   ],
+   "hook": "Amplitude is how tall a wave is; wavelength is peak to peak."
+  },
+  {
+   "id": "song-g4-science-q3",
+   "unit": "g4-science-q3",
+   "grade": "4",
+   "subject": "science",
+   "title": "Structures and Senses",
+   "tune": "london",
+   "lines": [
+    "Structures help us to survive",
+    "heart and lungs",
+    "roots and stems",
+    "Senses send the brain a message",
+    "see, hear, touch, smell"
+   ],
+   "hook": "Senses send messages to the brain."
+  },
+  {
+   "id": "song-g4-science-q4",
+   "unit": "g4-science-q4",
+   "grade": "4",
+   "subject": "science",
+   "title": "Rock Layers",
+   "tune": "twinkle",
+   "lines": [
+    "Rock layers tell a story old",
+    "Fossils in them, so we're told",
+    "Weathering breaks rock apart",
+    "Erosion moves the pieces far",
+    "Earthquakes, floods and volcanoes",
+    "Plan ahead wherever you go"
+   ],
+   "hook": "Weathering breaks rock; erosion moves it."
+  },
+  {
+   "id": "song-g4-history-q1",
+   "unit": "g4-history-q1",
+   "grade": "4",
+   "subject": "history",
+   "title": "Land and First Peoples",
+   "tune": "mary",
+   "lines": [
+    "Rivers, coasts and mountains shaped",
+    "where the first people lived",
+    "Nations all across the country, like",
+    "Navajo, Seminole"
+   ],
+   "hook": "Land and water shaped where people lived."
+  },
+  {
+   "id": "song-g4-history-q2",
+   "unit": "g4-history-q2",
+   "grade": "4",
+   "subject": "history",
+   "title": "Colonies to States",
+   "tune": "twinkle",
+   "lines": [
+    "Thirteen colonies, three kinds",
+    "New England, Middle, South, in lines",
+    "Then the country grew and grew",
+    "Adding states, both old and new",
+    "Territory first, then a state",
+    "Fifty states now, isn't it great"
+   ],
+   "hook": "Thirteen colonies grew into fifty states."
+  },
+  {
+   "id": "song-g4-history-q3",
+   "unit": "g4-history-q3",
+   "grade": "4",
+   "subject": "history",
+   "title": "State Government",
+   "tune": "frere",
+   "lines": [
+    "State constitution",
+    "Three branches",
+    "Governor",
+    "Leads the state",
+    "Lawmakers make the laws",
+    "Courts decide what laws mean",
+    "Speak up too",
+    "Take a part"
+   ],
+   "hook": "Three branches: governor, lawmakers, courts."
+  },
+  {
+   "id": "song-g4-history-q4",
+   "unit": "g4-history-q4",
+   "grade": "4",
+   "subject": "history",
+   "title": "State Economies",
+   "tune": "london",
+   "lines": [
+    "Farming, trapping long ago",
+    "factories",
+    "services",
+    "Now technology and tourists",
+    "ports and rivers"
+   ],
+   "hook": "State economies changed from farming to factories to services."
+  },
+  {
+   "id": "song-g5-math-q1",
+   "unit": "g5-math-q1",
+   "grade": "5",
+   "subject": "math",
+   "title": "Powers of Ten",
+   "tune": "twinkle",
+   "lines": [
+    "One place left is ten times as much",
+    "One place right, a tenth, and such",
+    "Times ten, the digits slide one place",
+    "Powers of ten keep up the pace",
+    "Line up digits, multiply",
+    "Estimate to check, that's why"
+   ],
+   "hook": "One place left is 10 times as much; one place right is a tenth."
+  },
+  {
+   "id": "song-g5-math-q2",
+   "unit": "g5-math-q2",
+   "grade": "5",
+   "subject": "math",
+   "title": "Decimals and Fractions",
+   "tune": "mary",
+   "lines": [
+    "Line the decimal points up straight",
+    "then add or take away",
+    "Unlike bottoms? Make them match, then",
+    "add or take the tops"
+   ],
+   "hook": "Line up the decimal points; give fractions a common denominator."
+  },
+  {
+   "id": "song-g5-math-q3",
+   "unit": "g5-math-q3",
+   "grade": "5",
+   "subject": "math",
+   "title": "Fractions Divide",
+   "tune": "london",
+   "lines": [
+    "A fraction is division too",
+    "share three pies",
+    "four ways, wise",
+    "Volume: length times width times height",
+    "cubic units"
+   ],
+   "hook": "Volume = length x width x height."
+  },
+  {
+   "id": "song-g5-math-q4",
+   "unit": "g5-math-q4",
+   "grade": "5",
+   "subject": "math",
+   "title": "Plot the Point",
+   "tune": "twinkle",
+   "lines": [
+    "Origin is zero, zero",
+    "Across on x, then up we go",
+    "Ordered pairs, x first, then y",
+    "Plot the point where both lines lie",
+    "Squares are rectangles, it's true",
+    "Rhombuses with right angles too"
+   ],
+   "hook": "Go across x first, then up y."
+  },
+  {
+   "id": "song-g5-ela-q1",
+   "unit": "g5-ela-q1",
+   "grade": "5",
+   "subject": "ela",
+   "title": "Compare and Theme",
+   "tune": "row",
+   "lines": [
+    "Compare two characters",
+    "Use the details, please",
+    "Alike, different? Find the proof inside the text",
+    "Theme is the big lesson"
+   ],
+   "hook": "Use details from the text to compare."
+  },
+  {
+   "id": "song-g5-ela-q2",
+   "unit": "g5-ela-q2",
+   "grade": "5",
+   "subject": "ela",
+   "title": "Points of View",
+   "tune": "twinkle",
+   "lines": [
+    "One event, two points of view",
+    "Read them both and find what's true",
+    "Who wrote it and what they saw",
+    "Compare the facts without a flaw",
+    "Inform with facts and topics clear",
+    "Introduce, support, conclude here"
+   ],
+   "hook": "Different writers can tell the same event in different ways."
+  },
+  {
+   "id": "song-g5-ela-q3",
+   "unit": "g5-ela-q3",
+   "grade": "5",
+   "subject": "ela",
+   "title": "Claim, Reason, Evidence",
+   "tune": "mary",
+   "lines": [
+    "Claim and reason, evidence",
+    "strong support makes your case",
+    "Which reasons have the strongest proof? Use",
+    "facts from sources, please"
+   ],
+   "hook": "Claim, reason, evidence."
+  },
+  {
+   "id": "song-g5-ela-q4",
+   "unit": "g5-ela-q4",
+   "grade": "5",
+   "subject": "ela",
+   "title": "Sources and Similes",
+   "tune": "london",
+   "lines": [
+    "Paraphrase in your own words",
+    "cite each source",
+    "of course, of course",
+    "Metaphor and simile",
+    "like or as"
+   ],
+   "hook": "A simile uses like or as."
+  },
+  {
+   "id": "song-g5-science-q1",
+   "unit": "g5-science-q1",
+   "grade": "5",
+   "subject": "science",
+   "title": "Tiny Particles",
+   "tune": "twinkle",
+   "lines": [
+    "Matter's made of tiny bits",
+    "Particles too small to see",
+    "Melt it, mix it, weight's the same",
+    "Matter's conserved, that's the game",
+    "Mix and make a new substance",
+    "Test the properties, take a chance"
+   ],
+   "hook": "Matter is made of particles too small to see, and its weight stays the same."
+  },
+  {
+   "id": "song-g5-science-q2",
+   "unit": "g5-science-q2",
+   "grade": "5",
+   "subject": "science",
+   "title": "Energy from the Sun",
+   "tune": "mary",
+   "lines": [
+    "Energy comes from the Sun",
+    "plants catch it in their leaves",
+    "Plants grow from air and water, then",
+    "animals eat plants",
+    "Decomposers break things down",
+    "making soil rich and new",
+    "Matter cycles round and round in an",
+    "ecosystem, see"
+   ],
+   "hook": "The energy in food was first energy from the Sun."
+  },
+  {
+   "id": "song-g5-science-q3",
+   "unit": "g5-science-q3",
+   "grade": "5",
+   "subject": "science",
+   "title": "Earth's Four Systems",
+   "tune": "london",
+   "lines": [
+    "Geosphere is rock and land",
+    "hydrosphere",
+    "is water",
+    "Atmosphere is air, biosphere life",
+    "most water's salt"
+   ],
+   "hook": "Geosphere, hydrosphere, atmosphere, biosphere."
+  },
+  {
+   "id": "song-g5-science-q4",
+   "unit": "g5-science-q4",
+   "grade": "5",
+   "subject": "science",
+   "title": "Our Star",
+   "tune": "twinkle",
+   "lines": [
+    "Our Sun's a star, so big and bright",
+    "Closer than the stars at night",
+    "Gravity pulls all things down",
+    "Toward Earth's center, all around",
+    "Shadows grow and shrink each day",
+    "As the Earth spins on its way"
+   ],
+   "hook": "The Sun is a star; it looks brightest because it is closest."
+  },
+  {
+   "id": "song-g5-history-q1",
+   "unit": "g5-history-q1",
+   "grade": "5",
+   "subject": "history",
+   "title": "First Americans",
+   "tune": "mary",
+   "lines": [
+    "First people came long, long ago",
+    "many nations then grew",
+    "Explorers sailed from Europe looking",
+    "for new trade and gold"
+   ],
+   "hook": "Many nations lived in the Americas before explorers came."
+  },
+  {
+   "id": "song-g5-history-q2",
+   "unit": "g5-history-q2",
+   "grade": "5",
+   "subject": "history",
+   "title": "Three Colonial Regions",
+   "tune": "twinkle",
+   "lines": [
+    "New England had rocky ground",
+    "Fishing, shipping all around",
+    "Middle colonies grew grain",
+    "Breadbasket was their name",
+    "South grew rice, tobacco, too",
+    "Work enslaved people were forced to do"
+   ],
+   "hook": "New England, Middle and Southern colonies lived in different ways."
+  },
+  {
+   "id": "song-g5-history-q3",
+   "unit": "g5-history-q3",
+   "grade": "5",
+   "subject": "history",
+   "title": "Revolution",
+   "tune": "london",
+   "lines": [
+    "No taxation without say",
+    "colonists cried",
+    "took a side",
+    "Seventeen seventy-six, declared",
+    "independence"
+   ],
+   "hook": "1776: the Declaration of Independence."
+  },
+  {
+   "id": "song-g5-history-q4",
+   "unit": "g5-history-q4",
+   "grade": "5",
+   "subject": "history",
+   "title": "We the People",
+   "tune": "twinkle",
+   "lines": [
+    "Constitution: we the people",
+    "Three branches, each one equal",
+    "Congress makes the laws we need",
+    "President carries them out, indeed",
+    "Courts decide what laws all mean",
+    "Bill of Rights guards you and me"
+   ],
+   "hook": "Three branches share the power; the Bill of Rights protects our freedoms."
+  }
+ ]
+}
