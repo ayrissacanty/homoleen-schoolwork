@@ -134,6 +134,35 @@ if (missingTotal) {
   console.log("still missing daily lessons in: " + done.join(", "));
   err(`${missingTotal} daily lessons still to write`);
 }
+// career and life-skill schools (curriculum/careers.json, built by tools/careers/build-careers.py)
+{
+  const doc = read("curriculum/careers.json");
+  const bands = new Set(Object.keys(doc.rules?.bands || {}));
+  const types = ["learn", "practice", "live", "do", "check"];
+  const schools = new Map((doc.schools || []).map((s) => [s.id, s]));
+  const ids = new Set();
+  if (doc.rules?.mastery !== 0.8) err("careers: mastery bar must be 0.8, as in the K-12 curriculum");
+  for (const c of doc.courses || []) {
+    const where = `careers ${c.id}`;
+    if (ids.has(c.id)) err(`${where}: duplicate id`);
+    ids.add(c.id);
+    if (!schools.has(c.school)) err(`${where}: unknown school ${c.school}`);
+    else if (!schools.get(c.school).courses.includes(c.id)) err(`${where}: not listed in its school`);
+    if (!c.bands?.length || c.bands.some((b) => !bands.has(b))) err(`${where}: bad age bands`);
+    if (!(c.hours > 0)) err(`${where}: needs suggested hours`);
+    if (!Array.isArray(c.units) || c.units.length < 4) err(`${where}: needs at least 4 units`);
+    if (!c.interactive?.length) err(`${where}: needs interactive lessons`);
+    if (!c.credentials?.length) err(`${where}: needs at least one credential or "No standard exam"`);
+    for (const cr of c.credentials || []) if (cr.checked && cr.source && !/^https:\/\//.test(cr.source)) err(`${where}: credential source must be https`);
+    for (const u of c.units || []) {
+      const got = (u.lessons || []).map((l) => l.type);
+      if (types.some((t) => !got.includes(t))) err(`${where} ${u.id}: needs learn, practice, live, do and check lessons`);
+      for (const l of u.lessons || []) { if (ids.has(l.id)) err(`${where} ${l.id}: duplicate lesson id`); ids.add(l.id); }
+    }
+    if (/(license|licence)d? (by|from) homoleen/i.test(JSON.stringify(c))) err(`${where}: must not say Homoleen grants a license`);
+  }
+  console.log(`career schools: ${(doc.courses || []).length} courses in ${schools.size} schools, ${(doc.courses || []).reduce((a, c) => a + c.units.length, 0)} units`);
+}
 if (errors.length) {
   console.error(`\n${errors.length} problem(s):`);
   for (const e of errors.slice(0, 60)) console.error(" - " + e);
