@@ -1,0 +1,1407 @@
+[
+ {
+  "id": "career-air-traffic-control-u1-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u1",
+  "title": "Airspace classes and charts",
+  "blurb": "You can name the six classes of US airspace and find each one on a sectional chart.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Airspace classes and charts. You can name the six classes of US airspace and find each one on a sectional chart.",
+  "points": [
+   "Class A starts at 18,000 feet above sea level and every flight there is under instrument rules.",
+   "Class B surrounds the busiest airports; a pilot needs a clearance from ATC to enter it.",
+   "Class C surrounds busy airports with a tower and radar; pilots must talk to ATC on the radio before entering.",
+   "Class D surrounds airports with a control tower, usually up to about 2,500 feet above the ground.",
+   "Class E is all other controlled airspace, and Class G is uncontrolled airspace close to the ground.",
+   "On a sectional chart, Class B is solid blue, Class C is solid magenta and Class D is dashed blue."
+  ],
+  "examples": [
+   "A pilot leaving a small field near a big city sees solid blue rings on the chart: that is Class B, so they must hear 'cleared into the Class B' before entering.",
+   "A pilot flying at 19,000 feet is in Class A, so they must be on an instrument flight plan with ATC no matter how clear the sky is."
+  ],
+  "glossary": {
+   "sectional chart": "A map pilots use that shows airspace, airports and landmarks.",
+   "controlled airspace": "Airspace where ATC gives services to flights (Classes A, B, C, D and E).",
+   "MSL": "Mean sea level: altitude measured from sea level.",
+   "AGL": "Above ground level: height measured from the ground below."
+  },
+  "whys": [
+   "Each class tells pilots what they need before entering, so traffic stays organized.",
+   "Reading the chart correctly keeps pilots out of airspace they are not cleared for."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Airspace classes and charts. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Airspace classes and charts",
+     "lines": [
+      "Class A starts at 18,000 feet above sea level and every flight there is under instrument rules.",
+      "Class B surrounds the busiest airports; a pilot needs a clearance from ATC to enter it.",
+      "Class C surrounds busy airports with a tower and radar; pilots must talk to ATC on the radio before entering.",
+      "Class D surrounds airports with a control tower, usually up to about 2,500 feet above the ground."
+     ]
+    }
+   },
+   {
+    "say": "Class A starts at 18,000 feet above sea level and every flight there is under instrument rules.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Class B surrounds the busiest airports; a pilot needs a clearance from ATC to enter it.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "A pilot leaving a small field near a big city sees solid blue rings on the chart: that is Class B, so they must hear 'cleared into the Class B' before entering."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: A pilot leaving a small field near a big city sees solid blue rings on the chart: that is Class B, so they must hear 'cleared into the Class B' before entering.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which airspace class needs an ATC clearance to enter?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Class B. Each class tells pilots what they need before entering, so traffic stays organized.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A pilot flying at 19,000 feet is in Class A, so they must be on an instrument flight plan with ATC no matter how clear the sky is.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: on a sectional chart, Class B is solid blue, Class C is solid magenta and Class D is dashed blue.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which airspace class needs an ATC clearance to enter?",
+    "c": [
+     "Class G",
+     "Class E",
+     "Class D",
+     "Class B"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Where does Class A airspace begin?",
+    "c": [
+     "1,200 feet AGL",
+     "10,000 feet MSL",
+     "18,000 feet MSL",
+     "The surface"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How is Class C shown on a sectional chart?",
+    "c": [
+     "Dashed blue lines",
+     "Solid blue lines",
+     "Green shading",
+     "Solid magenta lines"
+    ],
+    "a": 3
+   },
+   {
+    "q": "What kind of airspace is Class G?",
+    "c": [
+     "Uncontrolled airspace",
+     "Airspace above 18,000 feet",
+     "Airspace around big airports",
+     "Military-only airspace"
+    ],
+    "a": 0
+   }
+  ],
+  "practice": {
+   "game": "Tower cab game",
+   "how": "Tower cab game: clear planes for taxi, takeoff and landing on a growing airport. This round focuses on Airspace classes and charts; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Airspace classes and charts unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Print or open a free FAA sectional chart of your area and mark one example each of Class B, C, D and E. Photograph your marked chart.",
+   "minutes": 40,
+   "adultPresent": false
+  },
+  "homework": "Find the nearest Class C or Class D airport to your home on a chart and write its airspace class, tower frequency and field elevation.",
+  "wrap": "Today you learned about Airspace classes and charts: class A starts at 18,000 feet above sea level and every flight there is under instrument rules.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u2-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u2",
+  "title": "Phonetic alphabet and radio phraseology",
+  "blurb": "You can say the phonetic alphabet and give a correct radio readback.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Phonetic alphabet and radio phraseology. You can say the phonetic alphabet and give a correct radio readback.",
+  "points": [
+   "Pilots and controllers spell with the phonetic alphabet: Alpha, Bravo, Charlie, Delta and on through Zulu.",
+   "Numbers are said digit by digit, and 9 is said 'niner' so it is not confused with other words.",
+   "A call starts with who you are calling, then who you are, then the message.",
+   "A readback repeats the key parts of a clearance, such as runway, altitude and heading, so mistakes are caught.",
+   "'Roger' means message received; 'wilco' means I will comply; 'unable' means I cannot do it."
+  ],
+  "examples": [
+   "Tail number N123AB is said 'November one two three Alpha Bravo'.",
+   "Controller: 'Cessna three Alpha Bravo, climb and maintain five thousand.' Pilot readback: 'Climb and maintain five thousand, Cessna three Alpha Bravo.'"
+  ],
+  "glossary": {
+   "phonetic alphabet": "A set of code words for letters, like Alpha for A.",
+   "readback": "Repeating an instruction back to confirm it was heard right.",
+   "call sign": "The name or number that identifies an aircraft or facility on the radio.",
+   "wilco": "Radio word meaning 'I will comply'."
+  },
+  "whys": [
+   "Radios crackle and voices blur, so clear standard words prevent dangerous mix-ups.",
+   "A readback is the controller's last chance to catch a wrong altitude or runway."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Phonetic alphabet and radio phraseology. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Phonetic alphabet and radio phraseology",
+     "lines": [
+      "Pilots and controllers spell with the phonetic alphabet: Alpha, Bravo, Charlie, Delta and on through Zulu.",
+      "Numbers are said digit by digit, and 9 is said 'niner' so it is not confused with other words.",
+      "A call starts with who you are calling, then who you are, then the message.",
+      "A readback repeats the key parts of a clearance, such as runway, altitude and heading, so mistakes are caught."
+     ]
+    }
+   },
+   {
+    "say": "Pilots and controllers spell with the phonetic alphabet: Alpha, Bravo, Charlie, Delta and on through Zulu.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Numbers are said digit by digit, and 9 is said 'niner' so it is not confused with other words.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Tail number N123AB is said 'November one two three Alpha Bravo'."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Tail number N123AB is said 'November one two three Alpha Bravo'.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. How is the letter Q said in the phonetic alphabet?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Quebec. Radios crackle and voices blur, so clear standard words prevent dangerous mix-ups.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: Controller: 'Cessna three Alpha Bravo, climb and maintain five thousand.' Pilot readback: 'Climb and maintain five thousand, Cessna three Alpha Bravo.'",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: 'Roger' means message received; 'wilco' means I will comply; 'unable' means I cannot do it.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How is the letter Q said in the phonetic alphabet?",
+    "c": [
+     "Queen",
+     "Quick",
+     "Quiet",
+     "Quebec"
+    ],
+    "a": 3
+   },
+   {
+    "q": "What does 'wilco' mean?",
+    "c": [
+     "Say again",
+     "I cannot comply",
+     "I will comply",
+     "Stand by"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why do pilots read back clearances?",
+    "c": [
+     "So mistakes are caught right away",
+     "To fill radio silence",
+     "It is optional politeness",
+     "To test the radio volume"
+    ],
+    "a": 0
+   },
+   {
+    "q": "How is the number 9 said on the radio?",
+    "c": [
+     "Nine-ah",
+     "Niner",
+     "Nein",
+     "Nyne"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Radar scope sim with rising traffic",
+   "how": "Radar scope sim with rising traffic. This round focuses on Phonetic alphabet and radio phraseology; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Phonetic alphabet and radio phraseology unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Record yourself saying your full name and home street in the phonetic alphabet, then a readback of a practice clearance from the lesson. Upload the video.",
+   "minutes": 20,
+   "adultPresent": false
+  },
+  "homework": "Spell five words from your day in the phonetic alphabet without looking, then check yourself.",
+  "wrap": "Today you learned about Phonetic alphabet and radio phraseology: pilots and controllers spell with the phonetic alphabet: Alpha, Bravo, Charlie, Delta and on through Zulu.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u3-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u3",
+  "title": "Weather and METARs",
+  "blurb": "You can decode a METAR and say whether conditions are VFR or IFR.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Weather and METARs. You can decode a METAR and say whether conditions are VFR or IFR.",
+  "points": [
+   "A METAR is a routine weather report from an airport, usually issued every hour.",
+   "It lists the station, time in UTC (Zulu), wind, visibility, clouds, temperature, dew point and altimeter setting.",
+   "Wind is written as direction (where it comes from) and speed in knots, like 24010KT.",
+   "Visibility is in statute miles (SM) and cloud layers use FEW, SCT, BKN and OVC with heights in hundreds of feet.",
+   "A ceiling is the lowest broken (BKN) or overcast (OVC) layer; VFR means a ceiling of at least 3,000 feet and visibility of at least 5 miles."
+  ],
+  "examples": [
+   "METAR KCAE 171756Z 24010KT 10SM FEW040 BKN250 18/06 A3002: Columbia, SC, the 17th at 1756 Zulu, wind from 240 at 10 knots, 10 miles visibility, few clouds at 4,000 feet, broken at 25,000, temperature 18 C, dew point 6 C, altimeter 30.02.",
+   "OVC008 with 2SM visibility means the ceiling is 800 feet and visibility 2 miles, which is IFR."
+  ],
+  "glossary": {
+   "METAR": "A routine aviation weather report for an airport.",
+   "ceiling": "The height of the lowest broken or overcast cloud layer.",
+   "altimeter setting": "The pressure value pilots set so their altimeter reads the right altitude.",
+   "Zulu time": "Coordinated Universal Time (UTC), used in all aviation reports."
+  },
+  "whys": [
+   "Controllers give pilots the altimeter setting and wind because landings depend on them.",
+   "Knowing VFR from IFR tells a controller which rules each flight is flying under."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Weather and METARs. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weather and METARs",
+     "lines": [
+      "A METAR is a routine weather report from an airport, usually issued every hour.",
+      "It lists the station, time in UTC (Zulu), wind, visibility, clouds, temperature, dew point and altimeter setting.",
+      "Wind is written as direction (where it comes from) and speed in knots, like 24010KT.",
+      "Visibility is in statute miles (SM) and cloud layers use FEW, SCT, BKN and OVC with heights in hundreds of feet."
+     ]
+    }
+   },
+   {
+    "say": "A METAR is a routine weather report from an airport, usually issued every hour.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "It lists the station, time in UTC (Zulu), wind, visibility, clouds, temperature, dew point and altimeter setting.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "METAR KCAE 171756Z 24010KT 10SM FEW040 BKN250 18/06 A3002: Columbia, SC, the 17th at 1756 Zulu, wind from 240 at 10 knots, 10 miles visibility, few clouds at 4,000 feet, broken at 25,000, temperature 18 C, dew point 6 C, altimeter 30.02."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: METAR KCAE 171756Z 24010KT 10SM FEW040 BKN250 18/06 A3002: Columbia, SC, the 17th at 1756 Zulu, wind from 240 at 10 knots, 10 miles visibility, few clouds at 4,000 feet, broken at 25,000, temperature 18 C, dew point 6 C, altimeter 30.02.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. In 24010KT, what does 240 mean?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: The wind is from 240 degrees. Controllers give pilots the altimeter setting and wind because landings depend on them.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: OVC008 with 2SM visibility means the ceiling is 800 feet and visibility 2 miles, which is IFR.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: A ceiling is the lowest broken (BKN) or overcast (OVC) layer; VFR means a ceiling of at least 3,000 feet and visibility of at least 5 miles.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In 24010KT, what does 240 mean?",
+    "c": [
+     "The wind is 240 knots",
+     "Visibility is 240 feet",
+     "The wind is from 240 degrees",
+     "The temperature is 24 C"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which cloud code creates a ceiling?",
+    "c": [
+     "FEW",
+     "SCT",
+     "BKN",
+     "SKC"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What time zone do METARs use?",
+    "c": [
+     "Local time",
+     "Eastern time",
+     "UTC (Zulu)",
+     "Pacific time"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A ceiling of 800 feet with 2 miles visibility is",
+    "c": [
+     "VFR",
+     "Clear and calm",
+     "Class G",
+     "IFR"
+    ],
+    "a": 3
+   }
+  ],
+  "practice": {
+   "game": "Radio drill",
+   "how": "Radio drill: the AI instructor plays pilots and grades readbacks. This round focuses on Weather and METARs; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Weather and METARs unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Look up today's METAR for an airport near you on the National Weather Service aviation weather site and write out its full decoding. Photograph your page.",
+   "minutes": 25,
+   "adultPresent": false
+  },
+  "homework": "Decode two METARs from different airports and say which one is better weather for a small plane.",
+  "wrap": "Today you learned about Weather and METARs: A METAR is a routine weather report from an airport, usually issued every hour.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u4-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u4",
+  "title": "Aircraft performance and separation",
+  "blurb": "You can explain how controllers keep aircraft apart by distance and altitude.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Aircraft performance and separation. You can explain how controllers keep aircraft apart by distance and altitude.",
+  "points": [
+   "Separation is the minimum space controllers keep between aircraft, either sideways (lateral) or up and down (vertical).",
+   "En route radar separation is usually 5 nautical miles; near terminals within 40 miles of the radar it is often 3 miles.",
+   "Vertical separation is usually 1,000 feet between aircraft at most altitudes.",
+   "Big aircraft leave wake turbulence, so lighter planes behind them need extra spacing.",
+   "Faster and slower aircraft need different spacing because the gap between them shrinks or grows."
+  ],
+  "examples": [
+   "Two jets on the same route at 34,000 and 35,000 feet have 1,000 feet of vertical separation, so they may pass.",
+   "A small Cessna landing behind a heavy airliner gets extra miles of spacing so it does not fly into the airliner's wake."
+  ],
+  "glossary": {
+   "separation": "The minimum required distance between aircraft.",
+   "nautical mile": "A mile used at sea and in the air, about 1.15 statute miles.",
+   "wake turbulence": "Swirling air behind an aircraft's wings that can upset planes following it.",
+   "lateral": "Side to side, across the ground."
+  },
+  "whys": [
+   "Separation standards exist because two aircraft cannot safely share the same space.",
+   "Wake spacing protects smaller planes from being rolled by stronger swirling air."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Aircraft performance and separation. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Aircraft performance and separation",
+     "lines": [
+      "Separation is the minimum space controllers keep between aircraft, either sideways (lateral) or up and down (vertical).",
+      "En route radar separation is usually 5 nautical miles; near terminals within 40 miles of the radar it is often 3 miles.",
+      "Vertical separation is usually 1,000 feet between aircraft at most altitudes.",
+      "Big aircraft leave wake turbulence, so lighter planes behind them need extra spacing."
+     ]
+    }
+   },
+   {
+    "say": "Separation is the minimum space controllers keep between aircraft, either sideways (lateral) or up and down (vertical).",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "En route radar separation is usually 5 nautical miles; near terminals within 40 miles of the radar it is often 3 miles.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Two jets on the same route at 34,000 and 35,000 feet have 1,000 feet of vertical separation, so they may pass."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Two jets on the same route at 34,000 and 35,000 feet have 1,000 feet of vertical separation, so they may pass.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is usual vertical separation between aircraft at most altitudes?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: 1,000 feet. Separation standards exist because two aircraft cannot safely share the same space.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A small Cessna landing behind a heavy airliner gets extra miles of spacing so it does not fly into the airliner's wake.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: faster and slower aircraft need different spacing because the gap between them shrinks or grows.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is usual vertical separation between aircraft at most altitudes?",
+    "c": [
+     "100 feet",
+     "5,000 feet",
+     "50 feet",
+     "1,000 feet"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Why does a small plane get extra spacing behind a heavy jet?",
+    "c": [
+     "Radio noise",
+     "Fuel smell",
+     "Noise rules",
+     "Wake turbulence"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Typical en route radar lateral separation is",
+    "c": [
+     "1 nautical mile",
+     "5 nautical miles",
+     "50 nautical miles",
+     "Half a mile"
+    ],
+    "a": 1
+   },
+   {
+    "q": "If a fast jet follows a slow plane on the same path, the gap",
+    "c": [
+     "Stays the same",
+     "Always grows",
+     "Does not matter",
+     "Shrinks over time"
+    ],
+    "a": 3
+   }
+  ],
+  "practice": {
+   "game": "Timed memory and spatial games that mirror aptitude-test skills",
+   "how": "Timed memory and spatial games that mirror aptitude-test skills. This round focuses on Aircraft performance and separation; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Aircraft performance and separation unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "On graph paper, draw two aircraft tracks that cross. Mark where 5-mile separation would be lost and how you would fix it with an altitude change. Photograph it.",
+   "minutes": 30,
+   "adultPresent": false
+  },
+  "homework": "Explain in three sentences why an airport might space arrivals farther apart on a windy day.",
+  "wrap": "Today you learned about Aircraft performance and separation: separation is the minimum space controllers keep between aircraft, either sideways (lateral) or up and down (vertical).",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u5-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u5",
+  "title": "Tower: ground and local control",
+  "blurb": "You can tell what ground control and local control each handle and give a basic tower clearance.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Tower: ground and local control. You can tell what ground control and local control each handle and give a basic tower clearance.",
+  "points": [
+   "Ground control handles aircraft and vehicles on taxiways; local control (the 'tower' position) handles runways and the air close by.",
+   "A pilot must hear 'cleared for takeoff' or 'cleared to land' from local control before using the runway.",
+   "'Hold short' means stop before the runway line; pilots must read back hold-short instructions.",
+   "'Line up and wait' means enter the runway and wait for takeoff clearance.",
+   "Runways are numbered by their magnetic heading divided by 10, so a runway pointing 110 degrees is Runway 11."
+  ],
+  "examples": [
+   "Ground: 'Cessna three Alpha Bravo, Runway one one, taxi via Alpha, hold short of Runway one one.' Pilot reads back the runway, route and hold-short.",
+   "Tower: 'Cessna three Alpha Bravo, Runway one one, cleared for takeoff.' The pilot reads back and departs."
+  ],
+  "glossary": {
+   "ground control": "The tower position that directs taxiing aircraft and vehicles.",
+   "local control": "The tower position that clears aircraft to take off and land.",
+   "hold short": "Stop before reaching a runway.",
+   "runway incursion": "Something on a runway that should not be there."
+  },
+  "whys": [
+   "Splitting ground and local control keeps one controller from watching too much at once.",
+   "Hold-short readbacks prevent runway incursions, which are among the most dangerous mistakes."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Tower: ground and local control. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Tower: ground and local control",
+     "lines": [
+      "Ground control handles aircraft and vehicles on taxiways; local control (the 'tower' position) handles runways and the air close by.",
+      "A pilot must hear 'cleared for takeoff' or 'cleared to land' from local control before using the runway.",
+      "'Hold short' means stop before the runway line; pilots must read back hold-short instructions.",
+      "'Line up and wait' means enter the runway and wait for takeoff clearance."
+     ]
+    }
+   },
+   {
+    "say": "Ground control handles aircraft and vehicles on taxiways; local control (the 'tower' position) handles runways and the air close by.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "A pilot must hear 'cleared for takeoff' or 'cleared to land' from local control before using the runway.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Ground: 'Cessna three Alpha Bravo, Runway one one, taxi via Alpha, hold short of Runway one one.' Pilot reads back the runway, route and hold-short."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Ground: 'Cessna three Alpha Bravo, Runway one one, taxi via Alpha, hold short of Runway one one.' Pilot reads back the runway, route and hold-short.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Who clears an aircraft for takeoff?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Local control. Splitting ground and local control keeps one controller from watching too much at once.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: Tower: 'Cessna three Alpha Bravo, Runway one one, cleared for takeoff.' The pilot reads back and departs.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: runways are numbered by their magnetic heading divided by 10, so a runway pointing 110 degrees is Runway 11.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who clears an aircraft for takeoff?",
+    "c": [
+     "Ground control",
+     "Clearance delivery",
+     "The airline",
+     "Local control"
+    ],
+    "a": 3
+   },
+   {
+    "q": "A runway pointing 270 degrees is numbered",
+    "c": [
+     "270",
+     "7",
+     "27",
+     "2"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What must a pilot do after 'hold short of Runway 11'?",
+    "c": [
+     "Stop before the runway and read it back",
+     "Cross the runway quickly",
+     "Take off",
+     "Turn off the radio"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Line up and wait' means",
+    "c": [
+     "You are cleared to take off",
+     "Enter the runway and wait for takeoff clearance",
+     "Hold at the gate",
+     "Taxi back"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Tower cab game",
+   "how": "Tower cab game: clear planes for taxi, takeoff and landing on a growing airport. This round focuses on Tower: ground and local control; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Tower: ground and local control unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "In the tower game, run five departures and five arrivals with no runway conflicts. Record your screen and your radio calls and upload it.",
+   "minutes": 45,
+   "adultPresent": false
+  },
+  "homework": "Draw a simple airport with one runway and two taxiways, and write the ground and tower calls for one plane from the ramp to takeoff.",
+  "wrap": "Today you learned about Tower: ground and local control: ground control handles aircraft and vehicles on taxiways; local control (the 'tower' position) handles runways and the air close by.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u6-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u6",
+  "title": "Approach and radar vectors",
+  "blurb": "You can give radar vectors and an approach clearance in the right order.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Approach and radar vectors. You can give radar vectors and an approach clearance in the right order.",
+  "points": [
+   "Approach controllers at a TRACON handle planes climbing out of and descending into busy airports.",
+   "A radar vector is a heading the controller assigns, such as 'turn left heading two seven zero'.",
+   "Controllers combine headings, altitudes and speeds to line arrivals up for the runway.",
+   "An approach clearance, such as 'cleared ILS Runway one one approach', lets a pilot fly a published approach to the runway.",
+   "Controllers hand arrivals to the tower near the final approach course."
+  ],
+  "examples": [
+   "'Delta two twenty, turn right heading zero niner zero, descend and maintain four thousand.' The pilot reads back heading and altitude.",
+   "An arrival is turned onto a heading that crosses the final approach course, then told 'maintain three thousand until established, cleared ILS Runway one one approach'."
+  ],
+  "glossary": {
+   "TRACON": "Terminal radar approach control: the facility that handles arrivals and departures near busy airports.",
+   "vector": "A heading assigned by a controller.",
+   "ILS": "Instrument landing system: radio beams that guide a plane to the runway.",
+   "final approach course": "The straight path lined up with the runway."
+  },
+  "whys": [
+   "Vectors let controllers build a smooth line of arrivals instead of a crowd.",
+   "Giving altitude with the approach clearance keeps planes safe until they are on the guided path."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Approach and radar vectors. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Approach and radar vectors",
+     "lines": [
+      "Approach controllers at a TRACON handle planes climbing out of and descending into busy airports.",
+      "A radar vector is a heading the controller assigns, such as 'turn left heading two seven zero'.",
+      "Controllers combine headings, altitudes and speeds to line arrivals up for the runway.",
+      "An approach clearance, such as 'cleared ILS Runway one one approach', lets a pilot fly a published approach to the runway."
+     ]
+    }
+   },
+   {
+    "say": "Approach controllers at a TRACON handle planes climbing out of and descending into busy airports.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "A radar vector is a heading the controller assigns, such as 'turn left heading two seven zero'.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "'Delta two twenty, turn right heading zero niner zero, descend and maintain four thousand.' The pilot reads back heading and altitude."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: 'Delta two twenty, turn right heading zero niner zero, descend and maintain four thousand.' The pilot reads back heading and altitude.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is a radar vector?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: A heading assigned by ATC. Vectors let controllers build a smooth line of arrivals instead of a crowd.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: An arrival is turned onto a heading that crosses the final approach course, then told 'maintain three thousand until established, cleared ILS Runway one one approach'.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: controllers hand arrivals to the tower near the final approach course.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is a radar vector?",
+    "c": [
+     "A weather report",
+     "A heading assigned by ATC",
+     "A type of runway",
+     "A fuel reading"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who usually handles arrivals 20 miles from a busy airport?",
+    "c": [
+     "Ground control",
+     "Approach control at a TRACON",
+     "The airline dispatcher",
+     "The pilot alone"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does ILS stand for?",
+    "c": [
+     "Internal lighting switch",
+     "Inbound line sequence",
+     "Instrument landing system",
+     "Instant landing signal"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Arrivals are handed to the tower",
+    "c": [
+     "At the gate",
+     "Before takeoff",
+     "Near the final approach course",
+     "At cruising altitude"
+    ],
+    "a": 2
+   }
+  ],
+  "practice": {
+   "game": "Radar scope sim with rising traffic",
+   "how": "Radar scope sim with rising traffic. This round focuses on Approach and radar vectors; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Approach and radar vectors unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "In the radar sim, sequence eight arrivals onto final with no separation loss. Screen-record your session with your spoken calls.",
+   "minutes": 45,
+   "adultPresent": false
+  },
+  "homework": "Write the vector and altitude calls you would give to turn a plane from heading 360 onto a final approach heading of 110.",
+  "wrap": "Today you learned about Approach and radar vectors: approach controllers at a TRACON handle planes climbing out of and descending into busy airports.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u7-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u7",
+  "title": "En route sector management",
+  "blurb": "You can explain how en route centers manage sectors and hand flights between them.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: En route sector management. You can explain how en route centers manage sectors and hand flights between them.",
+  "points": [
+   "Air route traffic control centers (ARTCCs) handle aircraft between airports, mostly at higher altitudes.",
+   "Each center's airspace is split into sectors, each worked by a controller team.",
+   "A handoff passes radar control of a flight from one sector or facility to the next.",
+   "Flight progress strips, paper or electronic, track each flight's route, altitude and times.",
+   "IFR cruising altitudes follow direction: eastbound flights use odd thousands and westbound use even thousands, below 41,000 feet."
+  ],
+  "examples": [
+   "A jet from Atlanta to Dallas climbs out with approach, is handed to Atlanta Center, then to Memphis Center, then to Fort Worth Center before descent.",
+   "A westbound IFR flight on a 270-degree course cruises at 36,000 feet, an even thousand."
+  ],
+  "glossary": {
+   "ARTCC": "Air route traffic control center, which handles flights between airports.",
+   "sector": "A slice of a center's airspace worked by one controller team.",
+   "handoff": "Passing control of a flight to the next controller.",
+   "flight strip": "A record of a flight's route, altitude and times."
+  },
+  "whys": [
+   "Sectors keep each controller's workload small enough to stay safe.",
+   "Direction-based altitudes keep opposite-direction traffic 1,000 feet apart by design."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is En route sector management. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "En route sector management",
+     "lines": [
+      "Air route traffic control centers (ARTCCs) handle aircraft between airports, mostly at higher altitudes.",
+      "Each center's airspace is split into sectors, each worked by a controller team.",
+      "A handoff passes radar control of a flight from one sector or facility to the next.",
+      "Flight progress strips, paper or electronic, track each flight's route, altitude and times."
+     ]
+    }
+   },
+   {
+    "say": "Air route traffic control centers (ARTCCs) handle aircraft between airports, mostly at higher altitudes.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Each center's airspace is split into sectors, each worked by a controller team.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "A jet from Atlanta to Dallas climbs out with approach, is handed to Atlanta Center, then to Memphis Center, then to Fort Worth Center before descent."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: A jet from Atlanta to Dallas climbs out with approach, is handed to Atlanta Center, then to Memphis Center, then to Fort Worth Center before descent.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which facility handles flights at cruising altitude between cities?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: An ARTCC (center). Sectors keep each controller's workload small enough to stay safe.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A westbound IFR flight on a 270-degree course cruises at 36,000 feet, an even thousand.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: IFR cruising altitudes follow direction: eastbound flights use odd thousands and westbound use even thousands, below 41,000 feet.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which facility handles flights at cruising altitude between cities?",
+    "c": [
+     "An ARTCC (center)",
+     "A control tower",
+     "Ground control",
+     "Flight school"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A westbound IFR flight cruises at",
+    "c": [
+     "An odd thousand, like 35,000",
+     "Any altitude",
+     "An even thousand, like 36,000",
+     "Only 10,000 feet"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What is a handoff?",
+    "c": [
+     "Shaking hands with the pilot",
+     "Landing clearance",
+     "Passing control to the next controller",
+     "A weather update"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why is a center split into sectors?",
+    "c": [
+     "To save radio batteries",
+     "For billing",
+     "To keep each controller's workload manageable",
+     "To separate airlines"
+    ],
+    "a": 2
+   }
+  ],
+  "practice": {
+   "game": "Radio drill",
+   "how": "Radio drill: the AI instructor plays pilots and grades readbacks. This round focuses on En route sector management; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the En route sector management unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Make paper flight strips for four flights crossing your sector and run them through the sim in order. Photograph your strip board.",
+   "minutes": 35,
+   "adultPresent": false
+  },
+  "homework": "Pick a real flight route between two US cities and list the centers it would likely pass through, using an online map of ARTCC boundaries.",
+  "wrap": "Today you learned about En route sector management: air route traffic control centers (ARTCCs) handle aircraft between airports, mostly at higher altitudes.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u8-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u8",
+  "title": "Emergencies and irregular operations",
+  "blurb": "You can respond to an emergency call with the right priorities.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: Emergencies and irregular operations. You can respond to an emergency call with the right priorities.",
+  "points": [
+   "'Mayday' signals distress (grave danger); 'pan-pan' signals urgency without immediate danger.",
+   "Transponder code 7700 means emergency, 7600 means lost radio, and 7500 means unlawful interference.",
+   "An aircraft in an emergency gets priority over other traffic.",
+   "Controllers ask for souls on board, fuel remaining and the nature of the problem, and keep extra questions short.",
+   "Controllers alert airport rescue and firefighting and clear a path to the nearest suitable runway."
+  ],
+  "examples": [
+   "'Mayday, mayday, mayday, Cessna three Alpha Bravo, engine failure, ten miles south.' The controller replies, gives the nearest airport's heading and distance, and clears other traffic away.",
+   "A plane squawks 7600 and stops answering: the controller expects it to follow its last clearance and keeps airspace clear along that route."
+  ],
+  "glossary": {
+   "mayday": "Radio word for distress, said three times.",
+   "pan-pan": "Radio word for urgency, said three times.",
+   "squawk": "The four-digit code a transponder sends to radar.",
+   "souls on board": "The number of people on the aircraft."
+  },
+  "whys": [
+   "Standard codes let controllers see a problem on radar even before a word is spoken.",
+   "Short questions keep the pilot's hands and attention on flying."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Emergencies and irregular operations. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Emergencies and irregular operations",
+     "lines": [
+      "'Mayday' signals distress (grave danger); 'pan-pan' signals urgency without immediate danger.",
+      "Transponder code 7700 means emergency, 7600 means lost radio, and 7500 means unlawful interference.",
+      "An aircraft in an emergency gets priority over other traffic.",
+      "Controllers ask for souls on board, fuel remaining and the nature of the problem, and keep extra questions short."
+     ]
+    }
+   },
+   {
+    "say": "'Mayday' signals distress (grave danger); 'pan-pan' signals urgency without immediate danger.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Transponder code 7700 means emergency, 7600 means lost radio, and 7500 means unlawful interference.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "'Mayday, mayday, mayday, Cessna three Alpha Bravo, engine failure, ten miles south.' The controller replies, gives the nearest airport's heading and distance, and clears other traffic away."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: 'Mayday, mayday, mayday, Cessna three Alpha Bravo, engine failure, ten miles south.' The controller replies, gives the nearest airport's heading and distance, and clears other traffic away.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which transponder code means emergency?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: 7700. Standard codes let controllers see a problem on radar even before a word is spoken.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A plane squawks 7600 and stops answering: the controller expects it to follow its last clearance and keeps airspace clear along that route.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: controllers alert airport rescue and firefighting and clear a path to the nearest suitable runway.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which transponder code means emergency?",
+    "c": [
+     "7600",
+     "1200",
+     "7700",
+     "7500"
+    ],
+    "a": 2
+   },
+   {
+    "q": "'Pan-pan' means",
+    "c": [
+     "Grave and immediate danger",
+     "Radio check",
+     "Urgency, not immediate danger",
+     "Cleared to land"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What does 7600 mean?",
+    "c": [
+     "Emergency",
+     "Hijack",
+     "VFR flight",
+     "Lost radio communication"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which question is most useful first in an emergency?",
+    "c": [
+     "What airline do you fly for",
+     "Souls on board and fuel remaining",
+     "Your home address",
+     "When you were born"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Timed memory and spatial games that mirror aptitude-test skills",
+   "how": "Timed memory and spatial games that mirror aptitude-test skills. This round focuses on Emergencies and irregular operations; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the Emergencies and irregular operations unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Run the emergency scenario in the tower sim and record your calls. Then write three sentences on what you would do differently.",
+   "minutes": 30,
+   "adultPresent": false
+  },
+  "homework": "Make a pocket card listing the three special transponder codes and the first three questions you would ask in an emergency.",
+  "wrap": "Today you learned about Emergencies and irregular operations: 'Mayday' signals distress (grave danger); 'pan-pan' signals urgency without immediate danger.",
+  "credentialLink": "FAA air traffic controller hiring"
+ },
+ {
+  "id": "career-air-traffic-control-u9-lesson",
+  "subject": "careers",
+  "course": "career-air-traffic-control",
+  "unit": "career-air-traffic-control-u9",
+  "title": "FAA hiring path and aptitude-test skills",
+  "blurb": "You can describe the FAA hiring path and practice the skills its aptitude tests measure.",
+  "intro": "Welcome to Air Traffic Control. Today's topic: FAA hiring path and aptitude-test skills. You can describe the FAA hiring path and practice the skills its aptitude tests measure.",
+  "points": [
+   "The FAA requires air traffic controller applicants to be US citizens and under 31 years old when hired, with some exceptions for prior experience.",
+   "Applicants need one year of progressively responsible work experience, a bachelor's degree, or a mix of both.",
+   "Applicants take FAA pre-employment tests, including the Air Traffic Skills Assessment (ATSA).",
+   "New hires train for several months at the FAA Academy in Oklahoma City, and they are paid while they train.",
+   "Applicants must also pass a medical exam, a security check and speak English clearly over the radio."
+  ],
+  "examples": [
+   "A 22-year-old with a year of full-time work applies when the FAA opens a hiring window, takes the ATSA, then the medical and security steps before the Academy.",
+   "A spatial drill: two planes move on a grid at different speeds, and you predict whether they will come within 5 miles. Practicing these builds the same skill the tests measure."
+  ],
+  "glossary": {
+   "ATSA": "Air Traffic Skills Assessment, an FAA aptitude test for controller applicants.",
+   "FAA Academy": "The FAA's training center in Oklahoma City.",
+   "spatial reasoning": "Picturing how objects move and relate in space.",
+   "hiring window": "The period when the FAA accepts controller applications."
+  },
+  "whys": [
+   "Knowing the rules early lets a learner plan school and work before the age cutoff.",
+   "Aptitude practice builds memory and quick judgment that controllers use every shift."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is FAA hiring path and aptitude-test skills. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "FAA hiring path and aptitude-test skills",
+     "lines": [
+      "The FAA requires air traffic controller applicants to be US citizens and under 31 years old when hired, with some exceptions for prior experience.",
+      "Applicants need one year of progressively responsible work experience, a bachelor's degree, or a mix of both.",
+      "Applicants take FAA pre-employment tests, including the Air Traffic Skills Assessment (ATSA).",
+      "New hires train for several months at the FAA Academy in Oklahoma City, and they are paid while they train."
+     ]
+    }
+   },
+   {
+    "say": "The FAA requires air traffic controller applicants to be US citizens and under 31 years old when hired, with some exceptions for prior experience.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Applicants need one year of progressively responsible work experience, a bachelor's degree, or a mix of both.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "A 22-year-old with a year of full-time work applies when the FAA opens a hiring window, takes the ATSA, then the medical and security steps before the Academy."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: A 22-year-old with a year of full-time work applies when the FAA opens a hiring window, takes the ATSA, then the medical and security steps before the Academy.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is the FAA's usual age limit for new controller hires without experience?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Under 31. Knowing the rules early lets a learner plan school and work before the age cutoff.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A spatial drill: two planes move on a grid at different speeds, and you predict whether they will come within 5 miles. Practicing these builds the same skill the tests measure.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: applicants must also pass a medical exam, a security check and speak English clearly over the radio.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the FAA's usual age limit for new controller hires without experience?",
+    "c": [
+     "Under 31",
+     "Under 21",
+     "Under 50",
+     "No limit"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Where is the FAA Academy?",
+    "c": [
+     "Oklahoma City",
+     "Washington, DC",
+     "Atlanta",
+     "Denver"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which can meet the education/experience rule?",
+    "c": [
+     "A bachelor's degree",
+     "A driver's license",
+     "A pilot's license only",
+     "Any high school class"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which test is part of the FAA's pre-employment testing?",
+    "c": [
+     "The SAT",
+     "The GED",
+     "The ServSafe exam",
+     "The ATSA"
+    ],
+    "a": 3
+   }
+  ],
+  "practice": {
+   "game": "Tower cab game",
+   "how": "Tower cab game: clear planes for taxi, takeoff and landing on a growing airport. This round focuses on FAA hiring path and aptitude-test skills; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor listens to your radio calls on camera during the FAA hiring path and aptitude-test skills unit and corrects wording, order and readbacks one at a time.",
+  "doTask": {
+   "task": "Make a one-page timeline from today to your earliest possible FAA application, listing school, work and the hiring steps. Photograph it.",
+   "minutes": 30,
+   "adultPresent": false
+  },
+  "homework": "Do two 10-minute memory or spatial drills from the practice games and record your scores.",
+  "wrap": "Today you learned about FAA hiring path and aptitude-test skills: the FAA requires air traffic controller applicants to be US citizens and under 31 years old when hired, with some exceptions for prior experience.",
+  "credentialLink": "FAA air traffic controller hiring"
+ }
+]

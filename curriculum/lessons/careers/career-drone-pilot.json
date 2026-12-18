@@ -1,0 +1,938 @@
+[
+ {
+  "id": "career-drone-pilot-u1-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u1",
+  "title": "Drone parts and flight controls",
+  "blurb": "You can name a drone's main parts and explain what each stick does.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Drone parts and flight controls. You can name a drone's main parts and explain what each stick does.",
+  "points": [
+   "A typical drone has a frame, motors, propellers, a battery, a flight controller and often a camera on a gimbal.",
+   "Throttle makes the drone climb or descend; yaw turns it left or right in place.",
+   "Pitch tilts it forward or back to fly forward or backward; roll tilts it sideways to slide left or right.",
+   "GPS helps the drone hold its position and find its way home if the signal is lost.",
+   "Before every flight, check propellers for cracks and make sure the battery is fully charged and seated."
+  ],
+  "examples": [
+   "To fly forward and turn right, push the pitch stick forward and add a little yaw right.",
+   "A chipped propeller makes the drone shake and drift, so you replace it before flying."
+  ],
+  "glossary": {
+   "gimbal": "A motorized mount that keeps the camera steady.",
+   "throttle": "The control that changes how high the drone flies.",
+   "yaw": "Turning the drone left or right in place.",
+   "return to home": "A feature that flies the drone back to where it took off."
+  },
+  "whys": [
+   "Knowing each control keeps you calm when the drone does something unexpected.",
+   "Pre-flight part checks prevent most crashes."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Drone parts and flight controls. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Drone parts and flight controls",
+     "lines": [
+      "A typical drone has a frame, motors, propellers, a battery, a flight controller and often a camera on a gimbal.",
+      "Throttle makes the drone climb or descend; yaw turns it left or right in place.",
+      "Pitch tilts it forward or back to fly forward or backward; roll tilts it sideways to slide left or right.",
+      "GPS helps the drone hold its position and find its way home if the signal is lost."
+     ]
+    }
+   },
+   {
+    "say": "A typical drone has a frame, motors, propellers, a battery, a flight controller and often a camera on a gimbal.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Throttle makes the drone climb or descend; yaw turns it left or right in place.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "To fly forward and turn right, push the pitch stick forward and add a little yaw right."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: To fly forward and turn right, push the pitch stick forward and add a little yaw right.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Which control turns the drone in place?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Yaw. Knowing each control keeps you calm when the drone does something unexpected.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A chipped propeller makes the drone shake and drift, so you replace it before flying.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: before every flight, check propellers for cracks and make sure the battery is fully charged and seated.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which control turns the drone in place?",
+    "c": [
+     "Throttle",
+     "Pitch",
+     "Roll",
+     "Yaw"
+    ],
+    "a": 3
+   },
+   {
+    "q": "What does a gimbal do?",
+    "c": [
+     "Charges the battery",
+     "Steers the propellers",
+     "Sends Remote ID",
+     "Keeps the camera steady"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which control makes the drone climb?",
+    "c": [
+     "Throttle",
+     "Roll",
+     "Yaw",
+     "Gimbal tilt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What should you do with a cracked propeller?",
+    "c": [
+     "Replace it before flying",
+     "Fly gently",
+     "Tape it",
+     "Ignore it"
+    ],
+    "a": 0
+   }
+  ],
+  "practice": {
+   "game": "Drone flight sim over the campus with obstacle and inspection missions",
+   "how": "Drone flight sim over the campus with obstacle and inspection missions. This round focuses on Drone parts and flight controls; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Drone parts and flight controls unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "Fly the sim's 'square pattern' mission using all four controls, then record a short video naming each part of a real or pictured drone.",
+   "minutes": 25,
+   "adultPresent": false
+  },
+  "homework": "Draw a drone from above and label six parts.",
+  "wrap": "Today you learned about Drone parts and flight controls: A typical drone has a frame, motors, propellers, a battery, a flight controller and often a camera on a gimbal.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ },
+ {
+  "id": "career-drone-pilot-u2-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u2",
+  "title": "Airspace and where you may fly",
+  "blurb": "You can tell where a drone may fly and when it needs permission.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Airspace and where you may fly. You can tell where a drone may fly and when it needs permission.",
+  "points": [
+   "Drones fly in the same national airspace as airplanes, so airspace rules apply to them too.",
+   "Flying in controlled airspace near many airports needs FAA authorization, often through LAANC.",
+   "Many places restrict drones, such as stadium events, some national parks and areas with temporary flight restrictions.",
+   "Apps like the FAA's B4UFLY partners show airspace and restrictions before you fly.",
+   "Always keep the drone in your own visual line of sight."
+  ],
+  "examples": [
+   "A park three miles from a Class C airport sits inside controlled airspace, so a Part 107 pilot requests LAANC authorization before flying.",
+   "A temporary flight restriction is posted over a big outdoor concert, so you do not fly there that day."
+  ],
+  "glossary": {
+   "LAANC": "Low Altitude Authorization and Notification Capability: a fast way to get FAA permission in controlled airspace.",
+   "TFR": "Temporary flight restriction over an area for a set time.",
+   "visual line of sight": "Being able to see the drone with your own eyes.",
+   "B4UFLY": "An FAA program with apps that show where you can fly."
+  },
+  "whys": [
+   "Airspace rules keep drones from crossing paths with airplanes carrying people.",
+   "Checking before every flight catches restrictions that change day to day."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Airspace and where you may fly. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Airspace and where you may fly",
+     "lines": [
+      "Drones fly in the same national airspace as airplanes, so airspace rules apply to them too.",
+      "Flying in controlled airspace near many airports needs FAA authorization, often through LAANC.",
+      "Many places restrict drones, such as stadium events, some national parks and areas with temporary flight restrictions.",
+      "Apps like the FAA's B4UFLY partners show airspace and restrictions before you fly."
+     ]
+    }
+   },
+   {
+    "say": "Drones fly in the same national airspace as airplanes, so airspace rules apply to them too.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Flying in controlled airspace near many airports needs FAA authorization, often through LAANC.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "A park three miles from a Class C airport sits inside controlled airspace, so a Part 107 pilot requests LAANC authorization before flying."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: A park three miles from a Class C airport sits inside controlled airspace, so a Part 107 pilot requests LAANC authorization before flying.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is LAANC used for?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: Getting authorization to fly in controlled airspace. Airspace rules keep drones from crossing paths with airplanes carrying people.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A temporary flight restriction is posted over a big outdoor concert, so you do not fly there that day.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: always keep the drone in your own visual line of sight.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is LAANC used for?",
+    "c": [
+     "Charging batteries",
+     "Registering a drone",
+     "Taking photos",
+     "Getting authorization to fly in controlled airspace"
+    ],
+    "a": 3
+   },
+   {
+    "q": "What is a TFR?",
+    "c": [
+     "A type of propeller",
+     "A temporary flight restriction",
+     "A camera setting",
+     "A drone brand"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where must the drone stay?",
+    "c": [
+     "Within your visual line of sight",
+     "Anywhere GPS works",
+     "Only over water",
+     "Above 500 feet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Before flying near an airport, you should",
+    "c": [
+     "Check airspace and get authorization if needed",
+     "Just fly low",
+     "Call the airline",
+     "Turn off GPS"
+    ],
+    "a": 0
+   }
+  ],
+  "practice": {
+   "game": "Airspace map puzzle",
+   "how": "Airspace map puzzle. This round focuses on Airspace and where you may fly; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Airspace and where you may fly unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "Using a B4UFLY partner app or website, check three places near you and record whether each needs authorization. Screenshot or photograph the results.",
+   "minutes": 20,
+   "adultPresent": false
+  },
+  "homework": "Write a one-paragraph flight plan for a backyard flight that names the airspace and any restrictions.",
+  "wrap": "Today you learned about Airspace and where you may fly: drones fly in the same national airspace as airplanes, so airspace rules apply to them too.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ },
+ {
+  "id": "career-drone-pilot-u3-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u3",
+  "title": "Weather",
+  "blurb": "You can decide if the weather is safe for a drone flight.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Weather. You can decide if the weather is safe for a drone flight.",
+  "points": [
+   "Small drones are light, so strong or gusty wind can push them off course or drain the battery faster.",
+   "Part 107 requires at least 3 statute miles of visibility from where you control the drone.",
+   "Drones must stay at least 500 feet below clouds and 2,000 feet away from them sideways.",
+   "Cold weather shortens battery life, and rain can damage most drones' electronics.",
+   "Check the forecast and current wind before every flight, and land early if conditions change."
+  ],
+  "examples": [
+   "Wind is 8 knots gusting to 25 knots: the gusts exceed many small drones' limits, so you wait.",
+   "Clouds are at 600 feet: to stay 500 feet below them you cannot fly higher than 100 feet."
+  ],
+  "glossary": {
+   "gust": "A short burst of stronger wind.",
+   "visibility": "How far you can see clearly.",
+   "statute mile": "An ordinary land mile, 5,280 feet.",
+   "cloud clearance": "Required distance between the drone and clouds."
+  },
+  "whys": [
+   "Weather is a top cause of drone losses, and most of it can be seen coming.",
+   "Cloud clearance keeps drones visible to airplane pilots who might fly through."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Weather. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Weather",
+     "lines": [
+      "Small drones are light, so strong or gusty wind can push them off course or drain the battery faster.",
+      "Part 107 requires at least 3 statute miles of visibility from where you control the drone.",
+      "Drones must stay at least 500 feet below clouds and 2,000 feet away from them sideways.",
+      "Cold weather shortens battery life, and rain can damage most drones' electronics."
+     ]
+    }
+   },
+   {
+    "say": "Small drones are light, so strong or gusty wind can push them off course or drain the battery faster.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Part 107 requires at least 3 statute miles of visibility from where you control the drone.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Wind is 8 knots gusting to 25 knots: the gusts exceed many small drones' limits, so you wait."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Wind is 8 knots gusting to 25 knots: the gusts exceed many small drones' limits, so you wait.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. Minimum Part 107 visibility is",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: 3 statute miles. Weather is a top cause of drone losses, and most of it can be seen coming.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: Clouds are at 600 feet: to stay 500 feet below them you cannot fly higher than 100 feet.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: check the forecast and current wind before every flight, and land early if conditions change.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Minimum Part 107 visibility is",
+    "c": [
+     "1 mile",
+     "10 miles",
+     "3 statute miles",
+     "Half a mile"
+    ],
+    "a": 2
+   },
+   {
+    "q": "How far below clouds must a Part 107 drone stay?",
+    "c": [
+     "500 feet",
+     "50 feet",
+     "2,000 feet",
+     "No limit"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Cold weather tends to",
+    "c": [
+     "Make batteries last longer",
+     "Improve GPS",
+     "Have no effect",
+     "Shorten battery life"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Gusts to 25 knots mean you should",
+    "c": [
+     "Fly faster",
+     "Wait or not fly",
+     "Fly higher",
+     "Remove the propellers"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Preflight checklist game",
+   "how": "Preflight checklist game. This round focuses on Weather; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Weather unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "For three days, record the wind, gusts and cloud base for your area at the same time each day and decide 'fly' or 'no-fly' for each. Photograph your log.",
+   "minutes": 20,
+   "adultPresent": false
+  },
+  "homework": "Explain why a drone flying downwind can have trouble getting back.",
+  "wrap": "Today you learned about Weather: small drones are light, so strong or gusty wind can push them off course or drain the battery faster.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ },
+ {
+  "id": "career-drone-pilot-u4-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u4",
+  "title": "Part 107 rules",
+  "blurb": "You can state the main Part 107 operating rules.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Part 107 rules. You can state the main Part 107 operating rules.",
+  "points": [
+   "Under Part 107, fly no higher than 400 feet above ground, unless within 400 feet of a structure.",
+   "Maximum speed is 100 miles per hour (87 knots), and the drone must weigh under 55 pounds.",
+   "Drones over 0.55 pounds (250 grams) must be registered with the FAA and broadcast Remote ID.",
+   "The remote pilot must be at least 16, hold a Remote Pilot Certificate and keep current with recurrent training.",
+   "Serious injuries or property damage over $500 must be reported to the FAA within 10 days."
+  ],
+  "examples": [
+   "Inspecting a 300-foot cell tower, you may fly up to 400 feet above the tower's top while within 400 feet of it.",
+   "A 249-gram drone flown only for fun does not need registration, but the same drone flown for pay under Part 107 does."
+  ],
+  "glossary": {
+   "Part 107": "The FAA rules for small drones flown for work or pay.",
+   "Remote ID": "A digital license plate a drone broadcasts while flying.",
+   "Remote Pilot Certificate": "The FAA certificate a commercial drone pilot holds.",
+   "recurrent training": "Free FAA online training to stay current."
+  },
+  "whys": [
+   "These limits keep drones below most airplanes and away from people.",
+   "Registration and Remote ID let authorities identify a drone if something goes wrong."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Part 107 rules. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Part 107 rules",
+     "lines": [
+      "Under Part 107, fly no higher than 400 feet above ground, unless within 400 feet of a structure.",
+      "Maximum speed is 100 miles per hour (87 knots), and the drone must weigh under 55 pounds.",
+      "Drones over 0.55 pounds (250 grams) must be registered with the FAA and broadcast Remote ID.",
+      "The remote pilot must be at least 16, hold a Remote Pilot Certificate and keep current with recurrent training."
+     ]
+    }
+   },
+   {
+    "say": "Under Part 107, fly no higher than 400 feet above ground, unless within 400 feet of a structure.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Maximum speed is 100 miles per hour (87 knots), and the drone must weigh under 55 pounds.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Inspecting a 300-foot cell tower, you may fly up to 400 feet above the tower's top while within 400 feet of it."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Inspecting a 300-foot cell tower, you may fly up to 400 feet above the tower's top while within 400 feet of it.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What is the usual Part 107 maximum altitude?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: 400 feet above ground. These limits keep drones below most airplanes and away from people.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A 249-gram drone flown only for fun does not need registration, but the same drone flown for pay under Part 107 does.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: serious injuries or property damage over $500 must be reported to the FAA within 10 days.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the usual Part 107 maximum altitude?",
+    "c": [
+     "1,000 feet",
+     "100 feet",
+     "400 feet above ground",
+     "No limit"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Minimum age for a Remote Pilot Certificate is",
+    "c": [
+     "13",
+     "16",
+     "18",
+     "21"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which drones must be registered?",
+    "c": [
+     "Only drones over 55 pounds",
+     "None",
+     "Over 0.55 pounds (250 grams), and all Part 107 drones",
+     "Only racing drones"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Within how many days must a serious accident be reported?",
+    "c": [
+     "30 days",
+     "10 days",
+     "1 year",
+     "No report needed"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Drone flight sim over the campus with obstacle and inspection missions",
+   "how": "Drone flight sim over the campus with obstacle and inspection missions. This round focuses on Part 107 rules; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Part 107 rules unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "Make a laminated or printed Part 107 quick-reference card with the altitude, speed, weight, visibility and cloud rules. Photograph it.",
+   "minutes": 25,
+   "adultPresent": false
+  },
+  "homework": "Take one full Part 107 practice quiz in the Test Prep Hub and write down every rule you missed.",
+  "wrap": "Today you learned about Part 107 rules: under Part 107, fly no higher than 400 feet above ground, unless within 400 feet of a structure.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ },
+ {
+  "id": "career-drone-pilot-u5-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u5",
+  "title": "Flight planning and preflight checks",
+  "blurb": "You can plan a flight and run a full preflight checklist.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Flight planning and preflight checks. You can plan a flight and run a full preflight checklist.",
+  "points": [
+   "A flight plan names the purpose, area, maximum height, takeoff spot and a safe landing spot.",
+   "Check airspace, weather and any restrictions on the day of the flight.",
+   "Inspect the drone: propellers, arms, battery charge, camera and firmware updates.",
+   "Brief anyone helping, such as a visual observer, on their job and how you will talk.",
+   "Set a return-to-home height above trees and buildings before takeoff."
+  ],
+  "examples": [
+   "Roof photo job: max height 120 feet, takeoff from the driveway, landing spot the back lawn, return-to-home set to 150 feet to clear two tall oaks.",
+   "The battery shows 60 percent after charging all night: it may be failing, so you swap it before flying."
+  ],
+  "glossary": {
+   "preflight": "Checks done before a flight.",
+   "visual observer": "A helper who watches the drone and the sky.",
+   "firmware": "Software inside the drone that controls how it works.",
+   "contingency plan": "What you will do if something goes wrong."
+  },
+  "whys": [
+   "Most drone accidents trace back to a skipped check.",
+   "A preset return-to-home height keeps the drone from hitting trees on its way back."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Flight planning and preflight checks. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Flight planning and preflight checks",
+     "lines": [
+      "A flight plan names the purpose, area, maximum height, takeoff spot and a safe landing spot.",
+      "Check airspace, weather and any restrictions on the day of the flight.",
+      "Inspect the drone: propellers, arms, battery charge, camera and firmware updates.",
+      "Brief anyone helping, such as a visual observer, on their job and how you will talk."
+     ]
+    }
+   },
+   {
+    "say": "A flight plan names the purpose, area, maximum height, takeoff spot and a safe landing spot.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Check airspace, weather and any restrictions on the day of the flight.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "Roof photo job: max height 120 feet, takeoff from the driveway, landing spot the back lawn, return-to-home set to 150 feet to clear two tall oaks."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: Roof photo job: max height 120 feet, takeoff from the driveway, landing spot the back lawn, return-to-home set to 150 feet to clear two tall oaks.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What should a return-to-home height be set above?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: The tallest obstacle nearby. Most drone accidents trace back to a skipped check.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: The battery shows 60 percent after charging all night: it may be failing, so you swap it before flying.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: set a return-to-home height above trees and buildings before takeoff.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What should a return-to-home height be set above?",
+    "c": [
+     "Ground level",
+     "The tallest obstacle nearby",
+     "The clouds",
+     "The 400-foot limit"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What does a visual observer do?",
+    "c": [
+     "Flies a second drone",
+     "Watches the drone and the sky",
+     "Edits photos",
+     "Registers the drone"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A battery that will not charge fully should be",
+    "c": [
+     "Used carefully",
+     "Swapped before flying",
+     "Frozen",
+     "Ignored"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which belongs in a flight plan?",
+    "c": [
+     "The weather last year",
+     "A safe landing spot",
+     "Your favorite color",
+     "The drone's price"
+    ],
+    "a": 1
+   }
+  ],
+  "practice": {
+   "game": "Airspace map puzzle",
+   "how": "Airspace map puzzle. This round focuses on Flight planning and preflight checks; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Flight planning and preflight checks unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "Write a full flight plan and checklist for an imaginary roof-inspection job, then run it in the sim. Photograph your plan and record the sim run.",
+   "minutes": 40,
+   "adultPresent": false
+  },
+  "homework": "Create your own reusable preflight checklist with at least 12 items.",
+  "wrap": "Today you learned about Flight planning and preflight checks: A flight plan names the purpose, area, maximum height, takeoff spot and a safe landing spot.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ },
+ {
+  "id": "career-drone-pilot-u6-lesson",
+  "subject": "careers",
+  "course": "career-drone-pilot",
+  "unit": "career-drone-pilot-u6",
+  "title": "Aerial photo and inspection jobs",
+  "blurb": "You can plan the shots for a photo or inspection job and deliver them to a client.",
+  "intro": "Welcome to Drone Pilot. Today's topic: Aerial photo and inspection jobs. You can plan the shots for a photo or inspection job and deliver them to a client.",
+  "points": [
+   "Good aerial photos use steady, slow movements and the rule of thirds.",
+   "Inspection jobs need overlapping photos and close views of every part listed by the client.",
+   "Ask clients what they need, when, in what file type, and who owns the images.",
+   "Respect privacy: do not photograph people or private yards without permission.",
+   "Paid drone work in the US requires a Remote Pilot Certificate under Part 107."
+  ],
+  "examples": [
+   "A roofer asks for each roof slope plus close-ups of the chimney: you plan four orbits and six close shots, then deliver labeled photos.",
+   "A real-estate photo is framed with the house on the left third and the street leading the eye in."
+  ],
+  "glossary": {
+   "orbit": "Flying a circle around a subject while filming it.",
+   "overlap": "Photos that share part of the same view so they can be stitched together.",
+   "deliverable": "What you hand the client at the end.",
+   "rule of thirds": "Placing the subject along lines that split the frame in thirds."
+  },
+  "whys": [
+   "Clear agreements prevent disputes about what was promised.",
+   "Respecting privacy keeps neighbors safe and keeps your business trusted."
+  ],
+  "script": [
+   {
+    "say": "Welcome in. Today's lesson is Aerial photo and inspection jobs. Before we start, tell me one thing you already know or wonder about it.",
+    "mood": "smile",
+    "gesture": "wave"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "Good thinking. Hold on to that, because we'll come back to it.",
+    "mood": "joy",
+    "gesture": "nod"
+   },
+   {
+    "board": {
+     "side": "left",
+     "title": "Aerial photo and inspection jobs",
+     "lines": [
+      "Good aerial photos use steady, slow movements and the rule of thirds.",
+      "Inspection jobs need overlapping photos and close views of every part listed by the client.",
+      "Ask clients what they need, when, in what file type, and who owns the images.",
+      "Respect privacy: do not photograph people or private yards without permission."
+     ]
+    }
+   },
+   {
+    "say": "Good aerial photos use steady, slow movements and the rule of thirds.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Inspection jobs need overlapping photos and close views of every part listed by the client.",
+    "mood": "thinking"
+   },
+   {
+    "board": {
+     "side": "right",
+     "title": "Let's work one",
+     "lines": [
+      "A roofer asks for each roof slope plus close-ups of the chimney: you plan four orbits and six close shots, then deliver labeled photos."
+     ]
+    }
+   },
+   {
+    "say": "Walk through it with me: A roofer asks for each roof slope plus close-ups of the chimney: you plan four orbits and six close shots, then deliver labeled photos.",
+    "mood": "smile",
+    "gesture": "point"
+   },
+   {
+    "say": "Your turn. What do you need to fly for pay in the US?",
+    "mood": "smile"
+   },
+   {
+    "ask": true
+   },
+   {
+    "say": "The answer is: A Part 107 Remote Pilot Certificate. Clear agreements prevent disputes about what was promised.",
+    "mood": "joy",
+    "gesture": "clap"
+   },
+   {
+    "say": "One more example: A real-estate photo is framed with the house on the left third and the street leading the eye in.",
+    "mood": "thinking"
+   },
+   {
+    "say": "Remember: paid drone work in the US requires a Remote Pilot Certificate under Part 107.",
+    "mood": "smile",
+    "gesture": "nod"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What do you need to fly for pay in the US?",
+    "c": [
+     "A driver's license",
+     "A Part 107 Remote Pilot Certificate",
+     "Nothing",
+     "A FAA air traffic job"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Overlapping photos are useful because",
+    "c": [
+     "They save battery",
+     "They can be stitched together",
+     "They are smaller files",
+     "They blur less"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Before photographing a neighbor's yard you should",
+    "c": [
+     "Get permission",
+     "Fly higher",
+     "Fly at night",
+     "Use a zoom lens"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is a good question to ask a client?",
+    "c": [
+     "What is your Social Security number?",
+     "Can I fly over the stadium?",
+     "What file type and deadline do you need?",
+     "Do you own a drone?"
+    ],
+    "a": 2
+   }
+  ],
+  "practice": {
+   "game": "Preflight checklist game",
+   "how": "Preflight checklist game. This round focuses on Aerial photo and inspection jobs; you score points for each correct step and get a hint after two misses."
+  },
+  "live": "The AI instructor watches your sim screen and checklist on camera during the Aerial photo and inspection jobs unit and flags any rule you would break before you fly.",
+  "doTask": {
+   "task": "Plan and shoot (in the sim, or with an adult if you have a real drone and permission) a six-photo set of a building, then deliver them in a labeled folder. Upload two photos.",
+   "minutes": 45,
+   "adultPresent": false
+  },
+  "homework": "Write a one-page sample service agreement for a drone photo job listing shots, deadline, price and image ownership.",
+  "wrap": "Today you learned about Aerial photo and inspection jobs: good aerial photos use steady, slow movements and the rule of thirds.",
+  "credentialLink": "FAA Part 107 Remote Pilot Certificate"
+ }
+]
